@@ -592246,7 +592246,7 @@ Chicago	IL	60607     	2A							  	          	False		False
 6528161	159	996580		Illinois Victory Fund		2025-12-31 00:00:00	500	500	0			PO Box 2002		Springfield	IL	62705     	2A							  	          	False		False
 6528162	36876	996585		Friends to Elect Terra Costa Howard		2025-11-20 00:00:00	1000	1000	0			PO Box 3085		Glen Ellyn	IL	60138     	4A	Check voided						  	          	False		False
 6528163	36876	996585		Friends of Jamie M Andrade Jr.		2025-12-10 00:00:00	5000	5000	0			P.O. Box 18380		Chicago	IL	60618-0380	4A	Check voided						  	          	False		False
-6528164	41005	996586		Black Diamond Paving		2026-01-09 00:00:00	3000	0	0			511 County Road 411		Oak Ridge	MO	63769     	1A							  	          	False		False
+6528164	41005	996586		Black Diamond Paving		2026-01-09 00:00:00	3000	0	0			511 County Road 411		Oak Ridge	MO	63769     	1A							  	          	True		False
 6528165	24928	996588		Teamsters' Volunteers in Politics		2025-11-07 00:00:00	500	500	0			160 Market Street		Willow Springs	IL	60480     	2A							  	          	False		False
 6528166	6899	996591		Ramos	Alberto	2025-12-31 00:00:00	26	78	0			4325 W Armitage Ave		Chicago	IL	60639-3511	1A							  	          	False		False
 6528167	6899	996591		Carrera	Victor	2025-11-21 00:00:00	10	60	0			6000 American Parkway		Madison	WI	53783-0001	1A							  	          	False		False
@@ -623345,7 +623345,7 @@ Chicago	IL	60607     	2A							  	          	False		False
 6559260	1132	999736		Local No 137 COPE Fund		2026-02-04 00:00:00	7500	0	0			PO Box 3526		Springfield	IL	62708-3526	2A							  	          	True		False
 6559261	1132	999737		Teamsters Local Union No 916 DRIVE		2026-02-04 00:00:00	1500	0	0			3361 Teamster Way		Springfield	IL	62707     	2A							  	          	True		False
 6559262	538	999739		Burke Beverage, Inc.		2026-01-29 00:00:00	2919.98	0	0			4900 S Vernon Ave		McCook	IL	60525     	1A							  	          	True		False
-6559263	41005	999741		Davis	Dr. JT	2026-01-22 00:00:00	1500	0	0						IL	          	1A							  	          	False		False
+6559263	41005	999741		Davis	Dr. JT	2026-01-22 00:00:00	1500	0	0						IL	          	1A							  	          	True		False
 6559264	40735	999742		Conrad	Derek	2026-02-02 00:00:00	1000	1000	0	Attorney	Lead Intelligence, Inc	1411 W Jonquil Ter	Apt 3	Chicago	IL	60626-7256	1A							  	          	True		False
 6559265	40735	999742		Wilke	Amy	2026-02-02 00:00:00	1000	1066.67	0	Small Business Owner	Amy Wilke	3333 Payne St		Evanston	IL	60201-1835	1A							  	          	True		False
 6559266	4432	999743		Oberg	Linda	2026-01-30 00:00:00	1000	0	0		not employed	448 S. Cherry St.		Itasca	IL	60143     	1A							  	          	True		False
@@ -623353,8 +623353,8 @@ Chicago	IL	60607     	2A							  	          	False		False
 6559268	4432	999743		Raja for Illinois		2026-02-02 00:00:00	2000	0	0			PO Box 681202		Schaumburg	IL	60168     	2A							  	          	True		False
 6559269	4432	999743		Friends of Don Harmon for State Senate		2026-02-02 00:00:00	5000	0	0			6939 W. North Ave		Oak Park	IL	60302-1024	2A							  	          	True		False
 6559270	36076	999744		Hinshaw	Keith	2026-02-04 00:00:00	1000	0	0	Cabinet Maker	Self Employed	22000 S Schoolhouse Rd		New Lenox	IL	60451     	1A							  	          	True		False
-6559271	41005	999745	999745-1	VanWinkle	Casey	2026-01-11 00:00:00	2395.72	0	2395.72			3212 W. Kent Dr		Carbondale	IL	62901     	3A		VanWinkle	Casey	3212 W. Kent Dr		Carbondale	IL	62901     	False		False
-6559272	41005	999745	999745-2	VanWinkle	Casey	2026-01-12 00:00:00	3796.44	0	3796.44			3212 W. Kent Dr		Carbondale	IL	62901     	3A		VanWinkle	Casey	3212 W. Kent Dr		Carbondale	IL	62901     	False		False
+6559271	41005	999745	999745-1	VanWinkle	Casey	2026-01-11 00:00:00	2395.72	0	2395.72			3212 W. Kent Dr		Carbondale	IL	62901     	3A		VanWinkle	Casey	3212 W. Kent Dr		Carbondale	IL	62901     	True		False
+6559272	41005	999745	999745-2	VanWinkle	Casey	2026-01-12 00:00:00	3796.44	0	3796.44			3212 W. Kent Dr		Carbondale	IL	62901     	3A		VanWinkle	Casey	3212 W. Kent Dr		Carbondale	IL	62901     	True		False
 6559273	25532	999746		Cassidy	Michael	2026-02-04 00:00:00	1000	0	0	Founder	Zephyr Government Strategies	2242 Ridge Ave		Evanston	IL	60201     	1A							  	          	True		False
 6559274	25532	999746		Democrats for the Illinois House		2026-02-02 00:00:00	1856.86	0	0			10055 W Roosevelt Road, Ste D		Westchester	IL	60154     	5A	Payroll	Shipyor	David	8001 S 86th Court		Justice	IL	60458     	True		False
 6559275	40923	999747		d'Escoto	Rodrigo	2026-02-04 00:00:00	7300	0	0	President	Reflections Window & Wall	2525 N Elston Ave		Chicago	IL	60647     	1A							  	          	True		False
@@ -625413,8 +625413,8 @@ Chicago	IL	60607     	2A							  	          	False		False
 6561328	37460	1000444		Citizens For Debbie Meyers-Martin		2026-02-18 00:00:00	1000	0	0			3206 Cumberland Trl.		Olympia Fields	IL	60461     	2A							  	          	True		False
 6561329	33922	1000445		Friends of Mattie Hunter		2026-02-17 00:00:00	1000	0	0			PO Box 439430		Chicago	IL	60643     	2A							  	          	True		False
 6561330	37009	1000446		Hammad	Diyaa	2026-02-18 00:00:00	1000	0	0	Consultant	PricewaterhouseCoopers	7904 W 94th St		Hickory Hills	IL	60457     	1A							  	          	True		False
-6561331	41005	1000448		Ahmad	Dr. Faisel	2026-01-30 00:00:00	7000	0	0			1001 N. Beadle Dr.		Carbondale	IL	62901     	1A							  	          	False		False
-6561332	41005	1000448		Ahmad	Dr. Omar	2026-01-30 00:00:00	7000	0	0			1200 W. Deyoung St.		Marion	IL	62959     	1A							  	          	False		False
+6561331	41005	1000448		Ahmad	Dr. Faisel	2026-01-30 00:00:00	7000	0	0			1001 N. Beadle Dr.		Carbondale	IL	62901     	1A							  	          	True		False
+6561332	41005	1000448		Ahmad	Dr. Omar	2026-01-30 00:00:00	7000	0	0			1200 W. Deyoung St.		Marion	IL	62959     	1A							  	          	True		False
 6561333	40807	1000450		Health Care Council of Illnois PAC		2026-02-17 00:00:00	10000	10000	0			431 E Adams St	Ste 220	Springfield	IL	62701-1486	2A							  	          	True		False
 6561334	40807	1000450		International Union of Elevator Constructors Local #2 Political Commit		2026-02-17 00:00:00	1000	1000	0			5860 111th St		Chicago Ridge	IL	60415-2274	2A							  	          	True		False
 6561335	39613	1000451		NOBS Towing, INC.		2026-02-18 00:00:00	1000	0	0			1510 Hannah Ave.		Forest Park	IL	60130     	1A							  	          	True		False
@@ -626015,4 +626015,4 @@ Chicago	IL	60607     	2A							  	          	False		False
 6561930	40713	1000662		Harris	Arnie	2026-02-18 00:00:00	1000	1000	0	Retired	n/a	2 Roger Williams Ave		Highland Park	IL	60035-4741	1A							  	          	True		False
 6561931	40713	1000662		Raoul for Illinois		2026-02-19 00:00:00	2500	2500	0			70 W Hubbard St		Chicago	IL	60654-5675	2A							  	          	True		False
 6561932	40713	1000662		Underdog Sports, LLC		2026-02-19 00:00:00	5000	5000	0			150 Waterbury St		Brooklyn	NY	11206-1616	2A							  	          	True		False
-6561933	40713	1000662		Gun Violence Prevention PAC		2026-02-18 00:00:00	10840	19835	0			1235
+6561933	40713	1000662		Gun Violence Prevention PAC		2026-02-18 00:00:00	10840	19835	0			1235 N Cly

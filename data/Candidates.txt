@@ -12208,7 +12208,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 43802	Helton	Scott J	90 S Sheridan Road		Lake Forest	IL	60045	Assessor	Township	Shields	Lake	Non Partisan	False
 19178	Hemmer	Steve J	51 Lea Dr		Fairview Heights	IL	62208	Trustee	Township	Caseyville	St Clair		False
 43959	Hempel	Paul	1219 Robin Dr		Carol Stream	IL	60188	Trustee	Township	Wayne		Republican	False
-53963	Hemphill	Darcy	PO Box 333		Cambria	IL	62915	Commissioner	County	Williamson	Cook	Democratic	False
+53963	Hemphill	Darcy	PO Box 333		Cambria	IL	62915	Commissioner	County	Williamson	Williamson	Democratic	False
 53244	Hemphill	Dornetria	207 Atwell St.		Elgin	IL	60124     	Member	School	301	Kane	Democratic	False
 13892	Hemphill, Sr	Carlos J	6958 S Talman Ave		Chicago	IL	60629	Alderperson	Ward	Chicago 15 	Cook	Non Partisan	False
 15462	Henby	Kelly A	808 NE St		Olney	IL	62450	Mayor	City	Olney	Richland	Non Partisan	False
@@ -18834,6 +18834,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 14638	McIntyre	Maureen P	Redaction Requested					Judge	Circuit Court	19	McHenry	Republican	True
 29702	McJunkins	T Ray	PO Box 2573		Springfield	IL	62708	Alderperson	Ward	Springfield 1  	Sangamon		False
 12092	McKaig	Diane	4506 Rt 157 N		Edwardsville	IL	62025	Clerk	City	Edwardsville	Madison	Non Partisan	False
+54470	McKay	Freda	2340 S. 10th Ave.		Broadview	IL	60155     	Trustee	Village	Broadview			False
 28236	McKay	Robert R	9901 S Calumet Ave		Chicago	IL	60628	Commissioner	County Board	Cook 4  	Cook	Democratic	False
 40717	McKay Kennison	Victoria	Redaction Requested					Judge	Circuit Court	12	Will	Republican	True
 10233	McKeating	Mary Ann	227 Oxford Court		Naperville	IL	60540	Judge	Circuit Court	18	DuPage	Republican	False
@@ -20402,6 +20403,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 12314	Mulcahy	Paul	3960 Peartree Dr		Lake In The Hills	IL	60102	Trustee	Village	Lake In The Hills	McHenry		False
 26876	Mulcahy	Paul	3960 Peartree Dr		Lake In The Hills	IL	60102	President	Village	Lake In The Hills	McHenry		False
 16862	Mulch	Roger D	16929 N Miller Lake Ln		Mt Vernon	IL	62864	Sheriff	County	Jefferson 	Jefferson	Democratic	False
+54472	Mulchrone	Paul	9821 S. Vanderpoel Ave.		Chicago	IL	60643     	Police District Council	City	Chicago	Cook	Non Partisan	False
 5463	Mulder	Arlene	504 S Yale		Arlington Heights	IL	60005	President	Village	Arlington Heights	Cook		False
 2950	Mulder	Arlene	504 S Yale		Arlington Heights	IL	60005	Trustee	Village	Arlington Heights	Cook	Independent	False
 1397	Mulderink	Rudy A						Clerk	City	Palos Hills	Cook		False
@@ -21164,6 +21166,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 26270	Noll	Gray Herndon	1031 S MacArthur Blvd		Springfield	IL	62704	State Senator	Senate	50 	Sangamon	Republican	False
 34339	Noll	Gray Herndon	1031 S MacArthur Blvd		Springfield	IL	62704	State's Attorney	County	Morgan	Morgan	Republican	False
 23138	Noll	Gray Herndon	1031 S MacArthur Blvd		Springfield	IL	62704	Commissioner	Park	Springfield	Sangamon	Non Partisan	False
+54473	Noll	Jacob	3017 Hartzell St.		Evanston	IL	60201	Member	School	65	Cook	Non Partisan	False
 48743	Nommensen	Amy	18428 Arcadia Ave.		Lansing	IL	60438	Trustee	Village	Lansing	Cook		False
 45525	Nonato	Christina	1130 N Northwest Highway	Apt 1	Park Ridge	IL	60068	Commissioner	Water Reclamation	Cook County	Cook	Democratic	False
 15025	Nonn	Steve	33 Mikel Dr		Granite City	IL	62040	Coroner	County	Madison 	Madison	Democratic	False
@@ -28498,6 +28501,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 37817	Suffredin	Thomas M	2334 Ridgeway Ave		Evanston	IL	60201-1856	Alderperson	Ward	Evanston 6  	Cook		False
 53054	Suffredin	Tom	2334 Ridgeway Ave.		Evanston	IL	60201     	Councilman	City	Evanston	Cook	Non Partisan	False
 43876	Sufi	Khadija	2707 Fairhauser Rd		Naperville	IL	60564	Trustee	Township	Wheatland	Will	Democratic	False
+54471	Sugar	Brad	8850 Lincolnwood Drive		Evanston	IL	60203     	Trustee	Village	Skokie	Cook	Non Partisan	False
 17990	Sugarman	Judy	9 Birmingham Pl		Vernon Hills	IL	60061	Member	School	128	Lake		False
 42350	Sugarman	Renan	6711 N. Drake Ave.		Lincolnwood	IL	60712	Trustee	Village	Lincolnwood			False
 21673	Suggs	Darron A	727 N 82nd		East St Louis	IL	62203	Member	School	189	St Clair		False
@@ -29000,6 +29004,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 43349	Telander	Brad S	9215 S Millard Ave		Evergreen Park	IL	60805	Judge	Subcircuit Court	Cook 3	Cook	Democratic	False
 31953	Telander	Brian	Redaction Requested					Judge	Circuit Court	18	DuPage	Republican	True
 1602	Telander	Robert T						Hwy Commissioner	Township	Worth	Cook		False
+54474	Telander	Robin	1829 Grant St.		Evanston	IL	60201     	Member	School	65	Cook		False
 16303	Telibert	John	719 Sandy Point Ln		Round Lake Park	IL	60073	Trustee	Village	Round Lake Park	Lake	Independent	False
 21699	Tellalian	Martin	7335 Jackson Blvd		Forest Park	IL	60130	Commissioner	City	Forest Park	Cook	Non Partisan	False
 25580	Tellalian	Martin	7335 Jackson Blvd		Forest Park	IL	60130	Mayor	City	Forest Park	Cook	Non Partisan	False
