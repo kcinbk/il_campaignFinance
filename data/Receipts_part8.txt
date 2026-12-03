@@ -210636,7 +210636,7 @@ athan	2017-03-18 00:00:00	1000	1200	0			129 Lee Ln		Bolingbrook	IL	60440     	1A
 4888990	1029	695889		Davis	Sherri	2018-03-21 00:00:00	250	250	0			826 Casa Solana Dr.		Wheaton	IL	60189     	1A							  	          	False		False
 4888991	1029	695889		Dove	Mary	2018-03-19 00:00:00	300	300	0			736 73rd St		Downers Grove	IL	60516     	1A							  	          	False		False
 4888992	1029	695889		Galloway	Gerald	2018-03-27 00:00:00	275	275	0			1750 Briggs Court		Lisle	IL	60532     	1A							  	          	False		False
-4888993	1029	695889		Garcia	Paula	2018-02-20 00:00:00	250	250	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	False		False
+4888993	1029	695889		Garcia	Paula	2018-02-20 00:00:00	250	250	0			Redaction Requested					1A							  	          	False		True
 4888994	1029	695889		Goldstein	Howard	2018-03-19 00:00:00	300	300	0			2 S 041 Taylor St.		Glen Ellyn	IL	60137     	1A							  	          	False		False
 4888995	1029	695889		Gruchalski	Deborah	2018-03-21 00:00:00	250	300	0			340 S. Lewis Ave.		Lombard	IL	60148     	1A							  	          	False		False
 4888996	1029	695889		Gruchalski	Deborah	2018-03-21 00:00:00	50	300	0			340 S. Lewis Ave.		Lombard	IL	60148     	1A							  	          	False		False
@@ -616216,4 +616216,4 @@ athan	2017-03-18 00:00:00	1000	1200	0			129 Lee Ln		Bolingbrook	IL	60440     	1A
 5294627	16107	754092		Berry	Byron	2018-11-02 00:00:00	500	500	0			626 Maple St		Carrollton	IL	62016     	1A							  	          	True		False
 5294628	16107	754092		Pretnar	Alan	2018-11-02 00:00:00	300	600	0	Attorney	Alan Pretnar Law Office	PO Box 310		Taylor Springs	IL	62089     	1A							  	          	True		False
 5294629	16107	754092		Redfern	R. Kent	2018-11-02 00:00:00	200	200	0			4309 Beach House Trail		Litchfield	IL	62056     	1A							  	          	True		False
-5294630	16107	754092		Lyons	Dick	2018-11-02
+5294630	16107	754092		Lyons	Dick	2018-11-02 00:00:00	250	2

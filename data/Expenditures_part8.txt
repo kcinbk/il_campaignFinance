@@ -1,7 +1,4 @@
-tates of America	False
-4584250	10	926756	0	USSI Rentals		2024-04-02 00:00:00	2490.73	2490.73	605 Anderson Drive		Romeoville	IL	60446     	8B	Repairs			False	False	False		False
-4584251	10	926756	0	Peoples Gas		2024-04-02 00:00:00	23.02	320.4	Bill Payment Center		Chicago	IL	60687     	8B	Utility			False	False	False		False
-4584252	10	926756	0	Good To Go #88		2024-04-02 00:00:00	166.28	1757.98	6401 West 65th Street		Bedford Park	IL	60499     	8B	Fuel			False	False	False		False
+edford Park	IL	60499     	8B	Fuel			False	False	False		False
 4584253	10	926756	0	Giordano's of Midway		2024-04-02 00:00:00	41.79	253.99	6314 South Cicero Avenue		Chicago	IL	60638     	8B	Food			False	False	False		False
 4584254	10	926756	0	Speedway		2024-04-02 00:00:00	110.24	553.98	1300 West Normantown		Romeoville	IL	60446     	8B	Fuel			False	False	False		False
 4584255	10	926756	0	The Home Depot		2024-04-02 00:00:00	84.39	353.43	7200 South Cicero Avenue		Bedford Park	IL	60638     	8B	Supplies			False	False	False	United States of America	False
@@ -19885,7 +19882,7 @@ tates of America	False
 4608179	22859	941165	0	Friends of Judge Chantelle Porter		2024-08-06 00:00:00	2000	2000	200 W. 22nd Street,   Suite 210		Lombard	IL	60148     	6B	Contribution			False	False	False		False
 4608180	22859	941165	0	Friends of Justice Linda Davenport for Appellate Court		2024-08-06 00:00:00	1000	1000	P.O. Box 5115		Wheaton	IL	60189     	6B	Contribution			False	False	False		False
 4608181	22859	941165	0	Lance Peterson for Appellate Justice		2024-08-06 00:00:00	1000	1000	1265 Liberty Street		Morris	IL	60450     	6B	Contribution			False	False	False		False
-4608182	22859	941165	0	Citizens for Paula Deacon Garcia		2024-08-06 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4608182	22859	941165	0	Citizens for Paula Deacon Garcia		2024-08-06 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4608183	22859	941165	0	Friends of Marti Deuter		2024-08-06 00:00:00	1000	1000	118 N. Evergreen Ave		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4608184	22859	941165	0	Calibre CPA Group, PLLC		2024-08-06 00:00:00	375	375	7501 Wisconsin Ave. Suite 1200 West		Bethesda	MD	20814     	8B	Accounting fees			False	False	False		False
 4608185	22859	941165	0	Citizens for Mike Drew		2024-08-20 00:00:00	2500	2500	907 S. Gables Blvd		Wheaton	IL	60189     	6B	Contribution			False	False	False		False
@@ -25755,7 +25752,7 @@ tates of America	False
 4614050	23646	942074	0	FRIENDS OF ANTHONY		2024-08-29 00:00:00	500	500	519 WILBER ST.		ELGIN	IL	60123     	6B	Contribution			False	False	False		False
 4614051	23646	942074	0	CHICAGO BUILDING TRADES PAC		2024-08-30 00:00:00	3000	3000	1000 BURR RIDGE PARKWAY, 1ST FLOOR		BURR RIDGE	IL	60527     	6B	Contribution			False	False	False		False
 4614052	23646	942074	0	ILLINOIS AFL-CIO COPE		2024-08-30 00:00:00	2500	2500	534 S. SECOND ST., STE 200		SPRINGFIELD	IL	62701     	6B	Contribution			False	False	False		False
-4614053	23646	942074	0	CITIZENS FOR PAULA DEACON GARCIA		2024-09-09 00:00:00	500	500	5307 MEADOW LN.		LISLE	IL	60532     	6B	Contribution			False	False	False		False
+4614053	23646	942074	0	CITIZENS FOR PAULA DEACON GARCIA		2024-09-09 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4614054	23646	942074	0	FRIENDS OF KELLI WEGENER		2024-09-09 00:00:00	300	300	5720 WILD ASH LANE		CRYSTAL LAKE	IL	60012     	6B	Contribution			False	False	False		False
 4614055	23646	942074	0	ISDF		2024-09-09 00:00:00	25000	25000	6939 W. NORTH AVE.		OAK PARK	IL	60302     	6B	Contribution			False	False	False		False
 4614056	23646	942074	0	CITIZENS TO ELECT MARK W SZULA		2024-09-09 00:00:00	700	700	P.O. BOX 1131		ROSCOE	IL	61073     	6B	Contribution			False	False	False		False
@@ -39403,7 +39400,7 @@ tates of America	False
 4629558	22432	946274	0	Chicago Tribune		2024-09-27 00:00:00	40	256	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	True		False
 4629559	22432	946274	0	Roberto's		2024-07-25 00:00:00	350.34	350.34	483 Spring Road		Lombard	IL	60148     	8B	Meals			False	False	True		False
 4629560	22432	946274	0	Nelson Wurth Consulting, LLC		2024-07-08 00:00:00	250	250	6753 N Wildwood Ave		Chicago	IL	60646     	8B	Consulting			False	False	True		False
-4629561	22432	946274	0	Citizens for Paula Deacon Garcia		2024-08-03 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	True		False
+4629561	22432	946274	0	Citizens for Paula Deacon Garcia		2024-08-03 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	True		True
 4629562	22432	946274	0	Friends of Andrew Honig		2024-08-09 00:00:00	500	500	414 N Martha St		Lombard	IL	60148     	6B	Contribution			False	False	True		False
 4629563	22432	946274	0	Naper Pride		2024-09-03 00:00:00	500	500	20 N Center St		Naperville	IL	60540     	8B	Donation			False	False	True		False
 4629564	22432	946274	0	Fernandez	Ioana	2024-07-01 00:00:00	5000	5000	238 E Cayuga Ave		Elmhurst	IL	60126     	8B	Consulting			False	False	True		False
@@ -40402,7 +40399,7 @@ tates of America	False
 4630560	22986	946336	0	Lexi Wamhoff for Bureau County Coroner		2024-07-23 00:00:00	500	1500	751 Clancy Dr		Dalzel	IL	61320     	6B	Contribution			False	False	False		False
 4630561	22986	946336	0	Lexi Wamhoff for Bureau County Coroner		2024-09-03 00:00:00	1000	1500	751 Clancy Dr		Dalzel	IL	61320     	6B	Contribution			False	False	False		False
 4630562	22986	946336	0	Friends for David Guerin		2024-07-31 00:00:00	2500	2500	8259 W Grand Ave		River Grove	IL	60171     	6B	Contribution			False	False	False		False
-4630563	22986	946336	0	Citizens for Paula Deacon Garcia		2024-07-31 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
+4630563	22986	946336	0	Citizens for Paula Deacon Garcia		2024-07-31 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4630564	22986	946336	0	Committee to Elect Yeena Yoo		2024-07-31 00:00:00	1000	1000	386 E. Harrison Ct.		Elmhurst	IL	60126     	6B	Reimbursement			False	False	False		False
 4630565	22986	946336	0	Friends of David Lozano		2024-07-31 00:00:00	1000	1000	1848 Bataan Street		Joliet	IL	60435     	6B	Reimbursement			False	False	False		False
 4630566	22986	946336	0	Friends of David Pileski		2024-07-31 00:00:00	2000	2000	153 S Roselle Rd		Roselle	IL	60172-2055	6B	Reimbursement			False	False	False		False
@@ -128267,7 +128264,7 @@ tates of America	False
 4723227	22432	971932	0	Chicago Tribune		2024-09-27 00:00:00	40	256	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	False		False
 4723228	22432	971932	0	Roberto's		2024-07-25 00:00:00	350.34	350.34	483 Spring Road		Lombard	IL	60148     	8B	Meals			False	False	False		False
 4723229	22432	971932	0	Nelson Wurth Consulting, LLC		2024-07-08 00:00:00	250	250	6753 N Wildwood Ave		Chicago	IL	60646     	8B	Consulting			False	False	False		False
-4723230	22432	971932	0	Citizens for Paula Deacon Garcia		2024-08-03 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4723230	22432	971932	0	Citizens for Paula Deacon Garcia		2024-08-03 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	False		True
 4723231	22432	971932	0	Friends of Andrew Honig		2024-08-09 00:00:00	500	500	414 N Martha St		Lombard	IL	60148     	6B	Contribution			False	False	False		False
 4723232	22432	971932	0	Naper Pride		2024-09-03 00:00:00	500	500	20 N Center St		Naperville	IL	60540     	8B	Donation			False	False	False		False
 4723233	22432	971932	0	Hilton Tampa Downtown		2024-07-15 00:00:00	8.94	1779.97	211 N Tampa St		Tampa	FL	33602     	8B	Lodging			False	False	False		False
@@ -135993,8 +135990,8 @@ tates of America	False
 4730953	37062	972354	0	Moving Forward Strategies LLC		2025-02-23 00:00:00	1515	1515	1782 DYER DR		Bartlett	IL	60103     	8B	Consulting			False	False	False		False
 4730954	37062	972354	0	Jalos Sports Bar & Grill		2025-02-26 00:00:00	272.76	272.76	6334 Ogden Ave		Berwyn	IL	60402     	8B	Meals			False	False	False		False
 4730955	37062	972354	0	Jewel Osco		2025-02-28 00:00:00	155.13	155.13	7122 40th St		Stickney	IL	60402     	8B	Supplies			False	False	False		False
-4730956	40200	972356	0	Civic Alliance		2025-02-21 00:00:00	500	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Billboard			False	False	False		False
-4730957	40200	972356	0	Civic Alliance		2025-03-04 00:00:00	800	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Legal fees			False	False	False		False
+4730956	40200	972356	0	Civic Alliance		2025-02-21 00:00:00	500	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Billboard			False	False	True		False
+4730957	40200	972356	0	Civic Alliance		2025-03-04 00:00:00	800	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Legal fees			False	False	True		False
 4730958	32490	972358	0	Abdnour	Frank	2025-04-15 00:00:00	7767.82	7767.82	405 W. Florence Ave.		Peoria	IL	61604     	8B	Principal payment, Abdnour			False	False	False		False
 4730959	32831	972360	0	Tillman	Wilbur	2025-03-31 00:00:00	450	1350	262 Prairie		Calumet City	IL	60409     	8B	Election day expense			False	False	False		False
 4730960	32831	972360	0	Tillman	Wilbur	2025-03-31 00:00:00	400	1350	262 Prairie		Calumet City	IL	60409     	8B	Election day expense			False	False	False		False
@@ -189573,7 +189570,7 @@ tates of America	False
 4784533	23684	986597	0	Citizens for Martin McManamon		2025-07-07 00:00:00	500	500	1192 Independence Dr.		Bartlett	IL	60103     	8B	Donation			False	False	False		False
 4784534	23684	986597	0	The People for Emanuel "Chris" Welch		2025-08-11 00:00:00	250	250	10055 W. Roosevelt Rd., Suite D		Westchester	IL	60154     	8B	Donation			False	False	False		False
 4784535	23684	986597	0	Friends for Moylan		2025-09-15 00:00:00	500	500	P.O. Box 1613		Des Plaines	IL	60018     	8B	Donation			False	False	False		False
-4784536	23684	986597	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	250	250	5307 Meadow Ln		Lisle	IL	60532     	8B	Donation			False	False	False		False
+4784536	23684	986597	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	250	250	Redaction Requested					8B	Donation			False	False	False		True
 4784537	23684	986597	0	Friends of Mary FitzGerald Ozog		2025-07-21 00:00:00	250	250	485 N. Montclair		Glen Ellyn	IL	60137     	8B	Donation			False	False	False		False
 4784538	23684	986597	0	Tina Tyson-Dunne for Forest Preserve		2025-07-21 00:00:00	500	500	7 S. Lewis Ave		Lombard	IL	60148     	8B	Donation			False	False	False		False
 4784539	23684	986597	0	DWDC		2025-08-15 00:00:00	1000	1000	PO Box 483		Hinsdale	IL	60521     	8B	Donation			False	False	False		False
@@ -191143,7 +191140,7 @@ tates of America	False
 4786103	23221	987007	0	Friends of Deborah Conroy		2025-09-10 00:00:00	2500	2500	P.O. Box 6721		Villa Park	IL	60181     	6B	Contribution			False	False	False		False
 4786104	23221	987007	0	Friends of Matt Lienen		2025-07-09 00:00:00	500	500	1690 Olde Brandy Lane Unit D		Davenport	IA	52807     	6B	Contribution			False	False	False		False
 4786105	23221	987007	0	Meghan Martin Campaign Committee		2025-07-10 00:00:00	500	500	1704 Newton Dr.		Morris	IL	60450     	6B	Contribution			False	False	False		False
-4786106	23221	987007	0	Citizens for Paula Deacon Garcia		2025-07-23 00:00:00	500	500	5307 Meadow Ln		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4786106	23221	987007	0	Citizens for Paula Deacon Garcia		2025-07-23 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4786107	23221	987007	0	Friends of Aaron Ammons		2025-07-23 00:00:00	500	500	PO Box 53		Urbana	IL	61803     	6B	Contribution			False	False	False		False
 4786108	23221	987007	0	Friends of Bryan E Smith		2025-07-23 00:00:00	500	500	For Macon County Clerk	3569 Redlich Dr.	Decatur	IL	62521     	6B	Contribution			False	False	False		False
 4786109	23221	987007	0	Glasgow for Will County		2025-07-23 00:00:00	1000	1000	c/o David Thornton, Treas.	2905 Avalon Ave	Joliet	IL	60435-5137	6B	Contribution			False	False	False		False
@@ -192736,7 +192733,7 @@ tates of America	False
 4787696	21616	987406	0	Calibre CPA Group		2025-09-02 00:00:00	575	575	7501 Wisconsin Ave. Suite 1200 West		Bethesda	MD	20814     	8B	Accounting fees			False	False	False		False
 4787697	21616	987406	0	Committee to Elect Jay C. Hoffman		2025-08-05 00:00:00	1000	1000	P.O. Box 23738		Belleville	IL	62223     	6B	Contribution			False	False	False		False
 4787698	21616	987406	0	Friends of Bob Morgan		2025-08-05 00:00:00	250	250	P.O. Box 1074		Deerfield	IL	60015     	6B	Contribution			False	False	False		False
-4787699	21616	987406	0	Citizens for Paula Deacon Garcia		2025-07-23 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4787699	21616	987406	0	Citizens for Paula Deacon Garcia		2025-07-23 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4787700	21616	987406	0	Friends of Mary FitzGerald Ozog		2025-07-23 00:00:00	1000	1000	485 N Montclair Ave.		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
 4787701	21616	987406	0	Friends of Susan Smentek		2025-07-23 00:00:00	1000	1000	196 N Larch Ave.		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4787702	21616	987406	0	Friends of Barb O		2025-07-23 00:00:00	1000	1000	1056 Alton Ct.		Naperville	IL	60540     	6B	Contribution			False	False	False		False
@@ -193110,7 +193107,7 @@ tates of America	False
 4788070	22859	987484	0	Friends of Diane Blair-Sherlock		2025-07-22 00:00:00	1000	1000	P.O. Box 6517		Villa Park	IL	60181     	6B	Contribution			False	False	False		False
 4788071	22859	987484	0	Citizens for Kain		2025-07-08 00:00:00	500	500	P.O. Box 343		Wood Dale	IL	60191     	6B	Contribution			False	False	False		False
 4788072	22859	987484	0	Friends of Andrew Honig		2025-08-26 00:00:00	1000	1000	414 N. Martha Street		Lombard	IL	60148     	6B	Contribution			False	False	False		False
-4788073	22859	987484	0	Citizens for Paula Deacon Garcia		2025-07-22 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4788073	22859	987484	0	Citizens for Paula Deacon Garcia		2025-07-22 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4788074	22859	987484	0	Citizens for Seth Lewis		2025-07-22 00:00:00	2500	2500	29W571 Sunnydale Court		Bartlett	IL	60103     	6B	Contribution			False	False	False		False
 4788075	22859	987484	0	Illinois State Conference of IBEW PAC		2025-08-19 00:00:00	565.6	565.6	6820 Mill Road		Rockford	IL	61108     	6B	Contribution			False	False	False		False
 4788076	22859	987484	0	IBEW Local 701 General Pension Fund		2025-09-25 00:00:00	250	250	28600 Bella Vista Parkway		Warrenville	IL	60555     	8B	Fund raising - hall rental			False	False	False		False
@@ -194874,7 +194871,7 @@ tates of America	False
 4789834	16969	987880	0	Calibre CPA Group, PLLC		2025-07-30 00:00:00	350	350	7501 Wisconsin Ave., Ste 1200W		Bethesda	MD	20814     	8B	Accounting fees			False	False	False		False
 4789835	16969	987880	0	Friends for Diane Blair-Sherlock		2025-07-30 00:00:00	250	250	P.O. Box 6517		Villa Park	IL	60181     	6B	Contribution			False	False	False		False
 4789836	16969	987880	0	Friends of Sue Rezin		2025-07-30 00:00:00	500	500	P.O. Box 932		Morris	IL	60450     	6B	Contribution			False	False	False		False
-4789837	16969	987880	0	Citizens for Paula Deacon Garcia		2025-07-30 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4789837	16969	987880	0	Citizens for Paula Deacon Garcia		2025-07-30 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4789838	16969	987880	0	Friends of Mary FitzGerald Ozog		2025-07-30 00:00:00	250	250	485 N. Montclair		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
 4789839	16969	987880	0	Friends of Penny Wegman		2025-07-30 00:00:00	250	250	724 Augusta Ave		Elgin	IL	60120     	6B	Contribution			False	False	False		False
 4789840	16969	987880	0	Friends of Melissa Villanueva		2025-09-23 00:00:00	500	500	468 N. Emroy Avenue		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
@@ -196456,7 +196453,7 @@ tates of America	False
 4791417	23199	988067	0	Southland Friends of Labor		2025-09-22 00:00:00	6150	6150	P.O. Box 129		Chicago Heights	IL	60412     	6B	Contribution			False	False	False		False
 4791418	23199	988067	0	Unity Party of Bloom Township		2025-08-12 00:00:00	300	300	423 Ashland Ave.		Chicago Heights	IL	60411     	6B	Contribution			False	False	False		False
 4791419	23199	988067	0	Will County Democratic Central Committee		2025-09-15 00:00:00	2000	2000	P.O. Box 4242		Joliet	IL	60434     	6B	Contribution			False	False	False		False
-4791420	23199	988067	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	5000	5000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4791420	23199	988067	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	5000	5000	Redaction Requested					6B	Contribution			False	False	False		True
 4791421	23199	988067	0	Friends of Barb O		2025-07-21 00:00:00	2500	2500	1056 Alton Ct.		Naperville	IL	60540     	6B	Contribution			False	False	False		False
 4791422	23199	988067	0	Committee to Elect Jennifer Bertino Tarrant		2025-08-12 00:00:00	1200	1200	900 Plainfield Rd.		Joliet	IL	60435     	6B	Contribution			False	False	False		False
 4791423	23199	988067	0	Committee to Elect Yeena Yoo		2025-07-21 00:00:00	5000	5000	386 E Harrison St.		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
@@ -198203,7 +198200,7 @@ tates of America	False
 4793163	23646	988247	0	FRIENDS OF MICHAEL D. RODRIGUEZ		2025-08-19 00:00:00	2500	2500	4035 W. 26TH ST., 2ND FLR.		CHICAGO	IL	60623     	6B	Contribution			False	False	False		False
 4793164	23646	988247	0	CITIZENS TO ELECT MARK W SZULA		2025-09-02 00:00:00	500	500	P.O. BOX 1131		ROSCOE	IL	61073     	6B	Contribution			False	False	False		False
 4793165	23646	988247	0	PEOPLE FOR LAURA FAVER DIAS		2025-07-03 00:00:00	500	500	781 WEST TRL N		GRAYSLAKE	IL	60030     	6B	Contribution			False	False	False		False
-4793166	23646	988247	0	CITIZENS FOR PAULA DEACON GARCIA		2025-07-18 00:00:00	500	500	5307 MEADOW LN.		LISLE	IL	60532     	6B	Contribution			False	False	False		False
+4793166	23646	988247	0	CITIZENS FOR PAULA DEACON GARCIA		2025-07-18 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4793167	23646	988247	0	FRIENDS OF MATT O'SHEA		2025-09-30 00:00:00	1000	1000	10402 S. WESTERN AVE.		CHICAGO	IL	60643     	6B	Contribution			False	False	False		False
 4793168	23646	988247	0	CITIZENS FOR MARTIN MCMANAMON		2025-07-16 00:00:00	500	500	1192 INDEPENDENCE DR		BARTLETT	IL	60103     	6B	Contribution			False	False	False		False
 4793169	23646	988247	0	FRIENDS OF JEYLU GUTIERREZ		2025-09-17 00:00:00	1000	1000	4638 S. TROY ST.		CHICAGO	IL	60632     	6B	Contribution			False	False	False		False
@@ -203327,12 +203324,12 @@ tates of America	False
 4798287	35877	988742	0	Forest Printing Company		2025-08-08 00:00:00	386.58	851.28	7214 W. Madison Street		Forest Park	IL	60130     	8B	Palm cards			False	False	True		False
 4798288	35877	988742	0	Forest Printing Company		2025-08-06 00:00:00	285.1	851.28	7214 W. Madison Street		Forest Park	IL	60130     	8B	Printing			False	False	True		False
 4798289	35877	988742	0	Forest Printing Company		2025-08-11 00:00:00	179.6	851.28	7214 W. Madison Street		Forest Park	IL	60130     	8B	Printing			False	False	True		False
-4798290	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	124.17	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
-4798291	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
-4798292	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	125.88	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
-4798293	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	86.16	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
-4798294	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
-4798295	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	504.62	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	True		False
+4798290	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	124.17	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
+4798291	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
+4798292	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	125.88	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
+4798293	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	86.16	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
+4798294	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
+4798295	35877	988742	0	Garcia	Paula Deacon	2025-08-23 00:00:00	504.62	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	True		True
 4798296	35877	988742	0	United States Postal Service - USPS		2025-08-08 00:00:00	390	390	817 Ogden Avenue		Lisle	IL	60532     	8B	Postage			False	False	True		False
 4798297	35877	988742	0	UPS Store #5261		2025-08-09 00:00:00	133.08	266.16	1042 Maple Avenue		Lisle	IL	60532     	8B	Printing			False	False	True		False
 4798298	35877	988742	0	UPS Store #5261		2025-08-09 00:00:00	133.08	266.16	1042 Maple Avenue		Lisle	IL	60532     	8B	Printing			False	False	True		False
@@ -206308,7 +206305,7 @@ tates of America	False
 4801268	22432	989107	0	Chicago Tribune		2025-09-02 00:00:00	56	392	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	False		False
 4801269	22432	989107	0	Chicago Tribune		2025-09-15 00:00:00	56	392	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	False		False
 4801270	22432	989107	0	Chicago Tribune		2025-09-29 00:00:00	56	392	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	False		False
-4801271	22432	989107	0	Citizens for Paula Deacon Garcia		2025-07-26 00:00:00	2500	2500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4801271	22432	989107	0	Citizens for Paula Deacon Garcia		2025-07-26 00:00:00	2500	2500	Redaction Requested					6B	Contribution			False	False	False		True
 4801272	22432	989107	0	Naper Pride		2025-08-25 00:00:00	500	500	20 N Center St		Naperville	IL	60540     	8B	Donation			False	False	False		False
 4801273	22432	989107	0	IUOE Local 399 Political Education Fund		2025-07-23 00:00:00	600	600	2260 S. Grove		Chicago	IL	60616     	6B	Contribution			False	False	False		False
 4801274	22432	989107	0	Democratic Party of Illinois		2025-07-25 00:00:00	771.75	771.75	PO BOX 10692		Chicago	IL	60610     	6B	Contribution			False	False	False		False
@@ -208327,7 +208324,7 @@ tates of America	False
 4803287	36488	989226	0	Friends of David Pileski		2025-09-29 00:00:00	500	500	153 S Roselle Rd		Roselle	IL	60172     	6B				False	False	False		False
 4803288	36488	989226	0	Schaumburg Area Democrats		2025-09-29 00:00:00	250	250	PO Box 957752		Hoffman Estates	IL	60195     	6B				False	False	False		False
 4803289	36488	989226	0	Friends of Michael Childress		2025-07-27 00:00:00	250	250	304 Plymouth Lane		Bloomingdale	IL	60108     	6B				False	False	False		False
-4803290	36488	989226	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B				False	False	False		False
+4803290	36488	989226	0	Citizens for Paula Deacon Garcia		2025-07-21 00:00:00	250	250	Redaction Requested					6B				False	False	False		True
 4803291	644	989227	0	Clark Devon Hardware		2025-07-09 00:00:00	29	190.98	6401 N Clark St		Chicago	IL	60626     	8B	Equipment - purchase			False	False	True		False
 4803292	644	989227	0	Clark Devon Hardware		2025-08-03 00:00:00	16.5	190.98	6401 N Clark St		Chicago	IL	60626     	8B	Equipment - purchase			False	False	True		False
 4803293	644	989227	0	Clark Devon Hardware		2025-08-26 00:00:00	79.34	190.98	6401 N Clark St		Chicago	IL	60626     	8B	Equipment - purchase			False	False	True		False
@@ -209839,7 +209836,7 @@ tates of America	False
 4804799	34006	989342	0	Gonzalez	Daniel	2025-08-05 00:00:00	800	2880	846 Hammerschmidt Ave		Lombard	IL	60148     	8B	Campaign Work			False	False	False		False
 4804800	34006	989342	0	Gonzalez	Daniel	2025-08-14 00:00:00	800	2880	846 Hammerschmidt Ave		Lombard	IL	60148     	8B	Campaign Work			False	False	False		False
 4804801	34006	989342	0	Gonzalez	Daniel	2025-09-04 00:00:00	560	2880	846 Hammerschmidt Ave		Lombard	IL	60148     	8B	Campaign Work			False	False	False		False
-4804802	34006	989342	0	Citizens for Paula Deacon Garcia		2025-09-15 00:00:00	5000	5000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
+4804802	34006	989342	0	Citizens for Paula Deacon Garcia		2025-09-15 00:00:00	5000	5000	Redaction Requested					6B	Contribution			False	False	False		True
 4804803	34006	989342	0	Croke For Illinois		2025-09-15 00:00:00	2500	2500	c/o NCC LLC	220 N Green St	Chicago	IL	60607     	6B	Contribution			False	False	False		False
 4804804	34006	989342	0	Naper Pride		2025-09-02 00:00:00	250	250	20 N Center St		Naperville	IL	60540     	8B	Parade Fee			False	False	False		False
 4804805	34006	989342	0	Lawrence	Ryan	2025-09-11 00:00:00	160	280	130 S Craig Pl		Lombard	IL	60148     	8B	Campaign Work			False	False	False		False
@@ -213708,7 +213705,7 @@ tates of America	False
 4808673	22986	989606	0	Supporters of Sadia Covert		2025-09-17 00:00:00	2500	2500	27475 ferry Road		Warrenville	IL	60555     	6B	Contribution			False	False	True		False
 4808674	22986	989606	0	Friends To Elect Dan Jungles Sheriff		2025-07-17 00:00:00	1500	1500	PO Box 1116		Channahon	IL	60410     	6B	Contribution			False	False	True		False
 4808675	22986	989606	0	Friends for David Guerin		2025-07-31 00:00:00	2500	2500	8259 W Grand Ave		River Grove	IL	60171     	6B	Contribution			False	False	True		False
-4808676	22986	989606	0	Citizens for Paula Deacon Garcia		2025-07-31 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	True		False
+4808676	22986	989606	0	Citizens for Paula Deacon Garcia		2025-07-31 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	True		True
 4808677	22986	989606	0	Ramos	Emilio	2025-09-25 00:00:00	432	720	331 W Downer St		Aurora	IL	60505     	8B	Campaign Work			False	False	True		False
 4808678	22986	989606	0	Ramos	Emilio	2025-09-25 00:00:00	288	720	331 W Downer St		Aurora	IL	60505     	8B	Campaign Work			False	False	True		False
 4808679	22986	989606	0	Friends of Nicole Lee		2025-08-21 00:00:00	2500	2500	329 W 29th Pl Apt 3		Chicago	IL	60616     	6B	Contribution			False	False	True		False
@@ -218253,7 +218250,7 @@ tates of America	False
 4813218	22986	989909	0	Supporters of Sadia Covert		2025-09-17 00:00:00	2500	2500	27475 ferry Road		Warrenville	IL	60555     	6B	Contribution			False	False	False		False
 4813219	22986	989909	0	Friends To Elect Dan Jungles Sheriff		2025-07-17 00:00:00	1500	1500	PO Box 1116		Channahon	IL	60410     	6B	Contribution			False	False	False		False
 4813220	22986	989909	0	Friends for David Guerin		2025-07-31 00:00:00	2500	2500	8259 W Grand Ave		River Grove	IL	60171     	6B	Contribution			False	False	False		False
-4813221	22986	989909	0	Citizens for Paula Deacon Garcia		2025-07-31 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
+4813221	22986	989909	0	Citizens for Paula Deacon Garcia		2025-07-31 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4813222	22986	989909	0	Ramos	Emilio	2025-09-25 00:00:00	432	720	331 W Downer St		Aurora	IL	60505     	8B	Campaign Work			False	False	False		False
 4813223	22986	989909	0	Ramos	Emilio	2025-09-25 00:00:00	288	720	331 W Downer St		Aurora	IL	60505     	8B	Campaign Work			False	False	False		False
 4813224	22986	989909	0	Friends of Nicole Lee		2025-08-21 00:00:00	2500	2500	329 W 29th Pl Apt 3		Chicago	IL	60616     	6B	Contribution			False	False	False		False
@@ -224291,12 +224288,12 @@ tates of America	False
 4819251	32605	992120	0	Tran	Teresa	2025-07-01 00:00:00	1500	1500				IL	          	8B	Campaign Work			False	False	False		False
 4819252	32605	992120	0	Manny D's		2025-07-25 00:00:00	575	575	4164 RIVERSIDE DR		Springfield	IL	62707     	8B	Food			False	False	False		False
 4819253	32605	992120	0	Illinois Route 66 Heritage Project		2025-09-26 00:00:00	325	325	1045 S 5th St		Springfield	IL	62703     	8B	Ad book			False	False	False		False
-4819254	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	124.17	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
-4819255	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
-4819256	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	125.88	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
-4819257	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	86.16	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
-4819258	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
-4819259	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	504.62	948.83	5307 Meadow Lane		Lisle	IL	60532     	8B	Principal payment, Garcia			False	False	False		False
+4819254	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	124.17	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
+4819255	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
+4819256	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	125.88	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
+4819257	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	86.16	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
+4819258	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	54	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
+4819259	35877	992155	0	Garcia	Paula Deacon	2025-08-23 00:00:00	504.62	948.83	Redaction Requested					8B	Principal payment, Garcia			False	False	False		True
 4819260	35877	992155	0	United States Postal Service - USPS		2025-08-08 00:00:00	390	390	817 Ogden Avenue		Lisle	IL	60532     	8B	Postage			False	False	False		False
 4819261	35877	992155	0	DuPage County Democrats		2025-09-10 00:00:00	300	590	P.O. Box 185		Lombard	IL	60148     	8B	Donation			False	False	False		False
 4819262	35877	992155	0	DuPage County Democrats		2025-09-10 00:00:00	250	590	P.O. Box 185		Lombard	IL	60148     	8B	Donation			False	False	False		False
@@ -228607,10 +228604,10 @@ tates of America	False
 4823567	39446	994946	0	Tracy Katz Muhl for State Central Committeeperson		2025-12-09 00:00:00	72800	72800	3710 Commercial, Ste. 5		Northbrook	IL	60062     	6B	Transfer out			False	False	False		False
 4823568	39446	994946	0	Gladiator Consulting LLC		2025-12-05 00:00:00	1000	5500	1225 W 18th St.		Chicago	IL	60608     	8B	Consulting			False	False	False		False
 4823569	39446	994946	0	Katz	Susan	2025-12-29 00:00:00	13800	13800	7880 Laquila Way		Delray Beach	FL	33446     	8B	Refund			False	False	False		False
-4823570	39446	994946	0	Supporters of Jenny Levin		2025-12-09 00:00:00	500	500	Redaction Requested					6B	Transfer out			False	False	False		True
 4823571	39446	994946	0	Nelson	Luke	2025-12-23 00:00:00	500	500	2501 Peachtree Ln		Northbrook	IL	60062     	8B	Campaign staff			False	False	False		False
 4823572	39446	994946	0	Democrats of Northfield Township		2025-10-23 00:00:00	1500	1500	3710 Commercial Ave.	Ste. 5	Northbrook	IL	60062     	6B	Transfer out			False	False	False		False
 4823573	39446	994946	0	Libra Labs		2025-12-02 00:00:00	150	450	6800 Montour Dr		Falls Church	VA	22043     	8B	Software			False	False	False		False
+4823570	39446	994946		Supporters of Jenny Levin		2025-12-09 00:00:00	500	500	Redaction Requested					6B				False	False	False		True
 4823574	40773	994950	0	T-Shirt House		2025-11-21 00:00:00	276.21	276.21	219 S 2nd St		Pekin	IL	61554     	8B	T-Shirts			False	False	False		False
 4823575	21821	994953	0	Friends of Jim Richmond		2025-12-09 00:00:00	2500	2500	19712 Therese Lane		Mokena	IL	60448     	8B	Donation			False	False	False		False
 4823576	21821	994953	0	US Post Office		2025-10-21 00:00:00	156	308.88	19934 Wolf Rd		Mokena	IL	60448     	8B	Post office box			False	False	False		False
@@ -232861,11 +232858,11 @@ tates of America	False
 4827821	18574	996144	0	People for Emanuel Chris Welch		2025-12-18 00:00:00	72800	72800	10055 W Roosevelt Rd		Westchester	IL	60154     	6B	Contribution			False	False	False		False
 4827822	18574	996144	0	People for Yolonda Morris		2025-12-18 00:00:00	10000	10000	PO BOX 23096		Chicago	IL	60623     	6B	Contribution			False	False	False		False
 4827823	18574	996144	0	Preckwinkle for President		2025-12-18 00:00:00	72800	72800	140 S. Dearborn #600	c/o Kari Lyn Karfthefer	Chicago	IL	60603     	6B	Contribution			False	False	False		False
-4827824	18574	996144	0	Supporters of Jenny Levin		2025-12-18 00:00:00	10000	10000	Redaction Requested					6B	Contribution			False	False	False		True
 4827825	18574	996144	0	Therese Boyle for District 9 CPS BOE		2025-12-18 00:00:00	10000	10000	10356 S. Sawyer Avenue		Chicago	IL	60655     	6B	Contribution			False	False	False		False
 4827826	18574	996144	0	Friends of Carol Ammons		2025-12-19 00:00:00	5000	5000	PO Box 53		Urbana	IL	61803-0053	6B	Contribution			False	False	False		False
 4827827	18574	996144	0	Friends of Christopher Belt		2025-12-18 00:00:00	20000	20000	5111 W Main St		Belleville	IL	62226     	6B	Contribution			False	False	False		False
 4827828	18574	996144	0	Intuit		2025-10-16 00:00:00	274.1	274.1	PO Box 2981		Phoenix	AZ	85062-2981	8B	Office supplies			False	False	False		False
+4827824	18574	996144		Supporters of Jenny Levin		2025-12-18 00:00:00	10000	10000	Redaction Requested					6B				False	False	False		True
 4827829	40646	996145	0	Greater Palatine Area Democrats		2025-10-06 00:00:00	250	250	1310 W Nortwest Hwy		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
 4827830	40646	996145	0	Citizens for Laura Murphy		2025-10-08 00:00:00	250	250	PO Box 13		Des Plaines	IL	60016     	6B	Contribution			False	False	False		False
 4827831	40646	996145	0	Democrats of Northfield Township		2025-10-10 00:00:00	250	250	3710 Commerical		Northbrook	IL	60062     	6B	Contribution			False	False	False		False
@@ -237438,7 +237435,7 @@ tates of America	False
 4832398	1029	996812	0	Intuit		2025-10-09 00:00:00	130	390	2700 Coast Ave		Mountain View	CA	94043     	8B	Subscription			False	False	True		False
 4832399	1029	996812	0	Constant Contact		2025-10-10 00:00:00	325	975	1601 Trapelo Rd.		Waltham	MA	02451     	8B	Subscription			False	False	True		False
 4832400	1029	996812	0	Act Blue		2025-10-16 00:00:00	37.82	1834.54	P.O. Box 382110		Cambridge	MA	02238     	8B	Contribution Fees			False	False	True		False
-4832401	1029	996812	0	Garcia	Paula	2025-10-22 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	8B	Returned contribution			False	False	True		False
+4832401	1029	996812	0	Garcia	Paula	2025-10-22 00:00:00	250	250	Redaction Requested					8B	Returned contribution			False	False	True		True
 4832402	1029	996812	0	Act Blue		2025-12-03 00:00:00	86.6	1834.54	P.O. Box 382110		Cambridge	MA	02238     	8B	Contribution Fees			False	False	True		False
 4832403	14204	996813	0	Illinios State Rifle Association		2025-10-02 00:00:00	500	500	PO Box 637		Chatsworth	IL	60921     	8B	Rent			False	False	False		False
 4832404	14204	996813	0	Jill Tracy for Senate		2025-10-06 00:00:00	250	250	1628 Fieldstone		Quincy	IL	62305     	6B	Contribution			False	False	False		False
@@ -239294,9 +239291,9 @@ tates of America	False
 4834254	39096	997147	0	act blue technical services	chris	2025-12-09 00:00:00	8.75	382.51	P.O. Box 441446		sommerville	MA	02144     	8B	Computer - services			False	False	False		False
 4834255	39868	997148	0	Greater Palatine Area Democrats		2025-10-03 00:00:00	1000	1000	1310 W. Northwest Highway		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
 4834256	39868	997148	0	Friends of Eira		2025-11-14 00:00:00	250	250	7080 Edgebrook Ln		Hanover Park	IL	60133-3747	6B	Contribution			False	False	False		False
-4834257	39868	997148	0	Supporters of Jenny Levin		2025-11-19 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4834258	39868	997148	0	Salsa Street		2025-11-19 00:00:00	1182.88	1182.88	1540 N Rand Rd		Palatine	IL	60074     	8B	Fund raising - food			False	False	False		False
 4834259	39868	997148	0	Cook County Democratic Party		2025-10-14 00:00:00	250	250	111 W Washington	Suite 1360	Chicago	IL	60602     	6B	Contribution			False	False	False		False
+4834257	39868	997148		Supporters of Jenny Levin		2025-11-19 00:00:00	500	500	Redaction Requested					6B				False	False	False		True
 4834260	40678	997149	0	Lamb	Terri	2025-12-18 00:00:00	500	500	1528 S Park		Springfield	IL	62704     	8B	Fund raising - hall rental			False	False	False		False
 4834261	23646	997152	0	FRIENDS TO ELECT JIM GARDINER		2025-10-08 00:00:00	1000	1000	P.O. BOX 30295		CHICAGO	IL	60630     	6B	Contribution			False	False	False		False
 4834262	23646	997152	0	VALENCIA FOR CHICAGO		2025-10-15 00:00:00	1000	1000	P.O. BOX 10785		CHICAGO	IL	60610     	6B	Contribution			False	False	False		False
@@ -240384,7 +240381,6 @@ tates of America	False
 4835344	32872	997235	0	Spothero Inc.		2025-12-11 00:00:00	23.27	376.89	325 W Huron St	Ste 806	Chicago	IL	60654-3638	8B	Parking			False	False	False		False
 4835345	32872	997235	0	Spothero Inc.		2025-12-16 00:00:00	23.27	376.89	325 W Huron St	Ste 806	Chicago	IL	60654-3638	8B	Parking			False	False	False		False
 4835346	32872	997235	0	Spothero Inc.		2025-12-18 00:00:00	20.38	376.89	325 W Huron St	Ste 806	Chicago	IL	60654-3638	8B	Parking			False	False	False		False
-4835347	32872	997235	0	Supporters of Jenny Levin		2025-12-16 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4835348	32872	997235	0	Tactical Security		2025-10-24 00:00:00	1020	1020	1712 W 47th St		Chicago	IL	60609-3822	8B	Security			False	False	False		False
 4835349	32872	997235	0	Taetle	Shirley	2025-10-14 00:00:00	2820	2820	7800 W Foresthill Ln	Apt 207B	Palos Heights	IL	60463-2704	8B	Accounting			False	False	False		False
 4835350	32872	997235	0	Tribe of Nova Foundation		2025-11-17 00:00:00	159.38	159.38	PO Box 24134		New York	NY	10087-4134	8B	Donation			False	False	False		False
@@ -240474,6 +240470,7 @@ tates of America	False
 4835434	32872	997235	0	Uber		2025-11-24 00:00:00	56.99	625.3	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
 4835435	32872	997235	0	Uber		2025-11-26 00:00:00	78.32	625.3	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
 4835436	32872	997235	0	Uber		2025-12-12 00:00:00	25.98	625.3	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
+4835347	32872	997235		Supporters of Jenny Levin		2025-12-16 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4835437	40706	997236	0	PD Signs, LLC		2025-10-31 00:00:00	789.14	789.14	1601 Country Walk Ct.		Terre Haute	IN	47803     	8B	Lawn signs			False	False	False		False
 4835438	40706	997236	0	Prairie Press		2025-11-24 00:00:00	485	485	101 Central Ave		Paris	IL	61944     	8B	Advertising - newspaper			False	False	False		False
 4835439	40706	997236	0	Lamar Companies		2025-11-25 00:00:00	1184.5	1184.5	PO Box 746966		Atlanta	GA	30374     	8B	Advertising			False	False	False		False
@@ -244444,7 +244441,7 @@ tates of America	False
 4839404	22432	997587	0	USPS		2025-11-04 00:00:00	156	156	475 Lenfant Plz SW		Washington	DC	20260     	8B	Postage			False	False	False		False
 4839405	22432	997587	0	AT&T		2025-11-05 00:00:00	100	300	225 W. Randolph		Chicago	IL	60606     	8B	Phone			False	False	False		False
 4839406	22432	997587	0	Cooper's Hawk		2025-11-06 00:00:00	426.56	426.56	510 Village Center Drive		Burr Ridge	IL	60527     	8B	Meals			False	False	False		False
-4839407	22432	997587	0	Citizens for Paula Deacon Garcia		2025-11-01 00:00:00	2500	2500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4839407	22432	997587	0	Citizens for Paula Deacon Garcia		2025-11-01 00:00:00	2500	2500	Redaction Requested					6B	Contribution			False	False	False		True
 4839408	22432	997587	0	DuPage Foundation		2025-11-10 00:00:00	1000	1000	3000 Woodcreek Dr., Ste. 310		Downers Grove	IL	60515     	8B	Donation			False	False	False		False
 4839409	22432	997587	0	Ford Credit		2025-11-02 00:00:00	250	1000	PO Box 9001006		Louisville	KY	40290     	8B	Car lease payment			False	False	False		False
 4839410	22432	997587	0	Chicago Tribune		2025-11-12 00:00:00	56	336	160 N Stetson		Chicago	IL	60601     	8B	Subscription			False	False	False		False
@@ -256319,7 +256316,6 @@ tates of America	False
 4851279	36278	998297	0	Costco		2025-11-25 00:00:00	29.83	2029.79	25901 Riverwoods Rd		Mettawa	IL	60045     	8B	Turkey drive			False	False	False		False
 4851280	36278	998297	0	Warren Township Democrats		2025-11-29 00:00:00	250	250	PO Box 8061		Gurnee	IL	60031     	8B	Event sponsor			False	False	False		False
 4851281	36278	998297	0	Chi-Town Printing, Inc.		2025-12-01 00:00:00	450	450	6025 N. Cicero Ave.		Chicago	IL	60646     	8B	Printing			False	False	False		False
-4851282	36278	998297	0	Supporters Jenny Levin		2025-12-02 00:00:00	500	500	Redaction Requested					6B	event sponsor			False	False	False		True
 4851283	36278	998297	0	Waukegan Township		2025-12-03 00:00:00	500	4000	149 S Genesee Street		Waukegan	IL	60085     	8B	Food drive sponsor			False	False	False		False
 4851284	36278	998297	0	Waukegan Chamber of Commerce		2025-12-04 00:00:00	2000	2000	100 N Martin Luther King Ave		Waukegan	IL	60085     	8B	Event sponsor			False	False	False		False
 4851285	36278	998297	0	Libertyville Township Democratic Organization		2025-12-04 00:00:00	250	250	P.O. Box 234		Libertyville	IL	60048     	6B	Event sponsor			False	False	False		False
@@ -256349,6 +256345,7 @@ tates of America	False
 4851309	36278	998297	0	ActBlue Illinois		2025-11-03 00:00:00	9.88	157.06	PO Box 441146		West Somerville	MA	02144     	8B	Fees			False	False	False		False
 4851310	36278	998297	0	ActBlue Illinois		2025-12-01 00:00:00	9.88	157.06	PO Box 441146		West Somerville	MA	02144     	8B	Fee			False	False	False		False
 4851311	36278	998297	0	Friends of Jaclyn Rodriguez		2025-10-23 00:00:00	250	250	1300 New Castle Drive		Libertyville	IL	60048     	6B	Event sponsor			False	False	False		False
+4851282	36278	998297		Supporters Jenny Levin		2025-12-02 00:00:00	500	500	Redaction Requested					6B				False	False	False		True
 4851312	12214	998298	0	Madison western LLC		2025-12-31 00:00:00	3000	3000	2400 w Madison		Chicago	IL	60612     	8B	Rent			False	False	False		False
 4851313	37289	998299	0	22nd Ward IPO		2025-10-09 00:00:00	500	500	2500 S Saint Louis Ave	Fl 2	Chicago	IL	60623-3925	6B	Contribution			False	False	False		False
 4851314	37289	998299	0	8233 S Harlem LLC		2025-10-06 00:00:00	1500	4500	8233 S Harlem Ave		Bridgeview	IL	60455-1691	8B	Rent			False	False	False		False
@@ -258573,7 +258570,6 @@ tates of America	False
 4853533	34241	998398	0	Mehta	Isha	2025-12-01 00:00:00	500	500	31 S Wright St		Naperville	IL	60540     	8B	Staff holiday bonus			False	False	False		False
 4853534	34241	998398	0	Vasquez	Fabiola	2025-12-08 00:00:00	500	500	460 Checker Dr.		Buffalo Grove	IL	          	8B	Staff holiday bonus			False	False	False		False
 4853535	34241	998398	0	Jewish Caucus PAC		2025-12-15 00:00:00	20000	20000	PO Box 1074		Deerfield	IL	60015     	6B	Contribution			False	False	False		False
-4853536	34241	998398	0	Supporters of Jenny Levin		2025-12-17 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4853538	34241	998398	0	Friends of Jose S. Martinez		2025-12-29 00:00:00	500	500	616 Plum Tree Lane		Antioch	IL	60002     	6B	Contribution			False	False	False		False
 4853539	34241	998398	0	Lake County Democratic Central Comm		2025-12-30 00:00:00	500	500	PO Box 671		Lake Zurich	IL	60047     	6B	Contribution			False	False	False		False
 4853540	34241	998398	0	Friends of Jaime M. Andrade, Jr.		2025-12-31 00:00:00	1500	1500	P.O. Box 18380		Chicago	IL	60618     	6B				False	False	False		False
@@ -258599,6 +258595,7 @@ tates of America	False
 4853560	34241	998398	0	Big Bowl		2025-12-22 00:00:00	170.86	170.86	215 Parkway Dr		Lincolnshire	IL	60069     	8B	Meals			False	False	False		False
 4853561	34241	998398	0	GoDaddy.com, LLC		2025-12-29 00:00:00	155.76	311.52	14455 N. Hayden Rd., Suite 219		Scottsdale	AZ	85260     	8B	Website			False	False	False		False
 4853537	34241	998398		LaShawn K. Ford for Congress		2025-12-19 00:00:00	500	500	Redaction Requested					6B				False	False	False		True
+4853536	34241	998398		Supporters of Jenny Levin		2025-12-17 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4853562	37114	998403	0	Mailchimp.com		2025-10-01 00:00:00	310.65	931.95	675 Ponce De Leon Avenue	Northeast Suite 5000	Atlanta	GA	30308     	8B	Computer - software			False	False	False		False
 4853563	37114	998403	0	Mailchimp.com		2025-11-01 00:00:00	310.65	931.95	675 Ponce De Leon Avenue	Northeast Suite 5000	Atlanta	GA	30308     	8B	Computer - software			False	False	False		False
 4853564	37114	998403	0	Mailchimp.com		2025-12-01 00:00:00	310.65	931.95	675 Ponce De Leon Avenue	Northeast Suite 5000	Atlanta	GA	30308     	8B	Computer - software			False	False	False		False
@@ -271768,7 +271765,7 @@ tates of America	False
 4866728	32163	1004794	0	Citizens to Elect Paula McGowen		2026-01-29 00:00:00	424.83	424.83	1N443 Park Ave		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
 4866729	16969	1004796	0	Nicole for Illinois c/o The Newberg Group		2026-01-27 00:00:00	500	500	954 W. Rt 6		Morris	IL	60450     	6B	Contribution			False	False	False		False
 4866730	16969	1004796	0	Friends of Tina Tyson-Dunne		2026-01-27 00:00:00	500	500	7 S. Lewis Avenue		Lombard	IL	60148     	6B	Contribution			False	False	False		False
-4866731	16969	1004796	0	Citizens for Paula Deacon Garcia		2026-01-27 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4866731	16969	1004796	0	Citizens for Paula Deacon Garcia		2026-01-27 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4866732	16969	1004796	0	Friends of John Curran c/o SRVF		2026-02-25 00:00:00	500	500	P.O. Box 3422		Springfield	IL	62708     	6B	Contribution			False	False	False		False
 4866733	16969	1004796	0	Moore for Sheriff of DuPage County		2026-01-27 00:00:00	500	500	P.O. Box 51		Winfield	IL	60190     	6B	Contribution			False	False	False		False
 4866734	16969	1004796	0	Illinois Economic Policy Institute		2026-02-25 00:00:00	500	500	P.O. Box 2378		LaGrange	IL	60525     	8B	Donation			False	False	False		False
@@ -272298,7 +272295,7 @@ tates of America	False
 4867258	313	1004942	0	Campbell Publications		2026-01-09 00:00:00	300	300	865 S. State		Jerseyville	IL	62052     	8B	LDD Newspaper ADD			False	False	False		False
 4867259	313	1004942	0	Fountain Hill Steak and Seafood		2026-01-31 00:00:00	2915.5	2915.5	1500 W Main		Grafton	IL	62037     	8B	Fund raising - food			False	False	False		False
 4867260	313	1004942	0	Strang	Becca	2026-02-18 00:00:00	2500	2500	710 /n /liberty		Jerseyville	IL	62052     	8B	Sponsorship			False	False	False		False
-4867261	22859	1004943	0	Citizens for Paula Deacon Garcia		2026-01-13 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4867261	22859	1004943	0	Citizens for Paula Deacon Garcia		2026-01-13 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4867262	22859	1004943	0	Democratic Party of DuPage County		2026-01-13 00:00:00	1250	1250	885 E. Geneva Road		Carol Stream	IL	60188     	6B	Contribution			False	False	False		False
 4867263	22859	1004943	0	Fairfield Inn & Suites by Marriott		2026-01-27 00:00:00	201.45	201.45	2144 Market Street		Saint Louis	MO	63103     	8B	Lodging - staff			False	False	False		False
 4867264	22859	1004943	0	Melissa Martinez for DuPage County Board		2026-01-27 00:00:00	1000	1000	1 S. 500 Route. 59		West Chicago	IL	60185     	6B	Contribution			False	False	False		False
@@ -274008,14 +274005,14 @@ tates of America	False
 4868968	23199	1005250	0	Hanley for Illinois		2026-02-02 00:00:00	10000	10000	589 Lincoln Ave.		Winnetka	IL	60093     	6B	Contribution			False	False	False		False
 4868969	23199	1005250	0	Citizens for Sara Feigenholtz		2026-02-02 00:00:00	5000	5000	Redaction Requested					6B	Contribution			False	False	False		True
 4868970	23199	1005250	0	Committee to Elect Michael Scott Jr.		2026-02-02 00:00:00	5000	5000	1250 S Albany		Chicago	IL	60623     	6B	Contribution			False	False	False		False
-4868971	23199	1005250	0	Citizens for Paula Deacon Garcia		2026-02-02 00:00:00	5000	20000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4868971	23199	1005250	0	Citizens for Paula Deacon Garcia		2026-02-02 00:00:00	5000	20000	Redaction Requested					6B	Contribution			False	False	False		True
 4868972	23199	1005250	0	Schaumburg Area Democrats		2026-02-02 00:00:00	2500	2500	P.O. Box 957752		Hoffman Estates	IL	60195     	6B	Contribution			False	False	False		False
 4868973	23199	1005250	0	Friends of George Cardenas		2026-02-02 00:00:00	2500	2500	2829 W. Cermak Rd		Chicago	IL	60623     	6B	Contribution			False	False	False		False
 4868974	23199	1005250	0	Friends of Katherine Morrison		2026-02-02 00:00:00	2500	2500	P.O. Box 23		Chicago	IL	60690     	6B	Contribution			False	False	False		False
 4868975	23199	1005250	0	Friends of Bill Lowry		2026-02-02 00:00:00	1000	1000	1507 E 53rd Street		Chicago	IL	60615     	6B	Contribution			False	False	False		False
 4868976	23199	1005250	0	Melissa for DuPage County Board		2026-02-02 00:00:00	2500	2500	135 Truner Court		West Chicago	IL	60185     	6B	Contribution			False	False	False		False
 4868977	23199	1005250	0	Friends of Matt O'Shea		2026-02-09 00:00:00	2500	2500	10402 S. Western Ave.		Chicago	IL	60643     	6B	Contribution			False	False	False		False
-4868978	23199	1005250	0	Citizens for Paula Deacon Garcia		2026-02-09 00:00:00	15000	20000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4868978	23199	1005250	0	Citizens for Paula Deacon Garcia		2026-02-09 00:00:00	15000	20000	Redaction Requested					6B	Contribution			False	False	False		True
 4868979	23199	1005250	0	Latonya Mitts for State Representative		2026-02-09 00:00:00	35000	35000	482 Bayberry Dr.		Oswego	IL	60543     	6B	Contribution			False	False	False		False
 4868980	23199	1005250	0	Hynes for Assessor		2026-02-09 00:00:00	125000	175000	3940 Forest Ave		Western Springs	IL	60558     	6B	Contribution			False	False	False		False
 4868981	23199	1005250	0	Southland Friends of Labor		2026-02-09 00:00:00	2500	2500	P.O. Box 129		Chicago Heights	IL	60412     	6B	Contribution			False	False	False		False
@@ -274181,7 +274178,7 @@ tates of America	False
 4869141	35435	1005283	0	Alter	Tom	2026-03-11 00:00:00	1000	1000				IL	          	8B	Presentation honorarium			False	False	True		False
 4869142	35435	1005283	0	Alvelo Rivera		2026-02-24 00:00:00	3000	3000	4346 N Honore St	Apt 304	Chicago	IL	60613     	6B	Contribution			False	False	True		False
 4869143	37072	1005284	0	Friends of Holly Kim		2026-03-10 00:00:00	1000	1000	PO Box 1032		Mundelein	IL	60060     	6B	Contribution			False	False	False		False
-4869144	37072	1005284	0	Citizens for Paula Deacon Garcia		2026-01-26 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4869144	37072	1005284	0	Citizens for Paula Deacon Garcia		2026-01-26 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	False		True
 4869145	37072	1005284	0	Coalition for a Better Chinese American Community		2026-03-02 00:00:00	155	155	230 W. Cermak		Chicago	IL	60616     	8B	Donation			False	False	False		False
 4869146	37072	1005284	0	Advance Offset Press		2026-01-15 00:00:00	330	330	710 E. Ogden Ave	Suite 340	Naperville	IL	60563     	8B	Printing			False	False	False		False
 4869147	41043	1005287	0	ActBlue		2026-02-22 00:00:00	9.88	654.81	P.O. Box 441146		Somerville	MA	02144     	8B	Processing fees			False	False	False		False
@@ -274637,7 +274634,7 @@ tates of America	False
 4869597	34303	1005395	0	Win Marketing		2026-02-05 00:00:00	9375.24	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4869598	34303	1005395	0	Win Marketing		2026-02-17 00:00:00	5082.47	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4869599	34303	1005395	0	Democratic Party of Illinois		2026-01-16 00:00:00	250	250	PO Box 641466		Chicago	IL	60664     	6B	voter file			False	False	True		False
-4869600	34303	1005395	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	500	5307 Meadow Lane		Lisle	IL	60532     	6B	fundraiser			False	False	True		False
+4869600	34303	1005395	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	500	Redaction Requested					6B	fundraiser			False	False	True		True
 4869601	34303	1005395	0	Mary Rada Walters		2026-01-23 00:00:00	200	200	1016 S Grace St		Lombard	IL	60148     	6B	fundraiser			False	False	True		False
 4869602	34303	1005395	0	Friends of Christopher Espinoza		2026-01-23 00:00:00	200	200	316 Burlington Ave	Apt 7	Downers Grove	IL	60515     	6B	fundraiser			False	False	True		False
 4869603	34303	1005395	0	Forest Printing Company		2026-01-26 00:00:00	2827.03	4071.67	7214 Madison Street	#1	Forest Park	IL	60130     	8B	Flyer printing			False	False	True		False
@@ -274648,7 +274645,7 @@ tates of America	False
 4869608	34303	1005395	0	Abbasi	Ammara	2026-03-26 00:00:00	420	420	2749 Elderberry Lane		Little Elm	TX	75068     	8B	Phone banking			False	False	True		False
 4869609	34303	1005395	0	Clinton	Tim Jr	2026-03-26 00:00:00	160	160	2801 Barber Ave	Apt 1103	Cleveland	OH	44113     	8B	Phone banking			False	False	True		False
 4869610	34303	1005395	0	Khan	Mahfooz	2026-03-26 00:00:00	220	1220	2144 Sunrise Circle		Aurora	IL	60503     	8B	Phone banking			False	False	True		False
-4869611	34303	1005395	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Fundraiser			False	False	True		False
+4869611	34303	1005395	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	500	Redaction Requested					6B	Fundraiser			False	False	True		True
 4869612	34303	1005395	0	Vote4Syed		2026-01-12 00:00:00	250	250	1602 Wakeman Ave		Wheaton	IL	60187     	6B	Fundraiser			False	False	True		False
 4869613	34303	1005395	0	USPS		2026-01-26 00:00:00	5100.8	5100.8	1750 Ogden Ave		Naperville	IL	60540     	8B	Postage			False	False	True		False
 4869614	34303	1005395	0	Perez	Steff	2026-02-10 00:00:00	500	500	1154 Kenmore Ave		Aurora	IL	60505     	8B	Campaign consulting			False	False	True		False
@@ -277365,7 +277362,6 @@ tates of America	False
 4872325	36876	1005799	0	Friends of Fran Hurley		2026-01-21 00:00:00	1000	1000	3207 W 111th St		Chicago	IL	60655     	6B	Contribution			False	False	False		False
 4872326	36876	1005799	0	Friends of Natalie Manley		2026-01-21 00:00:00	1000	1000	1927 Timbers Edge Circle		Joliet	IL	60431     	6B	Contribution			False	False	False		False
 4872327	36876	1005799	0	Mary Beth Canty for Illinois		2026-01-21 00:00:00	1000	20800	14 East Northwest Highway		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
-4872329	36876	1005799	0	Supporters of Jenny Levin		2026-01-21 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4872330	36876	1005799	0	Daniel Didech Campaign		2026-01-21 00:00:00	1000	1000	P.O. Box 4959		Buffalo Grove	IL	60089-4959	6B	Contribution			False	False	False		False
 4872331	36876	1005799	0	Latonya Mitts for State Representative		2026-01-28 00:00:00	1000	1000	4926 W. Chicago Ave.		Chicago	IL	60651-3142	6B	Contribution			False	False	False		False
 4872332	36876	1005799	0	Friends for Jon Stromsta		2026-01-28 00:00:00	500	500	4346 N. Honore Street	Apt 308	Chicago	IL	60613     	6B	Contribution			False	False	False		False
@@ -277426,6 +277422,7 @@ tates of America	False
 4872387	36876	1005799	0	Citizens for Carina		2026-03-11 00:00:00	1000	1000	9 S. Elmhurst Rd	Box #84	Prospect Heights	IL	60070     	6B	Contribution			False	False	False		False
 4872388	36876	1005799	0	Friends of Edgar Gonzalez Jr.		2026-03-25 00:00:00	1400	3900	4035 W. 26th Street	Floor 2	Chicago	IL	60623     	6B	Contribution			False	False	False		False
 4872328	36876	1005799		Cochran for Illinois		2026-01-21 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
+4872329	36876	1005799		Supporters of Jenny Levin		2026-01-21 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4872389	39301	1005800	0	Cor Strategies		2026-03-27 00:00:00	3436.98	3436.98	1600 West Colonial Pkwy		Inverness	IL	60067     	8B	Consulting			False	False	False		False
 4872390	39301	1005800	0	Katsenes	Cynthia	2026-03-23 00:00:00	180.32	180.32	10955 Persimmon Court		Orland Park	IL	60487-1996	8B	Printing			False	False	False		False
 4872391	39301	1005800	0	Rutledge Printing		2026-03-10 00:00:00	288.1	288.1	11415 183rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
@@ -281726,7 +281723,6 @@ tates of America	False
 4876686	1157	1006562	0	Friends 4 George McClellan		2026-01-27 00:00:00	500	500	820 Alexander Drive		O'Fallon	IL	62269     	6B	Contribution			False	False	False		False
 4876687	1157	1006562	0	Daniel Didech Campaign Committee		2026-01-27 00:00:00	1000	1000	PO BOX 4959		Buffalo Grove	IL	60089     	6B	Contribution			False	False	False		False
 4876688	1157	1006562	0	Mary Beth Canty for Illinois		2026-01-27 00:00:00	1000	1000	14 East Northwest Highway		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
-4876690	1157	1006562	0	Supporters of Jenny Levin 500		2026-01-27 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4876691	1157	1006562	0	Hynes for Assessor		2026-01-27 00:00:00	1000	16000	3940 Forest Avenue		Western Springs	IL	60558     	6B	Contribution			False	False	False		False
 4876692	1157	1006562	0	IAM Local 126 PAC Fund		2026-01-27 00:00:00	500	500	15 Spinning Wheel Road, Ste 424		Hinsdale	IL	60521     	6B	Contribution			False	False	False		False
 4876693	1157	1006562	0	Friends of Beth McElroy Kirkwood		2026-01-27 00:00:00	2500	2500	PO BOX 834		Orland Park	IL	60462     	6B	Contribution			False	False	False		False
@@ -281778,6 +281774,7 @@ tates of America	False
 4876739	1157	1006562	0	Standard Insurance Company		2026-01-30 00:00:00	9097.56	40082.64	PO BOX 3789		Portland	OR	97208     	8B	Insurance			False	False	False		False
 4876740	1157	1006562	0	Standard Insurance Company		2026-01-30 00:00:00	923.1	40082.64	PO BOX 3789		Portland	OR	97208     	8B	Insurance			False	False	False		False
 4876689	1157	1006562		Cochran for Illinois		2026-01-27 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
+4876690	1157	1006562		Supporters of Jenny Levin 500		2026-01-27 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4876741	37395	1006563	0	Kane County Democrats		2026-01-27 00:00:00	1300	1300	PO Box 365		North Aurora	IL	60542     	8B				False	False	False		False
 4876742	37395	1006563	0	Yasmeen for Congress		2026-02-15 00:00:00	250	250	P.O. Box 68581		Schaumburg	IL	60168     	8B				False	False	False		False
 4876743	37395	1006563	0	Citizens for Corey Dixon		2026-03-26 00:00:00	5000	5000	PO Box 6430		Elgin	IL	60121     	8B				False	False	False		False
@@ -311861,7 +311858,7 @@ tates of America	False
 4906891	12420	1011696	0	MIKE HALPIN FOR ILLINOIS		2026-06-08 00:00:00	250	250	PO BOX 6937		ROCK ISLAND	IL	61204     	6B	Contribution			False	False	False		False
 4906892	35477	1011698	0	Sommers & Fahrenbach		2026-05-27 00:00:00	73.75	199.69	3301 W. Belmont Ave.		Chicago	IL	60618     	8B	Flyers - printing			False	False	False		False
 4906893	35477	1011698	0	Sommers & Fahrenbach		2026-06-04 00:00:00	125.94	199.69	3301 W. Belmont Ave.		Chicago	IL	60618     	8B	Business cards			False	False	False		False
-4906894	35477	1011698	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	200	200	5307 Meadow Lane		Lisle	IL	60532     	8B	Fundraiser			False	False	False		False
+4906894	35477	1011698	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	200	200	Redaction Requested					8B	Fundraiser			False	False	False		True
 4906895	35477	1011698	0	Carol Stream Rotary Club		2026-04-07 00:00:00	200	200	195 Hiawatha Drive		Carol Stream	IL	60188     	8B	Sponsorship			False	False	False		False
 4906896	35477	1011698	0	Public Storage		2026-05-27 00:00:00	1254	1254	499 Phillips Court		Carol Stream	IL	60188     	8B	Storage			False	False	False		False
 4906897	35477	1011698	0	DuPage County Building Trades Charity Fund		2026-06-22 00:00:00	475	475	28600 Bella Vista Drive		Warrenville	IL	60555     	8B	Golf sponsorship			False	False	False		False
@@ -312893,7 +312890,7 @@ tates of America	False
 4907923	596	1012248	0	Palecek, Demi for Illinois		2026-04-29 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4907925	596	1012248	0	Illinois Senate Democratic Caucus		2026-06-03 00:00:00	500	500	6939 W. North Ave.		Oak Park	IL	60302     	6B				False	False	False		False
 4907926	596	1012248	0	Fuentes, Friends of Jessie		2026-06-11 00:00:00	250	250	1746 N Kimball Ave		Chicago	IL	60647     	6B				False	False	False		False
-4907924	596	1012248	0	Levin, Supporters of Jenny		2026-04-08 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
+4907924	596	1012248		Levin, Supporters of Jenny		2026-04-08 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4907927	909	1012252	0	ISDF		2026-06-16 00:00:00	10000	10000	6939 W North Ave		Oak Park	IL	60302-1024	6B	Contribution			False	False	False		False
 4907928	909	1012252	0	Citizens for Bradley J Fritts		2026-06-30 00:00:00	500	500	PO Box 1014		Dixon	IL	61021     	6B	Contribution			False	False	False		False
 4907929	909	1012252	0	Committee to Elect Dr Paul Jacobs		2026-05-27 00:00:00	1500	1500	10274 Highway 149		Murphysboro	IL	62966-6125	6B	Contribution			False	False	False		False
@@ -316122,7 +316119,7 @@ tates of America	False
 4911152	37072	1012978	0	Advance Offset Press		2026-05-08 00:00:00	190	190	710 E. Ogden Ave	Suite 340	Naperville	IL	60563     	8B	Printing			False	False	False		False
 4911153	37072	1012978	0	ActBlue		2026-06-30 00:00:00	296.25	296.25	366 Summer St		Sommerville	MA	02144     	8B	Transaction fees			False	False	False		False
 4911154	37072	1012978	0	U.S. Postal Service		2026-04-21 00:00:00	216	216	1750 W. Ogden Ave		Naperville	IL	60540     	8B	Post office box			False	False	False		False
-4911155	37072	1012978	0	Citizens for Paula Deacon Garcia		2026-05-18 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4911155	37072	1012978	0	Citizens for Paula Deacon Garcia		2026-05-18 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	False		True
 4911156	37072	1012978	0	TotalLink to Community		2026-04-12 00:00:00	200	200	1200 Shermer Rd #109		Northbrook	IL	60062     	8B	Donation			False	False	False		False
 4911157	37072	1012978	0	The Conservation Foundation		2026-04-24 00:00:00	264.21	264.21	10S404 Knoch Knolls Rd		Naperville	IL	60565     	8B	Donation			False	False	False		False
 4911158	37072	1012978	0	Metropolitan Family Services		2026-05-07 00:00:00	250	250	101 N. Wacker Dr, 17th Floor		Chicago	IL	60606     	8B	Donation			False	False	False		False
@@ -316459,7 +316456,7 @@ tates of America	False
 4911489	23684	1013068	0	Chicago & Western Lakes Port Council-PAC		2026-04-28 00:00:00	250	250	10 E. Clinton		Joliet	IL	60432     	8B	Donation			False	False	False		False
 4911490	23684	1013068	0	Citizens for Greg Schwarze		2026-06-25 00:00:00	500	500	1365 Rolling Oaks Drive		Carol Stream	IL	60188     	8B	Donation			False	False	False		False
 4911491	23684	1013068	0	The People for Emanuel "Chris" Welch		2026-05-07 00:00:00	350	350	10055 W. Roosevelt Rd., Suite D		Westchester	IL	60154     	8B	Donation			False	False	False		False
-4911492	23684	1013068	0	Citizens for Paula Deacon Garcia		2026-05-07 00:00:00	500	500	5307 Meadow Ln		Lisle	IL	60532     	8B	Donation			False	False	False		False
+4911492	23684	1013068	0	Citizens for Paula Deacon Garcia		2026-05-07 00:00:00	500	500	Redaction Requested					8B	Donation			False	False	False		True
 4911493	23684	1013068	0	Citizens to Elect Jim Zay		2026-05-20 00:00:00	500	500	1205 Brookstone Dr.		Carol Stream	IL	60188     	8B	Donation			False	False	False		False
 4911494	23684	1013068	0	DuPage County Building Trades PAC Fund		2026-04-16 00:00:00	500	500	28600 Bella Vista Parkway		Warrenville	IL	60555     	8B	Donation			False	False	False		False
 4911495	23684	1013068	0	Kane County Democratic Women		2026-04-06 00:00:00	250	250	PO Box  1193		St. Charles	IL	60174     	8B	Donation			False	False	False		False
@@ -317100,7 +317097,7 @@ tates of America	False
 4912130	34303	1013225	0	Win Marketing		2026-03-04 00:00:00	10000	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4912131	34303	1013225	0	Win Marketing		2026-02-05 00:00:00	9375.24	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4912132	34303	1013225	0	Win Marketing		2026-02-17 00:00:00	5082.47	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
-4912133	34303	1013225	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	fundraiser			False	False	True		False
+4912133	34303	1013225	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	Redaction Requested					6B	fundraiser			False	False	True		True
 4912134	34303	1013225	0	Mary Rada Walters		2026-01-23 00:00:00	200	200	1016 S Grace St		Lombard	IL	60148     	6B	fundraiser			False	False	True		False
 4912135	34303	1013225	0	Friends of Christopher Espinoza		2026-01-23 00:00:00	200	200	316 Burlington Ave	Apt 7	Downers Grove	IL	60515     	6B	fundraiser			False	False	True		False
 4912136	34303	1013225	0	Abbasi	Ammara	2026-03-26 00:00:00	420	420	2749 Elderberry Lane		Little Elm	TX	75068     	8B	Phone banking			False	False	True		False
@@ -318288,7 +318285,7 @@ tates of America	False
 4913318	21404	1013448	0	ActBlue		2026-06-10 00:00:00	5.93	232.38	P.O. Box 441146		Somerville	MA	02144     	8B	Fundraising processing fee			False	False	False		False
 4913319	21404	1013448	0	Abbington Distinctive Banquets		2026-05-04 00:00:00	3847.1	3847.1	3S. 002 IL Route 53		Glen Ellyn	IL	60137     	8B	Fund raising - food			False	False	False		False
 4913320	21404	1013448	0	Illinois Democratic Women		2026-04-20 00:00:00	525	525	7706 Brookhaven Avenue		Darien	IL	60561     	6B	Dues Payment			False	False	False		False
-4913321	21404	1013448	0	Citizens for Paula Deacon Garcia		2026-05-15 00:00:00	1000	1000	5307 Meadow Ln		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4913321	21404	1013448	0	Citizens for Paula Deacon Garcia		2026-05-15 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4913322	21404	1013448	0	Friends of Barb O		2026-05-15 00:00:00	1000	1000	1056 Alton Ct		Naperville	IL	60540     	6B	Contribution			False	False	False		False
 4913323	21404	1013448	0	Committee to Elect Yeena Yoo		2026-05-15 00:00:00	1000	1000	386 E. Harrison Ct		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4913324	21404	1013448	0	Friends of Mary FitzGerald Ozog		2026-05-15 00:00:00	1000	1000	485 Montclair		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
@@ -319238,7 +319235,6 @@ tates of America	False
 4914268	36876	1013722	0	Illinois AFL-CIO R&E Fund		2026-04-08 00:00:00	3000	3000	534 S. Second St.		Springfield	IL	62701     	6B	Contribution			False	False	False		False
 4914269	36876	1013722	0	Friends of Ram		2026-05-12 00:00:00	2500	2500	P.O. Box 598085		Chicago	IL	60659     	6B	Contribution			False	False	False		False
 4914270	36876	1013722	0	Joyce for Senate		2026-05-12 00:00:00	2500	2500	P.O. Box 131		Essex	IL	60935     	6B	Contribution			False	False	False		False
-4914272	36876	1013722	0	Supporters of Jenny Levin		2026-06-15 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4914273	36876	1013722	0	Paul for Illinois		2026-06-10 00:00:00	2500	2500	2506 N. Clark	Ste 406	Chicago	IL	60614     	6B	Contribution			False	False	False		False
 4914274	36876	1013722	0	Committee to Elect Margaret DeLaRosa		2026-06-10 00:00:00	1000	1000	612 Newton Avenue		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
 4914275	36876	1013722	0	Citizens for Carina		2026-04-08 00:00:00	15000	16000	9 S. Elmhurst Rd	Box #84	Prospect Heights	IL	60070     	6B	Contribution			False	False	False		False
@@ -319286,6 +319282,7 @@ tates of America	False
 4914317	36876	1013722	0	Shantel for State Rep		2026-06-02 00:00:00	1000	1000	4827 W. Ferdinand Street		Chicago	IL	60644     	6B	Contribution			False	False	False		False
 4914318	36876	1013722	0	Nolan Kemp for Illinois House		2026-06-10 00:00:00	500	500	105 W. 1st Street	Unit 330	Dixon	IL	61021     	6B	Contribution			False	False	False		False
 4914271	36876	1013722		Cochran for Illinois		2026-06-10 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
+4914272	36876	1013722		Supporters of Jenny Levin		2026-06-15 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4914319	23641	1013723	0	Friends of Stanley Moore		2026-06-11 00:00:00	200	200	P.O. BOX 43197		CHICAGO	IL	60643     	6B				False	False	False		False
 4914320	23641	1013723	0	Friends of Alma Anaya		2026-06-04 00:00:00	1000	1000	4140 S. Archer		Chicago	IL	60632     	6B				False	False	False		False
 4914321	23641	1013723	0	Top Butcher		2026-06-26 00:00:00	306.14	306.14	7128 w grand		chicago	IL	60707     	8B				False	False	False		False
@@ -320237,7 +320234,7 @@ tates of America	False
 4915267	22859	1013838	0	Kane County Democrats		2026-04-28 00:00:00	600	600	P.O. Box 365		North Aurora	IL	60542     	6B	Contribution			False	False	False		False
 4915268	22859	1013838	0	IBEW PAC		2026-06-02 00:00:00	5701	5701	900 Seventh Street, NW		Washington	DC	20001     	6B	Contribution			False	False	False		False
 4915269	22859	1013838	0	Calibre CPA Group, PLLC		2026-04-28 00:00:00	450	450	7501 Wisconsin Ave. Suite 1200 West		Bethesda	MD	20814     	8B	Accounting fees			False	False	False		False
-4915270	22859	1013838	0	Citizens for Paula Deacon Garcia		2026-04-28 00:00:00	2500	2500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4915270	22859	1013838	0	Citizens for Paula Deacon Garcia		2026-04-28 00:00:00	2500	2500	Redaction Requested					6B	Contribution			False	False	False		True
 4915271	22859	1013838	0	Friends of Barb O (Barbara O'Meara)		2026-06-16 00:00:00	1000	1000	1056 Alton Court		Naperville	IL	60504     	6B	Contribution			False	False	False		False
 4915272	22859	1013838	0	Ellman for IL D21		2026-06-16 00:00:00	1000	1000	P.O. Box 4527		Naperville	IL	60567     	6B	Contribution			False	False	False		False
 4915273	22859	1013838	0	IBEW Local 701 General Pension Fund		2026-04-14 00:00:00	375	875	28600 Bella Vista Parkway		Warrenville	IL	60555     	8B	Fund raising - hall rental			False	False	False		False
@@ -324954,7 +324951,7 @@ tates of America	False
 4919984	23800	1014630	0	Pappas	John	2026-06-02 00:00:00	600	1800	27 E Grand Ave	Ste 201	Fox Lake	IL	60020     	8B	Rent			False	False	False		False
 4919985	23800	1014630	0	McHenry area Chamber of Commerce		2026-06-30 00:00:00	260	260	1257 N. Green Street		McHenry	IL	60050     	8B	Membership			False	False	False		False
 4919986	23800	1014630	0	Menards		2026-06-26 00:00:00	251	251	369 Route 173		Antioch	IL	60002     	8B	Parade supplies			False	False	False		False
-4919987	35793	1014634	0	Citizens for Paula Deacon Garcia		2026-06-08 00:00:00	200	200	5307 Meadow Lane		Lisle	IL	60532     	6B				False	False	True		False
+4919987	35793	1014634	0	Citizens for Paula Deacon Garcia		2026-06-08 00:00:00	200	200	Redaction Requested					6B				False	False	True		True
 4919988	37303	1014635	0	Illinois Conservation Foundation		2026-05-13 00:00:00	250	250	1 Natural Resources Way		Springfield	IL	62702     	8B	Sponsorship			False	False	False		False
 4919989	37303	1014635	0	Sangamon County Republican Central Committee		2026-04-29 00:00:00	1800	1800	1132 E Sangamon Ave		Springfield	IL	62702     	8B	Sponsorship			False	False	False		False
 4919990	37303	1014635	0	Rosenthal	Wayne	2026-06-30 00:00:00	623.5	4839.38	209 S Monroe St		Morrisonville	IL	62546     	8B	Mileage Tahoe 860 Miles			False	False	False		False
@@ -324965,7 +324962,7 @@ tates of America	False
 4919995	37303	1014635	0	Boone's Saloon		2026-05-15 00:00:00	161.23	161.23	301 W Edwards St		Springfield	IL	62704     	8B	Meals Molly McCalla Family			False	False	False		False
 4919996	37303	1014635	0	183 Fighter Wing Association		2026-06-11 00:00:00	500	500	1460 Orleans Road		Alexander	IL	62601     	8B	Sponsorship			False	False	False		False
 4919997	37303	1014635	0	McCombie for Illinois		2026-06-11 00:00:00	1000	1000	954 W Rt 6		Morris	IL	60450     	8B	Sponsorship			False	False	False		False
-4919998	35793	1014637	0	Citizens for Paula Deacon Garcia		2026-06-08 00:00:00	200	200	5307 Meadow Lane		Lisle	IL	60532     	6B				False	False	False		False
+4919998	35793	1014637	0	Citizens for Paula Deacon Garcia		2026-06-08 00:00:00	200	200	Redaction Requested					6B				False	False	False		True
 4919999	11420	1014639	0	Committee to Elect Jason Ashmore		2026-04-21 00:00:00	500	500	210 W Lucretia St		Sesser	IL	62884     	6B	Contribution			False	False	False		False
 4920000	11420	1014639	0	Friends for Shawn Gregory		2026-05-15 00:00:00	1000	1000	2435 S 12th St		Springfield	IL	62703     	6B	Contribution			False	False	False		False
 4920001	11420	1014639	0	Friends of Ram		2026-04-21 00:00:00	10000	10000	PO Box 598085		Chicago	IL	60659     	6B	Contribution			False	False	False		False
@@ -328234,7 +328231,6 @@ tates of America	False
 4923264	34241	1015115	0	Google		2026-06-01 00:00:00	151.2	453.6	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Website			False	False	False		False
 4923265	34241	1015115	0	Maria for 52		2026-06-30 00:00:00	1000	1000	125 Carriage Rd		North Barrington	IL	60010     	6B	Contribution			False	False	False		False
 4923266	34241	1015115	0	Esiah Campos for Lake County		2026-05-14 00:00:00	5000	5000	2280 N Tedy Lane		Round Lake Beach	IL	60073     	6B	Contribution			False	False	False		False
-4923267	34241	1015115	0	Supporters of Jenny Levin		2026-06-26 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4923268	34241	1015115	0	Maggiano's Little Italy		2026-04-12 00:00:00	177.08	270.96	307 Hawthorn Ctr		Vernon Hills	IL	60061     	8B	Meals			False	False	False		False
 4923269	34241	1015115	0	Maggiano's Little Italy		2026-04-28 00:00:00	93.88	270.96	307 Hawthorn Ctr		Vernon Hills	IL	60061     	8B	Meals			False	False	False		False
 4923270	34241	1015115	0	Waukegan Township Democratic Party		2026-04-29 00:00:00	250	250	PO Box 714	326 N Genesee St	Waukegan	IL	60085     	6B	Contribution			False	False	False		False
@@ -328244,6 +328240,7 @@ tates of America	False
 4923274	34241	1015115	0	Illinois Democratic County Chairs' Assn		2026-06-04 00:00:00	160	160	PO Box 3445		Springfield	IL	62708     	6B	Contribution			False	False	False		False
 4923275	34241	1015115	0	Anthropic		2026-06-19 00:00:00	200	200	548 Market Street		San Francisco	CA	94104     	8B	Subscription			False	False	False		False
 4923276	34241	1015115	0	American Airlines		2026-06-20 00:00:00	584.4	584.4	1 Skyview Drive		Fort Worth	TX	75261     	8B	Air fare - candidate			False	False	False		False
+4923267	34241	1015115		Supporters of Jenny Levin		2026-06-26 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4923277	41140	1015116	0	In Bloom		2026-06-25 00:00:00	250	250	PO Box 213		Catlin	IL	61817     	8B	Fund raising - entertainment			False	False	False		False
 4923278	41140	1015116	0	Ratcliff's Variety		2026-05-25 00:00:00	480	480	103 E State St		Kingman	IN	47952     	8B	T-Shirts			False	False	False		False
 4923279	41140	1015116	0	Speedy's Quick Print		2026-06-14 00:00:00	221.19	221.19	44 N Vermilion St.		Danville	IL	61832     	8B	Printing			False	False	False		False
@@ -328832,7 +328829,7 @@ tates of America	False
 4923862	22986	1015237	0	Citizens for Castro		2026-05-08 00:00:00	1000	1000	PO Box 1506		Elgin	IL	60121     	6B	Contribution			False	False	False		False
 4923863	22986	1015237	0	Joyce for Senate		2026-06-11 00:00:00	1000	1000	PO Box 131		Essex	IL	60935     	6B	Contribution			False	False	False		False
 4923864	22986	1015237	0	Friends of Doris Turner		2026-06-11 00:00:00	1000	1000	PO Box 1493		Springfield	IL	62705     	6B	Contribution			False	False	False		False
-4923865	22986	1015237	0	Citizens for Paula Deacon Garcia		2026-05-21 00:00:00	2500	2500	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
+4923865	22986	1015237	0	Citizens for Paula Deacon Garcia		2026-05-21 00:00:00	2500	2500	Redaction Requested					6B	Contribution			False	False	False		True
 4923866	22986	1015237	0	Committee to Elect Yeena Yoo		2026-04-23 00:00:00	2500	7500	386 E. Harrison Ct.		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4923867	22986	1015237	0	Committee to Elect Yeena Yoo		2026-06-24 00:00:00	5000	7500	386 E. Harrison Ct.		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4923868	22986	1015237	0	Joe Navarro for States Attorney		2026-06-24 00:00:00	1000	1000	1891 N 3051 rd		Ottawa	IL	61350     	6B	Contribution			False	False	False		False
@@ -329670,7 +329667,6 @@ tates of America	False
 4924700	23199	1015274	0	Committee to Elect Mica Freeman		2026-05-05 00:00:00	500	500	16134 S. George Ct.		Plainfield	IL	60586     	6B	Contribution			False	False	False		False
 4924701	23199	1015274	0	Friends of Sherry Newquist		2026-06-01 00:00:00	1000	1000	3511 Union Ave		Steger	IL	60475     	6B	Contribution			False	False	False		False
 4924702	23199	1015274	0	Friends of Mary Rada Walters		2026-06-01 00:00:00	5000	5000	1016 S. Grace Street		Lombard	IL	60148     	6B	Contribution			False	False	False		False
-4924703	23199	1015274	0	Supporters of Jenny Levin		2026-06-15 00:00:00	72800	72800	Redaction Requested					6B	Contribution			False	False	False		True
 4924704	23199	1015274	0	Friends of Michele Clark		2026-06-15 00:00:00	50000	50000	PO Box 7203		Algonquin	IL	60102     	6B	Contribution			False	False	False		False
 4924705	23199	1015274	0	Friends for Karen Battaglia		2026-06-15 00:00:00	15000	15000	PO Box 308		Antioch	IL	60002     	6B	Contribution			False	False	False		False
 4924706	23199	1015274	0	Citizens for Carina		2026-06-15 00:00:00	15000	15000	9 S. Elmhurst Road, Box #84		Prospect Heights	IL	60070     	6B	Contribution			False	False	False		False
@@ -329680,6 +329676,7 @@ tates of America	False
 4924710	23199	1015274	0	Friends of Christopher Espinoza		2026-06-01 00:00:00	5000	5000	316 Burlington Ave, Apt 7		Downers Grove	IL	60515     	6B	Contribution			False	False	False		False
 4924711	23199	1015274	0	Friends of Mark Revis		2026-06-29 00:00:00	1000	1000	13713 S. Quail Run Dr.		Plainfield	IL	60544     	6B	Contribution			False	False	False		False
 4924712	23199	1015274	0	Friends of Marah Altenberg		2026-06-29 00:00:00	1000	1000	900 Saybrook Ln		Buffalo Grove	IL	60089     	6B	Contribution			False	False	False		False
+4924703	23199	1015274		Supporters of Jenny Levin		2026-06-15 00:00:00	72800	72800	Redaction Requested					6B				False	False	False		True
 4924713	37009	1015275	0	Friends of Maria Galo		2026-05-29 00:00:00	500	500	117 N. Cedar St.		Palatine	IL	60067     	6B	Contribution			False	False	False		False
 4924714	37009	1015275	0	MacKelfresh	William	2026-04-14 00:00:00	280	2199.48	171 Vista Rd		Lake Zurich	IL	60047     	8B	Payroll			False	False	False		False
 4924715	37009	1015275	0	MacKelfresh	William	2026-04-28 00:00:00	380	2199.48	171 Vista Rd		Lake Zurich	IL	60047     	8B	Payroll			False	False	False		False
@@ -332660,7 +332657,7 @@ tates of America	False
 4927690	34074	1015452	0	Naperville Neighbors United		2026-05-15 00:00:00	1000	1000	924 W 75th St, Ste. 120		Naperville	IL	60565     	8B	Event Sponsorship			False	False	False		False
 4927691	34074	1015452	0	Comcast		2026-05-13 00:00:00	129.86	259.72	2711 E New York St		Aurora	IL	60502     	8B	Utilities			False	False	False		False
 4927692	34074	1015452	0	Comcast		2026-06-16 00:00:00	129.86	259.72	2711 E New York St		Aurora	IL	60502     	8B	Utilities			False	False	False		False
-4927693	34074	1015452	0	Citizens for Paula Deacon Garcia		2026-06-05 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4927693	34074	1015452	0	Citizens for Paula Deacon Garcia		2026-06-05 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	False		True
 4927694	34074	1015452	0	Burger Social		2026-06-24 00:00:00	3818.47	3818.47	108 N Hale St		Wheaton	IL	60187     	8B	Fundraiser Expenses			False	False	False		False
 4927695	34074	1015452	0	Hozian	Savannah	2026-06-23 00:00:00	681.12	681.12	106 N Columbia St		Naperville	IL	60540     	8B	Payroll			False	False	False		False
 4927696	248	1015455	0	Deep South Catering		2026-04-03 00:00:00	1000	1000	300 S Marshall Ave		McLeansboro	IL	62859     	8B	Food			False	False	False		False
@@ -334435,7 +334432,7 @@ tates of America	False
 4929465	22432	1015619	0	ActBlue		2026-06-11 00:00:00	120.49	341.7	P.O. Box 441146		Somerville	MA	02144     	8B	Fee			False	False	True		False
 4929466	22432	1015619	0	Friends of Marti Deuter		2026-06-11 00:00:00	250	250	118 N Evergreen		Elmhurst	IL	60126     	6B	Contribution			False	False	True		False
 4929467	22432	1015619	0	Nelson Wurth Consulting, LLC		2026-05-19 00:00:00	500	500	6753 N Wildwood Ave		Chicago	IL	60646     	8B	Campaign services			False	False	True		False
-4929468	22432	1015619	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	True		False
+4929468	22432	1015619	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	True		True
 4929469	22432	1015619	0	DuPage Animal Friends		2026-04-20 00:00:00	2000	2100	120 N County Farm Rd		Wheaton	IL	60187     	8B	Donation			False	False	True		False
 4929470	22432	1015619	0	DuPage Animal Friends		2026-05-21 00:00:00	100	2100	120 N County Farm Rd		Wheaton	IL	60187     	8B	Donation			False	False	True		False
 4929471	22432	1015619	0	Haymarket Center		2026-04-28 00:00:00	1025	1025	120 N Sangamon St,		Chicago	IL	60607     	8B	Donation			False	False	True		False
@@ -340518,7 +340515,7 @@ tates of America	False
 4935548	11349	1015963	0	Plumbers Local 130 U.A. Political Fund		2026-06-23 00:00:00	750	750	1340 W. Washington Blvd		Chicago	IL	60607     	6B	Contribution			False	False	False		False
 4935549	11349	1015963	0	Citizens to Elect Jim Zay		2026-05-05 00:00:00	500	500	1205 Brookstone Drive		Carol Stream	IL	60188     	6B	Contribution			False	False	False		False
 4935550	11349	1015963	0	Friends of Melissa Villanueva		2026-06-09 00:00:00	500	500	468 N. Emroy Avenue		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
-4935551	11349	1015963	0	Citizens for Paula Deacon Garcia		2026-05-19 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4935551	11349	1015963	0	Citizens for Paula Deacon Garcia		2026-05-19 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4935552	11349	1015963	0	United Addison		2026-05-19 00:00:00	500	500	650 W. Saint Aubin Dr		Addison	IL	60101     	6B	Contribution			False	False	False		False
 4935553	11349	1015963	0	Friends of Christopher Espinoza		2026-06-09 00:00:00	500	500	316 Burlington Ave, Apt 7		Downers Grove	IL	60515     	6B	Contribution			False	False	False		False
 4935554	11349	1015963	0	Friends of Mary Rada Walters		2026-06-09 00:00:00	500	500	P.O. Box 134		Lombard	IL	60148     	6B	Contribution			False	False	False		False
@@ -348672,7 +348669,7 @@ tates of America	False
 4943702	34303	1021297	0	Win Marketing		2026-03-04 00:00:00	10000	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4943703	34303	1021297	0	Win Marketing		2026-02-05 00:00:00	9375.24	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
 4943704	34303	1021297	0	Win Marketing		2026-02-17 00:00:00	5082.47	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	True		False
-4943705	34303	1021297	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	fundraiser			False	False	True		False
+4943705	34303	1021297	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	Redaction Requested					6B	fundraiser			False	False	True		True
 4943706	34303	1021297	0	Mary Rada Walters		2026-01-23 00:00:00	200	200	1016 S Grace St		Lombard	IL	60148     	6B	fundraiser			False	False	True		False
 4943707	34303	1021297	0	Friends of Christopher Espinoza		2026-01-23 00:00:00	200	200	316 Burlington Ave	Apt 7	Downers Grove	IL	60515     	6B	fundraiser			False	False	True		False
 4943708	34303	1021297	0	Abbasi	Ammara	2026-03-26 00:00:00	420	420	2749 Elderberry Lane		Little Elm	TX	75068     	8B	Phone banking			False	False	True		False
@@ -349285,8 +349282,8 @@ tates of America	False
 4944315	40871	1021573	0	Softails		2026-09-17 00:00:00	500	500	246 N Main St		Ladd	IL	61329     	8B	Fund raising - food			False	False	False		False
 4944316	34484	1021584	0	Forest Printing		2026-07-22 00:00:00	2030.68	2030.68	7214 W. Madison st.		Forest park	IL	60130     	8B	Palm cards			False	False	False		False
 4944317	34484	1021584	0	Big Daddy Signs		2026-08-19 00:00:00	942.65	942.65	28 W. Spring St.		Cookeville	TN	38501     	8B	Lawn signs			False	False	False		False
-4944318	34484	1021584	0	Deacon Garcia		2026-09-23 00:00:00	200	200	5307 meadow lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
 4944319	34484	1021584	0	Lamar of Northwest Indiana-Chicago		2026-09-11 00:00:00	5000	5000	9900 Georgia St,		Crown Point	IN	46307     	9B	Billboard	Friends of Mary FitzGerald Ozog	DuPage County Board District 4	True	False	False		False
+4944318	34484	1021584	0	Deacon Garcia		2026-09-23 00:00:00	200	200	Redaction Requested					6B	Contribution			False	False	False		True
 4944320	39797	1021587	0	Friends of Robert Bob Rita		2026-08-01 00:00:00	500	500	2030 High Street		Blue Island	IL	60406     	6B	Contribution			False	False	False		False
 4944321	39797	1021587	0	Friends of Don Harmon for State Senate		2026-09-17 00:00:00	2000	2000	6939 West North Avenue		Oak Park	IL	60302     	6B	Contribution			False	False	False		False
 4944322	39797	1021587	0	Friends of Christopher Belt		2026-08-01 00:00:00	2500	2500	PO Box 784		Belleville	IL	62222     	6B	Contribution			False	False	False		False
@@ -349489,7 +349486,6 @@ tates of America	False
 4944519	6336	1021665	0	Friends of LaPointe		2026-08-04 00:00:00	500	500	PO BOX 30151		Chicago	IL	60630     	6B	Contribution			False	False	False		False
 4944520	6336	1021665	0	Friends of Mike Halpin		2026-08-04 00:00:00	500	500	PO BOX 6937		Rock Island	IL	61204     	6B	Contribution			False	False	False		False
 4944521	6336	1021665	0	Shantel for State Rep.		2026-08-04 00:00:00	500	500	4827 W. Ferdinand St.		Chicago	IL	60644     	6B	Contribution			False	False	False		False
-4944522	6336	1021665	0	Supporters of Jenny Levin		2026-08-04 00:00:00	250	250	560 N. Gen. Ct.		Palatine	IL	60067     	6B	Contribution			False	False	False		False
 4944523	6336	1021665	0	Friends of Jared Ploger		2026-07-29 00:00:00	250	250	2776 La Jolla Ct.		Aurora	IL	60503     	6B	Contribution			False	False	False		False
 4944524	6336	1021665	0	Friends of Kam Buckner		2026-07-10 00:00:00	1500	1500	PO BOX 53528		Chicago	IL	60653     	6B	Contribution			False	False	False		False
 4944525	6336	1021665	0	Citizens for Elizabeth Hernandez		2026-08-04 00:00:00	500	500	3605 S. 59th Ave.		Cicero	IL	60804     	6B	Contribution			False	False	False		False
@@ -349502,6 +349498,7 @@ tates of America	False
 4944532	6336	1021665	0	Friends of Tracy Katz Muhl		2026-08-04 00:00:00	500	500	3710 Commercial	Suite 5	Northbrook	IL	60062     	6B	Contribution			False	False	False		False
 4944533	6336	1021665	0	Citizens for Carina		2026-08-04 00:00:00	250	250	9 S. Elmhurst Rd.	Box 84	Prospect Heights	IL	60070     	6B	Contribution			False	False	False		False
 4944534	6336	1021665	0	Friends for State Rep Anthony DeLuca		2026-08-04 00:00:00	250	250	852 Mackler Dr.		Chicago Heights	IL	60411     	6B	Contribution			False	False	False		False
+4944522	6336	1021665		Supporters of Jenny Levin		2026-08-04 00:00:00	250	250	Redaction Requested					6B				False	False	False		True
 4944535	11372	1021669	0	McLean County Democratic Party		2026-09-30 00:00:00	2000	2000	P.O.Box 3411		Bloomington	IL	61702-3411	6B	Contribution			False	False	False		False
 4944536	11372	1021669	0	Illinois Democratic County Chairman's Association		2026-07-22 00:00:00	1500	1500	P.O. Box 3445		Springfield	IL	62708     	6B	Contribution			False	False	False		False
 4944537	11372	1021669	0	Dave Koehler	Friends of	2026-07-22 00:00:00	2500	2500	1020 NE Glen Oak Ave		Peoria	IL	61603     	6B	Contribution			False	False	False		False
@@ -350419,7 +350416,7 @@ tates of America	False
 4945449	23199	1022041	0	Friends of Mary Gill		2026-07-20 00:00:00	2500	2500	10402 S Western Ave.		Chicago	IL	60643     	6B	Contribution			False	False	False		False
 4945450	23199	1022041	0	Friends of Rick Ryan		2026-08-03 00:00:00	2500	2500	9726 S. Avers		Evergreen Park	IL	60643     	6B	Contribution			False	False	False		False
 4945451	23199	1022041	0	Unity Party of Bloom Township		2026-07-13 00:00:00	650	650	423 Ashland Ave.		Chicago Heights	IL	60411     	6B	Contribution			False	False	False		False
-4945452	23199	1022041	0	Citizens for Paula Deacon Garcia		2026-08-03 00:00:00	10000	10000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4945452	23199	1022041	0	Citizens for Paula Deacon Garcia		2026-08-03 00:00:00	10000	10000	Redaction Requested					6B	Contribution			False	False	False		True
 4945453	23199	1022041	0	Friends of Michele Clark		2026-08-03 00:00:00	1000	1000	PO Box 7203		Algonquin	IL	60102     	6B	Contribution			False	False	False		False
 4945454	23199	1022041	0	Worth Township Democratic Organization		2026-07-13 00:00:00	500	500	PO Box 1022		Worth	IL	60482     	6B	Contribution			False	False	False		False
 4945455	23199	1022041	0	Comm to Elect Jennifer Bertino Tarrant		2026-07-27 00:00:00	1450	26450	903 Valencia Dr		Shorewood	IL	60404     	6B	Contribution			False	False	False		False
@@ -350859,7 +350856,7 @@ tates of America	False
 4945889	34303	1022221	0	Win Marketing		2026-03-04 00:00:00	10000	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	False		False
 4945890	34303	1022221	0	Win Marketing		2026-02-05 00:00:00	9375.24	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	False		False
 4945891	34303	1022221	0	Win Marketing		2026-02-17 00:00:00	5082.47	24457.71	423 Addison Rd		Addison	IL	60101     	8B	Mailing			False	False	False		False
-4945892	34303	1022221	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	6B	fundraiser			False	False	False		False
+4945892	34303	1022221	0	Citizens for Paula Deacon Garcia		2026-01-16 00:00:00	250	250	Redaction Requested					6B	fundraiser			False	False	False		True
 4945893	34303	1022221	0	Mary Rada Walters		2026-01-23 00:00:00	200	200	1016 S Grace St		Lombard	IL	60148     	6B	fundraiser			False	False	False		False
 4945894	34303	1022221	0	Friends of Christopher Espinoza		2026-01-23 00:00:00	200	200	316 Burlington Ave	Apt 7	Downers Grove	IL	60515     	6B	fundraiser			False	False	False		False
 4945895	34303	1022221	0	Abbasi	Ammara	2026-03-26 00:00:00	420	420	2749 Elderberry Lane		Little Elm	TX	75068     	8B	Phone banking			False	False	False		False
@@ -356653,7 +356650,7 @@ tates of America	False
 4951683	1385	1024002	0	PNC Bank		2026-08-12 00:00:00	245.51	793.04	One Financial Parkway		Kalamazoo	MI	49009     	8B	Bank charges			False	False	True		False
 4951684	1385	1024002	0	Croke for Illinois c/o NCC, LLC		2026-09-14 00:00:00	250	250	220 N. Green St.		Chicago	IL	60607     	6B	Contribution			False	False	True		False
 4951685	23684	1024003	0	The People for Emanuel "Chris" Welch		2026-08-20 00:00:00	250	250	10055 W. Roosevelt Rd., Suite D		Westchester	IL	60154     	8B	Donation			False	False	False		False
-4951686	23684	1024003	0	Citizens for Paula Deacon Garcia		2026-07-29 00:00:00	500	500	5307 Meadow Ln		Lisle	IL	60532     	8B	Donation			False	False	False		False
+4951686	23684	1024003	0	Citizens for Paula Deacon Garcia		2026-07-29 00:00:00	500	500	Redaction Requested					8B	Donation			False	False	False		True
 4951687	23684	1024003	0	Committee to Elect Yeena Yoo		2026-07-29 00:00:00	500	500	386 E Harrison		Elmhurst	IL	60126     	8B	Donation			False	False	False		False
 4951688	23684	1024003	0	Will County Democratic Central Committee		2026-07-01 00:00:00	800	800	PO Box 4242		Joliet	IL	60434     	8B	Donation			False	False	False		False
 4951689	23684	1024003	0	People for Erica Bray-Parker		2026-09-17 00:00:00	500	500	PO Box 1032		Wheaton	IL	60187     	8B	Donation			False	False	False		False
@@ -362711,7 +362708,6 @@ tates of America	False
 4957741	34241	1025269	0	Uber		2026-08-07 00:00:00	439.14	644.35	1725 3rd Street		San Francisco	CA	94158     	8B	Transportation 7/27-8/7			False	False	False		False
 4957742	34241	1025269	0	Fremont Township Democrats		2026-07-30 00:00:00	200	200	1670 Valencia Way		Mundelein	IL	60060     	6B	Contribution			False	False	False		False
 4957743	34241	1025269	0	Indivisible Western Lake County		2026-07-20 00:00:00	250	250				IL	          	6B	Contribution			False	False	False		False
-4957744	34241	1025269	0	Supporters of Jenny Levin		2026-09-10 00:00:00	2500	2500	Redaction Requested					6B	Contribution			False	False	False		True
 4957745	34241	1025269	0	Friends of Jose S. Martinez		2026-09-14 00:00:00	5000	6000	616 Plum Tree Lane		Antioch	IL	60002     	6B	Contribution			False	False	False		False
 4957746	34241	1025269	0	Friends of Jose S. Martinez		2026-08-11 00:00:00	1000	6000	616 Plum Tree Lane		Antioch	IL	60002     	6B	Contribution			False	False	False		False
 4957747	34241	1025269	0	Cochran for Illinois		2026-08-31 00:00:00	250	250	933 Graceland Ave, Apt 101		Des Plaines	IL	60016     	6B	Contribution			False	False	False		False
@@ -362752,6 +362748,7 @@ tates of America	False
 4957782	34241	1025269	0	Nicolle Grasse for State Representative		2026-09-28 00:00:00	250	250	PO Box 94		Mt. Prospect	IL	60056     	6B	Contribution			False	False	False		False
 4957783	34241	1025269	0	Democrat Matt Muchowski for the People		2026-09-29 00:00:00	200	200	1626 Hickory St.		Waukegan	IL	60085     	6B	Contribution			False	False	False		False
 4957784	34241	1025269	0	Horseshoe Hotel		2026-09-30 00:00:00	235.72	235.72	3645 Las Vegas Blvd S		Las Vegas	NV	89109     	8B	Lodging - candidate			False	False	False		False
+4957744	34241	1025269		Supporters of Jenny Levin		2026-09-10 00:00:00	2500	2500	Redaction Requested					6B				False	False	False		True
 4957785	41153	1025270	0	ISBE		2026-07-10 00:00:00	511.25	511.25	2329 S. MacArthur Blvd		Springfield	IL	62704     	8B	Voter tapes			False	False	False		False
 4957786	41176	1025271	0	Neighbors for Nubia		2026-09-29 00:00:00	5000	5000	1848 W. Cullerton		Chicago	IL	60068     	6B	Contribution			False	False	False		False
 4957787	41176	1025271	0	NGP VAN		2026-07-31 00:00:00	33.56	967.8	655 15th St NW	Suite 650	Washington	DC	20005     	8B	Payment Fees			False	False	False		False
@@ -363460,8 +363457,8 @@ tates of America	False
 4958490	22986	1025373	0	Citizens for Bob Berlin		2026-07-08 00:00:00	1500	1500	318 E Jefferson Ave		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
 4958491	22986	1025373	0	Committee to Elect Robert Lovero		2026-07-16 00:00:00	2500	2500	6724 W Cermak Rd		Berwyn	IL	60402     	6B	Contribution			False	False	False		False
 4958492	22986	1025373	0	Friends for David Guerin		2026-07-08 00:00:00	2500	2500	8259 W Grand Ave		River Grove	IL	60171     	6B	Contribution			False	False	False		False
-4958493	22986	1025373	0	Citizens for Paula Deacon Garcia		2026-08-19 00:00:00	2500	10000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
-4958494	22986	1025373	0	Citizens for Paula Deacon Garcia		2026-08-27 00:00:00	7500	10000	5307 Meadow Lane		Lisle	IL	60532-2452	6B	Contribution			False	False	False		False
+4958493	22986	1025373	0	Citizens for Paula Deacon Garcia		2026-08-19 00:00:00	2500	10000	Redaction Requested					6B	Contribution			False	False	False		True
+4958494	22986	1025373	0	Citizens for Paula Deacon Garcia		2026-08-27 00:00:00	7500	10000	Redaction Requested					6B	Contribution			False	False	False		True
 4958495	22986	1025373	0	Friends of Matt Hanson		2026-08-27 00:00:00	2500	2500	PO Box 1101		Aurora	IL	60507     	6B	Contribution			False	False	False		False
 4958496	22986	1025373	0	Brian Hopkins for Chicago		2026-09-24 00:00:00	15000	15000	PO box 11503		Chicago	IL	60611     	6B	Contribution			False	False	False		False
 4958497	22986	1025373	0	Friends of Nicole Lee		2026-08-27 00:00:00	2500	2500	329 W 29th Pl Apt 3		Chicago	IL	60616     	6B	Contribution			False	False	False		False
@@ -364522,7 +364519,7 @@ tates of America	False
 4959552	23221	1025433	0	Friends to Elect Joe Van Duyne		2026-09-02 00:00:00	500	500	841 Wilshire Court		Wilmington	IL	60481     	6B	Contribution			False	False	False		False
 4959553	23221	1025433	0	Lockport Township Democratic Org		2026-09-23 00:00:00	500	500	P.O. Box 275		Lockport	IL	60441     	6B	Contribution			False	False	False		False
 4959554	23221	1025433	0	Grundy County Democratic Central Cmte		2026-09-30 00:00:00	1000	1000	P.O. Box 602		Morris	IL	60450     	6B	Contribution			False	False	False		False
-4959555	23221	1025433	0	Citizens for Paula Deacon Garcia		2026-08-12 00:00:00	500	500	5307 Meadow Ln		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4959555	23221	1025433	0	Citizens for Paula Deacon Garcia		2026-08-12 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4959556	23221	1025433	0	Friends of Bryan E Smith		2026-07-08 00:00:00	500	500	For Macon County Clerk	3569 Redlich Dr.	Decatur	IL	62521     	6B	Contribution			False	False	False		False
 4959557	23221	1025433	0	Friends of Tony Del Giorno		2026-08-05 00:00:00	1000	1000	1421 S. Lowell Avenue		Springfield	IL	62704     	6B	Contribution			False	False	False		False
 4959558	23221	1025433	0	Friends of Brad Carlson		2026-07-22 00:00:00	500	500	2536 Argonne Avenue		Springfield	IL	62704     	6B	Contribution			False	False	False		False
@@ -364976,7 +364973,6 @@ tates of America	False
 4960006	32872	1025475	0	Writers Theatre		2026-07-31 00:00:00	500	500	376 Park Ave		Glencoe	IL	60022-1553	8B	Event			False	False	False		False
 4960007	32872	1025475	0	Spothero Inc.		2026-09-15 00:00:00	19.08	362.8	325 W Huron St	Ste 806	Chicago	IL	60654-3638	8B	Parking			False	False	False		False
 4960008	32872	1025475	0	Spothero Inc.		2026-09-23 00:00:00	19.08	362.8	325 W Huron St	Ste 806	Chicago	IL	60654-3638	8B	Parking			False	False	False		False
-4960009	32872	1025475	0	Supporters of Jenny Levin		2026-08-04 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4960010	32872	1025475	0	Taetle	Shirley	2026-07-16 00:00:00	1880	1880	7800 W Foresthill Ln	Apt 207B	Palos Heights	IL	60463-2704	8B	Accounting			False	False	False		False
 4960011	32872	1025475	0	The Hotline.org		2026-08-25 00:00:00	1000	1000	PO Box 90249		Austin	TX	78709-0249	8B	Donation			False	False	False		False
 4960012	32872	1025475	0	Uber		2026-07-01 00:00:00	23.99	309.72	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
@@ -364988,6 +364984,7 @@ tates of America	False
 4960018	32872	1025475	0	Uber		2026-07-17 00:00:00	27.97	309.72	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
 4960019	32872	1025475	0	Uber		2026-07-22 00:00:00	16.98	309.72	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
 4960020	32872	1025475	0	Uber		2026-07-22 00:00:00	17.99	309.72	1455 Market St #400		San Francisco	CA	94103-1355	8B	Transportation			False	False	False		False
+4960009	32872	1025475		Supporters of Jenny Levin		2026-08-04 00:00:00	1000	1000	Redaction Requested					6B				False	False	False		True
 4960021	34202	1025476	0	Democratic Party of the 49th Ward		2026-07-02 00:00:00	1185	1185	PO Box 408061		Chicago	IL	60640     	6B	Contribution			False	False	False		False
 4960022	34202	1025476	0	Bury	Sarah	2026-09-02 00:00:00	1000	1000	1364 W Estes Ave	Apt 2N	Chicago	IL	60626     	8B	Staff salaries			False	False	False		False
 4960023	34202	1025476	0	Verizon Wireless		2026-07-08 00:00:00	184.56	623.8	810 W North Ave		Chicago	IL	60622     	8B	Phone			False	False	False		False
@@ -365652,7 +365649,6 @@ tates of America	False
 4960682	1157	1025531	0	Sheehan for Illinois		2026-08-26 00:00:00	1500	1500	18859 S Vanderbilt Dr		Mokena	IL	60448     	6B	Contribution			False	False	False		False
 4960683	1157	1025531	0	Friends of Dave Vella		2026-08-27 00:00:00	1000	1000	6260 East Riverside Blvd Suite 335		Loves Park	IL	61111     	6B	Contribution			False	False	False		False
 4960684	1157	1025531	0	Friends for Eva Dina Delgado		2026-08-27 00:00:00	1000	1000	3023 N Clark Street	PMB 855	Chicago	IL	60657     	6B	Contribution			False	False	False		False
-4960685	1157	1025531	0	Supporters of Jenny Levin 500		2026-07-15 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4960686	1157	1025531	0	Friends of Edgar Gonzalez, Jr		2026-08-26 00:00:00	2500	2500	4035 W 26th Street, 2nd Floor		Chicago	IL	60623     	6B	Contribution			False	False	False		False
 4960687	1157	1025531	0	Friends of Dave Koehler		2026-08-26 00:00:00	2500	2500	1020 NE Glen Oaks		Peoria	IL	61603     	6B	Contribution			False	False	False		False
 4960688	1157	1025531	0	Friends for Jennifer		2026-08-27 00:00:00	1000	1000	PO BOX 3042		Glenview	IL	60025     	6B	Contribution			False	False	False		False
@@ -365701,6 +365697,7 @@ tates of America	False
 4960731	1157	1025531	0	Committee to Elect Margaret DeLaRosa		2026-08-27 00:00:00	500	500	612 Newton Ave		Glen Ellyn	IL	60137     	6B	Contribution			False	False	False		False
 4960732	1157	1025531	0	Friends of Tracy Katz Muhi		2026-08-27 00:00:00	1500	1500	3710 Commercial Ave, Ste 5		Northbrook	IL	60062     	6B	Contribution			False	False	False		False
 4960733	1157	1025531	0	Cody	Dennis	2026-09-15 00:00:00	175	175	5235 Oakdale Drive		Oak Lawn	IL	60453     	8B	Reimbursement for duplicate deductions			False	False	False		False
+4960685	1157	1025531		Supporters of Jenny Levin 500		2026-07-15 00:00:00	500	500	Redaction Requested					6B				False	False	False		True
 4960734	15091	1025537	0	Paldo Sign & Display Co, Inc,		2026-09-28 00:00:00	288	288	8110 Grand Avenue		River Grove	IL	60171     	8B	Printing			False	False	False		False
 4960735	15091	1025537	0	1 & 1 Internet		2026-07-16 00:00:00	93.63	209.87	701 Lee Road		Chesterbrook	PA	19087     	8B	Website			False	False	False		False
 4960736	15091	1025537	0	1 & 1 Internet		2026-08-26 00:00:00	35.62	209.87	701 Lee Road		Chesterbrook	PA	19087     	8B	Website			False	False	False		False
@@ -367051,7 +367048,7 @@ tates of America	False
 4962081	32261	1025688	0	GoDaddy		2026-08-30 00:00:00	203.88	203.88	2155 E GoDaddy Way		Tempe	AZ	85284     	8B	Website			False	False	False		False
 4962082	5175	1025691	0	FRIENDS OF ANTHONY		2026-07-22 00:00:00	500	500	519 Wilber St		Elgin	IL	60123     	6B	Contribution			False	False	False		False
 4962083	5175	1025691	0	CHRIS BROWN CAMPAIGN COMMITTEE		2026-08-04 00:00:00	1500	1500	954 W Rt 6		Morris	IL	60450     	6B	Contribution			False	False	False		False
-4962084	5175	1025691	0	Citizens for Paula Deacon Garcia		2026-07-29 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4962084	5175	1025691	0	Citizens for Paula Deacon Garcia		2026-07-29 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4962085	5175	1025691	0	Committee to Elect Yeena Yoo		2026-07-29 00:00:00	1000	1000	386 E Harrison St		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4962086	5175	1025691	0	CITIZENS FOR SETH LEWIS		2026-08-12 00:00:00	1000	1000	29W571 SUNNYDALE CT		BARTLETT	IL	60103     	6B	Contribution			False	False	False		False
 4962087	5175	1025691	0	FRIENDS OF HUNTER		2026-09-14 00:00:00	300	300	1975 East Locust		Kankakee	IL	60901     	6B	Contribution			False	False	False		False
@@ -372518,7 +372515,7 @@ tates of America	False
 4967548	1029	1026252	0	AMN Property Holdings, LLC		2025-12-02 00:00:00	2140.41	6421.23	6820 N KOSTNER AVE		Chicago	IL	60712     	8B	Lease payment			False	False	False		False
 4967549	1029	1026252	0	Abbington Distinctive Banquets		2025-12-15 00:00:00	4449.06	13408	3S002 IL Route 53		Glen Ellyn	IL	60137     	8B	Gala Facility Payment			False	False	False		False
 4967550	1029	1026252	0	Abbington Distinctive Banquets		2025-12-05 00:00:00	8958.94	13408	3S002 IL Route 53		Glen Ellyn	IL	60137     	8B	Gala			False	False	False		False
-4967551	1029	1026252	0	Garcia	Paula	2025-10-22 00:00:00	250	250	5307 Meadow Lane		Lisle	IL	60532     	8B	Returned contribution			False	False	False		False
+4967551	1029	1026252	0	Garcia	Paula	2025-10-22 00:00:00	250	250	Redaction Requested					8B	Returned contribution			False	False	False		True
 4967552	1029	1026252	0	Act Blue		2025-10-22 00:00:00	49.12	1834.54	P.O. Box 382110		Cambridge	MA	02238     	8B	Contribution Processing Fee			False	False	False		False
 4967553	1029	1026252	0	Act Blue		2025-10-29 00:00:00	88.37	1834.54	P.O. Box 382110		Cambridge	MA	02238     	8B	Contribution Processing Fee			False	False	False		False
 4967554	1029	1026252	0	Act Blue		2025-10-03 00:00:00	3.77	1834.54	P.O. Box 382110		Cambridge	MA	02238     	8B	Contribution Fees			False	False	False		False
@@ -375723,7 +375720,7 @@ tates of America	False
 4970752	34074	1026406	0	Illinois Department of Employment Security		2026-09-25 00:00:00	111.33	909.29	P.O. Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
 4970753	34074	1026406	0	Comcast		2026-08-13 00:00:00	129.86	259.79	2711 E New York St		Aurora	IL	60502     	8B	Utilities			False	False	False		False
 4970754	34074	1026406	0	Comcast		2026-09-16 00:00:00	129.93	259.79	2711 E New York St		Aurora	IL	60502     	8B	Utilities			False	False	False		False
-4970755	34074	1026406	0	Citizens for Paula Deacon Garcia		2026-08-11 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4970755	34074	1026406	0	Citizens for Paula Deacon Garcia		2026-08-11 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4970756	34074	1026406	0	Hozian	Savannah	2026-07-03 00:00:00	681.12	2824.36	106 N Columbia St		Naperville	IL	60540     	8B	Payroll			False	False	False		False
 4970757	34074	1026406	0	Hozian	Savannah	2026-07-16 00:00:00	681.12	2824.36	106 N Columbia St		Naperville	IL	60540     	8B	Payroll			False	False	False		False
 4970758	34074	1026406	0	Hozian	Savannah	2026-07-31 00:00:00	681.12	2824.36	106 N Columbia St		Naperville	IL	60540     	8B	Payroll			False	False	False		False
@@ -377335,7 +377332,7 @@ tates of America	False
 4972364	34703	1026487	0	Nelson Wurth Consulting, LLC		2026-07-10 00:00:00	1000	1150	6753 N. Wildwood Ave		Chicago	IL	60646     	8B	Campaign services			False	False	False		False
 4972365	34703	1026487	0	Nelson Wurth Consulting, LLC		2026-07-24 00:00:00	150	1150	6753 N. Wildwood Ave		Chicago	IL	60646     	8B	Campaign services			False	False	False		False
 4972366	34703	1026487	0	Friends of Amanda Zahorak		2026-09-08 00:00:00	2500	2500	PO Box 25		Ithasca	IL	60143     	6B	Contribution			False	False	False		False
-4972367	34703	1026487	0	Citizens for Paula Deacon Garcia		2026-09-30 00:00:00	500	500	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4972367	34703	1026487	0	Citizens for Paula Deacon Garcia		2026-09-30 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4972368	41367	1026489	0	Anderson	Alan	2026-09-25 00:00:00	1660.57	1660.57	1001 Brighton Drive		Urbana	IL	61801     	8B	Reimbursement for campaign sign materials purchased with personal funds			False	False	False		False
 4972369	41367	1026489	0	Premier Print Group		2026-08-24 00:00:00	714	1203	3104 Farber Drive		Champaign	IL	61822     	8B	Printing			False	False	False		False
 4972370	41367	1026489	0	Premier Print Group		2026-09-18 00:00:00	489	1203	3104 Farber Drive		Champaign	IL	61822     	8B	Printing			False	False	False		False
@@ -380064,7 +380061,7 @@ tates of America	False
 4975093	32222	1026660	0	Tomorrows Youth Foundation		2026-09-15 00:00:00	500	500	PO BOX 245		Calumet City	IL	60409     	8B	Donation			False	False	False		False
 4975094	37086	1026667	0	Naperville Township Democratic Organization		2026-07-08 00:00:00	250	250	PO Box 3921		Naperville	IL	60567     	8B	Sponsorship			False	False	True		False
 4975095	37086	1026667	0	Union Signs & Printing		2026-09-30 00:00:00	360	360	1 S Eastern Ave		Joliet	IL	60433     	8B	Signs			False	False	True		False
-4975096	37086	1026667	0	Citizens for Paula Deacon Garcia		2026-09-15 00:00:00	750	750	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	True		False
+4975096	37086	1026667	0	Citizens for Paula Deacon Garcia		2026-09-15 00:00:00	750	750	Redaction Requested					6B	Contribution			False	False	True		True
 4975097	37086	1026667	0	Forest Printing		2026-07-14 00:00:00	2913.28	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	True		False
 4975098	37086	1026667	0	Forest Printing		2026-08-25 00:00:00	1758.78	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	True		False
 4975099	37086	1026667	0	Forest Printing		2026-08-27 00:00:00	196.78	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	True		False
@@ -381101,7 +381098,7 @@ tates of America	False
 4976130	22432	1026726	0	ActBlue		2026-06-11 00:00:00	120.49	341.7	P.O. Box 441146		Somerville	MA	02144     	8B	Fee			False	False	False		False
 4976131	22432	1026726	0	Friends of Marti Deuter		2026-06-11 00:00:00	250	250	118 N Evergreen		Elmhurst	IL	60126     	6B	Contribution			False	False	False		False
 4976132	22432	1026726	0	Nelson Wurth Consulting, LLC		2026-05-19 00:00:00	500	500	6753 N Wildwood Ave		Chicago	IL	60646     	8B	Campaign services			False	False	False		False
-4976133	22432	1026726	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4976133	22432	1026726	0	Citizens for Paula Deacon Garcia		2026-06-04 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4976134	22432	1026726	0	DuPage Animal Friends		2026-04-20 00:00:00	2000	2100	120 N County Farm Rd		Wheaton	IL	60187     	8B	Donation			False	False	False		False
 4976135	22432	1026726	0	DuPage Animal Friends		2026-05-21 00:00:00	100	2100	120 N County Farm Rd		Wheaton	IL	60187     	8B	Donation			False	False	False		False
 4976136	22432	1026726	0	Haymarket Center		2026-04-28 00:00:00	1025	1025	120 N Sangamon St,		Chicago	IL	60607     	8B	Donation			False	False	False		False
@@ -381208,7 +381205,7 @@ tates of America	False
 4976237	22432	1026730	0	ActBlue		2026-09-23 00:00:00	95.8	301.64	P.O. Box 441146		Somerville	MA	02144     	8B	Fee			False	False	False		False
 4976238	22432	1026730	0	ActBlue		2026-07-10 00:00:00	43.86	301.64	P.O. Box 441146		Somerville	MA	02144     	8B	Fee			False	False	False		False
 4976239	22432	1026730	0	Downers Grove Township Regular Dem Org		2026-09-28 00:00:00	500	500	PO Box 785		Downers Grove	IL	60515     	6B	Contribution			False	False	False		False
-4976240	22432	1026730	0	Citizens for Paula Deacon Garcia		2026-07-28 00:00:00	1000	1000	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4976240	22432	1026730	0	Citizens for Paula Deacon Garcia		2026-07-28 00:00:00	1000	1000	Redaction Requested					6B	Contribution			False	False	False		True
 4976241	22432	1026730	0	Addison Township Democratic Organization		2026-09-22 00:00:00	500	500	P.O. Box 1263		Addison	IL	60101     	6B	Contribution			False	False	False		False
 4976242	22432	1026730	0	IUOE Local 399 Political Education Fund		2026-07-29 00:00:00	600	600	2260 S. Grove		Chicago	IL	60616     	6B	Contribution			False	False	False		False
 4976243	22432	1026730	0	Bloomingdale Township Democratic Organization		2026-08-28 00:00:00	500	500	150 Greenway Trail		Carol Stream	IL	60188     	6B	Contribution			False	False	False		False
@@ -381768,7 +381765,7 @@ tates of America	False
 4976798	185	1026764	0	Haider, Citizens for Saba		2026-09-24 00:00:00	25000	25000	893 Meadowridge Dr		Aurora	IL	60504     	6B	Contribution			False	False	False		False
 4976799	185	1026764	0	McAdams, Citizens for Ben		2026-09-24 00:00:00	30000	30000	1 Bloomingdale Pl		Bloomingdale	IL	60108     	6B	Contribution			False	False	False		False
 4976800	185	1026764	0	NOBEL Women Midwest		2026-09-24 00:00:00	2500	2500	PO Box 23096		Chicago	IL	60623     	6B	Contribution			False	False	False		False
-4976796	185	1026764	0	Levin, Supporters of Jenny		2026-09-22 00:00:00	25000	25000	Redaction Requested					6B	Contribution			False	False	False		True
+4976796	185	1026764		Levin, Supporters of Jenny		2026-09-22 00:00:00	25000	25000	Redaction Requested					6B				False	False	False		True
 4976801	41011	1026767	0	LaPamela for Our Schools		2026-08-25 00:00:00	1500	1500	5343 W. Galewood Ave. Unit B		Chicago	IL	60639     	6B	Contribution			False	False	False		False
 4976802	41011	1026767	0	Amalgamated Bank		2026-07-28 00:00:00	78.8	252.07	275 Seventh Ave		New York	NY	10001     	8B	Bank Fee			False	False	False		False
 4976803	41011	1026767	0	Amalgamated Bank		2026-08-31 00:00:00	142.5	252.07	275 Seventh Ave		New York	NY	10001     	8B	Bank Fee			False	False	False		False
@@ -385879,11 +385876,11 @@ tates of America	False
 4980908	39868	1026937	0	Greater Palatine Area Democrats		2026-09-16 00:00:00	1000	1130	1310 W. Northwest Highway		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
 4980909	39868	1026937	0	Greater Palatine Area Democrats		2026-09-21 00:00:00	130	1130	1310 W. Northwest Highway		Arlington Heights	IL	60004     	6B	Contribution			False	False	False		False
 4980910	39868	1026937	0	Northwest Suburban Women Democrats		2026-08-31 00:00:00	250	250	370 Crestwood Drove		Roselle	IL	60172     	6B	Contribution			False	False	False		False
-4980911	39868	1026937	0	Supporters of Jenny Levin		2026-07-06 00:00:00	250	400	Redaction Requested					6B	Contribution			False	False	False		True
-4980912	39868	1026937	0	Supporters of Jenny Levin		2026-08-25 00:00:00	150	400	Redaction Requested					6B	Contribution			False	False	False		True
 4980913	39868	1026937	0	Cook County Democratic Party		2026-09-21 00:00:00	250	250	111 W Washington	Suite 1360	Chicago	IL	60602     	6B	Contribution			False	False	False		False
 4980914	39868	1026937	0	Citizens for Mariyana Spyropoulos		2026-09-22 00:00:00	200	200	33 N. Dearborn	Suite 1000	Chicago	IL	60602     	6B	Contribution			False	False	False		False
 4980915	39868	1026937	0	Schaumburg Area Democrats		2026-09-24 00:00:00	300	300	PO Box 957752		Hoffman Estates	IL	60195-775 	6B	Contribution			False	False	False		False
+4980912	39868	1026937		Supporters of Jenny Levin		2026-08-25 00:00:00	150	400	Redaction Requested					6B				False	False	False		True
+4980911	39868	1026937		Supporters of Jenny Levin		2026-07-06 00:00:00	250	400	Redaction Requested					6B				False	False	False		True
 4980916	24038	1026938	0	Woodstock Country Club		2026-09-21 00:00:00	6100	6100	10310 Country Club Rd.		Woodstock	IL	60098     	8B	Golf outing			False	False	False		False
 4980917	24038	1026938	0	Big Brother Big Sister		2026-07-15 00:00:00	825	825	630 N. Rt. 31		Crystal Lake	IL	60012     	8B	Golf outing			False	False	False		False
 4980918	24038	1026938	0	Citizens For Colonel Craig Wilcox		2026-07-16 00:00:00	500	500	P.O. Box 543		Ringwood	IL	60072     	6B	Contribution			False	False	False		False
@@ -397340,7 +397337,7 @@ tates of America	False
 4992369	12713	1028122	0	SHG Football Program		2026-08-24 00:00:00	250	250	1200 W. Washington St.		Springfield	IL	62702     	8B	Ad book			False	False	False		False
 4992370	37086	1028125	0	Naperville Township Democratic Organization		2026-07-08 00:00:00	250	250	PO Box 3921		Naperville	IL	60567     	8B	Sponsorship			False	False	False		False
 4992371	37086	1028125	0	Union Signs & Printing		2026-09-30 00:00:00	360	360	1 S Eastern Ave		Joliet	IL	60433     	8B	Signs			False	False	False		False
-4992372	37086	1028125	0	Citizens for Paula Deacon Garcia		2026-09-15 00:00:00	750	750	5307 Meadow Lane		Lisle	IL	60532     	6B	Contribution			False	False	False		False
+4992372	37086	1028125	0	Citizens for Paula Deacon Garcia		2026-09-15 00:00:00	750	750	Redaction Requested					6B	Contribution			False	False	False		True
 4992373	37086	1028125	0	Forest Printing		2026-07-14 00:00:00	2913.28	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	False		False
 4992374	37086	1028125	0	Forest Printing		2026-08-25 00:00:00	1758.78	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	False		False
 4992375	37086	1028125	0	Forest Printing		2026-08-27 00:00:00	196.78	4868.84	7214 Madison St.		Forest Park	IL	60130     	8B	Printing			False	False	False		False
@@ -400030,3 +400027,18 @@ tates of America	False
 4995069	41345	1030692	0	Burns	Robert	2026-09-27 00:00:00	218.92	218.92	85 Deer Run Rd		Murphysboro	IL	62966     	8B	T-Shirts			False	False	False		False
 4995070	41345	1030692	0	Idea Creative Marketing		2026-09-30 00:00:00	750	750	1214 Walnut St.		Murphysboro	IL	62966     	8B	Sign at golf scramble hole			False	False	False		False
 4995071	41345	1030692	0	Clark	Patti	2026-08-07 00:00:00	242.66	242.66	153 Lake Shore Drive		Murphysboro	IL	62966     	8B	Food			False	False	False		False
+4995072	41285	1030720	0	Lord	Jeffrey	2026-12-01 00:00:00	983	983	1105 Pine Meadows Ct.		Normal	IL	61761     	8B	Close Out Campaign Account			False	False	False		False
+4995073	41285	1030720	0	Beard	Connie	2026-10-16 00:00:00	189	189	202 Eldorado	Suite C-1	Bloomington	IL	61704     	8B	Palm cards			False	False	False		False
+4995074	41285	1030720	0	AMG Inc		2026-10-21 00:00:00	906	906	PO Box 235		Heyworth	IL	61745-0235	8B	Postage			False	False	False		False
+4995075	41285	1030720	0	BOPI		2026-10-27 00:00:00	906	906	PO Box 278		Bloomington	IL	61702-0278	8B	Printing			False	False	False		False
+4995076	41285	1030720	0	Griffin Signs In Time, LLC		2026-11-08 00:00:00	510	510	PO Box 86		Camp Point	IL	62320     	8B	Signs			False	False	False		False
+4995077	41285	1030720	0	Brass Pig - Smoke & Ale House		2026-10-15 00:00:00	256	256	602 N Main Street		Bloom	IL	61701     	8B	Food			False	False	False		False
+4995078	40200	1030725	0	Civic Alliance		2025-02-21 00:00:00	500	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Billboard			False	False	False		False
+4995079	40200	1030725	0	Civic Alliance		2025-03-04 00:00:00	800	1300	3019 Maple Ave		Berwyn	IL	60402     	8B	Legal fees			False	False	False		False
+4995080	41253	1030738	0	Sloan	Holly	2026-11-09 00:00:00	115	1115	1226 S Villa Ave		Villa Park	IL	60181-3468	8B	Principal payment, Sloan			False	False	False		False
+4995081	41253	1030738	0	Sloan	Holly	2026-11-10 00:00:00	500	1115	1226 S Villa Ave		Villa Park	IL	60181-3468	8B	Principal payment, Sloan			False	False	False		False
+4995082	41253	1030738	0	Sloan	Holly	2026-11-11 00:00:00	500	1115	1226 S Villa Ave		Villa Park	IL	60181-3468	8B	Principal payment, Sloan			False	False	False		False
+4995083	41253	1030738	0	Visographic Inc.		2026-10-21 00:00:00	3165.81	4617.87	1220 W National Avenue		Addison	IL	60101     	8B	Postage for Mailer			False	False	False		False
+4995084	41253	1030738	0	Visographic Inc.		2026-10-29 00:00:00	1452.06	4617.87	1220 W National Avenue		Addison	IL	60101     	8B	Mailing			False	False	False		False
+4995085	41253	1030738	0	Wight & Company		2026-11-11 00:00:00	2086.6	2086.6	2500 North Frontage Road		Darient	IL	60561     	8B	Campaign text messaging broadcast			False	False	False		False
+4995086	41253	1030738	0	District 88 Foundation		2026-11-21 00:00:00	1801.62	1801.62	P.O. Box 5438		Villa Park	IL	60181     	8B	Donation of Remaining Campaign Funds to the District 88 Foundation			False	False	False		False

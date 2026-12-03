@@ -465,7 +465,9 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 85616	Ahmadpour	Arian	4715 Torphin Hill Court		Naperville	IL	60564     	Chair	630.328.3160        	False
 89844	Ahmadpour	Arian.	PO Box 1561		Plainfield	IL	60544     	Chair	630.328.3160        	False
 88942	Ahmadpour	Farzad	4715 Torphin Hill Court		Naperville	IL	60564     	Chair	                    	False
+100758	Ahmed	Ali	3 Helens Way Ct.		Naperville	IL	60565     	Chair	630.533.1153        	False
 79019	Ahmed	Ans	11 N Alder Ct		Hawthorn Woods	IL	60047     	Treasurer	773.593.3697        	False
+100759	Ahmed	Jubaida	3 Helens Way Ct.		Naperville	IL	60565     	Treasurer	630.679.2356        	False
 100281	Ahmed	Muqtadar	3547 Dempster St. #1011		Skokie	IL	60076     	Chair	                    	False
 100282	Ahmed	Muqtadar	3547 Dempster St. #1011		Skokie	IL	60076     	Treasurer	                    	False
 40694	Ahmed	Nazneen	5830 Providence Dr		Hoffman Estates	IL	60192     	Chair	847/812-4302        	False
@@ -10832,6 +10834,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 28045	Churchill	Robert W	PO Box 505		Grayslake	IL	60030     	Treasurer		False
 7213	Churchill	Robert W.	38148 North Fairfield Road		Lake Villa	IL	60046     	Chair	                    	False
 12262	Chval	Donna Rickman	115 Cedarbend Drive		Romeoville	IL	60441     	Chair	(815)886-2366       	False
+100752	Chval	Keith	272 Stonegate Rd		Clarendon Hills	IL	          	Chair	630.986.8205        	False
+100753	Chval	Keith	272 Stonegate Rd		Clarendon Hills	IL	          	Treasurer	630.986.8205        	False
 10284	Chval	Melvin S.	115 Cedarbend Drive		Romeoville	IL	60441     	Treasurer	(815)886-2366       	False
 90016	Chvatal	Jamie	Redaction Requested					Treasurer		True
 53245	Chvatal	Michael	1317 S First Ave		Maywood	IL	60153     	Treasurer	708-370-1111        	False
@@ -14761,7 +14765,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 64717	De Young	Lori	Box 266		Fithian	IL	61844     	Chair	217.497.7484        	False
 80039	Deabel	Joshua	226 Irving Blvd.		Chicago Heights	IL	60411     	Chair	708.267.9968        	False
 10827	Deacon	Mike	714 Regency Park		Crystal Lake	IL	60014     	Treasurer	                    	False
-81815	Deacon Garcia	Paula	5307 Meadow Lane		Lisle	IL	60532     	Chair	                    	False
+81815	Deacon Garcia	Paula	Redaction Requested					Chair		True
 11883	Deadmond	Evan L.	3150 Deadmond Road		Odin	IL	62870     	Chair	                    	False
 47680	Deadrick	Cindy	2650 Forrest Green Dr		Decatur	IL	62521     	Chair	217.233.3391        	False
 35495	Deadrick	Tim	2942 Forest Lane		Waukegan	IL	60067     	Treasurer	847/377-3296        	False
@@ -21743,7 +21747,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 3925	Garcia	Judy	801 N. Clark		Chicago	IL	60610     	Treasurer	664-5200, EXT. 243  	False
 12761	Garcia	Julio A. "tony"	2132 W. Belmont		Chicago	IL	60618     	Chair	                    	False
 91870	Garcia	Karina	37 W. New York St.		Aurora	IL	60506     	Chair	331.442.1617        	False
-81816	Garcia	Lawrence A.	5307 Meadow Lane		Lisle	IL	60532     	Treasurer	                    	False
+81816	Garcia	Lawrence A.	Redaction Requested					Treasurer		True
 91889	Garcia	Leticia	3019 Maple Ave		Berwyn	IL	60402     	Chair	773-895-2407        	False
 79216	Garcia	Manuel A.	1730 W. 18th Place		Chicago	IL	60608     	Treasurer	773.332.9693        	False
 50402	Garcia	Marcelino	100 Bellevue Place	7 #A	Chicago	IL	60611     	Treasurer	                    	False
@@ -61337,6 +61341,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 61908	Smith	Bart A	8259 W Grand Ave		River Grove	IL	60171-1539	Chair	708-456-4500        	False
 34411	Smith	Bart A	PO Box 59		River Grove	IL	60171-0059	Treasurer	708/456-4500        	False
 672	Smith	Beatrice D	4018 W Cermak		Chicago	IL	60623     	Treasurer	                    	False
+100756	Smith	Benjamin F.	290 Columbine Ln.		Romeoville	IL	60446     	Chair	708.921.2868        	False
 31093	Smith	Bernard J	14450 S Pine Grove Dr		Homer Glen	IL	60441     	Chair	708-301-5416        	False
 85630	Smith	Beth Findley	826 Tomahawk Drive		Ottawa	IL	61350     	Chair	815-508-3717        	False
 85631	Smith	Beth Findley	826 Tomahawk Drive		Ottawa	IL	61350     	Treasurer	                    	False
@@ -61734,6 +61739,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 45661	Smith	Sarah R	1006 Cambridge Ct		Pekin	IL	61554     	Treasurer	                    	False
 79996	Smith	Savannah	1165 Hull Ct.		Aurora	IL	60504     	Chair	630.887.6484        	False
 37258	Smith	Scott	Green Street		Centralia	IL	62801     	Chair	618/322-4990        	False
+100757	Smith	Scott T.	290 Columbine Ln.		Romeoville	IL	60446     	Treasurer	815.690.3101        	False
 99976	Smith	Scott.	2313 W. 108th Pl		Chicago	IL	60643     	Chair	312.405.6001        	False
 85533	Smith	Sean	10817 Caribou Ln		Orland Park	IL	60467     	Chair	708-705-6288        	False
 49534	Smith	Sean P	27645 Hunter's Ln		Sycamore	IL	60178     	Chair	815.895.1966        	False
@@ -72018,12 +72024,14 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 45179	Winters	Colin	3444 N Main St	Ste 100	Rockford	IL	61103     	Deputy Treas	815.637.2084        	False
 11344	Winters	David	9332 Winslow Rd	Box 22	Shirland	IL	61079     	Chair	                    	False
 32691	Winters	Eddie	PO Box 804991		Chicago	IL	60680     	Chair	(773) 392-8077      	False
+100754	Winters	Elizabeth	611 Gloria St.		Lockport	IL	60441     	Chair	815.546.0828        	False
 9568	Winters	H Richard	23 Blue Grass Ct		Oak Brook	IL	60521     	Chair	(708)325-2033       	False
 9569	Winters	H Richard	23 Blue Grass Ct		Oak Brook	IL	60521     	Treasurer	(708)325-2033       	False
 99944	Winters	Jacob	442 Ecklund Ct.		Galesburg	IL	61401     	Treasurer	309.550.2706        	False
 30872	Winters	Jane	517 S Willie		Mt Prospect	IL	60056     	Treasurer	847/506-1918        	False
 42386	Winters	Jessie	5555 W Kamerling		Chicago	IL	60651     	Treasurer	(773) 505.6941      	False
 60837	Winters	Norm	3310 Water Tower Rd		Marion	IL	62959     	Chair	618.942.3931        	False
+100755	Winters	Philip	621 South Jefferson St.		Lockport	IL	60441     	Treasurer	815.405.3959        	False
 8568	Winters	Robert D.	P.O. Box A1769		Decatur	IL	62525     	Chair	                    	False
 89840	Winters	Vincent T	2260 S Grove St.		Chicago	IL	60616-1823	Treasurer	312.372.9870        	False
 2453	Winters	Wayne W.	5707 South Moody Ave.		Chicago	IL	60638     	Treasurer	773/275-0790        	False

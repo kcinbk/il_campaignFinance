@@ -1,4 +1,4 @@
- 00:00:00	250	250	0			25016 E 8th Rd		Harvel	IL	62538     	1A							  	          	True		False
+50	0			25016 E 8th Rd		Harvel	IL	62538     	1A							  	          	True		False
 5294631	16107	754092		Rupert	James	2018-11-02 00:00:00	250	250	0			223 Monroe St		Nokomis	IL	62075     	1A							  	          	True		False
 5294632	16107	754092		Peoples Gas Light & Coke		2018-11-02 00:00:00	250	250	0			PO Box 2179		Milwaukee	WI	53201     	1A							  	          	True		False
 5294633	16107	754092		Pioneer Oil Company, INC.		2018-11-02 00:00:00	250	250	0			400 Main St		Vincesses	IN	47591     	1A							  	          	True		False
@@ -63864,7 +63864,7 @@
 5358493	1029	767202		Citizens for Jean Kaczmarek		2020-03-05 00:00:00	3500	3500	0			78 Forest Avenue		Glen Ellyn	IL	60137     	2A							  	          	False		False
 5358494	1029	767202		Adams	Candice	2020-02-01 00:00:00	125	300	0			4222 White Birch Dr		Lisle	IL	60532     	1A							  	          	False		False
 5358495	1029	767202		Schwarze	Gregory	2020-02-01 00:00:00	200	300	0			1365 Rolling Oaks Dr.		Carol Stream	IL	60188     	1A							  	          	False		False
-5358496	1029	767202		Garcia	Paula	2020-02-01 00:00:00	200	200	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	False		False
+5358496	1029	767202		Garcia	Paula	2020-02-01 00:00:00	200	200	0			Redaction Requested					1A							  	          	False		True
 5358497	1029	767202		Hagerty	Cheryl	2020-02-01 00:00:00	225	225	0			672 David Ln		Carol Stream	IL	60188     	1A							  	          	False		False
 5358498	1029	767202		Fraser Patterson	Christine	2020-02-01 00:00:00	15	345	0			1536 Placer Court		Naperville	IL	60565     	1A							  	          	False		False
 5358499	1029	767202		Feinkind	Carla	2020-02-01 00:00:00	250	425	0			5710 Astony Ct		Hinsdale	IL	60521     	1A							  	          	False		False
@@ -71869,7 +71869,7 @@
 5366498	32526	768291		Culcasi	Anna	2020-03-02 00:00:00	151.2	151.2	0			5823 W. Eastwood		Chicago	IL	60630     	5A	Postage	US Postal Service		475 L'Enfant Plaza SW		Washington	DC	20590     	False		False
 5366499	32526	768291		Sullivan	Theresa	2020-03-02 00:00:00	31.15	181.15	0			1421 N Loomis St.		Naperville	IL	60563     	5A	Postage	US Postal Service		475 L'Enfant Plaza SW		Washington	DC	20590     	False		False
 5366500	32526	768291		George	Beverly	2020-03-02 00:00:00	324.1	399.1	0			509 Bayberry Lane		Naperville	IL	60563     	5A	Postage	US Postal Service		475 L'Enfant Plaza SW		Washington	DC	20590     	False		False
-5366501	32526	768291		Garcia	Paula	2020-03-02 00:00:00	183.75	183.75	0			5307 Meadow Ln		Lisle	IL	60532     	5A	Postage	US Postal Service		475 L'Enfant Plaza SW		Washington	DC	20590     	False		False
+5366501	32526	768291		Garcia	Paula	2020-03-02 00:00:00	183.75	183.75	0			Redaction Requested					5A	Postage	US Postal Service		475 L'Enfant Plaza SW		Washington	DC	20590     	False		True
 5366502	32526	768293		Advantage Strategy Consulting		2020-04-13 00:00:00	2737.5	0	0			5463 Cascade Drive		Lisle	IL	60532     	5A	Postage	Stamps.com		1990 E. Grand Ave		El Segundo	CA	90245-5013	True		False
 5366503	17120	768294		The Detour, Inc.		2020-01-10 00:00:00	1000	1000	0			427 W Natoma Ave		Addison	IL	60101     	1A							  	          	False		False
 5366504	17120	768294		Brixmor Property Group		2020-03-04 00:00:00	180	180	0			8700 W Bryn Mawr Ave		Chicago	IL	60631     	1A							  	          	False		False
@@ -223448,7 +223448,7 @@
 5520935	32390	801954		James	Henry	2021-02-08 00:00:00	1000	1000	0	retired	retired	340 E Hickory St		Hinsdale	IL	60521     	1A							  	          	False		False
 5520936	32390	801954		Advantage Chevrolet of Bolingbrook		2021-02-13 00:00:00	2000	2000	0			115 S West Frontage Rd		Bolingbrook	IL	60440     	1A							  	          	False		False
 5520937	32390	801954		Illinois Federation of Public Employees		2021-02-11 00:00:00	250	250	0			4 Lawrence Sq		Springfield	IL	62704     	1A							  	          	False		False
-5520938	32390	801954		Garcia	Paula	2021-02-11 00:00:00	250	250	0			5307 Meadow Ln		Lisle	IL	60533     	1A							  	          	False		False
+5520938	32390	801954		Garcia	Paula	2021-02-11 00:00:00	250	250	0			Redaction Requested					1A							  	          	False		True
 5520939	32390	801954		Wheatley	William	2021-02-11 00:00:00	250	250	0			510 Padilla Ln		Tularosa	NM	88352     	1A							  	          	False		False
 5520940	32390	801954		Garcia	David	2021-02-12 00:00:00	250	250	0			309 Woodworth Ave		Joliet	IL	60435     	1A							  	          	False		False
 5520941	32390	801954		Global Properties Group LLC		2021-02-16 00:00:00	500	1000	0			105 Canterbury Ln	Unit 2240	Bolingbrook	IL	60440     	1A							  	          	False		False
@@ -399303,7 +399303,7 @@
 5698222	206	836223		ActBlue		2022-03-13 00:00:00	1287.04	4542.8	0			ACTBLUE Illinois NF	P.O. Box 441146	Somerville	MA	02144     	2A							  	          	True		False
 5698223	206	836223		ActBlue		2022-03-20 00:00:00	1642.42	4542.8	0			ACTBLUE Illinois NF	P.O. Box 441146	Somerville	MA	02144     	2A							  	          	True		False
 5698224	206	836223		ActBlue		2022-02-13 00:00:00	624.28	4542.8	0			ACTBLUE Illinois NF	P.O. Box 441146	Somerville	MA	02144     	2A							  	          	True		False
-5698225	206	836223		Garcia	Paula A. & Lawrence	2022-03-21 00:00:00	205	205	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	True		False
+5698225	206	836223		Garcia	Paula A. & Lawrence	2022-03-21 00:00:00	205	205	0			Redaction Requested					1A							  	          	True		True
 5698226	206	836223		ActBlue		2022-02-14 00:00:00	124.65	4542.8	0			ACTBLUE Illinois NF	P.O. Box 441146	Somerville	MA	02144     	2A							  	          	True		False
 5698227	34112	836224		Rubeck	Thomas	2021-10-28 00:00:00	1000	1000	0	Real Estate	NT Management	4923 S Kimbark Ave		Chicago	IL	60615     	1A							  	          	False		False
 5698228	34112	836224		Rogers	John	2021-10-28 00:00:00	1000	1000	0	N/A	N/A	200 E. Randolph Dr. Ste., 2900		Chicago	IL	60601     	1A							  	          	False		False
@@ -460185,10 +460185,10 @@
 5760123	32163	849549		SMART LOCAL 265		2022-05-23 00:00:00	250	250	0			205 Alexandra Way		Carol Stream	IL	60188     	2A							  	          	False		False
 5760124	32163	849549		Science and Truth Matters		2022-05-23 00:00:00	250	250	0			PO Box 131		Downers Grove	IL	60515     	2A							  	          	False		False
 5760125	32163	849549		Kasson	Lynne	2022-06-09 00:00:00	200	200	0			1411 Kallien Ave		Naperville	IL	60540     	1A							  	          	False		False
-5760126	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	350	2113.08	0			5307 Meadow Ln		Lisle	IL	60532     	2A							  	          	False		False
-5760127	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	715	2113.08	0			5307 Meadow Ln		Lisle	IL	60532     	2A							  	          	False		False
-5760128	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	372.51	2113.08	0			5307 Meadow Ln		Lisle	IL	60532     	2A							  	          	False		False
-5760129	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	675.57	2113.08	0			5307 Meadow Ln		Lisle	IL	60532     	2A							  	          	False		False
+5760126	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	350	2113.08	0			Redaction Requested					2A							  	          	False		True
+5760127	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	715	2113.08	0			Redaction Requested					2A							  	          	False		True
+5760128	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	372.51	2113.08	0			Redaction Requested					2A							  	          	False		True
+5760129	32163	849549		Citizens for Paula Deacon Garcia		2022-06-30 00:00:00	675.57	2113.08	0			Redaction Requested					2A							  	          	False		True
 5760130	34068	849551		Ameren		2022-05-05 00:00:00	1000	2000	0			PO Box 66892		St. Louis	MO	63166     	1A							  	          	False		False
 5760131	34068	849551		Ameren		2022-06-27 00:00:00	1000	2000	0			PO Box 66892		St. Louis	MO	63166     	1A							  	          	False		False
 5760132	34068	849551		Berberet	James	2022-04-12 00:00:00	250	250	0	Retired		329 Park Crest Drive		Freeport	IL	61032     	1A							  	          	False		False
@@ -568391,14 +568391,14 @@ Chicago	IL	60607     	2A							  	          	True		False
 5868330	37464	865970		Goldstick	Phillip C	2022-11-07 00:00:00	1000	1500	0	Not Employed	Not Employed	11353 E Greenway Rd		Scottsdale	AZ	85255-8968	1A							  	          	True		False
 5868331	37464	865970		Friends of Kam Buckner		2022-11-07 00:00:00	15000	142445	0			PO Box 53528		Chicago	IL	60653-0528	2A							  	          	True		False
 5868332	34044	865971		Britton	Scott	2022-11-09 00:00:00	1027.68	0	0	Lawyer	Ford and Britton	1509 Executive Lane		Glenview	IL	60026     	5A	Meals	Wildfire		1300 Patriot		Glenview	IL	60026     	True		False
-5868333	206	865973		Garcia	Paula A. & Lawrence	2022-03-21 00:00:00	205	229.01	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	False		False
+5868333	206	865973		Garcia	Paula A. & Lawrence	2022-03-21 00:00:00	205	229.01	0			Redaction Requested					1A							  	          	False		True
 5868334	206	865973		Pintozzi	Pamela and Robert L	2022-03-31 00:00:00	130	154.01	0			915 Hiullside Ave.		Elmhurst	IL	60126     	1A							  	          	False		False
 5868335	206	865973		Cole	G. Douglas	2022-01-16 00:00:00	48.02	192.09	0			3773 Downers Drive		Downers Grove	IL	60516     	2A							  	          	False		False
 5868336	206	865973		Kurowski	Daniel	2022-02-14 00:00:00	28.76	172.83	0			31 N. Elizabeth St.		Lombard	IL	60148     	2A							  	          	False		False
 5868337	206	865973		Yoo, Committee to Elect Yeena	Yeena	2022-02-14 00:00:00	47.94	537.79	0			386 E. Harrison		Elmhurst	IL	60126     	2A							  	          	False		False
 5868338	206	865973		Williams	Sonni Choi	2022-02-14 00:00:00	23.98	264.11	0			1114  Milne Drive		Lockport	IL	60441     	2A							  	          	False		False
 5868339	206	865973		Pintozzi	Pamela and Robert L	2022-02-13 00:00:00	24.01	154.01	0			915 Hiullside Ave.		Elmhurst	IL	60126     	2A							  	          	False		False
-5868340	206	865973		Garcia	Paula A. & Lawrence	2022-02-13 00:00:00	24.01	229.01	0			5307 Meadow Lane		Lisle	IL	60532     	2A							  	          	False		False
+5868340	206	865973		Garcia	Paula A. & Lawrence	2022-02-13 00:00:00	24.01	229.01	0			Redaction Requested					2A							  	          	False		True
 5868341	206	865973		Hebreard	Daniel	2022-02-13 00:00:00	24.01	312.16	0			2913 Williams Dr.		Woodridge	IL	60517     	2A							  	          	False		False
 5868342	206	865973		Appel	Florence	2022-03-06 00:00:00	249.73	249.73	0			157 E. Sunset		Lombard	IL	60148     	2A							  	          	False		False
 5868343	206	865973		Davis	Carol	2022-03-13 00:00:00	384.2	384.2	0			601 S. Summit		Villa Park	IL	60181     	2A							  	          	False		False
@@ -593033,7 +593033,7 @@ Chicago	IL	60607     	2A							  	          	True		False
 5893652	1029	872404		Costa Howard	Terra	2022-11-16 00:00:00	200	610	0	State Senator	State of Illinois	Redaction Requested					1A							  	          	False		True
 5893653	1029	872404		O'Meara	Barbara	2022-11-16 00:00:00	130	230	0			1056 Alton Ct		Naperville	IL	60540     	1A							  	          	False		False
 5893654	1029	872404		Hettel	Joseph Peter	2022-11-16 00:00:00	130	180	0			Redaction Requested					1A							  	          	False		True
-5893655	1029	872404		Garcia	Paula	2022-11-16 00:00:00	130	180	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	False		False
+5893655	1029	872404		Garcia	Paula	2022-11-16 00:00:00	130	180	0			Redaction Requested					1A							  	          	False		True
 5893656	1029	872404		West	Jacalynn	2022-11-16 00:00:00	130	180	0			4703 Elm Street		Lisle	IL	60532     	1A							  	          	False		False
 5893657	1029	872404		Tyree	Joanne	2022-11-16 00:00:00	5	245	0			138 S. Yale Ave.		Villa Park	IL	60181     	1A							  	          	False		False
 5893658	1029	872404		Franklin	Jennifer	2022-11-16 00:00:00	75	155	0			816 Greenwood Cir	Apt. 306	Naperville	IL	60563     	1A							  	          	False		False
@@ -593121,7 +593121,7 @@ Chicago	IL	60607     	2A							  	          	True		False
 5893740	1029	872404		Besecke	Leslie	2022-10-21 00:00:00	250	250	0			634 S. Adams Street		Hinsdale	IL	60521     	1A							  	          	False		False
 5893741	1029	872404		Kaczmarek	Jean	2022-10-21 00:00:00	250	910	0	Retired	Retired	78 Forest Ave.		Glen Ellyn	IL	60137     	1A							  	          	False		False
 5893742	1029	872404		Chaplin	Elizabeth	2022-10-21 00:00:00	50	210	0			5623 Pershing		Downers Grove	IL	60516     	1A							  	          	False		False
-5893743	1029	872404		Garcia	Paula	2022-10-21 00:00:00	50	180	0			5307 Meadow Lane		Lisle	IL	60532     	1A							  	          	False		False
+5893743	1029	872404		Garcia	Paula	2022-10-21 00:00:00	50	180	0			Redaction Requested					1A							  	          	False		True
 5893744	1029	872404		Tyson-Dunne	Tina	2022-10-21 00:00:00	100	230	0			7 S Lewis Ave		Lombard	IL	60148     	1A							  	          	False		False
 5893745	1029	872404		Stava Murray	Anne	2022-10-21 00:00:00	250	315	0			Redaction Requested					1A							  	          	False		True
 5893746	1029	872404		Urzua	Urzula	2022-10-21 00:00:00	50	210	0			722 E Chicago Ave		Chicago	IL	60540     	1A							  	          	False		False
@@ -601674,7 +601674,7 @@ Chicago	IL	60607     	2A							  	          	True		False
 5902293	35877	873424		Tina Tyson-Dunne For Forest Preserve		2022-10-22 00:00:00	241.6	241.6	0			7 S. Lewis Avenue		Lombard	IL	60148     	1A							  	          	False		False
 5902294	35877	873424		Citizens For Liz Chaplin		2022-11-08 00:00:00	550	550	0			5623 Pershing Ave		Downers Grove	IL	60516     	1A							  	          	False		False
 5902295	35877	873424		York Township Democratic Organization		2022-10-04 00:00:00	160	257.43	0			P.O. Box 1233		Lombard	IL	60148     	1A							  	          	False		False
-5902296	35877	873424	873424-1	Garcia	Paula Deacon	2022-12-05 00:00:00	504.62	504.62	504.62	County Board Member	DuPage County	5307 Meadow Lane		Lisle	IL	60532     	3A		Garcia	Paula Deacon	5307 Meadow Lane		Lisle	IL	60532     	False		False
+5902296	35877	873424	873424-1	Garcia	Paula Deacon	2022-12-05 00:00:00	504.62	504.62	504.62	County Board Member	DuPage County	Redaction Requested					3A		Garcia	Paula Deacon	5307 Meadow Lane		Lisle	IL	60532     	False		True
 5902297	35877	873424		Democratic Party of Illinois		2022-10-31 00:00:00	596.71	634.19	0			P.O. Box 641466	111 W. Washington St # 902	Chicago	IL	60664     	5A	Mailing	The Paladin Political Group		1404 N. Mohawk #3		Chicago, IL	IL	60610     	False		False
 5902298	35877	873424		York Township Democratic Organization		2022-11-08 00:00:00	97.43	257.43	0			P.O. Box 1233		Lombard	IL	60148     	5A	Brochures	Advance Offset Press		710 E. Ogden Avenue	Suite 340	Naperville	IL	60563     	False		False
 5902299	35877	873424		Democratic Party of Illinois		2022-11-08 00:00:00	37.48	634.19	0			P.O. Box 641466	111 W. Washington St # 902	Chicago	IL	60664     	5A	Mailing	Forest Printing Company		7214 W. Madison Street		Forest Park	IL	60130     	False		False
@@ -619391,4 +619391,5 @@ Chicago	IL	60607     	2A							  	          	True		False
 5920010	37468	874476		CUPAC		2022-10-20 00:00:00	1500	1500	0			1807 W Diehl Rd		Naperville	IL	60566     	2A							  	          	True		False
 5920011	37468	874476		ISDF		2022-10-21 00:00:00	50000	1367252.24	0			6939 W. North Ave		Oak Park	IL	60302     	2A							  	          	True		False
 5920012	37468	874476		Becker, Schroader & Chapman PC		2022-10-21 00:00:00	500	500	0			3673 Highway 111		Granite City	IL	62040     	1A							  	          	True		False
-5920013	37468	874476		Troopac		2022-10-21 00:00:00	2500	2500	0			5880 S. 6th Street Rd		Springfield	IL	6270
+5920013	37468	874476		Troopac		2022-10-21 00:00:00	2500	2500	0			5880 S. 6th Street Rd		Springfield	IL	62703     	2A							  	          	True		False
+5920014	37468	874476		Wise Morrissey		2022-10-24 00:00:00	4000	4000	0			161 North Clark St Suite 3250		Chicago	IL	60601     	1A							  	          	True		F
