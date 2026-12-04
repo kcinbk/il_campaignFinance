@@ -2724,6 +2724,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 25159	Bosecker	Lloyd A	879 Bucher Rd		Mounds	IL	62964	Sheriff	County	Pulaski 	Pulaski	Republican	False
 8683	Bosich	Tony	666 Edlawn		Wood River	IL	62095	Member	County Board	Madison 	Madison	Democratic	False
 43375	Bosque	Jose	256 S Lyle Ave		Elgin	IL	60123	Hwy Commissioner	Township	Elgin	Kane	Democratic	False
+53041	Bosque Pena	Erik	799 Diane Ave.		Elgin	IL	60123	Councilman	City	Elgin		Non Partisan	False
+54483	Bosque Pena	Erik	799 Diane Ave.		Elgin	IL	60123     	Member	School	46	Kane	Non Partisan	False
 37636	Bossany	Barbara	6440 32nd Street		Berwyn	IL	60402	Trustee	Township	Berwyn	Cook	Democratic	False
 24312	Bossert	Michael G	2240 Valley View Dr		Kankakee	IL	60901	Member	County Board	Kankakee 	Kankakee	Republican	False
 1269	Bosslet	Joseph T						Trustee	Village	Elk Grove Village	Cook		False
@@ -7937,6 +7939,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 46725	Ebrahimi	Shamoon	442 Courtesy Ln		Des Plaines	IL	60018	Alderperson	Ward	Des Plaines 8	Cook	Non Partisan	False
 1300	Eby	Wesley E			Hanover Park			Trustee	Village	Hanover Park	Cook/DuPage		False
 54403	Eccleston	John Ramon	6618 Pinehurst Court		Lisle	IL	60532     	Clerk	Village	Lisle			False
+54486	Echeverria	Cassandra	360 Cedar St		Aurora	IL	60506     	Alderperson	City	Aurora			False
 22787	Echeverria	Teresa	4346 S Center Ave		Lyons	IL		Trustee	Village	Lyons	Cook		False
 15262	Echtenacher	Kenneth B	536 First St		Gurnee	IL	60031	Trustee	Township	Warren	Lake		False
 18159	Echternach	Kenneth	19832 114th Ave		Mokena	IL	60448	Commissioner	Park	Mokena	Will	Non Partis	False
@@ -8912,6 +8915,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 26189	Fix	Patricia	7252 Clem Dr		Gurnee	IL	60031	Judge	Circuit Court	19	Lake	Democratic	False
 53144	Fixemer	Henry	215 Howard Ave		East Dundee	IL	60118	Trustee	Township	Dundee	Kane	Democratic	False
 23551	Flader	William A	368 Barn Swallow		Vernon Hills	IL	60061	Trustee	Township	Vernon	Lake		False
+54482	Flagel	Mark E	234 Hamilton Ave		Frankfort	IL	60423     	Trustee	Village	Frankfort	Will	Non Partisan	False
 23941	Flagg	Michelle Hugghi	1857 E 93rd St		Chicago	IL	60617	Judge	Subcircuit Court	Cook 1  	Cook	Democratic	False
 27029	Flaherty	John P	14508 S 66th Ct		Oak Forest	IL	60452	Hwy Commissioner	Township	Bremen	Cook		False
 11615	Flaherty	William J	17430 Brookwood Court		Orland Park	IL	60462	Trustee	Township	Orland	Cook	Independent	False
@@ -13637,6 +13641,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 53780	Jacobs	Paul	Redaction Requested					State Senator	Senate	59		Republican	True
 54127	Jacobs	Paul	730 S. Clark St. Apt. 909		Chicago	IL	60605     	Alderman	City	Chicago	Cook	Democratic	False
 54292	Jacobs	Paul	730 S. Clark St. APT 909		Chicago	IL	60605     	Councilman	City	Chicago	Cook	Democratic	False
+54484	Jacobs	Paul	1000 S Clark, Apt 507		Chicago	IL	60605     	Police District Council	City	Chicago	Cook	Democratic	False
 18833	Jacobs	Phil	234 Cheryl Dr		Mt Zion	IL	62549	Sheriff	County	Macon 	Macon	Democratic	False
 18153	Jacobs	Steven F	708 Wake Robin Ln		Highland Park	IL	60035	Councilman	City	Highland Park	Lake		False
 11460	Jacobsen	Beth N	241 Sparrow Lane		Bolingbrook	IL	60440	Clerk	Village	Bolingbrook	Will		False
@@ -22546,7 +22551,6 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 20674	Pembroke	John Joseph	5727 Grand Ave		Western Springs	IL	60558	Judge	Subcircuit Court	Cook 10 	Cook	Democratic	False
 53796	Pembroke Sr.	James S.	9624 S. Kenneth Ave.		Oak Lawn	IL	60453     	Trustee	Village	Oak Lawn	Cook		False
 11037	Pena	Alfred "al"	1924 S East Ave		Berwyn	IL	60402	Mayor	City	Berwyn	Cook	Independent	False
-53041	Pena	Bosque	799 Diane Ave.		Elgin	IL	60123     	Councilman	City	Elgin		Non Partisan	False
 20403	Pena	Ignacio "Joe"	302 North St		East Dundee	IL	60118	Sheriff	County	Kane 	Kane	Republican	False
 19573	Pena	Mario	2727 Lydia St		Waukegan	IL	60085	Trustee	Township	Waukegan	Lake	Non Partisan	False
 6420	Pena	Roger	2429 S 56th Court		Cicero	IL	60650	Trustee	Village	Cicero	Cook	Independent	False
@@ -22964,6 +22968,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 7672	Pierson	Randle G	Rt 4		Murphysboro	IL	62966	Sheriff	County	Jackson 	Jackson	Democratic	False
 28626	Pierson Jr	Robert	14415 Kimbark Ave		Dolton	IL	60419	Trustee	Village	Dolton	Cook	Democratic	False
 22812	Pieszka	Walter	5625 W Wilson		Monee	IL	60449	Trustee	Township	Monee	Will	Independent	False
+54487	Pieters	Christopher M	2690 Sun Valley Rd		Lisle	IL	60532	Member	School	203	DuPage	Non Partisan	False
 53294	Pietrowski	Mark	245 Judy Ln		Cortland	IL	60112     	Mayor	City	Cortland	DeKalb	Independent	False
 25085	Pietrowski Jr	Mark	1203 Jenny Dr Apt F		Sycamore	IL	60178	Member	County Board	DeKalb 3  	DeKalb	Democratic	False
 4070	Pietrucha	Edward N	485 Governors Drive		Schaumburg	IL	60193	Judge	Circuit Court	Cook	Cook	Republican	False
@@ -27146,6 +27151,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 6794	Skora	Edwina			Itasca	IL		Clerk	Village	Itasca	DuPage		False
 26234	Skorepa	Tom	15715- 80th Ave W		Taylor Ridge	IL	61284	State's Attorney	County	Rock Island	Rock Island	Democratic	False
 43702	Skorodynski	John M	222 Highmoor Dr		Round Lake Park	IL	60073	Clerk	Village	Round Lake Park	Lake	United Party of Round Lak	False
+54485	Skousen	Lesley	1446 S Prairie Ave		Chicago	IL	60605     	Police District Council	City	Chicago	Cook		False
 4948	Skrade	Steven J	1311 22nd Ave		Rockford	IL	61104	Member	School	205	Winnebago	Non Partisan	False
 25694	Skrbina	Michael J	18805 Burnham Ave		Lansing	IL	60438	Trustee	Village	Lansing	Cook	Independent	False
 25281	Skrezyna	Leonard	3229 Butler		Steger	IL	60475	Trustee	Village	Steger	Cook/Will		False

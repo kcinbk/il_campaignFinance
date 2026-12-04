@@ -18754,7 +18754,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 25936	36292	820790	Fund raising	2021-03-31 00:00:00	0	3.96	3.96	0		Act Blue		P.O. Box 44146		Somerville	MA	02144     	False	
 25937	24391	820800	Website	2021-04-14 00:00:00	0	119	119	0		Nationbuilder		Requested		Los Angeles	CA	90003     	True	
 25938	21620	820911	Loan made	2021-04-09 00:00:00	0	7500	7500	7500	2021-10-06 00:00:00	Bloomingdale Township Republican Central Committee		Po Box 251		Bloomingdale	IL	60108     	False	
-25939	18004	820938	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+25939	18004	820938	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 25940	481	820971	Investment purchase	2016-11-29 00:00:00	0	5000	5000	0		Howell Financial Services, Inc.		1101 North Market Street	P.O. Box 376	Sparta	IL	62286-0376	False	
 25941	481	820971	Investment purchase	2016-11-29 00:00:00	0	5831.19	5852.55	0		Howell Financial Services, Inc.		1101 North Market Street	P.O. Box 376	Sparta	IL	62286-0376	False	
 25942	14968	821010	Certificate of Deposit	1999-11-26 00:00:00	0	100000	100000	0		First Midwest Bank		4801 W. Fullerton		Chicago	IL	60639     	True	
@@ -18963,7 +18963,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 27144	13255	830532	Interest on Certificate of Deposit	2010-06-30 00:00:00	0	1831.78	4586.61	0		Standard Bank		7800 W. 95th Street		Hickory Hills	IL	60457     	False	
 27145	26217	830616	Loan made	2021-11-12 00:00:00	0	2971.96	2971.96	0		USPS		3639 W 79th St		Chicago	IL	60652     	False	
 27146	285	830620	cd purchase	2010-09-27 00:00:00	0	10000	10464.09	0		Legence Bank		PO Box 569		Eldorado	IL	62930     	False	
-27147	18004	830694	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+27147	18004	830694	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 27148	17634	830739	Internet	2019-08-21 00:00:00	0	61.53	61.53	0		AT&T		PO Box 5014		Carol Stream	IL	60197     	True	
 27149	17003	830762	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
 27150	13872	830778	Parking	2015-05-18 00:00:00	0	7	7	0		Standard Parking		2836 N Clark S		Chicago	IL	60657     	True	
@@ -19030,7 +19030,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 27211	12444	835904	50 sh. Verisign purchased 3/7/2000	2004-06-30 00:00:00	0	968.5	13717.5	0		AG Edwards		One North Jefferson Ave		St Louis	MO	63103     	False	
 27212	1207	836021	Signs	2020-06-22 00:00:00	0	400	400	0		Christian County Republican Central Committee		PO Box 265		Taylorville	IL	62568     	False	
 27213	4987	836130	Office equipment	2018-08-15 00:00:00	0	75.74	75.74	0		Best Buy		4400 E. New York St.		Aurora	IL	60450     	True	
-27214	18004	836157	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+27214	18004	836157	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 27215	25556	836210	Investment purchase	2018-01-30 00:00:00	0	40000	42337.8	0		Old Plank Trail  Community Bank		20012 Wolf Rd.		Mokena	IL	60448     	True	
 27216	13999	836213	Loan made	2022-01-14 00:00:00	0	4000	4000	0		Friends of Matt Podgorski		7514 W. Seminole		Chicago	IL	60631     	False	
 27217	126	836289	Mutual Fund	2007-12-31 00:00:00	0	10174.55	5538.14	0		Am Cent Invest - Ultra		PO Box 419385		Kansas City	MO	64141     	False	
@@ -19224,7 +19224,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 27407	34019	846668	Loan made	2021-12-12 00:00:00	0	275	275	0		Green	Jonathan Clark	3150 N. Lake Shore Dr	22B	Chicago	IL	60657     	False	
 27408	13999	847928	Loan made	2022-01-14 00:00:00	0	4000	4000	0		Friends of Matt Podgorski		7514 W. Seminole		Chicago	IL	60631     	False	
 27409	14204	848072	Postage	2020-10-14 00:00:00	0	1127.5	1127.5	0		Postmaster		15N 4th		Chatsworth	IL	60921     	False	
-27410	18004	848302	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+27410	18004	848302	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 27411	4987	848320	Office equipment	2018-08-15 00:00:00	0	75.74	75.74	0		Best Buy		4400 E. New York St.		Aurora	IL	60450     	False	
 27412	36292	848333	Fund raising	2021-03-31 00:00:00	0	3.96	3.96	0		Act Blue		P.O. Box 44146		Somerville	MA	02144     	False	
 27413	290	848439	174.997 SHARES AT $126.83/SHARE	1998-07-01 00:00:00	0	19755.63	25925.346	0		VANGUARD 500 INDEX		P.O. BOX 7800		PHILADELPHIA	PA	19101     	False	
@@ -19531,7 +19531,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 27714	35104	861840	Bank charges	2022-06-17 00:00:00	0	22.05	22.05	0		Wheaton Bank & Trust		100 N Wheaton Ave		Wheaton	IL	60187     	False	
 27715	24391	861889	Parking	2022-07-27 00:00:00	0	56	56	0		Block 37		108 N State St		Chicago	IL	60602     	True	
 27716	17003	861914	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
-27717	18004	861920	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+27717	18004	861920	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 27718	4314	861984	Loan made	2022-03-23 00:00:00	0	2000	2000	0		Good Government Illinois		1723 W. Chase		Chicago	IL	60626     	False	
 27719	36426	861998	Loan made	2022-03-06 00:00:00	0	1000	1000	0		Democratic Party of Wheatland Township		PO Box 9415		Naperville	IL	60564     	False	
 27720	1207	862024	Signs	2020-06-22 00:00:00	0	400	400	0		Christian County Republican Central Committee		PO Box 265		Taylorville	IL	62568     	False	
@@ -19767,7 +19767,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 27951	341	872752	Headquarters Supplies	2018-08-08 00:00:00	0	21.32	21.32	0		Dollar Tree		1516 Springfield Road		Taylorville	IL	62568     	True	
 27952	23877	872784	Petition	2017-10-14 00:00:00	0	131	131	0		Van Pelt	Bettina	3249 W Warren Boulevard	Apt. 302	Chicago	IL	60624     	False	
 27953	23877	872784	Loan made	2021-02-10 00:00:00	0	4927.75	4927.75	0		Van Pelt-Watkins	Patricia	2826 West Washington Boulevard		Chicago	IL	60612     	False	
-27954	18004	872799	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+27954	18004	872799	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 27955	13999	872824	Loan made	2022-01-14 00:00:00	0	4000	4000	0		Friends of Matt Podgorski		7514 W. Seminole		Chicago	IL	60631     	False	
 27956	13999	872824	Loan made	2022-07-15 00:00:00	0	5000	5000	0		Friends of Matt Podgorski		7514 W. Seminole		Chicago	IL	60631     	False	
 27957	4288	872997	Purchase CD	2006-06-23 00:00:00	0	10000	11798.03	0		Great Lakes Bank		13057 S. Western Avenue	P.O. Box 329	Blue Island	IL	60406     	False	
@@ -19994,7 +19994,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 28180	26217	882038	Loan made	2021-11-12 00:00:00	0	2971.96	2971.96	0		USPS		3639 W 79th St		Chicago	IL	60652     	False	
 28181	54	882046	certificate of deposit	2000-01-01 00:00:00	0	3585.22	4938.25	0		State Bank of Ashland		Route 123 & 125		Ashland	IL	62612     	False	
 28182	335	882049	CD	2019-06-30 00:00:00	0	1714.17	1769.83	0		MCDCC Scholarship Fund		917 E Third		Centralia	IL	62801     	False	
-28183	18004	882191	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+28183	18004	882191	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 28184	36928	882299	Gasoline	2021-11-24 00:00:00	0	86.84	86.84	0		Casey's Macomb		1324 E Jackson St.		Macomb	IL	61455     	True	
 28185	15478	882315	Fund raising - entertainment	2013-10-20 00:00:00	0	50	50	0		Brauer	Rich	1128 E Stratton Office Building		Springfield	IL	62706     	False	
 28186	15478	882315	Investment purchase	2013-12-19 00:00:00	0	119.99	119.99	0		Abes Carmel Corn					IL	          	False	
@@ -20198,7 +20198,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 28386	25556	889669	Investment purchase	2023-01-05 00:00:00	0	25000	25000	0		Old Plank Trail  Community Bank		20012 Wolf Rd.		Mokena	IL	60448     	True	
 28387	25556	889669	Sponsorship	2023-06-15 00:00:00	0	250	250	0		Mokena Community Park Foundation		10925 W LaPort Rd.		Mokena	IL	60448     	True	
 28388	4240	889718	Alliance Bernstein Intermediate Diversified Municipal Fund	2010-03-31 00:00:00	0	749380.67	700	0		Wilmington Advisors		12041 Georgia Ave.		Wheaton	MD	20902     	False	
-28389	18004	889757	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+28389	18004	889757	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 28390	126	889799	Mutual Fund	2007-12-31 00:00:00	0	10174.55	4243.71	0		Am Cent Invest - Ultra		PO Box 419385		Kansas City	MO	64141     	False	
 28391	126	889799	Mutual Fund	2007-12-31 00:00:00	0	11075.3	3741	0		Am Cent Invest - Growth		PO Box 419385		Kansas City	MO	64141     	False	
 28392	16428	889811	Donation	2019-06-10 00:00:00	0	1500	1500	0		Citizens for Sean Morrison		35 Romiga		Palos park	IL	60464     	True	

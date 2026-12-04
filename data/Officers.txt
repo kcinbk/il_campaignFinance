@@ -7994,7 +7994,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 17819	Builta	Rebecca	Rr #1, Box 46		Bellflower	IL	61724     	Treasurer	309/722-3496        	False
 84514	Buis	Johann	8141 Lake St.		River Forest	IL	60305     	Chair	708.732.3332        	False
 91587	Buiter	Ginette	395 Wingate Drive		Crete	IL	60417     	Treasurer	                    	False
-91471	Buiter	James	395 Wingate Dr		Crete	IL	60417     	Treasurer	708.259.4367        	False
+91471	Buiter	James	PO Box 625		Crete	IL	60417     	Treasurer	708.259.4367        	False
 91586	Buiter, CPA MBA	James	395 Wingate Drive		Crete	IL	60417     	Chair	                    	False
 73208	Buitron	Melanny	4620 W. Warwick Ave		Chicago	IL	60641     	Treasurer	773.979.4964        	False
 100729	Bujdoso	Allyssa	3147 N. Ridgeway Avenue #G		Chicago	IL	60618     	Chair	859.468.9378        	False
@@ -8312,6 +8312,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 35834	Burnette	Wanna	11941 S Wentworth Ave		Chicago	IL	60628     	Vice-Pres		False
 21357	Burnham	Michael	176 Lake Lorraine Dr		Swansea	IL	62226     	Treasurer	618/277-9569        	False
 3965	Burnham	Mike	21 Cobble Stone Ln		Belleville	IL	62221     	Treasurer		False
+100765	Burnham	Tammy	PO Box 625		Crete	IL	60417     	Chair	                    	False
 4939	Burnidge	Richard C.	8N652 Stevens Rd.		Elgin	IL	60123     	Chair		False
 23997	Burns	Alice L	15549 Lorel Ave		Oak Forest	IL	60452     	Treasurer	                    	False
 22744	Burns	Alice L	15549 Lorel Ave		Oak Forest	IL	60452     	Chair	                    	False
@@ -17601,6 +17602,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 38456	Eby	Robert	L21 Alonzo & Assoc	1011 E 31st St	LaGrange Park	IL	60526     	Chair	708/482-6170        	False
 39400	Eby	Wesley E	6911 Magnolia St		Hanover Park	IL	60133     	Chair	630.837.5182        	False
 42279	Eccles	Tom	25034 W Ivanhoe Rd		Wauconda	IL	60084     	Chair	847.487.2851        	False
+100762	Echeverria	Cassandra	360 Cedar St		Aurora	IL	60506     	Chair	630-360-2173        	False
 91601	Echols	Sheldon	7409 N. Hoyne Ave.		Chicago	IL	60645     	Treasurer	779.771.0731        	False
 26122	Echols	Tyrone	216 Hampden Apt B		Venice	IL	62090     	Chair	618/877-2412        	False
 14751	Eck	Charles	870 E Higgins, Suite `32		Schaumburg	IL	          	Treasurer	708/517-8444        	False
@@ -19847,6 +19849,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 50896	Flade	Lorraine	648 Garys Drive		Antioch	IL	60002     	Treasurer	262.374.9355        	False
 39162	Fladland DC	Scott	55 E Washington	Ste 1641	Chicago	IL	60602     	Treasurer	312.346.7313        	False
 46232	Fladland DC	Scott	17 N Wabash Ave, Ste 500		Chicago	IL	60602     	Chair	312.346.7313        	False
+100760	Flagel	Mark	234 Hamilton Ave		Frankfort	IL	60423     	Chair	847-989-7932        	False
+100761	Flagel	Mark	234 Hamilton Ave		Frankfort	IL	60432     	Treasurer	847-989-7932        	False
 45257	Flagg	Edgar	7947 S Racine		Chicago	IL	60620     	Chair	773.575.6663        	False
 81149	Flaherty	Christine	423 17th St. Ste.200		Rock Island	IL	61201     	Treasurer	                    	False
 21071	Flaherty	Daniel D	1294 - 260th Ave		Alexis	IL	61412     	Treasurer	309.482.3383        	False
@@ -32275,7 +32279,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 85676	Jones	Joshua	Redaction Requested					Chair		True
 85677	Jones	Joshua	Redaction Requested					Treasurer		True
 4149	Jones	Judie Green	3611 W. 62nd Place		Chicago	IL	60622     	Treasurer	                    	False
-85287	Jones	Kanika	5611 W Rachael Dr		Peoria	IL	61615     	Treasurer	309.634.1719        	False
+85287	Jones	Kanika	5611 W Rachael Dr		Peoria	IL	61615     	Treasurer	309.634.8797        	False
 80207	Jones	Karin	695 Bennett Dr.		Elgin	IL	60120     	Chair	224.558.9504        	False
 80208	Jones	Karin	695 Bennett Dr.		Elgin	IL	60120     	Treasurer	224.558.9504        	False
 79516	Jones	Kathy Lea	276 - 700th St		Elkhart	IL	62634     	Treasurer	(217) 836-6624      	False
@@ -51709,6 +51713,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 38644	Piet	Robert	1282 Bison Tr		Carol Stream	IL	60188     	Chair	630/935-7438        	False
 50687	Piet	Robert D	39117 N Aberdeen Ln		Beach Park	IL	60083     	Treasurer	630.935.7438        	False
 50686	Piet	Robert D	39117 N Aberdeen Ln		Beach Park	IL	60083     	Chair	630.935.7438        	False
+100763	Pieters	Christopher	2690 Sun Valley Rd		Lisle	IL	60532     	Chair	708-941-7777        	False
+100764	Pieters	Christopher	2690 Sun Valley Rd		Lisle	IL	60532     	Treasurer	708-941-7777        	False
 40733	Pieters	Martin	1307 E 63rd St		Chicago	IL	60637     	Treasurer	773-288-5774        	False
 54091	Pietraszewski	Carl	111 W Washington St  Suite 1311		Chicago	IL	60602     	Chair	312-236-6208        	False
 17492	Pietrick	Ann Gillespie	1107 S Fernandez Ave		Arlington Hts	IL	60005     	Treasurer	                    	False

@@ -106906,8 +106906,8 @@ Cook County Labor PAC		2026-02-20 00:00:00	1000	0	0			180 North Stenson Ave	Suit
 6668853	16459	1021504		Warshauer	Carol	2026-09-30 00:00:00	1000	0	0	Retired	Retired	1401 Waverly Road		Highland Park	IL	60035     	1A							  	          	True		False
 6668854	32160	1021507		Chicagoland Operators Joint Labor-Management PAC		2026-09-29 00:00:00	2500	2500	0			6170 Joliet Rd	Ste 200	Countryside	IL	60525-4066	1A							  	          	False		False
 6668855	37009	1021510		ISDF		2026-10-01 00:00:00	320000	0	0			6939 W. North Ave.		Oak Park	IL	60302     	2A							  	          	False		False
-6668856	671	1021512		Chesney for Illinois		2026-07-29 00:00:00	550	550	0			PO Box 633		Freeport	IL	61032     	1A							  	          	False		False
-6668857	671	1021512		For Congress	Lahood	2026-07-15 00:00:00	5000	5000	0			PO BOX 10735		Peoria	IL	61612     	1A							  	          	False		False
+6668856	671	1021512		Chesney for Illinois		2026-07-29 00:00:00	550	550	0			PO Box 633		Freeport	IL	61032     	1A							  	          	True		False
+6668857	671	1021512		For Congress	Lahood	2026-07-15 00:00:00	5000	5000	0			PO BOX 10735		Peoria	IL	61612     	1A							  	          	True		False
 6668858	36921	1021516		Grzywa	Kelly	2026-08-19 00:00:00	170	170	0			1801 Kennicott Ct		Sycamore	IL	60178     	1A							  	          	False		False
 6668859	36921	1021516		Besler	Linda	2026-08-18 00:00:00	130	380	0			316 W 2d Street		Kingston	IL	60145     	1A							  	          	False		False
 6668860	36921	1021516		Just The Details		2026-09-02 00:00:00	590	590	0			725 Foxpointe Drive		Sycamore	IL	60178     	1A							  	          	False		False
@@ -153378,11 +153378,11 @@ Cook County Labor PAC		2026-02-20 00:00:00	1000	0	0			180 North Stenson Ave	Suit
 6715325	38925	1027341		Thomas	Jobin	2026-09-14 00:00:00	2500	2500	0	Manager	Parkview Mart Inc	6700 S Jeffrey Blvd		Chicago	IL	60649     	1A							  	          	False		False
 6715326	38925	1027341		Doerrer	John	2026-09-14 00:00:00	500	500	0			1705 N Rutherford Ave		Chicago	IL	60707     	1A							  	          	False		False
 6715327	38925	1027341		Jayson Building Associates		2026-09-30 00:00:00	1000	1000	0			9846 Almenia St		Las Vegas	NV	89178     	1A							  	          	False		False
-6715328	37001	1027342		Mandera	Perry	2026-08-26 00:00:00	1500	1500	0	Logistics and Transportation	The Custom Companies, Inc.	135 N Railroad Ave		Northlake	IL	60164     	1A							  	          	False		False
-6715329	37001	1027342		CTU PAC		2026-07-19 00:00:00	3920	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	School Board petitions	Senior Wizdom Consulting		5833 W Race Avenue		Chicago	IL	60644     	False		False
-6715330	37001	1027342		CTU PAC		2026-09-01 00:00:00	2050	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Steve Fine		55 W Jackson #1550		Chicago	IL	60604     	False		False
-6715331	37001	1027342		CTU PAC		2026-09-01 00:00:00	5880	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Ed Mullen		1505 W Morse Ave		Chicago	IL	60626     	False		False
-6715332	37001	1027342		Our Schools PAC		2026-09-07 00:00:00	2750	2750	0			53 W Jackson Blvd	Suite 1550	Chicago	IL	60604     	5A	Contractual - campaign staffing	Bernadel	Paule	3427 West Adams Street		Chicago	IL	60624     	False		False
+6715328	37001	1027342		Mandera	Perry	2026-08-26 00:00:00	1500	1500	0	Logistics and Transportation	The Custom Companies, Inc.	135 N Railroad Ave		Northlake	IL	60164     	1A							  	          	True		False
+6715329	37001	1027342		CTU PAC		2026-07-19 00:00:00	3920	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	School Board petitions	Senior Wizdom Consulting		5833 W Race Avenue		Chicago	IL	60644     	True		False
+6715330	37001	1027342		CTU PAC		2026-09-01 00:00:00	2050	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Steve Fine		55 W Jackson #1550		Chicago	IL	60604     	True		False
+6715331	37001	1027342		CTU PAC		2026-09-01 00:00:00	5880	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Ed Mullen		1505 W Morse Ave		Chicago	IL	60626     	True		False
+6715332	37001	1027342		Our Schools PAC		2026-09-07 00:00:00	2750	2750	0			53 W Jackson Blvd	Suite 1550	Chicago	IL	60604     	5A	Contractual - campaign staffing	Bernadel	Paule	3427 West Adams Street		Chicago	IL	60624     	True		False
 6715333	40122	1027343		International Brotherhood Teamsters		2026-04-06 00:00:00	1000	1000	0						IL	          	2A							  	          	False		False
 6715334	40122	1027343		D'Arcy	Terrance	2026-05-20 00:00:00	500	500	0			2000 Essington Rd		Joliet	IL	60435     	1A							  	          	False		False
 6715335	40122	1027343		Oberhelman	Diane E	2026-05-20 00:00:00	250	250	0					Edwards	IL	61528     	1A							  	          	False		False
@@ -165055,3 +165055,194 @@ Cook County Labor PAC		2026-02-20 00:00:00	1000	0	0			180 North Stenson Ave	Suit
 6727002	28444	1030751		CVS Pharmacy Inc		2026-11-30 00:00:00	1000	0	0			1 CVS Drive		Woonsocket	RI	02895     	1A							  	          	False		False
 6727003	40847	1030752		Farm Team PAC		2026-11-27 00:00:00	4182.38	0	0			13400 S Route 59	Ste 116 Box 248	Plainfield	IL	60585     	5A	Printing	Neon Strategies		10155 Arrowwood Trl		Saint Paul	MN	55129     	False		False
 6727004	41290	1030753		Johnson	Charles	2026-11-25 00:00:00	1000	0	0			4535 S. Lake Park		Chicago	IL	60653     	1A							  	          	False		False
+6727005	13309	1030756		Laborers' Local Union 727 (Member Dues)		2026-11-30 00:00:00	2725.9	0	0			768 Bloody Gulch Road		Dixon	IL	61021     	1A							  	          	False		False
+6727006	13309	1030756		Laborers' Local Union 727 (Member Dues)		2026-11-30 00:00:00	2678.42	0	0			768 Bloody Gulch Road		Dixon	IL	61021     	1A							  	          	False		False
+6727007	13309	1030756		Laborers' Local Union 264 (Members Dues)		2026-11-30 00:00:00	3835.17	0	0			10000 E 66 Terrace		Raytown	MO	64133     	1A							  	          	False		False
+6727008	13309	1030756		Laborers' Local Union 996 PAC Fund (Member Dues)		2026-11-30 00:00:00	4681.19	0	0			107 East Broad Street	P.O. Box 410	Roanoke	IL	61561     	1A							  	          	False		False
+6727009	13309	1030756		Laborers' Local Union 309 (Member Dues)		2026-11-30 00:00:00	8350.47	0	0			2835 7th Avenue		Rock Island	IL	61201     	1A							  	          	False		False
+6727010	13309	1030756		Laborers' Local Union 362 (Member Dues)		2026-11-30 00:00:00	7892.89	0	0			2012 Fox Creek Road		Bloomington	IL	61701     	1A							  	          	False		False
+6727011	13309	1030756		Laborers' Local Union 538 (Member Dues)		2026-11-30 00:00:00	2391.66	0	0			118 West Main Street		East Galesburg	IL	61430-0053	1A							  	          	False		False
+6727012	13309	1030756		NCILH&WF (Member Dues)		2026-11-30 00:00:00	4177.15	0	0			4208 West Partridge Way	Unit #3	Peoria	IL	61615     	1A							  	          	False		False
+6727013	13309	1030756		NCILH&WF (Member Dues)		2026-11-30 00:00:00	2294.78	0	0			4208 West Partridge Way	Unit #3	Peoria	IL	61615     	1A							  	          	False		False
+6727014	1126	1030757		Korte	Tiffany	2026-12-02 00:00:00	2250	0	0	Real Estate	Farmer & Co. Real Estate	701 E 5th St		Metropolis	IL	62960     	1A							  	          	False		False
+6727015	39886	1030758		J&M Decorating		2026-12-02 00:00:00	1000	0	0			205 Fairbank Street		Addison	IL	60101     	1A							  	          	False		False
+6727016	39886	1030758		Law Office of Kory Atkinson		2026-12-02 00:00:00	1000	0	0			236 W. Lake Street	Suite 100	Bloomingdale	IL	60108-1050	1A							  	          	False		False
+6727017	21461	1030761		Palazzo	Sebastian and Nicole	2026-12-02 00:00:00	1000	0	0	Police Sargeant	Village of Harwood Heights	8037 W. Winnemac		Norridge	IL	60706     	1A							  	          	False		False
+6727018	40942	1030762		Rich	Jerome	2026-11-30 00:00:00	5000	0	0	Owner	Rich Harvest Farms	7 S771 Dugan Rd		Sugar Grove	IL	60554     	1A							  	          	False		False
+6727019	40942	1030762		DiOrio	Patrick	2026-12-01 00:00:00	5000	0	0	President	Integrated Medical Systems,Inc	25437 N 113th Way		Scottsdale	AZ	85255     	1A							  	          	False		False
+6727020	39384	1030763		IPACE		2026-12-02 00:00:00	5000	0	0			100 E Edward St		Springfield	IL	62704     	2A							  	          	False		False
+6727021	41551	1030764		Greg and Jodi	Peine	2026-11-30 00:00:00	5000	0	0	Retired	Caterpillar	149 Fawn Haven Dr		East Peoria	IL	61611     	1A							  	          	False		False
+6727022	17049	1030767		Iron Workers Local Union 112-conduit of member contributions		2026-11-30 00:00:00	3936.87	0	0			3003 North Main Street		East Peoria	IL	61611     	1A							  	          	False		False
+6727023	38605	1030768		Wellman	David	2026-12-02 00:00:00	1000	0	0	Educator	DePaul University	1420 W Summerdale Ave		Chicago	IL	60640     	1A							  	          	False		False
+6727024	41326	1030769		Woronoff	Alan	2026-12-01 00:00:00	1000	0	0	Radiologist	Northwestern Medicine	359 North Deere Park Drive East		Highland Park	IL	60035     	1A							  	          	False		False
+6727025	38793	1030770		Cook County Democratic Party		2026-12-02 00:00:00	1000	0	0			111 West Washington St.	Suite 1360	Chicago	IL	60602     	2A							  	          	False		False
+6727026	1421	1030771		Oper. Engrs. Local 520 Char.& Legal Def. Fund		2026-12-02 00:00:00	20000	0	0			520 Engineer Road		Granite City	IL	62040-2893	1A							  	          	False		False
+6727027	1421	1030771		Oper. Engrs. Local 520 Char.& Legal Def. Fund		2026-12-02 00:00:00	15000	0	0			520 Engineer Road		Granite City	IL	62040-2893	1A							  	          	False		False
+6727028	553	1030772		Leshey	Felix	2026-12-02 00:00:00	1500	0	0	Medical Supplies	Self Employed	924 E. Hyde Park Blvd.		Chicago	IL	60615     	1A							  	          	False		False
+6727029	553	1030772		Hurmeydan	Mert	2026-12-02 00:00:00	1545.1	0	0	N/A	N/A	2620 W. Greenleaf	Apt. 3W	Chicago	IL	60645     	1A							  	          	False		False
+6727030	553	1030772		Reyahd	Kazmi	2026-12-02 00:00:00	1500	0	0	N/A	N/A	916 S. Bell Ave.		Chicago	IL	60612     	1A							  	          	False		False
+6727031	553	1030772		Spyropoulos	Mariyana	2026-12-02 00:00:00	2500	0	0	Commissioner	Metropolitan Water Reclamation  District	181 N. LaSalle	#3700	Chicago	IL	60601     	1A							  	          	False		False
+6727032	553	1030772		Starks	Alvin	2026-12-02 00:00:00	1500	0	0	Sgt. At Arms	City of Chicago	10528 S. Wood		Chicago	IL	60643     	1A							  	          	False		False
+6727033	553	1030772		Rivers	Kristal	2026-12-02 00:00:00	1500	0	0			Redaction Requested					1A							  	          	False		True
+6727034	553	1030772		Berkowitz	Greg	2026-12-02 00:00:00	1500	0	0	Realtor	Self Employed	125 N. Halsted		Chicago	IL	60661     	1A							  	          	False		False
+6727035	553	1030772		Pearsall	Alexander	2026-12-02 00:00:00	1500	0	0			1765 N. Elston Ave.	#303	Chicago	IL	60642     	1A							  	          	False		False
+6727036	4657	1030773		Will County Democratic Organization		2026-12-02 00:00:00	1000	0	0			P. O. Box 4242		Joliet	IL	60434     	2A							  	          	False	Will	False
+6727037	40453	1030774		Witzel	Donald	2026-12-02 00:00:00	1500	0	0			3636 Bayview Dr		Danville	IL	61832     	1A							  	          	False		False
+6727038	41130	1030775		Corbett	Maribeth	2026-12-02 00:00:00	1000	0	0			15 S Winston Rd		Lake Forest	IL	60045     	1A							  	          	False		False
+6727039	26144	1030776		The People's Lobby		2026-11-27 00:00:00	29100	0	0			PO Box 15123		Chicago	IL	60615     	1A							  	          	False		False
+6727040	1132	1030777		Goleman	Andrew	2026-10-17 00:00:00	2500	0	0	Farmer	Farmer	1248 E. Divernon Road		Divernon	IL	62530     	1A							  	          	False		False
+6727041	18949	1030778		AQUA Illinois Inc		2026-12-02 00:00:00	1500	0	0			1000 S. Schuyler Ave 05		Kankakee	IL	60901-5026	1A							  	          	False		False
+6727042	18949	1030778		McDonald's Illinois Owner Operator PAC		2026-12-02 00:00:00	1500	0	0			3501 S. 6th St., Suite D		Springfield	IL	62703     	2A							  	          	False		False
+6727043	36873	1030779		Pizza World USA Franchise Corp		2026-12-02 00:00:00	1000	0	0			PO BOX 639		Maryville	IL	62062     	1A							  	          	False		False
+6727044	36873	1030779		PATTERSON BRAKE AND FRONT END SERVICE		2026-12-02 00:00:00	1000	0	0			3718 STATE ROUTE 111		GRANITE CITY	IL	62040     	1A							  	          	False		False
+6727045	36873	1030779		Bill and Joe's Aotomotive and Towing LLC		2026-12-02 00:00:00	1000	0	0			15 N 6th street		Wood River	IL	62095     	1A							  	          	False		False
+6727046	22250	1030780		The First National Bank of Ottawa		2026-11-30 00:00:00	2228.31	2228.31	0			701 LaSalle Street		Ottawa	IL	61350     	4A	Interest						  	          	False		False
+6727047	35620	1030781		IBEW Local 364 PAC		2026-12-02 00:00:00	1000	0	0			6820 Mill Rd		Rockford	IL	61108     	2A							  	          	False		False
+6727048	18949	1030782		Superior Air-Ground Ambulance Service		2026-12-01 00:00:00	1956.25	0	0			395 W. Lake Street		Elmhurst	IL	60126     	5A	FR event & entertainment	United Center		1901 W. Madison St		Chicago	IL	60612     	False		False
+6727049	23127	1030783		PETERSON	TERRY	2026-12-02 00:00:00	1000	0	0	CONSULTING	CITY CHICAGO	10 E DELWARE		CHICAGO	IL	60611     	1A							  	          	False		False
+6727050	23127	1030783		Rogers	Larry	2026-12-02 00:00:00	1500	0	0	Attorney	Power Rogers llp	401 wabash ave		chicago	IL	60611     	1A							  	          	False		False
+6727051	17549	1030784	1030784-1	McCall	Curtis	2026-12-02 00:00:00	46424	0	46424	Mayor	City of Cahokia Heights	4004 Pocket Road		Centreville	IL	62205     	3A		McCall	Curtis	4004 Pocket Road		Centreville	IL	62205     	False	St. Clair	False
+6727052	40778	1030785		Democratic Party of Illinois		2026-12-02 00:00:00	8649.96	0	0			PO Box 10692		Chicago	IL	60610     	5A	Mailing	Deliver Strategies LLC		PO Box 100970		Arlington	VA	22210     	False		False
+6727053	37202	1030786		House Republican Org		2026-12-01 00:00:00	9000	0	0			PO Box 647		Morris	IL	60450     	5A	Consulting	Revis	Mark	13713 S Quail Run Dr		Plainfield	IL	60544     	False		False
+6727054	16892	1030787		Sklyarova	Natalia	2026-12-02 00:00:00	2500	0	0	consultant	self employed	1210 S Indiana Ave		Chicago	IL	60605     	1A							  	          	False		False
+6727055	16892	1030787		Doig	David	2026-12-02 00:00:00	1000	0	0	Developer	CNI	1211 S Prairie Ave , 3803		Chicago	IL	60628     	1A							  	          	False		False
+6727056	34198	1030788		C&G Construction Supply Co.		2026-11-23 00:00:00	1000	2000	0			1593 Valencia Ct		Calumet City	IL	60409-5410	1A							  	          	False		False
+6727057	34198	1030788		Criswell	Bethany	2026-11-23 00:00:00	1000	1000	0	Business Owner	Cage Memorial Chapel	PO Box 5371		Pittsburgh	PA	15206-0371	1A							  	          	False		False
+6727058	34198	1030788		Ford	Edward R.	2026-11-23 00:00:00	2000	2000	0	Information Requested	Information Requested				ZZ	          	1A							  	          	False		False
+6727059	34198	1030788		Hawkins	Shena	2026-11-23 00:00:00	2500	3510	0	CEO	Just A Dash Catering	9722 Parkway Dr		Highland	IN	46322-2779	1A							  	          	False		False
+6727060	34198	1030788		Jaiton Consultants Agency Inc.		2026-11-23 00:00:00	1300	3300	0			Best Efforts		Best Efforts	ZZ	          	1A							  	          	False	United States	False
+6727061	34198	1030788		Kaali Construction Company		2026-11-23 00:00:00	10000	10000	0			469 N Canal St		Chicago	IL	60654-8800	1A							  	          	False		False
+6727062	34198	1030788		Knead Construction, Inc.		2026-11-23 00:00:00	10000	12500	0			1593 Valencia Ct		Calumet City	IL	60409-5410	1A							  	          	False		False
+6727063	34198	1030788		Lappin	Sean	2026-11-23 00:00:00	5000	5000	0	Co-Founder	Momentum Beverage Team	1637 N Bell Ave		Chicago	IL	60647-5427	1A							  	          	False		False
+6727064	34198	1030788		Lewis	Katrice D.	2026-11-23 00:00:00	1300	3325	0	Payroll Manager	Ashlaur Construction, Inc.	1264 E 169th St		South Holland	IL	60473-3170	1A							  	          	False		False
+6727065	34198	1030788		Merritt	Dustin	2026-11-23 00:00:00	2500	2750	0	Construction	Burling Builders	44 W 60th St		Chicago	IL	60621-3906	1A							  	          	False		False
+6727066	34198	1030788		Opportune Security Services		2026-11-23 00:00:00	1000	5500	0			8329 S Indiana Ave		Chicago	IL	60619-4726	1A							  	          	False		False
+6727067	34198	1030788		Pecoraro	Joe	2026-11-23 00:00:00	2500	2500	0	Project Executive	Skender Construction	1330 W Fulton St	Ste 200	Chicago	IL	60607-1137	1A							  	          	False		False
+6727068	34198	1030788		Salter	Toi	2026-11-23 00:00:00	5000	5000	0	Financial Manager	Salter Financial Management	PO Box 805149		Chicago	IL	60680-4113	1A							  	          	False		False
+6727069	34198	1030788		The Luci Lu Revocable Living Trust		2026-11-23 00:00:00	1500	1500	0			600 N Kingsbury St	Apt 506	Chicago	IL	60654-6584	1A							  	          	False		False
+6727070	34198	1030788		Yassa African Restaurant, Inc.		2026-11-23 00:00:00	1000	1000	0			3511 S King Dr		Chicago	IL	60653-1109	1A							  	          	False		False
+6727071	34198	1030788		Illinois Black Business Political Action Fund		2026-11-23 00:00:00	25000	83000	0			411 Hamilton Blvd	Ste 1404	Peoria	IL	61602-3102	2A							  	          	False		False
+6727072	34198	1030788		Lamont Robinson for Alderman		2026-11-23 00:00:00	20000	20000	0			5050 S Indiana Ave		Chicago	IL	60615-2119	2A							  	          	False		False
+6727073	177	1030789		Peoria County Republican Women		2026-11-30 00:00:00	1200	0	0			8835 N Knoxville	Suite 8	Peoria	IL	61614     	2A							  	          	False		False
+6727074	177	1030789		Citizens for Dave LaHood		2026-11-30 00:00:00	2443.16	0	0			2210 E Grandview Ave		Peoria	IL	61614     	2A							  	          	False		False
+6727075	35761	1030790		Salyer	Mindy	2026-11-26 00:00:00	1000	0	0			1541 West Norwood Street		Chicago	IL	60660     	1A							  	          	False		False
+6727076	15129	1030791		Amazon.Com Services LLC		2026-12-02 00:00:00	1000	0	0			PO Box 80683		Seattle	WA	98108-0683	1A							  	          	False		False
+6727077	15129	1030791		Southern Glazer's Wine and Spirits LLC		2026-12-02 00:00:00	2000	0	0			2400 SW 145th Avenue	Suite 300	Mirammar	FL	33027     	1A							  	          	False		False
+6727078	15129	1030791		CVS Health		2026-12-02 00:00:00	2500	0	0			1 CVS Drive		Woonsocket	RI	02895     	1A							  	          	False		False
+6727079	27265	1030792		Curtis	Edgar J	2026-12-02 00:00:00	2500	0	0	CEO & President	Memorial Health	45 Linden Ln		Springfield	IL	62712     	1A							  	          	False		False
+6727080	27265	1030792		Crawford, Murphy & Tilly, Inc		2026-12-02 00:00:00	1000	0	0			2750 W Washington St		Springfield	IL	62702     	1A							  	          	False		False
+6727081	27265	1030792		J & J Ventures Gaming LLC		2026-12-02 00:00:00	1000	0	0			PO BOX 1709		Effingham	IL	62401     	1A							  	          	False		False
+6727082	27265	1030792		J & J Ventures Gaming LLC		2026-12-02 00:00:00	5000	0	0			PO BOX 1709		Effingham	IL	62401     	1A							  	          	False		False
+6727083	27265	1030792		Davlin	Michael	2026-12-02 00:00:00	1000	0	0	Retired		459 Cook St		Denver	CO	80206     	1A							  	          	False		False
+6727084	27265	1030792		Lowder	John	2026-12-02 00:00:00	1000	0	0	Government Consultant / Lobbyist		1090 Fountain Park Dr		Sherman	IL	62684     	1A							  	          	False		False
+6727085	27265	1030792		The Office West Sports Bar		2026-12-02 00:00:00	1000	0	0			4525 Wabash Ave Suite A		Springfield	IL	62711     	1A							  	          	False		False
+6727086	27265	1030792		Timoney Law Offices		2026-12-02 00:00:00	1000	0	0			808 South 2nd St		Springfield	IL	62704     	1A							  	          	False		False
+6727087	37202	1030793		House Republican Org		2026-12-02 00:00:00	9000	0	0			PO Box 647		Morris	IL	60450     	5A	Campaign Consulting	Revis	Mark	13713 S Quail Run Dr		Plainfield	IL	60544     	False		False
+6727088	12800	1030794		Chicago Land Operators Joint Labor-Management PAC		2026-12-03 00:00:00	2500	0	0			6200 Joliet Rd		Countryside	IL	60525     	2A							  	          	False		False
+6727089	21431	1030798		Julie Morrison for State Senate		2026-12-02 00:00:00	1000	0	0			PO Box 646		Deerfield	IL	60015     	2A							  	          	False		False
+6727090	538	1030800		RJ Distributing		2026-11-30 00:00:00	1175	0	0			410 High Point Lane		East Peoria	IL	61611     	1A							  	          	False		False
+6727091	538	1030800		Superior Beverage Co., Inc.		2026-11-30 00:00:00	1529	0	0			1070 Orchard Road		Montgomery	IL	60538-1070	1A							  	          	False		False
+6727092	538	1030804		Kloss Distributing Co.		2026-12-01 00:00:00	2520	0	0			1333 Northwestern Ave		Gurnee	IL	60031     	1A							  	          	False		False
+6727093	36786	1030805		Resonance Campaigns		2026-11-30 00:00:00	25026.89	35276.89	0			1319 F St NW	Ste # 301	Washington	DC	20004-1140	4A	Refund - overpayment						  	          	False		False
+6727094	342	1030806		Gavrilos	Terrah	2026-12-03 00:00:00	1225	0	0	Owner	Skin Deep Health	261 E Drury Lane		North Barrington	IL	60010     	1A							  	          	False		False
+6727095	40876	1030807		Nornes	Randy	2026-12-02 00:00:00	1000	0	0	Aon	Executive	1839 W Barry Ave		Chicago	IL	60657     	1A							  	          	False		False
+6727096	675	1030808		Burnside	Brian	2026-12-02 00:00:00	1500	0	0	President and CEO	Carlinville Area Hospital	49 Sedgewick		Bluffton	SC	29910-7836	1A							  	          	False		False
+6727097	675	1030808		Dalton	Chad	2026-12-02 00:00:00	1000	0	0	Sr. Director, IT Enterprise Infrastructu	Illinois Health and Hospital Association	15743 Sumner Ct.		Newark	IL	60541-9226	1A							  	          	False		False
+6727098	675	1030808		Gallagher	Gerald J.P.	2026-12-02 00:00:00	2000	0	0	President and CEO	Endeavor Health	706 Forest Ave.		Wilmette	IL	60091-1716	1A							  	          	False		False
+6727099	18574	1030809		SEIU IL Council (Dues)		2026-12-03 00:00:00	185000	0	0			2229 S. Halsted		Chicago	IL	60608     	1A							  	          	False		False
+6727100	39648	1030810		Regan for Illinois		2026-12-02 00:00:00	1500	0	0			PO Box 922		Decatur	IL	62525     	2A							  	          	False		False
+6727101	15622	1030811		Chicago Land Operators Joint Labor-Management PAC		2026-12-02 00:00:00	2500	0	0			6200 Joliet Road		Countryside	IL	60526     	2A							  	          	False		False
+6727102	15622	1030811		Citizens for Marty Quinn		2026-12-02 00:00:00	1000	0	0			6500 S Pulaski		Chicago	IL	60629     	2A							  	          	False		False
+6727103	22807	1030812		CVS Health		2026-11-25 00:00:00	1000	0	0			CVS Pharmacy, Inc.	1 CVS Drive	Woonsocket	RI	02895     	1A							  	          	False		False
+6727104	40189	1030814		Sulaiman	Omar	2026-12-02 00:00:00	2000	0	0	Lawyer	Omar Sulaiman	19101 Boulder Ridge Court		Mokena	IL	60448     	1A							  	          	False		False
+6727105	40189	1030814		Ahmed	Mansoor	2026-12-01 00:00:00	1200	0	0	Physician	Self-employed	56 Ruffled Feathers Drive		Lemont	IL	60439     	1A							  	          	False		False
+6727106	1334	1030815		Hoffman	Jay	2026-12-03 00:00:00	100001	0	0	State Representative	State of Illinois	27 Wolf Creek		Swansea	IL	62226     	1A							  	          	False		False
+6727107	26028	1030819		Peoples Gas Light & Coke		2026-12-03 00:00:00	1000	0	0			PO Box 2179		Milwaukee	WI	53201-4404	1A							  	          	False		False
+6727108	1334	1030820	1030820-1	Hoffman	Jay	2026-12-03 00:00:00	100001	0	100001	State Representative	State of Illinois	27 Wolf Creek		Swansea	IL	62226     	3A		Hoffman	Jay	27 Wolf Creek		Swansea	IL	62226     	False		False
+6727109	1126	1030827		Dawson	Diane	2026-12-02 00:00:00	2468	0	0	Real Estate	Re/Max Realty Associates	2032 County Road 125 E		Mahomet	IL	61853     	1A							  	          	False		False
+6727110	34210	1030828		Friends of Kam Buckner		2026-12-02 00:00:00	1032.7	1032.7	0			PO Box 53528		Chicago	IL	60653-0528	2A							  	          	False		False
+6727111	23955	1030829		McGuire Woods Federal PAC Fund		2026-12-03 00:00:00	1000	0	0			901 East Cary Street		Richmond	VA	23219-4030	2A							  	          	False		False
+6727112	23955	1030829		ISDF		2026-11-23 00:00:00	2329.92	0	0			6939 W. North Ave.		Oak Park	IL	60302     	5A	Campaign Work	Savcic	Radovan	5732 W. Leland Ave.		Chicago	IL	60630     	False		False
+6727113	17218	1030830		Arena LLC		2026-11-30 00:00:00	14223.25	0	0			1260 E Stringham Ave	Suite 400	Salt Lake City	UT	84106     	4A	Election Refund						  	          	False		False
+6727114	35700	1030831		Volunteers for Shimkus		2026-12-03 00:00:00	1000	0	0			PO Box 661		Collinsville	IL	62234     	2A							  	          	False		False
+6727115	34699	1030832		Amazon Services Inc.		2026-11-28 00:00:00	2000	0	0			205 Pennsylvania Ave		Washington DC	DC	20001     	1A							  	          	False		False
+6727116	34699	1030832		Enterprise Holdings PAC		2026-11-28 00:00:00	2500	0	0			600 Corporate Park Drive		St. Louis	MO	63105     	2A							  	          	False		False
+6727117	34699	1030832		Zephyr Strategies		2026-11-28 00:00:00	1000	0	0			2242 Ridge Ave		Evanston	IL	60201     	1A							  	          	False		False
+6727118	34699	1030832		Airbnb		2026-11-28 00:00:00	1000	0	0			888 Brannan St		San Fransisco	IL	94103     	1A							  	          	False		False
+6727119	34699	1030832		Cozen O'Connor		2026-11-28 00:00:00	1000	0	0			One Liberty Place	1650 Market St.	Philadelphia	PA	19103     	1A							  	          	False		False
+6727120	34699	1030832		Southern Glazer's Wine & Spirits LLC		2026-11-28 00:00:00	2000	0	0			2400 SW 145th Ave	Suite 300	Miramar	FL	33027     	1A							  	          	False		False
+6727121	34699	1030832		Chicago Fire Fighters Union Local 2		2026-11-28 00:00:00	2500	0	0			440 W 43rd St		Chicago	IL	60609     	2A							  	          	False		False
+6727122	34699	1030832		Ben Lazare Consulting		2026-11-28 00:00:00	1000	0	0			601 W Monroe St		Springfield	IL	62704     	1A							  	          	False		False
+6727123	34699	1030832		Ameren Illinois		2026-11-28 00:00:00	1000	0	0			PO Box 66892		St Louis	MO	63166     	1A							  	          	False		False
+6727124	34699	1030832		Save Our Local Businesses Illinois PAC		2026-11-28 00:00:00	5000	0	0			110 N. Carpenter St.		Chicago	IL	60607     	2A							  	          	False		False
+6727125	34699	1030832		Illinois Beef Association		2026-11-28 00:00:00	1000	0	0			2060 W Iles	Suite B	Springfield	IL	62704     	2A							  	          	False		False
+6727126	39860	1030833		Williams	Tonnette	2026-11-30 00:00:00	2700	0	0	Owner	Self	505 N LAKE SHORE DR		Chicago	IL	60611     	1A							  	          	False		False
+6727127	39860	1030833		MCGRAW	MICHAEL	2026-11-30 00:00:00	2025	0	0			5305 SUMTER LANE		Springfield	IL	62711     	1A							  	          	False		False
+6727128	39860	1030833		OMAKIN RESTAURANTS LLC		2026-11-30 00:00:00	8100	0	0			9624 SOUTH CICERO AVENUE 305		Oak Lawn	IL	60453     	1A							  	          	False		False
+6727129	560	1030834		Catholic and Community CU		2026-12-03 00:00:00	1200	0	0			1109 Hartman Lane		Shiloh	IL	62221     	1A							  	          	False		False
+6727130	560	1030834		Northwest Illinois Chapter of Credit Unions		2026-12-03 00:00:00	2000	0	0			204 N. Jackson St.		Morrison	IL	61270     	1A							  	          	False		False
+6727131	25018	1030835		McKeever	Lester	2026-12-02 00:00:00	1000	0	0	Retired	Retired	4950 S Chicago Beach Dr, Apt 9A		Chicago	IL	60615     	1A							  	          	False		False
+6727132	25902	1030836		KOCHA	BART J.	2026-11-27 00:00:00	1000	0	0	CONSULTANT	SELF-EMPLOYED	2420 PARTRIDGE WOODS COURT		BURLINGTON	WI	53105     	1A							  	          	False		False
+6727133	32821	1030837		Carpentry Advancement Political Action Committee Fund		2026-12-03 00:00:00	1000	0	0			12 East Erie Street		Chicago	IL	606112796 	2A							  	          	False		False
+6727134	35843	1030839		IL Health Care Assn.		2026-12-03 00:00:00	1000	0	0			1029 S. 4th Street		Springfield	IL	62703     	1A							  	          	False		False
+6727135	671	1030840		Lahood for congress	Lahood	2026-07-15 00:00:00	5000	5000	0			PO BOX 10735		Peoria	IL	61612     	1A							  	          	False		False
+6727136	671	1030840		Chesney for Illinois		2026-07-29 00:00:00	550	550	0			PO Box 633		Freeport	IL	61032     	1A							  	          	False		False
+6727137	185	1030841		Northwest Suburban Teachers Union, Local 1211, dues		2026-12-02 00:00:00	8480.5	0	0			Steve Elza, Pres.	2010 E Algonquin Rd Ste 214	Schaumburg	IL	60173-4191	1A							  	          	False		False
+6727138	185	1030841		Cook Co. College Teachers Union, #1600, dues		2026-12-02 00:00:00	13205.5	0	0			Anthony Johnston, Pres.	1901 W Carroll Ave, Suite 200	Chicago	IL	60612     	1A							  	          	False		False
+6727139	185	1030841		Peoria Fed. of Support Staff, IFT Local 6099, dues		2026-12-02 00:00:00	1029	0	0			Holly Hasty, Pres.	607 W Forrest Lawn Ave	Peoria	IL	61615     	1A							  	          	False		False
+6727140	185	1030841		Graduate Employees' Org., IFT Local 6300, dues		2026-12-02 00:00:00	3174.5	0	0			Suzanne Basson, Pres.	513 S Prairie St	Champaign	IL	61820     	1A							  	          	False		False
+6727141	185	1030841		Harlem Fed. of Teachers, IFT Local 540, dues		2026-12-02 00:00:00	2593.5	0	0			Elana Schelling-Tufte, Pres.	3101 E State St	Rockford	IL	61108-1801	1A							  	          	False		False
+6727142	185	1030841		Lake County Fed. of Teachers, IFT Local 504, dues		2026-12-02 00:00:00	39098.5	0	0			Andrew Friedlieb, Pres.	248 Ambrogio Dr.	Gurnee	IL	60031-3373	1A							  	          	False		False
+6727143	185	1030841		Granite City Fed. of Teachers, IFT Local 743, dues		2026-12-02 00:00:00	1312.5	0	0			Charles Noud, Pres.	2020 Johnson Rd	Granite City	IL	62040-3956	1A							  	          	False		False
+6727144	185	1030841		Cahokia Fed. of Teachers, Local 1272, dues		2026-12-02 00:00:00	1249.5	0	0			Wendy Lochmann, Pres.	302 Wadsworth St	Collinsville	IL	62234-4033	1A							  	          	False		False
+6727145	185	1030841		Chicago Teachers Union, IFT Local 1, dues		2026-12-02 00:00:00	94475.5	0	0			Stacy Davis Gates, Pres.	1901 W. Carroll Ave.	Chicago	IL	60612     	1A							  	          	False		False
+6727146	185	1030841		UIC United Faculty, IFT Local 6456, dues		2026-12-02 00:00:00	6401.5	0	0			Aaron Krall, Pres.	815 W Van Buren, Ste 203	Chicago	IL	60607     	1A							  	          	False		False
+6727147	185	1030841		Peoria Fed. of Teachers, IFT Local 780, dues		2026-12-02 00:00:00	3223.5	0	0			Leslie Danage, Pres.	223 E Gift Ave	Peoria	IL	61603     	1A							  	          	False		False
+6727148	185	1030841		DeKalb UD #428 Teachers, IFT Local 4328, dues		2026-12-02 00:00:00	3787	0	0			Dina Sweet, Pres.	641 Kenwood Ct	Dekalb	IL	60115     	1A							  	          	False		False
+6727149	185	1030841		College of Lake County, IFT Local 2394, dues		2026-12-02 00:00:00	1386	0	0			Kimberly Boyke, Pres.	303 Mainsail Dr	Grayslake	IL	60030     	1A							  	          	False		False
+6727150	185	1030841		Quincy Fed. of Teachers., IFT Local 809, dues		2026-12-02 00:00:00	1599.5	0	0			Stacie Niffen, Pres.	827 Santa Maria Dr	Quincy	IL	62305-4560	1A							  	          	False		False
+6727151	185	1030841		SWIFT, IFT Local 6600, dues		2026-12-02 00:00:00	2817.5	0	0			Lee Ann Gemmingen, Pres.	4 Executive Dr	Fairview Heights	IL	62208-1361	1A							  	          	False		False
+6727152	185	1030841		West Suburban Teachers Union, IFT Local 571, dues		2026-12-02 00:00:00	18952.5	0	0			Kyle Stern, Pres.	500 Oakmont Ln.	Westmont	IL	60559     	1A							  	          	False		False
+6727153	185	1030841		Champaign Fed. of Teachers, IFT Local 1925, dues		2026-12-02 00:00:00	3132.5	0	0			Lisa Milkereit, Pres.	1130 Baytowne Dr Apt 16	Champaign	IL	61822     	1A							  	          	False		False
+6727154	185	1030841		E. St. Louis Fed. of Teachers, IFT Local 1220, dues		2026-12-02 00:00:00	2061.5	0	0			Terry Turley, Pres.	3813 Bunkum Rd	E St Louis	IL	62204-3047	1A							  	          	False		False
+6727155	35786	1030842		AirBNB, INC		2026-12-01 00:00:00	1000	1000	0			888 Brannan St	Fl 4	San Francisco	CA	94103-5070	1A							  	          	False		False
+6727156	35786	1030842		Amazon.com Services LLC		2026-12-01 00:00:00	2000	6500	0			205 Pennsylvania Ave SE		Washington	DC	20003-1164	1A							  	          	False		False
+6727157	35786	1030842		Prarie Band Potawatomi Nation		2026-12-01 00:00:00	2500	2500	0			16281 Q Rd		Mayetta	KS	66509-8970	1A							  	          	False		False
+6727158	35786	1030842		Sacks	Michael J	2026-12-01 00:00:00	7300	7300	0	CEO	Grosvenor Capital Management	209 E Lake Shore Dr	Apt 11E	Chicago	IL	60611-1307	1A							  	          	False		False
+6727159	35786	1030842		Save Our Local Businesses Illinois PAC ID#39860		2026-12-01 00:00:00	5000	5000	0			110 N Carpenter St		Chicago	IL	60607-4106	2A							  	          	False		False
+6727160	34345	1030844		UFCW Local 881 PAC		2026-11-27 00:00:00	1000	1000	0			1350 E Touhy Ave	Ste 300E	Des Plaines	IL	60018-3342	2A							  	          	False		False
+6727161	37143	1030845		Chicago Democratic Socialists of America		2026-12-03 00:00:00	1000	0	0			3411 W Diversey Avenue, #7		Chicago	IL	60647     	1A							  	          	False		False
+6727162	41429	1030846		815 Entertainment, LLC		2026-12-03 00:00:00	5000	0	0			7801 E. State Street		Rockford	IL	61108     	1A							  	          	False		False
+6727163	7463	1030847		Uihlein	Elizabeth	2026-12-03 00:00:00	7300	7300	0	President  and  CEO	Uline	1396 N Waukegan Rd		Lake Forest	IL	60045-1147	1A	Contribution						  	          	False		False
+6727164	7463	1030847		Uihlein	Richard	2026-12-03 00:00:00	7300	7300	0	Chairman of Board	Uline	PO Box 52		Lake Bluff	IL	60044-0052	1A	Contribution						  	          	False		False
+6727165	553	1030848		Comcast		2026-12-03 00:00:00	1500	0	0			1701 JFK Blvd.		Philadelphia	PA	19103     	1A							  	          	False		False
+6727166	23671	1030849		Illinois Federation of Teachers		2026-12-03 00:00:00	1051	0	0			500 Oakmont Lane		Westmont	IL	60559-5520	4A	Rebate						  	          	False		False
+6727167	23671	1030849		Illinois Federation of Teachers		2026-12-03 00:00:00	3314.5	0	0			500 Oakmont Lane		Westmont	IL	60559-5520	4A	Rebate						  	          	False		False
+6727168	38592	1030850		Long	Erik	2026-12-03 00:00:00	1000	0	0	Owner	Walsh, Long Co., Inc.	24 S Sleight St		Naperville	IL	60540     	1A							  	          	False		False
+6727169	38592	1030850		Connors	Tom	2026-12-03 00:00:00	1500	0	0	Retired	Retired	23W380 Foxwood Ct		Naperville	IL	60540     	1A							  	          	False		False
+6727170	38592	1030850		Suen	Cheing-Mei	2026-12-03 00:00:00	1500	0	0	Retired	Retired	1908 Morgan Cr		Naperville	IL	60565     	1A							  	          	False		False
+6727171	38592	1030850		Ryan	Nick	2026-12-03 00:00:00	1000	0	0	Real Estate	Marquette Management	855 Mobile Ct		Naperville	IL	60540     	1A							  	          	False		False
+6727172	38592	1030850		Zangler	Tony	2026-12-03 00:00:00	2000	0	0	Manager	Real T Properties	946 Ogden Ave		Downers Grove	IL	60515     	1A							  	          	False		False
+6727173	38592	1030850		Valley Insurance Group		2026-12-03 00:00:00	5000	0	0			1823 Centre Point Cir	Suite 101	Naperville	IL	60563     	1A							  	          	False		False
+6727174	20086	1030851		CVS Pharmacy, Inc		2026-11-30 00:00:00	1500	0	0			1 CVS Drive		Woodstock	RI	02895     	1A							  	          	False		False
+6727175	20086	1030851		Amazon.com Services LLC		2026-11-30 00:00:00	2000	0	0			PO Box 80683		Seattle	WA	98108     	1A							  	          	False		False
+6727176	20086	1030851		CAR of Illinois		2026-11-30 00:00:00	5000	0	0			PO Box 3045		Springfield	IL	62708     	2A							  	          	False		False
+6727177	20086	1030851		Maxim Healthcare Services, Inc. Political Action Committee		2026-11-30 00:00:00	1000	0	0			7227 Lee DeForest Dr		Columbia	MD	21046     	2A							  	          	False		False
+6727178	37001	1030852		Friends of Jawaharial Willliams		2026-07-01 00:00:00	300	300	0			1648 W Warren		Chicago	IL	60612     	2A							  	          	False		False
+6727179	37001	1030852		Gary	Thomas	2026-07-06 00:00:00	500	500	0			1192 Clarence Ave Unit 7		Oak Park	IL	60304     	1A							  	          	False		False
+6727180	37001	1030852		Lee	Jason	2026-07-23 00:00:00	85	255	0			1724 Montrose		Houston	TX	77006     	1A							  	          	False		False
+6727181	37001	1030852		Tenner	Sean	2026-07-28 00:00:00	500	600	0	Consultant	KNI Communications	4802 N. Broadway Ave. 200		Chicago	IL	60640     	1A							  	          	False		False
+6727182	37001	1030852		Act Blue		2026-08-03 00:00:00	250	250	0			366 Summer Street		Somerville	MA	02144     	4A	overcharge returned by Act Blue						  	          	False		False
+6727183	37001	1030852		Tenner	Sean	2026-08-10 00:00:00	100	600	0	Consultant	KNI Communications	4802 N. Broadway Ave. 200		Chicago	IL	60640     	1A							  	          	False		False
+6727184	37001	1030852		Griffin	Jacob	2026-08-10 00:00:00	300	300	0			10 E Ontario 1411		Chicago	IL	60611     	1A							  	          	False		False
+6727185	37001	1030852		Rutherford	Caroline	2026-08-10 00:00:00	250	500	0			225 N Columbus Dr		Chicago	IL	60601     	1A							  	          	False		False
+6727186	37001	1030852		Rutherford	Caroline	2026-08-10 00:00:00	250	500	0			225 N Columbus Dr		Chicago	IL	60601     	1A							  	          	False		False
+6727187	37001	1030852		Sigcho	Byron	2026-08-11 00:00:00	250	250	0			1901 W 21st St		Chicago	IL	60608     	1A							  	          	False		False
+6727188	37001	1030852		Lee	Jason	2026-08-23 00:00:00	85	255	0			1724 Montrose		Houston	TX	77006     	1A							  	          	False		False
+6727189	37001	1030852		Mandera	Perry	2026-08-26 00:00:00	1500	1500	0	Logistics and Transportation	The Custom Companies, Inc.	135 N Railroad Ave		Northlake	IL	60164     	1A							  	          	False		False
+6727190	37001	1030852		Lee	Jason	2026-09-23 00:00:00	85	255	0			1724 Montrose		Houston	TX	77006     	1A							  	          	False		False
+6727191	37001	1030852		CTU PAC		2026-07-19 00:00:00	3920	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	School Board petitions	Senior Wizdom Consulting		5833 W Race Avenue		Chicago	IL	60644     	False		False
+6727192	37001	1030852		CTU PAC		2026-09-01 00:00:00	2050	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Steve Fine		55 W Jackson #1550		Chicago	IL	60604     	False		False
+6727193	37001	1030852		CTU PAC		2026-09-01 00:00:00	5880	11850	0			1901 W Carroll Ave		Chicago	IL	60612     	5A	Legal services	Law Office of Ed Mullen		1505 W Morse Ave		Chicago	IL	60626     	False		False
+6727194	37001	1030852		Our Schools PAC		2026-09-07 00:00:00	2750	2750	0			53 W Jackson Blvd	Suite 1550	Chicago	IL	60604     	5A	Contractual - campaign staffing	Bernadel	Paule	3427 West Adams Street		Chicago	IL	60624     	False		False
+6727195	28444	1030853		Illinois Hospital Association PAC		2026-12-02 00:00:00	2500	0	0			700 South Second Street		Springfield	IL	62704     	2A							  	          	False		False
