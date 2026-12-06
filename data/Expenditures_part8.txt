@@ -1,4 +1,4 @@
-edford Park	IL	60499     	8B	Fuel			False	False	False		False
+ark	IL	60499     	8B	Fuel			False	False	False		False
 4584253	10	926756	0	Giordano's of Midway		2024-04-02 00:00:00	41.79	253.99	6314 South Cicero Avenue		Chicago	IL	60638     	8B	Food			False	False	False		False
 4584254	10	926756	0	Speedway		2024-04-02 00:00:00	110.24	553.98	1300 West Normantown		Romeoville	IL	60446     	8B	Fuel			False	False	False		False
 4584255	10	926756	0	The Home Depot		2024-04-02 00:00:00	84.39	353.43	7200 South Cicero Avenue		Bedford Park	IL	60638     	8B	Supplies			False	False	False	United States of America	False
@@ -353134,9 +353134,9 @@ edford Park	IL	60499     	8B	Fuel			False	False	False		False
 4948167	1206	1023014	0	Friends for Tony DelGiorno		2026-08-04 00:00:00	1500	1500	1421 S Lowell		Springfield	IL	62704     	6B	Contribution			False	False	False		False
 4948168	1206	1023014	0	Friends of Linda Curtin		2026-09-29 00:00:00	500	500	1758 E 1685 North Rd.		Taylorville	IL	62568     	6B	Contribution			False	False	False		False
 4948169	1206	1023014	0	Committee to Elect Kelly Warden Cass Co. Treasurer		2026-09-29 00:00:00	500	500	21 Walker Ave.		Beardstown	IL	62618     	6B	Contribution			False	False	False		False
-4948170	23668	1023015	0	MASSALONE	ANNA	2026-08-07 00:00:00	300	300				IL	          	8B	Fund raising - food			False	False	False		False
+4948170	23668	1023015	0	MASSALONE	ANNA	2026-08-07 00:00:00	300	300				IL	          	8B	Fund raising - food			False	False	True		False
 4948171	708	1023018	0	Citizens for Dan Ugaste		2026-09-09 00:00:00	1000	1000	399 Southampton		Geneva	IL	60134-2565	6B	Contribution			False	False	False		False
-4948172	25424	1023024	0	Hendrickson	Dan	2026-04-13 00:00:00	500	500	325 Mohawk Drive		Bourbonnais	IL	60914     	6B	Contribution			False	False	False		False
+4948172	25424	1023024	0	Hendrickson	Dan	2026-04-13 00:00:00	500	500	325 Mohawk Drive		Bourbonnais	IL	60914     	6B	Contribution			False	False	True		False
 4948173	13309	1023026	0	Citizens for Giannoulias		2026-07-28 00:00:00	50000	50000	c/o P2 Consulting	22 W Washington St	Chicago	IL	60680-8588	6B	Contribution			False	False	False		False
 4948174	13309	1023026	0	Citizens for Mike Coffey		2026-07-24 00:00:00	2500	2500	1604 Hubbard Lane		Springfield	IL	62704     	6B	Contribution			False	False	False		False
 4948175	13309	1023026	0	Friends of Kam Buckner		2026-09-08 00:00:00	40000	40000	P.O. Box 53528		Chicago	IL	60653     	6B	Contribution			False	False	False		False
@@ -386926,46 +386926,46 @@ edford Park	IL	60499     	8B	Fuel			False	False	False		False
 4981958	13639	1027007	0	Steven's Family Restaurant		2026-07-19 00:00:00	47.58	162.4	2393 63 Street		Woodridge	IL	60517     	8B	Meeting			False	False	False		False
 4981959	13639	1027007	0	Steven's Family Restaurant		2026-08-19 00:00:00	42.26	162.4	2393 63 Street		Woodridge	IL	60517     	8B	Meeting			False	False	False		False
 4981960	13639	1027007	0	Steven's Family Restaurant		2026-08-29 00:00:00	72.56	162.4	2393 63 Street		Woodridge	IL	60517     	8B	Meeting			False	False	False		False
-4981961	25659	1027009	0	Ugaste	Dan	2026-09-30 00:00:00	3	0	399 Southampton		Geneva	IL	60134     	8B	Tolls			False	False	False		False
-4981962	25659	1027009	0	Ugaste	Dan	2026-09-30 00:00:00	608	0	399 Southampton		Geneva	IL	60134     	8B	Mileage			False	False	False		False
-4981963	25659	1027009	0	Dowling	Karen	2026-08-17 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	False		False
-4981964	25659	1027009	0	Dowling	Karen	2026-09-28 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	False		False
-4981965	25659	1027009	0	A!A Services		2026-09-28 00:00:00	226.82	0	8148 Solutions Center		Chicago	IL	60677     	8B	Promotional Items			False	False	False		False
-4981966	25659	1027009	0	Back The Blue		2026-09-30 00:00:00	250	0	1412 Griffin St E		Dallas	TX	75215     	8B	Event Sponsor			False	False	False		False
-4981967	25659	1027009	0	CASA Kane Country		2026-09-01 00:00:00	310.5	0	310 S. Campbell St		Geneva	IL	60134     	8B	Sponsorship			False	False	False		False
-4981968	25659	1027009	0	Chicago Chop House		2026-07-28 00:00:00	446.53	0	60 W. Ontario St		Chicago	IL	60654     	8B	Meals			False	False	False		False
-4981969	25659	1027009	0	Chicago John Dineen Lodge #7		2026-09-03 00:00:00	850	0	1412 W. Washington Blvd		Chicago	IL	60607     	8B	Event Sponsor			False	False	False		False
-4981970	25659	1027009	0	Deluxe		2026-08-28 00:00:00	263.45	0	PO Box 818094		Cleveland	OH	44181     	8B	checks			False	False	False		False
-4981971	25659	1027009	0	ECSC 333 LLC		2026-07-21 00:00:00	1225	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
-4981972	25659	1027009	0	ECSC 333 LLC		2026-07-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
-4981973	25659	1027009	0	ECSC 333 LLC		2026-08-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
-4981974	25659	1027009	0	Elect Inc.		2026-09-10 00:00:00	1750	0	PO Box 2		Elmhurst	IL	60126     	8B	Consulting			False	False	False		False
-4981975	25659	1027009	0	FedEx Office		2026-08-31 00:00:00	250.94	0	330 N. Randall Road		Batavia	IL	60510     	8B	printing			False	False	False		False
-4981976	25659	1027009	0	GoDaddy		2026-08-05 00:00:00	227.76	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Subscription			False	False	False		False
-4981977	25659	1027009	0	GoDaddy		2026-08-17 00:00:00	73.36	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Software			False	False	False		False
-4981978	25659	1027009	0	Illinois Family Institute		2026-07-30 00:00:00	250	0	PO Box 878		Tinley Park	IL	60477     	8B	Contribution			False	False	False		False
-4981979	25659	1027009	0	Kane County 4-H Foundation		2026-07-19 00:00:00	933	0	535 Randall Road		St. Charles	IL	60174     	8B	Donation			False	False	False		False
-4981980	25659	1027009	0	Kane County Republican Central Committee		2026-08-11 00:00:00	257.8	0	PO Box 648		Geneva	IL	60134     	6B	Sponsorship			False	False	False		False
-4981981	25659	1027009	0	M3 Strategies		2026-09-16 00:00:00	4239.09	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Marketing			False	False	False		False
-4981982	25659	1027009	0	M3 Strategies		2026-09-24 00:00:00	10200	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Professional Fees			False	False	False		False
-4981983	25659	1027009	0	Office Max		2026-07-09 00:00:00	63.35	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
-4981984	25659	1027009	0	Office Max		2026-08-21 00:00:00	50.64	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
-4981985	25659	1027009	0	Office Max		2026-09-26 00:00:00	40.53	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
-4981986	25659	1027009	0	Pollyanna Brewing Co.		2026-07-07 00:00:00	100	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	False		False
-4981987	25659	1027009	0	Pollyanna Brewing Co.		2026-09-10 00:00:00	221.53	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	False		False
-4981988	25659	1027009	0	Premier Mailing & Printing		2026-09-10 00:00:00	1192.93	0	37 D Stonehill Rd		Oswego	IL	60543     	8B	Mailing			False	False	False		False
-4981989	25659	1027009	0	Regal Polling		2026-07-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
-4981990	25659	1027009	0	Regal Polling		2026-08-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
-4981991	25659	1027009	0	Regal Polling		2026-09-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
-4981992	25659	1027009	0	Regal Polling		2026-09-15 00:00:00	264	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
-4981993	25659	1027009	0	Storage Mart		2026-07-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
-4981994	25659	1027009	0	Storage Mart		2026-08-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
-4981995	25659	1027009	0	Storage Mart		2026-09-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
-4981996	25659	1027009	0	USPS		2026-09-01 00:00:00	328	0	26 S 3rd St.		Geneva	IL	          	8B	Postage			False	False	False		False
-4981997	25659	1027009	0	Verizon		2026-07-19 00:00:00	60.42	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
-4981998	25659	1027009	0	Verizon		2026-08-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
-4981999	25659	1027009	0	Verizon		2026-09-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
-4982000	25659	1027009	0	Win Red		2026-09-30 00:00:00	232.12	0	1776 Wilson Blvd Ste 530		Arlington	VA	22209     	8B	Credit Card Fees			False	False	False		False
+4981961	25659	1027009	0	Ugaste	Dan	2026-09-30 00:00:00	3	0	399 Southampton		Geneva	IL	60134     	8B	Tolls			False	False	True		False
+4981962	25659	1027009	0	Ugaste	Dan	2026-09-30 00:00:00	608	0	399 Southampton		Geneva	IL	60134     	8B	Mileage			False	False	True		False
+4981963	25659	1027009	0	Dowling	Karen	2026-08-17 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	True		False
+4981964	25659	1027009	0	Dowling	Karen	2026-09-28 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	True		False
+4981965	25659	1027009	0	A!A Services		2026-09-28 00:00:00	226.82	0	8148 Solutions Center		Chicago	IL	60677     	8B	Promotional Items			False	False	True		False
+4981966	25659	1027009	0	Back The Blue		2026-09-30 00:00:00	250	0	1412 Griffin St E		Dallas	TX	75215     	8B	Event Sponsor			False	False	True		False
+4981967	25659	1027009	0	CASA Kane Country		2026-09-01 00:00:00	310.5	0	310 S. Campbell St		Geneva	IL	60134     	8B	Sponsorship			False	False	True		False
+4981968	25659	1027009	0	Chicago Chop House		2026-07-28 00:00:00	446.53	0	60 W. Ontario St		Chicago	IL	60654     	8B	Meals			False	False	True		False
+4981969	25659	1027009	0	Chicago John Dineen Lodge #7		2026-09-03 00:00:00	850	0	1412 W. Washington Blvd		Chicago	IL	60607     	8B	Event Sponsor			False	False	True		False
+4981970	25659	1027009	0	Deluxe		2026-08-28 00:00:00	263.45	0	PO Box 818094		Cleveland	OH	44181     	8B	checks			False	False	True		False
+4981971	25659	1027009	0	ECSC 333 LLC		2026-07-21 00:00:00	1225	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	True		False
+4981972	25659	1027009	0	ECSC 333 LLC		2026-07-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	True		False
+4981973	25659	1027009	0	ECSC 333 LLC		2026-08-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	True		False
+4981974	25659	1027009	0	Elect Inc.		2026-09-10 00:00:00	1750	0	PO Box 2		Elmhurst	IL	60126     	8B	Consulting			False	False	True		False
+4981975	25659	1027009	0	FedEx Office		2026-08-31 00:00:00	250.94	0	330 N. Randall Road		Batavia	IL	60510     	8B	printing			False	False	True		False
+4981976	25659	1027009	0	GoDaddy		2026-08-05 00:00:00	227.76	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Subscription			False	False	True		False
+4981977	25659	1027009	0	GoDaddy		2026-08-17 00:00:00	73.36	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Software			False	False	True		False
+4981978	25659	1027009	0	Illinois Family Institute		2026-07-30 00:00:00	250	0	PO Box 878		Tinley Park	IL	60477     	8B	Contribution			False	False	True		False
+4981979	25659	1027009	0	Kane County 4-H Foundation		2026-07-19 00:00:00	933	0	535 Randall Road		St. Charles	IL	60174     	8B	Donation			False	False	True		False
+4981980	25659	1027009	0	Kane County Republican Central Committee		2026-08-11 00:00:00	257.8	0	PO Box 648		Geneva	IL	60134     	6B	Sponsorship			False	False	True		False
+4981981	25659	1027009	0	M3 Strategies		2026-09-16 00:00:00	4239.09	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Marketing			False	False	True		False
+4981982	25659	1027009	0	M3 Strategies		2026-09-24 00:00:00	10200	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Professional Fees			False	False	True		False
+4981983	25659	1027009	0	Office Max		2026-07-09 00:00:00	63.35	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	True		False
+4981984	25659	1027009	0	Office Max		2026-08-21 00:00:00	50.64	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	True		False
+4981985	25659	1027009	0	Office Max		2026-09-26 00:00:00	40.53	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	True		False
+4981986	25659	1027009	0	Pollyanna Brewing Co.		2026-07-07 00:00:00	100	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	True		False
+4981987	25659	1027009	0	Pollyanna Brewing Co.		2026-09-10 00:00:00	221.53	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	True		False
+4981988	25659	1027009	0	Premier Mailing & Printing		2026-09-10 00:00:00	1192.93	0	37 D Stonehill Rd		Oswego	IL	60543     	8B	Mailing			False	False	True		False
+4981989	25659	1027009	0	Regal Polling		2026-07-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	True		False
+4981990	25659	1027009	0	Regal Polling		2026-08-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	True		False
+4981991	25659	1027009	0	Regal Polling		2026-09-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	True		False
+4981992	25659	1027009	0	Regal Polling		2026-09-15 00:00:00	264	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	True		False
+4981993	25659	1027009	0	Storage Mart		2026-07-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	True		False
+4981994	25659	1027009	0	Storage Mart		2026-08-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	True		False
+4981995	25659	1027009	0	Storage Mart		2026-09-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	True		False
+4981996	25659	1027009	0	USPS		2026-09-01 00:00:00	328	0	26 S 3rd St.		Geneva	IL	          	8B	Postage			False	False	True		False
+4981997	25659	1027009	0	Verizon		2026-07-19 00:00:00	60.42	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	True		False
+4981998	25659	1027009	0	Verizon		2026-08-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	True		False
+4981999	25659	1027009	0	Verizon		2026-09-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	True		False
+4982000	25659	1027009	0	Win Red		2026-09-30 00:00:00	232.12	0	1776 Wilson Blvd Ste 530		Arlington	VA	22209     	8B	Credit Card Fees			False	False	True		False
 4982001	19263	1027010	0	ADP Payroll Services		2026-07-10 00:00:00	140.98	845.88	209 W Jackson Blvd		Chicago	IL	60606-6907	8B	Fees			False	False	False		False
 4982002	19263	1027010	0	ADP Payroll Services		2026-07-24 00:00:00	140.98	845.88	209 W Jackson Blvd		Chicago	IL	60606-6907	8B	Fees			False	False	False		False
 4982003	19263	1027010	0	ADP Payroll Services		2026-08-07 00:00:00	140.98	845.88	209 W Jackson Blvd		Chicago	IL	60606-6907	8B	Fees			False	False	False		False
@@ -400140,3 +400140,54 @@ edford Park	IL	60499     	8B	Fuel			False	False	False		False
 4995182	37001	1030852	0	Streamyard		2026-09-08 00:00:00	88.99	266.97	2810 N Church St		Wilmington	DE	19802     	8B	FB Lives			False	False	False		False
 4995183	37001	1030852	0	Dropbox		2026-09-11 00:00:00	207	207	333 Brannan St		San Francisco	CA	94107     	8B	Media storage (yearly)			False	False	False		False
 4995184	37001	1030852	0	Caruthers	Isaac	2026-07-13 00:00:00	500	500	5833  W Race Ave		Chicago	IL	60644     	8B	Field operations			False	False	False		False
+4995185	18004	1030854	0	ACT Blue - Illinois		2023-09-20 00:00:00	75.05	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
+4995186	18004	1030854	0	ACT Blue - Illinois		2023-08-23 00:00:00	108.63	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
+4995187	18004	1030854	0	ACT Blue - Illinois		2023-09-27 00:00:00	227.13	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
+4995188	18004	1030854	0	Committtee To Elect Howard B. Brookins, Jr.		2023-09-30 00:00:00	10000	10000	9011 South Ashland Av	B	Chicago	IL	60628     	8B	Donation			False	False	False		False
+4995189	18004	1030855	0	Wright Way LLC		2023-12-19 00:00:00	1560	1560				IL	          	8B	Fund raising - food			False	False	False		False
+4995190	18004	1030855	0	EliYahh	Ysr’Al	2023-12-19 00:00:00	510	510	1350 Ring Rd	907	Calumet City	IL	60409     	8B	Petitions			False	False	False		False
+4995191	18004	1030855	0	Tucker	Dane	2023-10-12 00:00:00	1000	1000	10417 South Church		Chiicago	IL	60628     	8B	Petitions			False	False	False		False
+4995192	18004	1030855	0	Green, Jr	Fred	2023-12-19 00:00:00	250	250	18225 Locust		Lansing	IL	60438     	8B	Fund raising - entertainment			False	False	False		False
+4995193	23668	1030869	0	MASSALONE	ANNA	2026-08-07 00:00:00	300	300	104 W 3RD ST		ALTON	IL	62002     	8B	Fund raising - food			False	False	False		False
+4995194	25659	1030889	0	Ugaste	Dan	2026-09-30 00:00:00	3	0	399 Southampton		Geneva	IL	60134     	8B	Tolls			False	False	False		False
+4995195	25659	1030889	0	Ugaste	Dan	2026-09-30 00:00:00	608	0	399 Southampton		Geneva	IL	60134     	8B	Mileage			False	False	False		False
+4995196	25659	1030889	0	Dowling	Karen	2026-08-17 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	False		False
+4995197	25659	1030889	0	Dowling	Karen	2026-09-28 00:00:00	500	0	406 Surrey Wood Drive		St. Charles	IL	60174     	8B	Consulting			False	False	False		False
+4995198	25659	1030889	0	A!A Services		2026-09-28 00:00:00	226.82	0	8148 Solutions Center		Chicago	IL	60677     	8B	Promotional Items			False	False	False		False
+4995199	25659	1030889	0	Back The Blue		2026-09-30 00:00:00	250	0	1412 Griffin St E		Dallas	TX	75215     	8B	Event Sponsor			False	False	False		False
+4995200	25659	1030889	0	CASA Kane Country		2026-09-01 00:00:00	310.5	0	310 S. Campbell St		Geneva	IL	60134     	8B	Sponsorship			False	False	False		False
+4995201	25659	1030889	0	Chicago Chop House		2026-07-28 00:00:00	446.53	0	60 W. Ontario St		Chicago	IL	60654     	8B	Meals			False	False	False		False
+4995202	25659	1030889	0	Chicago John Dineen Lodge #7		2026-09-03 00:00:00	850	0	1412 W. Washington Blvd		Chicago	IL	60607     	8B	Event Sponsor			False	False	False		False
+4995203	25659	1030889	0	Deluxe		2026-08-28 00:00:00	263.45	0	PO Box 818094		Cleveland	OH	44181     	8B	checks			False	False	False		False
+4995204	25659	1030889	0	ECSC 333 LLC		2026-07-21 00:00:00	1225	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
+4995205	25659	1030889	0	ECSC 333 LLC		2026-07-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
+4995206	25659	1030889	0	ECSC 333 LLC		2026-08-31 00:00:00	875	0	333 N. Randall Road		St. Charles	IL	60174     	8B	Rent			False	False	False		False
+4995207	25659	1030889	0	Elect Inc.		2026-09-10 00:00:00	1750	0	PO Box 2		Elmhurst	IL	60126     	8B	Consulting			False	False	False		False
+4995208	25659	1030889	0	FedEx Office		2026-08-31 00:00:00	250.94	0	330 N. Randall Road		Batavia	IL	60510     	8B	printing			False	False	False		False
+4995209	25659	1030889	0	GoDaddy		2026-08-05 00:00:00	227.76	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Subscription			False	False	False		False
+4995210	25659	1030889	0	GoDaddy		2026-08-17 00:00:00	73.36	0	2155 GoDaddy Way		Tempe	AZ	85284     	8B	Software			False	False	False		False
+4995211	25659	1030889	0	Illinois Family Institute		2026-07-30 00:00:00	250	0	PO Box 878		Tinley Park	IL	60477     	8B	Contribution			False	False	False		False
+4995212	25659	1030889	0	Kane County 4-H Foundation		2026-07-19 00:00:00	933	0	535 Randall Road		St. Charles	IL	60174     	8B	Donation			False	False	False		False
+4995213	25659	1030889	0	Kane County Republican Central Committee		2026-08-11 00:00:00	257.8	0	PO Box 648		Geneva	IL	60134     	6B	Sponsorship			False	False	False		False
+4995214	25659	1030889	0	M3 Strategies		2026-09-16 00:00:00	4239.09	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Marketing			False	False	False		False
+4995215	25659	1030889	0	M3 Strategies		2026-09-24 00:00:00	10200	0	6957 N. Oleander Ave		Chicago	IL	60631     	8B	Professional Fees			False	False	False		False
+4995216	25659	1030889	0	Office Max		2026-07-09 00:00:00	63.35	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
+4995217	25659	1030889	0	Office Max		2026-08-21 00:00:00	50.64	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
+4995218	25659	1030889	0	Office Max		2026-09-26 00:00:00	40.53	0	321 N. Randal Road		Batavia	IL	60510     	8B	Office Supplies			False	False	False		False
+4995219	25659	1030889	0	Pollyanna Brewing Co.		2026-07-07 00:00:00	100	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	False		False
+4995220	25659	1030889	0	Pollyanna Brewing Co.		2026-09-10 00:00:00	221.53	0	106 S. Riverside Ave		St. Charles	IL	60174     	8B	Fundraising cost			False	False	False		False
+4995221	25659	1030889	0	Premier Mailing & Printing		2026-09-10 00:00:00	1192.93	0	37 D Stonehill Rd		Oswego	IL	60543     	8B	Mailing			False	False	False		False
+4995222	25659	1030889	0	Regal Polling		2026-07-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
+4995223	25659	1030889	0	Regal Polling		2026-08-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
+4995224	25659	1030889	0	Regal Polling		2026-09-01 00:00:00	1000	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
+4995225	25659	1030889	0	Regal Polling		2026-09-15 00:00:00	264	0	23915 Aero Ct		Plainfield	IL	60544     	8B	Consulting			False	False	False		False
+4995226	25659	1030889	0	Storage Mart		2026-07-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
+4995227	25659	1030889	0	Storage Mart		2026-08-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
+4995228	25659	1030889	0	Storage Mart		2026-09-01 00:00:00	140	0	2623 Lincoln Highway		St. Charles	IL	60175     	8B	Storage			False	False	False		False
+4995229	25659	1030889	0	USPS		2026-09-01 00:00:00	328	0	26 S 3rd St.		Geneva	IL	          	8B	Postage			False	False	False		False
+4995230	25659	1030889	0	Verizon		2026-07-19 00:00:00	60.42	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
+4995231	25659	1030889	0	Verizon		2026-08-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
+4995232	25659	1030889	0	Verizon		2026-09-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
+4995233	25659	1030889	0	Win Red		2026-09-30 00:00:00	232.12	0	1776 Wilson Blvd Ste 530		Arlington	VA	22209     	8B	Credit Card Fees			False	False	False		False
+4995234	25424	1030891	0	Jackie Haas for 79th State Rep		2026-06-24 00:00:00	500	500	162 Meadows Road S		Bourbonnais	IL	60914     	6B	Contribution			False	False	False		False
+4995235	25424	1030891	0	Hendrickson	Dan	2026-04-13 00:00:00	500	500	325 Mohawk Drive		Bourbonnais	IL	60914     	6B	Contribution			False	False	False		False

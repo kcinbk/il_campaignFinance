@@ -156172,29 +156172,29 @@ Chicago	IL	60607     	2A							  	          	False		False
 6076208	25532	900636		Craig Willert Consulting, Inc		2023-09-27 00:00:00	250	250	0			2207 W Belmont		Chicago	IL	60618     	1A							  	          	False		False
 6076209	25532	900636		Democrats for the Illinois House		2023-09-28 00:00:00	270.65	470.65	0			10055 W Roosevelt Road, Ste D		Westchester	IL	60154     	5A	Walk Cards	Forest Printing		7214 Madison St		Forest Park	IL	60130     	False		False
 6076210	25532	900636		Democrats for the Illinois House		2023-09-28 00:00:00	200	470.65	0			10055 W Roosevelt Road, Ste D		Westchester	IL	60154     	5A	Graphic Design	34 Publishing		315 E Burlington St, Unit E		Riverside	IL	60546     	False		False
-6076211	18004	900637		Pete’s Produce		2023-09-19 00:00:00	300	300	0			1411 W 87th #Street		Chicago	IL	60620     	1A							  	          	False		False
-6076212	18004	900637		A&H Mechanical		2023-09-19 00:00:00	500	500	0			1215 E 75th Street		Chicago	IL	60619     	1A							  	          	False		False
-6076213	18004	900637		Spirit Wrecking & Excavation		2023-09-19 00:00:00	1200	1200	0			8953 South Genoa Av		Chicago	IL	60620     	1A							  	          	False		False
-6076214	18004	900637		Maragos & Maragos, Ltd.		2023-09-19 00:00:00	1500	1500	0			208 South LaSalle Street		Chicago	IL	60604     	1A							  	          	False		False
-6076215	18004	900637		Custom Companies, Inc		2023-09-19 00:00:00	2500	2500	0			P.O. BOX 2850		Northlake	IL	60164     	1A							  	          	False		False
-6076216	18004	900637		Bell	Alvin	2023-09-19 00:00:00	1500	1500	0	Owner	BellCorp, Inc	1119 S Park Terrace Av		Chicago	IL	60605     	1A							  	          	False		False
-6076217	18004	900637		Powell	Lewis	2023-09-19 00:00:00	250	250	0			53 West Jackson Blvd	1222	Chicago	IL	60604-3577	1A							  	          	False		False
-6076218	18004	900637		Knight	Carlton	2023-09-19 00:00:00	200	200	0					Chicago	IL	60637-5047	1A							  	          	False		False
-6076219	18004	900637		silver	michael	2023-09-19 00:00:00	1000	1000	0			425 West Arlington Place		Chicago	IL	60614-2715	1A							  	          	False		False
-6076220	18004	900637		Akintonde	Jimmy	2023-09-19 00:00:00	500	500	0			7744 S Stoney Island Av		Chicago	IL	60649     	1A							  	          	False		False
-6076221	18004	900637		Davis	Will	2023-09-19 00:00:00	250	250	0			8242 S Anthony Av		Chicago	IL	60649     	1A							  	          	False		False
-6076222	18004	900637		Brown	Ken	2023-09-19 00:00:00	500	500	0			3506 Cornelius Dr		Bloomington	IL	61704     	1A							  	          	False		False
-6076223	18004	900637		Wuest	Jack	2023-09-19 00:00:00	500	500	0			1917 W Estes		Chicago	IL	60626     	1A							  	          	False		False
-6076224	18004	900637		Howard	Joel	2023-09-30 00:00:00	1000	1000	0		Retired	7250 South Calumet Av		Chicago	IL	60619     	1A							  	          	False		False
-6076225	18004	900637		Higglnbottom	Elzie	2023-09-30 00:00:00	1500	1500	0	President & CEO	East Lake Management	1927 N Burling St		Chicago	IL	60614     	1A							  	          	False		False
-6076226	18004	900637		Brooks	Melvin	2023-09-30 00:00:00	1000	1000	0	CEO	President’s Lounge	651 E 75th St		Chicago	IL	60619     	1A							  	          	False		False
-6076227	18004	900637		Gas Plus Corp		2023-09-30 00:00:00	1000	1000	0			1045 W 95th Street		Chicago	IL	60643     	1A							  	          	False		False
-6076228	18004	900637		Rhodes	Vanessa	2023-09-30 00:00:00	1000	1000	0	President	Twenty Eleven Construction	2532 W Warren Blvd		Chicago	IL	60612     	1A							  	          	False		False
-6076229	18004	900637		Stuttley	Michael	2023-09-30 00:00:00	500	500	0			18300 Dixie Hwy		Homewood	IL	60430     	1A							  	          	False		False
-6076230	18004	900637		Montgomery	James	2023-09-30 00:00:00	250	250	0			5490 S.  Southshore Dr	8S	Chicago	IL	60615     	1A							  	          	False		False
-6076231	18004	900637		Townsend	Lanell	2023-09-30 00:00:00	500	500	0			14046John Humphrey Dr		Orland Park	IL	60462     	1A							  	          	False		False
-6076232	18004	900637		Battieste	James	2023-09-20 00:00:00	300	300	0			7937 S Laflin		Chicago	IL	60620     	1A							  	          	False		False
-6076233	18004	900637		McLaurin	Zeb	2023-09-20 00:00:00	500	500	0			120 N Racine St	2nd Floor	Chicago	IL	60607     	1A							  	          	False		False
+6076211	18004	900637		Pete’s Produce		2023-09-19 00:00:00	300	300	0			1411 W 87th #Street		Chicago	IL	60620     	1A							  	          	True		False
+6076212	18004	900637		A&H Mechanical		2023-09-19 00:00:00	500	500	0			1215 E 75th Street		Chicago	IL	60619     	1A							  	          	True		False
+6076213	18004	900637		Spirit Wrecking & Excavation		2023-09-19 00:00:00	1200	1200	0			8953 South Genoa Av		Chicago	IL	60620     	1A							  	          	True		False
+6076214	18004	900637		Maragos & Maragos, Ltd.		2023-09-19 00:00:00	1500	1500	0			208 South LaSalle Street		Chicago	IL	60604     	1A							  	          	True		False
+6076215	18004	900637		Custom Companies, Inc		2023-09-19 00:00:00	2500	2500	0			P.O. BOX 2850		Northlake	IL	60164     	1A							  	          	True		False
+6076216	18004	900637		Bell	Alvin	2023-09-19 00:00:00	1500	1500	0	Owner	BellCorp, Inc	1119 S Park Terrace Av		Chicago	IL	60605     	1A							  	          	True		False
+6076217	18004	900637		Powell	Lewis	2023-09-19 00:00:00	250	250	0			53 West Jackson Blvd	1222	Chicago	IL	60604-3577	1A							  	          	True		False
+6076218	18004	900637		Knight	Carlton	2023-09-19 00:00:00	200	200	0					Chicago	IL	60637-5047	1A							  	          	True		False
+6076219	18004	900637		silver	michael	2023-09-19 00:00:00	1000	1000	0			425 West Arlington Place		Chicago	IL	60614-2715	1A							  	          	True		False
+6076220	18004	900637		Akintonde	Jimmy	2023-09-19 00:00:00	500	500	0			7744 S Stoney Island Av		Chicago	IL	60649     	1A							  	          	True		False
+6076221	18004	900637		Davis	Will	2023-09-19 00:00:00	250	250	0			8242 S Anthony Av		Chicago	IL	60649     	1A							  	          	True		False
+6076222	18004	900637		Brown	Ken	2023-09-19 00:00:00	500	500	0			3506 Cornelius Dr		Bloomington	IL	61704     	1A							  	          	True		False
+6076223	18004	900637		Wuest	Jack	2023-09-19 00:00:00	500	500	0			1917 W Estes		Chicago	IL	60626     	1A							  	          	True		False
+6076224	18004	900637		Howard	Joel	2023-09-30 00:00:00	1000	1000	0		Retired	7250 South Calumet Av		Chicago	IL	60619     	1A							  	          	True		False
+6076225	18004	900637		Higglnbottom	Elzie	2023-09-30 00:00:00	1500	1500	0	President & CEO	East Lake Management	1927 N Burling St		Chicago	IL	60614     	1A							  	          	True		False
+6076226	18004	900637		Brooks	Melvin	2023-09-30 00:00:00	1000	1000	0	CEO	President’s Lounge	651 E 75th St		Chicago	IL	60619     	1A							  	          	True		False
+6076227	18004	900637		Gas Plus Corp		2023-09-30 00:00:00	1000	1000	0			1045 W 95th Street		Chicago	IL	60643     	1A							  	          	True		False
+6076228	18004	900637		Rhodes	Vanessa	2023-09-30 00:00:00	1000	1000	0	President	Twenty Eleven Construction	2532 W Warren Blvd		Chicago	IL	60612     	1A							  	          	True		False
+6076229	18004	900637		Stuttley	Michael	2023-09-30 00:00:00	500	500	0			18300 Dixie Hwy		Homewood	IL	60430     	1A							  	          	True		False
+6076230	18004	900637		Montgomery	James	2023-09-30 00:00:00	250	250	0			5490 S.  Southshore Dr	8S	Chicago	IL	60615     	1A							  	          	True		False
+6076231	18004	900637		Townsend	Lanell	2023-09-30 00:00:00	500	500	0			14046John Humphrey Dr		Orland Park	IL	60462     	1A							  	          	True		False
+6076232	18004	900637		Battieste	James	2023-09-20 00:00:00	300	300	0			7937 S Laflin		Chicago	IL	60620     	1A							  	          	True		False
+6076233	18004	900637		McLaurin	Zeb	2023-09-20 00:00:00	500	500	0			120 N Racine St	2nd Floor	Chicago	IL	60607     	1A							  	          	True		False
 6076234	22432	900639		Luetkenhas, Brady, Garner & Armstrong LLC		2023-09-22 00:00:00	250	250	0			105 E Irving Park Rd		Itasca	IL	60143     	1A							  	          	False		False
 6076235	22432	900639		IBEW Illinois PAC		2023-09-22 00:00:00	5400	5400	0			900 Seventh St. NW		Washington	DC	20001     	2A							  	          	False		False
 6076236	22432	900639		DuPage County Building Trades Political Action Fund		2023-09-22 00:00:00	1000	1000	0			28600 Bella Vista Parkway	Suite 1000	Warrenville	IL	60555     	2A							  	          	False		False
@@ -210586,13 +210586,13 @@ Chicago	IL	60607     	2A							  	          	False		False
 6131575	33897	909832		Wishcamper	Henry and Jennifer	2023-10-18 00:00:00	500	500	0			4925 S Blackstone Ave		Chicago	IL	60615-3003	1A							  	          	True		False
 6131576	33897	909832		Architectural & Ornamental Iron Workers Local 63		2023-12-30 00:00:00	1000	1000	0			2205 Enterprise Dr	Ste 502	Westchester	IL	60154-5820	2A							  	          	True		False
 6131577	33897	909832		United States Post Office		2023-12-18 00:00:00	166	166	0			433 W Harrison St		Chicago	IL	60699-3916	4A	Refund						  	          	True		False
-6131578	18004	909835		11043 Group, LLC		2023-12-16 00:00:00	1500	1500	0			11043/S Ashland Av		Chicago	IL	60643     	1A							  	          	False		False
-6131579	18004	909835		Friends of Bill Cunnigham		2023-12-14 00:00:00	250	250	0			10402 South Western Av		Chicago	IL	60643     	2A							  	          	False		False
-6131580	18004	909835		M$M Fast Fiod, Inc		2023-12-07 00:00:00	500	500	0			9151 S Ashland Av		Chicago	IL	60620     	1A							  	          	False		False
-6131581	18004	909835		Cap. B. Inc		2023-12-08 00:00:00	500	500	0			129 West 87th Street		Chicago	IL	60620     	1A							  	          	False		False
-6131582	18004	909835		Friends of Justin Slaughter		2023-12-11 00:00:00	450	450	0			9204 S Elizabeth Av		Chicago	IL	60620     	2A							  	          	False		False
-6131583	18004	909835		Friends of Stanley Moore		2023-12-09 00:00:00	300	300	0			9300 South Ashland Av		Chicago	IL	60620     	2A							  	          	False		False
-6131584	18004	909835		Freeman  Jewelers		2023-12-06 00:00:00	250	250	0			111 W 87 St		Chicago	IL	60620     	1A							  	          	False		False
+6131578	18004	909835		11043 Group, LLC		2023-12-16 00:00:00	1500	1500	0			11043/S Ashland Av		Chicago	IL	60643     	1A							  	          	True		False
+6131579	18004	909835		Friends of Bill Cunnigham		2023-12-14 00:00:00	250	250	0			10402 South Western Av		Chicago	IL	60643     	2A							  	          	True		False
+6131580	18004	909835		M$M Fast Fiod, Inc		2023-12-07 00:00:00	500	500	0			9151 S Ashland Av		Chicago	IL	60620     	1A							  	          	True		False
+6131581	18004	909835		Cap. B. Inc		2023-12-08 00:00:00	500	500	0			129 West 87th Street		Chicago	IL	60620     	1A							  	          	True		False
+6131582	18004	909835		Friends of Justin Slaughter		2023-12-11 00:00:00	450	450	0			9204 S Elizabeth Av		Chicago	IL	60620     	2A							  	          	True		False
+6131583	18004	909835		Friends of Stanley Moore		2023-12-09 00:00:00	300	300	0			9300 South Ashland Av		Chicago	IL	60620     	2A							  	          	True		False
+6131584	18004	909835		Freeman  Jewelers		2023-12-06 00:00:00	250	250	0			111 W 87 St		Chicago	IL	60620     	1A							  	          	True		False
 6131585	1370	909840		New Ag Center		2023-12-20 00:00:00	10000	10000	0			25516 S Ste 45		Monee	IL	60449     	1A							  	          	False		False
 6131586	23211	909842		Zopp	Carl	2023-11-30 00:00:00	77.79	202.22	0			500 East Mary Drive		Troy	IL	62294     	1A							  	          	False		False
 6131587	23211	909842		Zopp	Carl	2023-12-29 00:00:00	124.43	202.22	0			500 East Mary Drive		Troy	IL	62294     	1A							  	          	False		False
@@ -626018,4 +626018,4 @@ Chicago	IL	60607     	2A							  	          	False		False
 6561934	40171	1000663		Mid-America Carpenters Regional Council		2026-02-20 00:00:00	1500	0	0			12 East Erie		Chicago	IL	60611     	1A							  	          	True		False
 6561935	40171	1000663		Joe Rizza Ford		2026-02-20 00:00:00	2500	0	0			8100 West 159th Street		Orland Park	IL	60462     	1A							  	          	True		False
 6561936	40171	1000663		Chicago Journeyman Plumbers		2026-02-20 00:00:00	1000	0	0			1340 West Washington Blvd		Chicago	IL	60607     	1A							  	          	True		False
-6561937	40171	1000663		CFL & IUC 
+6561937	40171	1000663		CFL & IUC Cook County Labor PAC		2026-02

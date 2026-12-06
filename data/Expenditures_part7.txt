@@ -510486,10 +510486,10 @@ Citizens for Paul		2019-04-04 00:00:00	1000	1000	PO Box 16		Waterloo	IL	62298   
 4448222	25532	900636	0	NGP Van, Inc		2023-08-10 00:00:00	32.62	301.95	48 Grove Street		Somerville	MA	02144     	8B	Robo calls			False	False	False		False
 4448223	25532	900636	0	NGP Van, Inc		2023-09-06 00:00:00	269.33	301.95	48 Grove Street		Somerville	MA	02144     	8B	Robo calls			False	False	False		False
 4448224	25532	900636	0	Gente for Graciela Guzman		2023-09-13 00:00:00	1000	1000	2637 N Kimball Ave, Unit 2		Chicago	IL	60647     	6B	Contribution			False	False	False		False
-4448225	18004	900637	0	ACT Blue - Illinois		2023-09-20 00:00:00	75.05	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
-4448226	18004	900637	0	ACT Blue - Illinois		2023-08-23 00:00:00	108.63	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
-4448227	18004	900637	0	ACT Blue - Illinois		2023-09-27 00:00:00	227.13	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	False		False
-4448228	18004	900637	0	Committtee To Elect Howard B. Brookins, Jr.		2023-09-30 00:00:00	10000	10000	9011 South Ashland Av	B	Chicago	IL	60628     	8B	Donation			False	False	False		False
+4448225	18004	900637	0	ACT Blue - Illinois		2023-09-20 00:00:00	75.05	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	True		False
+4448226	18004	900637	0	ACT Blue - Illinois		2023-08-23 00:00:00	108.63	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	True		False
+4448227	18004	900637	0	ACT Blue - Illinois		2023-09-27 00:00:00	227.13	410.81	PO Box 441146		Somerville	MA	02144     	8B	Bank charges			False	False	True		False
+4448228	18004	900637	0	Committtee To Elect Howard B. Brookins, Jr.		2023-09-30 00:00:00	10000	10000	9011 South Ashland Av	B	Chicago	IL	60628     	8B	Donation			False	False	True		False
 4448229	33895	900638	0	Nelson Wurth Consulting, LLC		2023-09-12 00:00:00	400	400	6753 N Wildwood Ave		Chicago	IL	60646     	8B	Campaign services			False	False	False		False
 4448230	33895	900638	0	Wordpress		2023-09-19 00:00:00	300	300	60 29th St 343		San Francisco	CA	94110     	8B	Software			False	False	False		False
 4448231	22432	900639	0	Ford Credit		2023-07-01 00:00:00	258.57	775.71	PO Box 9001006		Louisville	KY	40290     	8B	Car lease			False	False	False		False
@@ -554472,10 +554472,10 @@ Citizens for Paul		2019-04-04 00:00:00	1000	1000	PO Box 16		Waterloo	IL	62298   
 4493201	34464	909833	0	Friends of Ruth Cruz		2023-10-16 00:00:00	1500	1500	2831 N. Moody		Chicago	IL	60634-5016	6B	Contribution			False	False	False		False
 4493202	34464	909833	0	Citizen Action Illinois		2023-11-13 00:00:00	12500	12500	2229 S. Halsted Street		Chicago	IL	60608     	8B	Donation			False	False	False		False
 4493203	34464	909833	0	Raoul for Illinois		2023-10-16 00:00:00	2500	2500	70 W. Hubbard St.	Ste. 210	Chicago	IL	60654     	6B	Contribution			False	False	False		False
-4493204	18004	909835	0	Tucker	Dane	2023-10-12 00:00:00	1000	1000	10417 South Church		Chiicago	IL	60628     	8B	Petitions			False	False	False		False
-4493205	18004	909835	0	Green, Jr	Fred	2023-12-19 00:00:00	250	250	18225 Locust		Lansing	IL	60438     	8B	Fund raising - entertainment			False	False	False		False
-4493206	18004	909835	0	Wright Way LLC		2023-12-19 00:00:00	1560	1560				IL	          	8B	Fund raising - food			False	False	False		False
-4493207	18004	909835	0	EliYahh	Ysr’Al	2023-12-19 00:00:00	510	510	1350 Ring Rd	907	Calumet City	IL	60409     	8B	Petitions			False	False	False		False
+4493204	18004	909835	0	Tucker	Dane	2023-10-12 00:00:00	1000	1000	10417 South Church		Chiicago	IL	60628     	8B	Petitions			False	False	True		False
+4493205	18004	909835	0	Green, Jr	Fred	2023-12-19 00:00:00	250	250	18225 Locust		Lansing	IL	60438     	8B	Fund raising - entertainment			False	False	True		False
+4493206	18004	909835	0	Wright Way LLC		2023-12-19 00:00:00	1560	1560				IL	          	8B	Fund raising - food			False	False	True		False
+4493207	18004	909835	0	EliYahh	Ysr’Al	2023-12-19 00:00:00	510	510	1350 Ring Rd	907	Calumet City	IL	60409     	8B	Petitions			False	False	True		False
 4493208	26030	909839	0	Friends of Brandon Johnson		2023-12-18 00:00:00	10000	10000	5715 W. Superior		Chicago	IL	60644     	6B	Contribution			False	False	False		False
 4493209	26030	909839	0	Citizens for Giannoulias		2023-11-29 00:00:00	1000	1000	c/o P2 Consulting	22 W. Washington, Ste.1500	Chicago	IL	60602     	6B	Contribution			False	False	False		False
 4493210	26030	909839	0	The People for Emanuel "Chris" Welch		2023-12-12 00:00:00	2000	2000	10055 W. Roosevelt Road	Ste. D	Westchester	IL	60154     	6B	Contribution			False	False	False		False
@@ -645304,4 +645304,4 @@ Citizens for Paul		2019-04-04 00:00:00	1000	1000	PO Box 16		Waterloo	IL	62298   
 4584249	10	926756	0	The Home Depot		2024-04-02 00:00:00	20.44	353.43	7200 South Cicero Avenue		Bedford Park	IL	60638     	8B	Supplies			False	False	False	United States of America	False
 4584250	10	926756	0	USSI Rentals		2024-04-02 00:00:00	2490.73	2490.73	605 Anderson Drive		Romeoville	IL	60446     	8B	Repairs			False	False	False		False
 4584251	10	926756	0	Peoples Gas		2024-04-02 00:00:00	23.02	320.4	Bill Payment Center		Chicago	IL	60687     	8B	Utility			False	False	False		False
-4584252	10	926756	0	Good To Go #88		2024-04-02 00:00:00	166.28	1757.98	6401 West 65th Street		B
+4584252	10	926756	0	Good To Go #88		2024-04-02 00:00:00	166.28	1757.98	6401 West 65th Street		Bedford P

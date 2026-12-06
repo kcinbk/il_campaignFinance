@@ -20569,7 +20569,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 28757	17290	900579	Loan made	2022-06-10 00:00:00	0	10000	10000	0		Cardenas for Cook		3757 S Campbell Ave		Chicago	IL	60632     	False	
 28758	17003	900613	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
 28759	18004	900631	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
-28760	18004	900637	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+28760	18004	900637	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 28761	23813	900731	Investment purchase	2023-04-25 00:00:00	0	300000	300000	0		Byline Bank		10 S Madison St		Oswego	IL	60543     	False	
 28762	31665	900733	Food	2023-04-13 00:00:00	0	66.69	66.69	0		Costco		1430 S. Ashland Ave.		Chicago	IL	60608     	False	
 28763	26162	900779	Bank charges	2019-06-05 00:00:00	0	3	3	0		BMO Harris Bank		2865 N Milwaukee Ave		Chicago	IL	60618     	False	
@@ -20901,7 +20901,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 30086	17290	909771	Loan made	2022-06-10 00:00:00	0	10000	10000	0		Cardenas for Cook		3757 S Campbell Ave		Chicago	IL	60632     	False	
 30087	22250	909827	CD Purchase	2023-09-12 00:00:00	0	706500	706649.68	0		Busey Bank		1400 Heritage Drive		Morris	IL	60450     	False	
 30088	22250	909827	CD Purchase	2023-11-03 00:00:00	0	40000	40000	0		Busey Bank		1400 Heritage Drive		Morris	IL	60450     	False	
-30089	18004	909835	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+30089	18004	909835	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 30090	8081	909875	CMF Money Market Portfolio  CMFMZ	1999-04-30 00:00:00	0	1	0	0		TD Waterhouse		100 Wall Street		New York	NY	10005     	True	
 30091	8081	909875	Calvert Tax Free Reserves - Limited Term - CTFLX	1999-04-15 00:00:00	0	11	0	0		TD Waterhouse		100 Wall Street		New York	NY	10005     	True	
 30092	8081	909875	Wells Fargo Advantage FDS ULTR Short Trm Mun Inc Fd Inv Cl/prior Strong	1999-04-13 00:00:00	0	5	0	0		TD Waterhouse		100 Wall Street		New York	NY	10005     	True	

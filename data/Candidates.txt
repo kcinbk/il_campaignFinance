@@ -4036,9 +4036,9 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 15425	Callahan	Steve	1198 Berkshire Lane		Barrington	IL	60010	Trustee	Village	Lake Zurich	Lake		False
 23577	Callahan Jr	Jack	6218 W Main		Maryville	IL	62062	President	Village	Maryville	Madison	Non Partisan	False
 13247	Callan	Geraldine	466 N 1st St		Gurnee	IL	60031	State Representative	Representative	61 	Lake	Democratic	False
-12739	Callanan	Karen A	926 N Penn Rd		Plainfield	IL	60544	Supervisor	Township	Plainfield	Will	Republican	False
 17249	Callanan	Karen A	926 N Penn Rd		Plainfield	IL	60544	Treasurer	County	Will 	Will	Republican	False
 952	Callanan	Karen A	926 N Penn Rd		Plainfield	IL	60544	Member	County Board	Will 5  	Will	Republican	False
+12739	Callanan	Karen A	926 N Penn Rd		Plainfield	IL	60544	Supervisor	Township	Plainfield	Will	Republican	False
 54447	Callas	Steven	449 Edens Lane		Northfield	IL	60093     	Trustee	Village	Northfield	Cook	Non Partisan	False
 45682	Callaway	Rikki	103 S Steele Street		Palestine	IL	62451	Treasurer	County	Crawford	Crawford	Republican	False
 22850	Callero	Robert M	8715 Bruce Dr		Niles	IL	60714	President	Village	Niles	Cook	Independent	False
@@ -8887,8 +8887,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18747	Fitzgerald	Charles	2254 W 113th St		Chicago	IL	60643	Judge	Subcircuit Court	Cook    	Cook	Democratic	False
 17716	Fitzgerald	Charles "Chuck"	525 W Washington #M		Lake Bluff	IL	60044	State Senator	Senate	30 	Lake	Republican	False
 24276	Fitzgerald	Charles Francis	2254 W 113th St		Chicago	IL	60643	Judge	Subcircuit Court	Cook 3  	Cook	Democratic	False
-42053	Fitzgerald	Dan	740 Dundee Ave		Barrington	IL	60010	Judge	Subcircuit Court	Cook    	Cook	Republican	False
 33052	Fitzgerald	Dan	740 Dundee Ave		Barrington	IL	60010	Trustee	Township	Barrington	Cook	Republican	False
+42053	Fitzgerald	Dan	740 Dundee Ave		Barrington	IL	60010	Judge	Subcircuit Court	Cook    	Cook	Republican	False
 7836	FitzGerald	Elroy			Crystal Lake	IL	60014	Member	School	155	McHenry/Lake	Non Partisan	False
 26061	Fitzgerald	Gary M	905 Colonade Rd		Shorewood	IL	60404-9140	State Senator	Senate	49 		Republican	False
 1136	FitzGerald	James Edward	10440 South Menard		Oak Lawn	IL	60453	Judge	Appellate Court	1	Cook	Democratic	False
@@ -10725,9 +10725,9 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 7760	Grasse	James M	2399 Cliff Dr		Bourbonnais	IL	60914	Member	School	53 53	Kankakee		False
 47600	Grasse	Nicolle	515 S. Walnut Ave.		Arlington Heights	IL	60005	State Representative	Representative	53	Cook	Democratic	False
 5726	Grassini	Charles A						Assessor	Township	DuPage	Will	Republican	False
+54021	Grasso	Gary	38 Blaine St. #100		Hinsdale	IL	60521     	Chair	County Board	Dupage	DuPage	Republican	False
 40797	Grasso	Gary	6030 S Grant St		Burr Ridge	IL	60527	Attorney General	Statewide	   	DuPage	Republican	False
 19322	Grasso	Gary	38 S Blaine St		Burr Ridge	IL	60521	President	Village	Burr Ridge	DuPage	Non Partisan	False
-54021	Grasso	Gary	38 Blaine St. #100		Hinsdale	IL	60521     	Chair	County Board	Dupage	DuPage	Republican	False
 27793	Grasso	Janet Ryan	6030 S Grant St		Burr Ridge	IL	60527	Trustee	Village	Burr Ridge	DuPage		False
 26900	Gratch	Demerise(Reese)	6825 N Lowell Ave		Lincolnwood	IL	60712	Trustee	Village	Lincolnwood	Cook		False
 52945	Grau	Kristy	4727 McKinley Ave.		Lisle	IL	60532     	Trustee	Village	Lisle			False
@@ -14439,8 +14439,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 1999	Justus	Mearl						Sheriff	County	St Clair 	St Clair	Democratic	False
 54387	Kabat	Amelia	7823 W. Addison St.		Chicago	IL	60634     	Police District Council	City	Chicago-16	Cook	Non Partisan	False
 5769	Kabumoto	Cary K			Lincolnwood	IL		Trustee	Village	Lincolnwood	Cook		False
-3819	Kachiroubas	Chris	332 Dominion Dr		Wood Dale	IL	60191	Assessor	Township	Addison	DuPage	Republican	False
 18477	Kachiroubas	Chris	479 Evergreen Ave		Elmhurst	IL	60126-2235	Circuit Clerk	County	DuPage 	DuPage	Republican	False
+3819	Kachiroubas	Chris	332 Dominion Dr		Wood Dale	IL	60191	Assessor	Township	Addison	DuPage	Republican	False
 14220	Kachiroubas	Nick	5803 Ethel Ave		Crystal Lake	IL	60014-4513	Trustee	Comm College	528	McHenry	Non Partisan	False
 23639	Kachka	Gregory	3221 Hyacinth Terrace		Island Lake	IL	60042	Trustee	Village	Island Lake	McHenry		False
 7424	Kachlic	G			Berwyn	IL		Collector	Township	Berwyn	Cook	Republican	False
@@ -16060,8 +16060,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 16766	Lambrecht	Joanne	1020 18th Ave		Moline	IL	61265	Supervisor	Township	Moline	Rock Island	Democratic	False
 53180	Lambrecht	Joseph	814 22nd Ave		East Moline	IL	61244     	Trustee	Township	South Moline		Democratic	False
 26845	Lambrecht	Laura	544 Michigan Ave		Highland Park	IL	60035	Member	County Board	Lake 11 	Lake	Republican	False
-25035	Lamerand	Scott	420 W Kerry Ct		Palatine	IL	60067	Councilperson	Village	Palatine	Cook	Non Partisan	False
 21645	Lamerand	Scott	420 W Kerry Ct		Palatine	IL	60067	Trustee	Village	Palatine	Cook	Non Partisan	False
+25035	Lamerand	Scott	420 W Kerry Ct		Palatine	IL	60067	Councilperson	Village	Palatine	Cook	Non Partisan	False
 47492	Laming	Mike	308 Townhall Rd		Metamora	IL	61548	Member	County Board	Woodford	Woodford	Democratic	False
 26552	Lamken	Lorinda Beaman	216 Sandstone Dr		Chatham	IL	62629	State's Attorney	County	Christian	Sangamon	Republican	False
 9884	Lamm	Kevin	PO Box 478818		Chicago	IL	60647-8818	State Representative	Representative	33 	Cook	Democratic	False
@@ -16206,9 +16206,9 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45350	Larocca	Beth A	753 Argyle Ave		Flossmoor	IL	60422	Member	School	233	Cook		False
 3486	Larrain	George E	479 Thomas Drive		North Barrington	IL	60010	President	Village	North Barrington	Lake	Independent	False
 44145	Larrick	Monte	208 Far Hills Drive		Bolingbrook	IL	60440	Trustee	Township	DuPage	Will	Republican	False
-27895	Larry	Mary "May"	410 School Street 2A		Maywood	IL	60153	Trustee	Village	Maywood	Cook		False
 46268	Larry	Mary "May"	412 School Street 2B		Maywood	IL	60153	Committeeperson	Township	Proviso	Cook	Democratic	False
 49828	Larry	Mary "May"	802 S. 3rd Ave.		Maywood	IL	60153     	President	Village	Maywood	Cook		False
+27895	Larry	Mary "May"	410 School Street 2A		Maywood	IL	60153	Trustee	Village	Maywood	Cook		False
 7099	Larsen	Chuck	2900 Vernon		Brookfield	IL	60513	Trustee	Village	Brookfield	Cook		False
 10208	Larsen	Diane Joan	Redaction Requested					Judge	Circuit Court	Cook	Cook	Democratic	True
 2858	Larsen	Dorothy	266 North Avenue		Antioch	IL	60002	Trustee	Village	Antioch	Lake		False
@@ -20405,8 +20405,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 28421	Mujica	Jorge	1322 W 18th Pl,  Apt 1F		Chicago	IL	60608	Alderperson	Ward	Chicago 25 	Cook	Non Partisan	False
 43030	Mulay	Megan Kathleen	504 N. Green St. Unit 1306		Chicago	IL	60642	Circuit Judge - Larsen Vacancy	Circuit Court	Cook	Cook	Democratic	False
 22175	Mulcahey	Marty	409 Franklin St		Galena	IL	61036	State Senator	Senate	45 	JoDaviess	Democratic	False
-2052	Mulcahey	Paul E	3163 5th Street		East Moline	IL	61244	Member	County Board	Rock Island 6  	Rock Island	Democratic	False
 8580	Mulcahey	Paul E	3163 5th Street		East Moline	IL	61244	Executive	County	Rock Island 	Rock Island	Democratic	False
+2052	Mulcahey	Paul E	3163 5th Street		East Moline	IL	61244	Member	County Board	Rock Island 6  	Rock Island	Democratic	False
 466	Mulcahey	Richard T	12995 Center Street		Durand	IL	61024	State Representative	Representative	69 	Winnebago	Democratic	False
 4723	Mulcahey, Jr	Richard T	401 N Broadway Box 102		Galena	IL	61036	State Representative	Representative	74 	JoDaviess	Democratic	False
 12314	Mulcahy	Paul	3960 Peartree Dr		Lake In The Hills	IL	60102	Trustee	Village	Lake In The Hills	McHenry		False
@@ -23489,8 +23489,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 27662	Pritchard	John	345 Park Ln Dr		Galesburg	IL	61401	Mayor	City	Galesburg	Knox		False
 53030	Pritchard	John.	2160 N Broad St		Galesburg	IL	61401	Mayor	City	Galesburg	Knox		False
 6218	Pritchard	Latricia	615 Salveter St		Madison	IL	62060	Trustee	Village	Madison	Madison		False
-18610	Pritchard	Robert	15105 Duffy Rd	Township of Squaw Grove	Hinckley	IL	60520	State Representative	Representative	70 	DeKalb	Republican	False
 9046	Pritchard	Robert	15105 Duffy Rd		Hinckley	IL	60520	Member	County Board	DeKalb 11 	DeKalb	Republican	False
+18610	Pritchard	Robert	15105 Duffy Rd	Township of Squaw Grove	Hinckley	IL	60520	State Representative	Representative	70 	DeKalb	Republican	False
 3085	Pritchett	Daniel	3336 Calwagner		Franklin Park	IL	60131	Trustee	Village	Franklin Park	Cook		False
 11320	Pritchett	Daniel	3336 Calwagner		Franklin Park	IL	60131	President	Village	Franklin Park	Cook		False
 26795	Pritchett	Jennifer	2080 Sneed Rd		Carbondale	IL	62902	Circuit Clerk	County	Williamson 	Williamson	Democratic	False
@@ -29281,8 +29281,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 46672	Thompson Dorsey	Sonya	12107 S. Emerald Ave.		Chicago	IL	60628	Alderperson	Ward	Chiacgo 9	Cook		False
 8323	Thompson-Tobin	Karen	220 Beaumont Ln		Barrington	IL	60193	Judge	Circuit Court	Cook	Cook	Republican	False
 33244	Thoms	Jordan	1220 38th Ave Ct		Rock Island	IL	61201	State Representative	Representative	72 	Rock Island	Republican	False
-37620	Thoms	Mike	4205 14th St		Rock Island	IL	61201	Mayor	City	Rock Island	Rock Island	Non Partisan	False
 45640	Thoms	Mike	4205 14th St		Rock Island	IL	61201	State Senator	Senate	36	Rock Island	Republican	False
+37620	Thoms	Mike	4205 14th St		Rock Island	IL	61201	Mayor	City	Rock Island	Rock Island	Non Partisan	False
 14624	Thomson	David E	130 NW 5th St		Galva	IL	61434	Mayor	City	Galva	Henry		False
 26137	Thomson	Roger B	312 S Plum	PO Box 135	Havana	IL	62644	State's Attorney	County	Mason	Mason	Democratic	False
 27093	Thomson	Tommy	2944 Lincoln St		Franklin Park	IL	60131	Clerk	Village	Franklin Park	Cook		False
@@ -31704,8 +31704,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45744	Williams	Kierra	10910 S. Wabash Ave		Chicago	IL	60628	Commissioner	County	Cook	Cook	Democratic	False
 12972	Williams	Kinnis	2715 Market		East St Louis	IL	62207	Member	School	189	St Clair	Democratic	False
 21901	Williams	La Vetta D	5 School House Ct		Park Forest	IL	60466-2095	Judge	Circuit Court	Cook	Cook	Democratic	False
-45890	Williams	Lamont Raymond	2454 W. 83rd Street		Chicago	IL	60652	State Senator	Senate	16	Cook	Democratic	False
 49797	Williams	Lamont Raymond	2454 W. 83rd Street		Chicago	IL	60652     	Board Member	School	Chicago 9	Cook	Non Partisan	False
+45890	Williams	Lamont Raymond	2454 W. 83rd Street		Chicago	IL	60652	State Senator	Senate	16	Cook	Democratic	False
 54027	Williams	LaPamela	5343 W Galewood Ave, Unit B		Chicago	IL	60639     	Member	School	Chicago 5A	Cook	Non Partisan	False
 867	Williams	Larry	6443 S Hamilton		Chicago	IL	60636	Alderperson	Ward	Chicago 15 	Cook	Non Partisan	False
 18738	Williams	Larry	345 Harper Ave.		Glenwood	IL	60425	Trustee	Village	Glenwood	Cook	Independent	False
@@ -32382,8 +32382,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 22208	Yocius, Jr	William G	22 Ashcroft Ct		Fox River Grove	IL	60021	Member	County Board	McHenry 1  	McHenry	Republican	False
 2223	Yocom	Frank	Rt 1		Jerseyville	IL	62052	Sheriff	County	Jersey 	Jersey	Republican	False
 18552	Yoder	Bill	Redaction Requested					State's Attorney	County	McLean	McLean	Republican	True
-25436	Yoder	Edward D	9402 Ocean Trail Road		Oakley	IL	62501	Treasurer	County	Macon	Macon	Republican	False
 43369	Yoder	Edward D	623 Cove Court		Decatur	IL	62521	Member	County Board	Macon	Macon	Republican	False
+25436	Yoder	Edward D	9402 Ocean Trail Road		Oakley	IL	62501	Treasurer	County	Macon	Macon	Republican	False
 5337	Yoder	J Stephen	307 Meadows Avenue		Bloomington	IL	61701	State's Attorney	County	Dewitt	McLean	Democratic	False
 33182	Yoder	Kathy	Redaction Requested					Coroner	County	McLean	McLean	Republican	True
 20034	Yoder	Susan K	617 Highview Rd		East Peoria	IL	61611	Trustee	Comm College	514	Tazewell	Non Partisan	False
