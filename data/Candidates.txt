@@ -1880,6 +1880,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 47359	Belt	Scott						Judge	Circuit Court	13	Grundy	Independent	False
 15331	Belt	Tom	237 Oak Tree Dr		Columbia	IL	62236	Commissioner	County Board	Monroe 	Monroe	Democratic	False
 7999	Beltchenko	Laura	930 Crestfield		Libertyville	IL	60085	Member	School	70	Lake	Non Partisan	False
+54489	Beltran	Manuel Andres	2740 West 24th St.		Chicago	IL	60608     	Police District Council	City	Chicago-10		Non Partisan	False
 16958	Beltz	Walter A	8102 US Rte 51		Tamaroa	IL	62888	Sheriff	County	Perry 	Perry	Republican	False
 46783	Belue	Chenise "Cece"	1863 Sycamore Rd		Homewood	IL	60430	Trustee	Village	Homewood	Cook		False
 11639	Belville	Robert L	2017 W Virginia Ave		Peoria	IL	61604	Councilman	City	Peoria 4  	Peoria		False
@@ -8213,7 +8214,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18939	England	Scot	620 S Hamilton		Sullivan	IL	61951	State Representative	Representative	101	Moultrie	Republican	False
 20783	England	William (Bill)	RR 2 Box 200W		Pana	IL	62557	Sheriff	County	Shelby 	Shelby	Democratic	False
 13801	Engle	John P	508 SW 6th St		Aledo	IL	61231	Sheriff	County	Mercer 	Mercer	Republican	False
-45735	Englebrecht	Andrew	16441 Newcastle Way		Lockport	IL	60441	Member	County Board	Will	Will	Democratic	False
+45735	Englebrecht	Andrew	16441 Newcastle Way		Lockport	IL	60441	Member	County Board	Will	Will		False
+54488	Englebrecht	Andrew	16441 Newcastle Way		Lockport	IL	60441     	Alderperson	Ward	1			False
 22062	Engler	Deborah	18804 Parkway Lane		Mokena	IL	60448	Trustee	Village	Mokena	Will		False
 3473	English	Alice A	3817 Butterfield Road		Bellwood	IL	60104	Trustee	Village	Bellwood	Cook	Harold Washington	False
 23562	English	Christopher	1204 Ashbrook		Darien	IL		Hwy Commissioner	Township	Downers Grove	DuPage	Democratic	False
@@ -8547,6 +8549,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 17430	Farrell	Erin K	631 Thomas Ave		Forest Park	IL	60130	Judge	Subcircuit Court	Cook 7  	Cook	Democratic	False
 8032	Farrell	Grant B	40357 N Sunset Dr		Antioch	IL	60002	Member	County Board	Lake 1  	Lake	Democratic	False
 161	Farrell	Grant B	40347 N Sunset Dr		Antioch	IL	60002	State Representative	Representative	62 	Lake	Democratic	False
+54493	Farrell	James P	436 N Grove Ave.		Oak Park	IL	60302     	Trustee	Village	Oak Park	Cook	Independent	False
 18546	Farrell	Jim	159 Blue Heron Ct		Round Lake	IL	60073	Member	County Board	Lake 	Lake	Republican	False
 23944	Farrell	John	1281 Jim Dr		Sycamore	IL	60178	State's Attorney	County	DeKalb	DeKalb	Democratic	False
 18671	Farrell	John Noonan	10636 S Keeler Ave		Oak Lawn	IL	60453	Judge	Circuit Court	Cook	Cook	Democratic	False
@@ -10386,7 +10389,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45894	Goldberg	Barry	7141 North Kedzie Ave.	Apt. 1513	Chicago	IL	60645	Judge	Subcircuit Court	9	Cook	Democratic	False
 25284	Goldberg	Bart	4328 N Lowell Ave		Chicago	IL	60641	Alderperson	Ward	Chicago 38 	Cook	Non Partisan	False
 40843	Goldberg	Bart	3901 N Kildare Ave		Chicago	IL	60641	State Senator	Senate	20 	Cook	Democratic	False
-54410	Goldberg	David	2111 Maple		Berwyn	IL	60402     	Member	School	200	Cook	Independent	False
+54410	Goldberg	David	2111 Maple		Berwyn	IL	60402	Member	School	201	Cook	Independent	False
 21454	Goldblatt	Jerry	7202 Preston Dr		Springfield	IL	62711-4302	Clerk	City	Springfield	Sangamon	Non Partisan	False
 40784	Golden	Caroline	7116 Pleasantdale Dr		Countryside	IL	60525	Judge	Subcircuit Court	Cook 4  	Cook	Democratic	False
 40536	Golden	Caroline P	PO Box 525		Western Springs	IL	60558	Judge	Circuit Court	Cook	Cook	Democratic	False
@@ -12361,6 +12364,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 9058	Hernandez	Arturo (Art)	19 Fulton Ave		Waukegan	IL	60085	Alderperson	Ward	Waukegan 2  	Lake	Democratic	False
 45950	Hernandez	Barbara	PO Box 7263		Aurora	IL	60507	State Representative	Representative	50		Democratic	False
 42740	Hernandez	Barbara	PO Box 7263		Aurora	IL	60507	State Representative	Representative	83	Kane	Democratic	False
+54490	Hernandez	Bobby	455 W. Diversey Ave.		Addison	IL	60101     	Supervisor	Township	Addison	DuPage	Democratic	False
 6810	Hernandez	Bonnie Luckhart	1015 Somerset Acres		New Lenox	IL	60451	Assessor	Township	New Lenox	Will		False
 47590	Hernandez	Charles "Chuck"	8466 W. Sunnyside Ave.		Chicago	IL	60656	Board Member	School	Chicago 1	Cook	Non Partisan	False
 43840	Hernandez	Charles G	3605 S 59th Ave		Cicero	IL	60804-4264	Trustee	Comm College	527	Cook		False
@@ -30476,6 +30480,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45859	Vrett	Jack	519 S Pine Ave		Arlington Heights	IL	60005	State Representative	Representative	53		Republican	False
 10057	Vrett	John			Woodstock	IL	60098	Member	School	200	McHenry	Non Partisan	False
 25458	Vroman	James A	2 S 335 Arrowhead Dr		Wheaton	IL	60189	Member	School	200	DuPage		False
+54492	Vruble	Debra	527 Arlington Ave.		Elgin	IL	60120	Councilperson	City	Elgin	Cook	Non Partisan	False
 2752	Vukovich	Ray	1703 Hyde Park Ave		Waukegan	IL	60085	Alderperson	Ward	Waukegan 4  	Lake	Republican	False
 26735	Vyncke	Brian	3422 76th St		Moline	IL	61265	Member	County Board	Rock Island 8  	Rock Island	Democratic	False
 29807	Wachs	Charlie	3376 RFD		Long Grove	IL	60047	Trustee	Village	Long Grove	Lake	Independent	False
@@ -30704,6 +30709,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18267	Walsh	James R	14149 Norwich Ln		Orland Park	IL	60467	Trustee	Fire Protection	Orland Park	Cook	Non Partisan	False
 43088	Walsh	Jim	2192 N Aster Pl		Round Lake Beach	IL	60073	State Representative	Representative	62	Lake	Republican	False
 14678	Walsh	John C	9800 W Joliet Rd	4 Ash	Countryside	IL	60525	Trustee	Sanitary	South Lyons	Cook	Non Partisan	False
+54491	Walsh	Joshua	826 Deerpath Ln		Elwood	IL	60421	Member	School	203	Will	Democratic	False
 1236	Walsh	Julia						Trustee	Village	Arlington Heights	Cook		False
 7144	Walsh	Julia			Arlington Heights	IL		President	Village	Arlington Heights	Cook		False
 12994	Walsh	Julia			Arlington Heights	IL		Member	School	25	Cook	Non Partisan	False

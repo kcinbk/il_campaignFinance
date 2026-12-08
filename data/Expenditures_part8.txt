@@ -1,4 +1,4 @@
-ark	IL	60499     	8B	Fuel			False	False	False		False
+k	IL	60499     	8B	Fuel			False	False	False		False
 4584253	10	926756	0	Giordano's of Midway		2024-04-02 00:00:00	41.79	253.99	6314 South Cicero Avenue		Chicago	IL	60638     	8B	Food			False	False	False		False
 4584254	10	926756	0	Speedway		2024-04-02 00:00:00	110.24	553.98	1300 West Normantown		Romeoville	IL	60446     	8B	Fuel			False	False	False		False
 4584255	10	926756	0	The Home Depot		2024-04-02 00:00:00	84.39	353.43	7200 South Cicero Avenue		Bedford Park	IL	60638     	8B	Supplies			False	False	False	United States of America	False
@@ -279630,167 +279630,167 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4874593	31771	1006247	0	Friends of Chris Kious		2026-03-24 00:00:00	250	250	PO Box 315		Algonquin	IL	60102     	8B	Donation			False	False	False		False
 4874594	31771	1006247	0	Committee to Elect Jennifer Bertino-Tarrant		2026-03-26 00:00:00	1000	2000	903 Valencia Drive		Shorewood	IL	60404     	8B	Donation			False	False	False		False
 4874595	31771	1006247	0	Committee to Elect Jennifer Bertino-Tarrant		2026-03-31 00:00:00	1000	2000	903 Valencia Drive		Shorewood	IL	60404     	8B	Donation			False	False	False		False
-4874596	33922	1006248	0	ActBlue		2026-01-07 00:00:00	514.31	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874597	33922	1006248	0	ActBlue		2026-01-05 00:00:00	239.61	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874598	33922	1006248	0	Do The Right Thing		2026-01-05 00:00:00	5000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
-4874599	33922	1006248	0	LaSanska	Kylie	2026-01-15 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874600	33922	1006248	0	Gudiel	Amelia	2026-01-15 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874601	33922	1006248	0	Illinois Department of Employment Security		2026-01-15 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874602	33922	1006248	0	United States Treasury		2026-01-15 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874603	33922	1006248	0	ActBlue		2026-01-06 00:00:00	113.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874604	33922	1006248	0	ActBlue		2026-01-14 00:00:00	349.22	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874605	33922	1006248	0	Paychex		2026-01-30 00:00:00	67.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874606	33922	1006248	0	Paychex		2026-01-26 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874607	33922	1006248	0	Kingdom Branding		2026-01-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
-4874608	33922	1006248	0	ADT Security		2026-01-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874609	33922	1006248	0	Comcast		2026-01-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4874610	33922	1006248	0	Zoom		2026-01-20 00:00:00	159.9	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web Services			False	False	False		False
-4874611	33922	1006248	0	ActBlue		2026-01-30 00:00:00	219.45	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874612	33922	1006248	0	ActBlue		2026-01-22 00:00:00	90.48	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874613	33922	1006248	0	ActBlue		2026-01-28 00:00:00	96.71	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874614	33922	1006248	0	ActBlue		2026-02-04 00:00:00	329.13	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874615	33922	1006248	0	Zoom		2026-01-14 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
-4874616	33922	1006248	0	Constant Contact		2026-01-08 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer - services			False	False	False		False
-4874617	33922	1006248	0	Ford Motor		2026-01-07 00:00:00	400	400	PO Box 650574		Dallas	TX	75265     	8B	Transportation			False	False	False		False
-4874618	33922	1006248	0	Paychex		2026-01-06 00:00:00	294.72	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874619	33922	1006248	0	Paychex		2026-01-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874620	33922	1006248	0	Paychex		2026-01-02 00:00:00	25.47	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874621	33922	1006248	0	Paychex		2026-01-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874622	33922	1006248	0	Google Domains		2026-01-02 00:00:00	194	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	False		False
-4874623	33922	1006248	0	GoDaddy		2026-01-29 00:00:00	44.38	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	False		False
-4874624	33922	1006248	0	Paychex		2026-01-16 00:00:00	150.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874625	33922	1006248	0	Paychex		2026-01-16 00:00:00	587.52	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874626	33922	1006248	0	Constant Contact		2026-01-15 00:00:00	275	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4874627	33922	1006248	0	Counsel Media		2026-01-13 00:00:00	15000	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital advertising			False	False	False		False
-4874628	33922	1006248	0	Switchboard		2026-01-08 00:00:00	159.16	580.25	PO Box 33485		Washington	DC	20033     	8B	Web Services			False	False	False		False
-4874629	33922	1006248	0	GoDaddy		2026-01-05 00:00:00	95.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	False		False
-4874630	33922	1006248	0	Google Domains		2026-02-02 00:00:00	222.07	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	False		False
-4874631	33922	1006248	0	Google Domains		2026-02-02 00:00:00	206.47	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	False		False
-4874632	33922	1006248	0	Kingdom Branding		2026-02-03 00:00:00	937.5	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
-4874633	33922	1006248	0	Paychex		2026-02-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874634	33922	1006248	0	Paychex		2026-02-06 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874635	33922	1006248	0	Switchboard		2026-02-09 00:00:00	256.75	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	False		False
-4874636	33922	1006248	0	Constant Contact		2026-02-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web Expenses			False	False	False		False
-4874637	33922	1006248	0	United Neighbors of the 35th Ward		2026-02-06 00:00:00	1000	1000	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	False		False
-4874638	33922	1006248	0	Taylor Media		2026-02-03 00:00:00	1000	1000	1200 W. 35th Street	Suite 4E3025	Chicago	IL	60609     	8B	Advertising			False	False	False		False
-4874639	33922	1006248	0	Paychex		2026-01-27 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
-4874640	33922	1006248	0	Paychex		2026-01-28 00:00:00	10	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
-4874641	33922	1006248	0	LaSanska	Kylie	2026-01-28 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874642	33922	1006248	0	Gudiel	Amelia	2026-01-28 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874643	33922	1006248	0	Do The Right Thing		2026-02-05 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
-4874644	33922	1006248	0	Illinois Department of Employment Security		2026-02-12 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874645	33922	1006248	0	United States Treasury		2026-02-12 00:00:00	471.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874646	33922	1006248	0	Paychex		2026-02-12 00:00:00	26.74	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
-4874647	33922	1006248	0	LaSanska	Kylie	2026-02-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874648	33922	1006248	0	Gudiel	Amelia	2026-02-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874649	33922	1006248	0	Huspek	Daniel	2026-02-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
-4874650	33922	1006248	0	SPD Press Printing LLC		2026-02-19 00:00:00	5791.02	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
-4874651	33922	1006248	0	Zoom		2026-02-17 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
-4874652	33922	1006248	0	Paychex		2026-02-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874653	33922	1006248	0	FNBC Bank and Trust		2026-02-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874654	33922	1006248	0	FNBC Bank and Trust		2026-02-10 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874655	33922	1006248	0	Latino Caucus Foundation		2026-02-11 00:00:00	334.12	334.12	320 S Canal St.	Suite 3300	Chicago	IL	60606     	6B	Ticket purchase			False	False	False		False
-4874656	33922	1006248	0	Substrate Creative Agency		2026-02-04 00:00:00	500	500	1450 Menton St.		Danville	CA	94506     	8B	Digital Marketing			False	False	False		False
-4874657	33922	1006248	0	ActBlue		2026-02-11 00:00:00	281.09	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874658	33922	1006248	0	Counsel Media		2026-03-26 00:00:00	12793.9	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital Advertising			False	False	False		False
-4874659	33922	1006248	0	SPD Press Printing LLC		2026-03-26 00:00:00	439.32	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
-4874660	33922	1006248	0	ADT Security		2026-03-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874661	33922	1006248	0	ADT Security		2026-03-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874662	33922	1006248	0	Kingdom Branding		2026-03-25 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
-4874663	33922	1006248	0	Comcast		2026-03-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4874664	33922	1006248	0	FNBC Bank and Trust		2026-03-17 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874665	33922	1006248	0	LC Media LLC		2026-03-17 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4874666	33922	1006248	0	SPD Press Printing LLC		2026-03-17 00:00:00	1685.38	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
-4874667	33922	1006248	0	SPD Press Printing LLC		2026-03-17 00:00:00	1123.97	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Digital advertising			False	False	False		False
-4874668	33922	1006248	0	FNBC Bank and Trust		2026-03-16 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874669	33922	1006248	0	LC Media LLC		2026-03-16 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4874670	33922	1006248	0	Zoom		2026-03-16 00:00:00	16.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
-4874671	33922	1006248	0	Paychex		2026-03-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874672	33922	1006248	0	FNBC Bank and Trust		2026-03-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874673	33922	1006248	0	LC Media LLC		2026-03-13 00:00:00	30000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4874674	33922	1006248	0	Paychex		2026-03-12 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874675	33922	1006248	0	FNBC Bank and Trust		2026-03-11 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874676	33922	1006248	0	LC Media LLC		2026-03-11 00:00:00	35860	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4874677	33922	1006248	0	Constant Contact		2026-03-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4874678	33922	1006248	0	FNBC Bank and Trust		2026-03-09 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874679	33922	1006248	0	Switchboard		2026-03-09 00:00:00	164.34	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	False		False
-4874680	33922	1006248	0	USPS-PO		2026-03-05 00:00:00	1098	1098	310 N. LaFox St. STE 5		South Elgin	IL	60177     	8B	Postage			False	False	False		False
-4874681	33922	1006248	0	USPS Glen Ellyn		2026-03-04 00:00:00	268.4	268.4	528 Pennsyvania Blvd.		Glen Ellyn	IL	60137     	8B	Postage			False	False	False		False
-4874682	33922	1006248	0	USPS-Naperville		2026-03-04 00:00:00	244	244	1750 W. Ogden		Napeville	IL	60540     	8B	Postage			False	False	False		False
-4874683	33922	1006248	0	USPS Elgin		2026-03-04 00:00:00	183	183	66 Grove Ct.		Elgin	IL	60120     	8B	Postage			False	False	False		False
-4874684	33922	1006248	0	Prompt.io.inc		2026-02-19 00:00:00	5000	5000	14419Greenwood Ave.	Suite A-373	Seattle	WA	98133     	8B	Telephone polling			False	False	False		False
-4874685	33922	1006248	0	Beyond Visionary		2026-02-20 00:00:00	400	400	800 W. 5th Avenue	Suite 203B	Naperville	IL	60563     	8B	Promotional items			False	False	False		False
-4874686	33922	1006248	0	Demi For Illinois		2026-02-23 00:00:00	1000	1000	4802 N. Broadway, Suite 200		Chcago	IL	60640     	6B	Contribution			False	False	False		False
-4874687	33922	1006248	0	Comcast		2026-02-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4874688	33922	1006248	0	Awesome Campaigns, Inc.		2026-02-23 00:00:00	8010	8010	300 John M Boor Dr.		Gilberts, Il.	IL	60136-4059	8B	Yard signs			False	False	False		False
-4874689	33922	1006248	0	Engle Political Strategies		2026-02-24 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
-4874690	33922	1006248	0	United States Treasury		2026-02-27 00:00:00	459.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874691	33922	1006248	0	Illinois Federation of Teachers COPE		2026-03-31 00:00:00	1500	1500	500 Oakmont Lane		Westmont	IL	60559     	6B	Returned Contribution			False	False	False		False
-4874692	33922	1006248	0	Paychex		2026-03-02 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874693	33922	1006248	0	United States Treasury		2026-03-12 00:00:00	447.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874694	33922	1006248	0	Illinois Department of Employment Security		2026-03-12 00:00:00	192.63	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874695	33922	1006248	0	LaSanska	Kylie	2026-03-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874696	33922	1006248	0	Huspek	Daniel	2026-03-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
-4874697	33922	1006248	0	United States Treasury		2026-03-26 00:00:00	326.63	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874698	33922	1006248	0	LaSanska	Kylie	2026-03-26 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874699	33922	1006248	0	Gudiel	Amelia	2026-03-26 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874700	33922	1006248	0	Constant Contact		2026-03-16 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4874701	33922	1006248	0	PVR Events LLC		2026-03-17 00:00:00	2650	2650	65 W. North Ave.		West Chicago	IL	60185     	8B	Election day expense			False	False	False		False
-4874702	33922	1006248	0	Illinois Department of Employment Security		2026-03-26 00:00:00	117.26	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874703	33922	1006248	0	Engle Political Strategies		2026-03-23 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
-4874704	33922	1006248	0	LC Media LLC		2026-03-09 00:00:00	268000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4874705	33922	1006248	0	LC Media LLC		2026-02-02 00:00:00	100000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	False		False
-4874706	33922	1006248	0	Friends of Michael D Rodriguez		2026-02-23 00:00:00	1000	1000	4035 W. 26th Street, 2nd Floor		Chicago	IL	60623     	6B	Mailings			False	False	False		False
-4874707	33922	1006248	0	Senior Wizdom Consulting		2026-02-20 00:00:00	500	500	1300 Iroquios Ave.		Naperville	IL	60563     	8B	Consulting			False	False	False		False
-4874708	33922	1006248	0	Constant Contact		2026-02-17 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer services			False	False	False		False
-4874709	33922	1006248	0	Conference of Women Legislators		2026-01-12 00:00:00	156	156	PO Box 10161		Springfield	IL	62791     	8B	Donation			False	False	False		False
-4874710	33922	1006248	0	FNBC Bank and Trust		2026-01-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874711	33922	1006248	0	Paychex		2026-01-16 00:00:00	21.66	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874712	33922	1006248	0	NWF Strategies		2026-01-23 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
-4874713	33922	1006248	0	ADT Security		2026-01-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874714	33922	1006248	0	Do The Right Thing		2026-01-26 00:00:00	1000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
-4874715	33922	1006248	0	United States Treasury		2026-01-28 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
-4874716	33922	1006248	0	Illinois Department of Employment Security		2026-01-28 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874717	33922	1006248	0	LC Media LLC		2026-02-10 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
-4874718	33922	1006248	0	LC Media LLC		2026-03-04 00:00:00	35500	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
-4874719	33922	1006248	0	FNBC Bank and Trust		2026-03-04 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874720	33922	1006248	0	Paychex		2026-03-03 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874721	33922	1006248	0	Amazon.com Services, LLC		2026-03-03 00:00:00	231.98	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
-4874722	33922	1006248	0	Amazon.com Services, LLC		2026-03-03 00:00:00	178.14	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
-4874723	33922	1006248	0	Paychex		2026-03-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
-4874724	33922	1006248	0	FNBC Bank and Trust		2026-03-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874725	33922	1006248	0	LC Media LLC		2026-03-02 00:00:00	230000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
-4874726	33922	1006248	0	Google Domains		2026-03-02 00:00:00	26.93	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	False		False
-4874727	33922	1006248	0	ADT Security		2026-02-26 00:00:00	61.69	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874728	33922	1006248	0	ADT Security		2026-02-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4874729	33922	1006248	0	Amazon.com Services, LLC		2026-02-26 00:00:00	105.24	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
-4874730	33922	1006248	0	Kingdom Branding		2026-02-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
-4874731	33922	1006248	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874732	33922	1006248	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874733	33922	1006248	0	LC Media LLC		2026-02-24 00:00:00	238000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
-4874734	33922	1006248	0	LC Media LLC		2026-02-24 00:00:00	25000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
-4874735	33922	1006248	0	ActBlue		2026-03-04 00:00:00	959.02	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874736	33922	1006248	0	ActBlue		2026-02-25 00:00:00	247.84	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874737	33922	1006248	0	ActBlue		2026-02-19 00:00:00	383.55	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874738	33922	1006248	0	ActBlue		2026-03-11 00:00:00	1143.63	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874739	33922	1006248	0	USPS		2026-03-03 00:00:00	793	793	27W525 High Lake Rd		Winfield	IL	60190     	8B	Postage			False	False	False		False
-4874740	33922	1006248	0	LaSanska	Kylie	2026-02-27 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
-4874741	33922	1006248	0	Gudiel	Amelia	2026-02-27 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874742	33922	1006248	0	Huspek	Daniel	2026-02-27 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
-4874743	33922	1006248	0	Illinois Department of Employment Security		2026-02-27 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4874744	33922	1006248	0	Do The Right Thing		2026-02-28 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
-4874745	33922	1006248	0	ActBlue		2026-03-18 00:00:00	231.44	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874746	33922	1006248	0	ActBlue		2026-03-20 00:00:00	151.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874747	33922	1006248	0	ActBlue		2026-03-25 00:00:00	4.57	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
-4874748	33922	1006248	0	GoDaddy		2026-02-02 00:00:00	239.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
-4874749	33922	1006248	0	FNBC Bank and Trust		2026-02-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
-4874750	33922	1006248	0	LC Media LLC		2026-02-13 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	False		False
-4874751	33922	1006248	0	NWF Strategies		2026-03-17 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
-4874752	33922	1006248	0	NWF Strategies		2026-02-19 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
-4874753	33922	1006248	0	Engle Political Strategies		2026-03-10 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
-4874754	33922	1006248	0	Gudiel	Amelia	2026-03-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4874755	33922	1006248	0	Huspek	Daniel	2026-03-26 00:00:00	1500	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
-4874756	33922	1006248	0	Paychex		2026-03-31 00:00:00	27.11	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4874596	33922	1006248	0	ActBlue		2026-01-07 00:00:00	514.31	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874597	33922	1006248	0	ActBlue		2026-01-05 00:00:00	239.61	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874598	33922	1006248	0	Do The Right Thing		2026-01-05 00:00:00	5000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	True		False
+4874599	33922	1006248	0	LaSanska	Kylie	2026-01-15 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874600	33922	1006248	0	Gudiel	Amelia	2026-01-15 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874601	33922	1006248	0	Illinois Department of Employment Security		2026-01-15 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874602	33922	1006248	0	United States Treasury		2026-01-15 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874603	33922	1006248	0	ActBlue		2026-01-06 00:00:00	113.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874604	33922	1006248	0	ActBlue		2026-01-14 00:00:00	349.22	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874605	33922	1006248	0	Paychex		2026-01-30 00:00:00	67.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874606	33922	1006248	0	Paychex		2026-01-26 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874607	33922	1006248	0	Kingdom Branding		2026-01-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	True		False
+4874608	33922	1006248	0	ADT Security		2026-01-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874609	33922	1006248	0	Comcast		2026-01-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4874610	33922	1006248	0	Zoom		2026-01-20 00:00:00	159.9	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web Services			False	False	True		False
+4874611	33922	1006248	0	ActBlue		2026-01-30 00:00:00	219.45	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874612	33922	1006248	0	ActBlue		2026-01-22 00:00:00	90.48	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874613	33922	1006248	0	ActBlue		2026-01-28 00:00:00	96.71	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874614	33922	1006248	0	ActBlue		2026-02-04 00:00:00	329.13	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874615	33922	1006248	0	Zoom		2026-01-14 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	True		False
+4874616	33922	1006248	0	Constant Contact		2026-01-08 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer - services			False	False	True		False
+4874617	33922	1006248	0	Ford Motor		2026-01-07 00:00:00	400	400	PO Box 650574		Dallas	TX	75265     	8B	Transportation			False	False	True		False
+4874618	33922	1006248	0	Paychex		2026-01-06 00:00:00	294.72	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874619	33922	1006248	0	Paychex		2026-01-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874620	33922	1006248	0	Paychex		2026-01-02 00:00:00	25.47	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874621	33922	1006248	0	Paychex		2026-01-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874622	33922	1006248	0	Google Domains		2026-01-02 00:00:00	194	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	True		False
+4874623	33922	1006248	0	GoDaddy		2026-01-29 00:00:00	44.38	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	True		False
+4874624	33922	1006248	0	Paychex		2026-01-16 00:00:00	150.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874625	33922	1006248	0	Paychex		2026-01-16 00:00:00	587.52	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874626	33922	1006248	0	Constant Contact		2026-01-15 00:00:00	275	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4874627	33922	1006248	0	Counsel Media		2026-01-13 00:00:00	15000	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital advertising			False	False	True		False
+4874628	33922	1006248	0	Switchboard		2026-01-08 00:00:00	159.16	580.25	PO Box 33485		Washington	DC	20033     	8B	Web Services			False	False	True		False
+4874629	33922	1006248	0	GoDaddy		2026-01-05 00:00:00	95.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	True		False
+4874630	33922	1006248	0	Google Domains		2026-02-02 00:00:00	222.07	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	True		False
+4874631	33922	1006248	0	Google Domains		2026-02-02 00:00:00	206.47	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	True		False
+4874632	33922	1006248	0	Kingdom Branding		2026-02-03 00:00:00	937.5	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	True		False
+4874633	33922	1006248	0	Paychex		2026-02-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874634	33922	1006248	0	Paychex		2026-02-06 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874635	33922	1006248	0	Switchboard		2026-02-09 00:00:00	256.75	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	True		False
+4874636	33922	1006248	0	Constant Contact		2026-02-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web Expenses			False	False	True		False
+4874637	33922	1006248	0	United Neighbors of the 35th Ward		2026-02-06 00:00:00	1000	1000	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	True		False
+4874638	33922	1006248	0	Taylor Media		2026-02-03 00:00:00	1000	1000	1200 W. 35th Street	Suite 4E3025	Chicago	IL	60609     	8B	Advertising			False	False	True		False
+4874639	33922	1006248	0	Paychex		2026-01-27 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	True		False
+4874640	33922	1006248	0	Paychex		2026-01-28 00:00:00	10	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	True		False
+4874641	33922	1006248	0	LaSanska	Kylie	2026-01-28 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874642	33922	1006248	0	Gudiel	Amelia	2026-01-28 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874643	33922	1006248	0	Do The Right Thing		2026-02-05 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	True		False
+4874644	33922	1006248	0	Illinois Department of Employment Security		2026-02-12 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874645	33922	1006248	0	United States Treasury		2026-02-12 00:00:00	471.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874646	33922	1006248	0	Paychex		2026-02-12 00:00:00	26.74	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	True		False
+4874647	33922	1006248	0	LaSanska	Kylie	2026-02-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874648	33922	1006248	0	Gudiel	Amelia	2026-02-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874649	33922	1006248	0	Huspek	Daniel	2026-02-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	True		False
+4874650	33922	1006248	0	SPD Press Printing LLC		2026-02-19 00:00:00	5791.02	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	True		False
+4874651	33922	1006248	0	Zoom		2026-02-17 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	True		False
+4874652	33922	1006248	0	Paychex		2026-02-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874653	33922	1006248	0	FNBC Bank and Trust		2026-02-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874654	33922	1006248	0	FNBC Bank and Trust		2026-02-10 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874655	33922	1006248	0	Latino Caucus Foundation		2026-02-11 00:00:00	334.12	334.12	320 S Canal St.	Suite 3300	Chicago	IL	60606     	6B	Ticket purchase			False	False	True		False
+4874656	33922	1006248	0	Substrate Creative Agency		2026-02-04 00:00:00	500	500	1450 Menton St.		Danville	CA	94506     	8B	Digital Marketing			False	False	True		False
+4874657	33922	1006248	0	ActBlue		2026-02-11 00:00:00	281.09	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874658	33922	1006248	0	Counsel Media		2026-03-26 00:00:00	12793.9	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital Advertising			False	False	True		False
+4874659	33922	1006248	0	SPD Press Printing LLC		2026-03-26 00:00:00	439.32	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	True		False
+4874660	33922	1006248	0	ADT Security		2026-03-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874661	33922	1006248	0	ADT Security		2026-03-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874662	33922	1006248	0	Kingdom Branding		2026-03-25 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	True		False
+4874663	33922	1006248	0	Comcast		2026-03-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4874664	33922	1006248	0	FNBC Bank and Trust		2026-03-17 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874665	33922	1006248	0	LC Media LLC		2026-03-17 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4874666	33922	1006248	0	SPD Press Printing LLC		2026-03-17 00:00:00	1685.38	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	True		False
+4874667	33922	1006248	0	SPD Press Printing LLC		2026-03-17 00:00:00	1123.97	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Digital advertising			False	False	True		False
+4874668	33922	1006248	0	FNBC Bank and Trust		2026-03-16 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874669	33922	1006248	0	LC Media LLC		2026-03-16 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4874670	33922	1006248	0	Zoom		2026-03-16 00:00:00	16.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	True		False
+4874671	33922	1006248	0	Paychex		2026-03-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874672	33922	1006248	0	FNBC Bank and Trust		2026-03-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874673	33922	1006248	0	LC Media LLC		2026-03-13 00:00:00	30000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4874674	33922	1006248	0	Paychex		2026-03-12 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874675	33922	1006248	0	FNBC Bank and Trust		2026-03-11 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874676	33922	1006248	0	LC Media LLC		2026-03-11 00:00:00	35860	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4874677	33922	1006248	0	Constant Contact		2026-03-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4874678	33922	1006248	0	FNBC Bank and Trust		2026-03-09 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874679	33922	1006248	0	Switchboard		2026-03-09 00:00:00	164.34	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	True		False
+4874680	33922	1006248	0	USPS-PO		2026-03-05 00:00:00	1098	1098	310 N. LaFox St. STE 5		South Elgin	IL	60177     	8B	Postage			False	False	True		False
+4874681	33922	1006248	0	USPS Glen Ellyn		2026-03-04 00:00:00	268.4	268.4	528 Pennsyvania Blvd.		Glen Ellyn	IL	60137     	8B	Postage			False	False	True		False
+4874682	33922	1006248	0	USPS-Naperville		2026-03-04 00:00:00	244	244	1750 W. Ogden		Napeville	IL	60540     	8B	Postage			False	False	True		False
+4874683	33922	1006248	0	USPS Elgin		2026-03-04 00:00:00	183	183	66 Grove Ct.		Elgin	IL	60120     	8B	Postage			False	False	True		False
+4874684	33922	1006248	0	Prompt.io.inc		2026-02-19 00:00:00	5000	5000	14419Greenwood Ave.	Suite A-373	Seattle	WA	98133     	8B	Telephone polling			False	False	True		False
+4874685	33922	1006248	0	Beyond Visionary		2026-02-20 00:00:00	400	400	800 W. 5th Avenue	Suite 203B	Naperville	IL	60563     	8B	Promotional items			False	False	True		False
+4874686	33922	1006248	0	Demi For Illinois		2026-02-23 00:00:00	1000	1000	4802 N. Broadway, Suite 200		Chcago	IL	60640     	6B	Contribution			False	False	True		False
+4874687	33922	1006248	0	Comcast		2026-02-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4874688	33922	1006248	0	Awesome Campaigns, Inc.		2026-02-23 00:00:00	8010	8010	300 John M Boor Dr.		Gilberts, Il.	IL	60136-4059	8B	Yard signs			False	False	True		False
+4874689	33922	1006248	0	Engle Political Strategies		2026-02-24 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	True		False
+4874690	33922	1006248	0	United States Treasury		2026-02-27 00:00:00	459.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874691	33922	1006248	0	Illinois Federation of Teachers COPE		2026-03-31 00:00:00	1500	1500	500 Oakmont Lane		Westmont	IL	60559     	6B	Returned Contribution			False	False	True		False
+4874692	33922	1006248	0	Paychex		2026-03-02 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874693	33922	1006248	0	United States Treasury		2026-03-12 00:00:00	447.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874694	33922	1006248	0	Illinois Department of Employment Security		2026-03-12 00:00:00	192.63	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874695	33922	1006248	0	LaSanska	Kylie	2026-03-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874696	33922	1006248	0	Huspek	Daniel	2026-03-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	True		False
+4874697	33922	1006248	0	United States Treasury		2026-03-26 00:00:00	326.63	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874698	33922	1006248	0	LaSanska	Kylie	2026-03-26 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874699	33922	1006248	0	Gudiel	Amelia	2026-03-26 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874700	33922	1006248	0	Constant Contact		2026-03-16 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4874701	33922	1006248	0	PVR Events LLC		2026-03-17 00:00:00	2650	2650	65 W. North Ave.		West Chicago	IL	60185     	8B	Election day expense			False	False	True		False
+4874702	33922	1006248	0	Illinois Department of Employment Security		2026-03-26 00:00:00	117.26	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874703	33922	1006248	0	Engle Political Strategies		2026-03-23 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	True		False
+4874704	33922	1006248	0	LC Media LLC		2026-03-09 00:00:00	268000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4874705	33922	1006248	0	LC Media LLC		2026-02-02 00:00:00	100000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	True		False
+4874706	33922	1006248	0	Friends of Michael D Rodriguez		2026-02-23 00:00:00	1000	1000	4035 W. 26th Street, 2nd Floor		Chicago	IL	60623     	6B	Mailings			False	False	True		False
+4874707	33922	1006248	0	Senior Wizdom Consulting		2026-02-20 00:00:00	500	500	1300 Iroquios Ave.		Naperville	IL	60563     	8B	Consulting			False	False	True		False
+4874708	33922	1006248	0	Constant Contact		2026-02-17 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer services			False	False	True		False
+4874709	33922	1006248	0	Conference of Women Legislators		2026-01-12 00:00:00	156	156	PO Box 10161		Springfield	IL	62791     	8B	Donation			False	False	True		False
+4874710	33922	1006248	0	FNBC Bank and Trust		2026-01-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874711	33922	1006248	0	Paychex		2026-01-16 00:00:00	21.66	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874712	33922	1006248	0	NWF Strategies		2026-01-23 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	True		False
+4874713	33922	1006248	0	ADT Security		2026-01-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874714	33922	1006248	0	Do The Right Thing		2026-01-26 00:00:00	1000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	True		False
+4874715	33922	1006248	0	United States Treasury		2026-01-28 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	True		False
+4874716	33922	1006248	0	Illinois Department of Employment Security		2026-01-28 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874717	33922	1006248	0	LC Media LLC		2026-02-10 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	True		False
+4874718	33922	1006248	0	LC Media LLC		2026-03-04 00:00:00	35500	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	True		False
+4874719	33922	1006248	0	FNBC Bank and Trust		2026-03-04 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874720	33922	1006248	0	Paychex		2026-03-03 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874721	33922	1006248	0	Amazon.com Services, LLC		2026-03-03 00:00:00	231.98	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	True		False
+4874722	33922	1006248	0	Amazon.com Services, LLC		2026-03-03 00:00:00	178.14	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	True		False
+4874723	33922	1006248	0	Paychex		2026-03-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
+4874724	33922	1006248	0	FNBC Bank and Trust		2026-03-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874725	33922	1006248	0	LC Media LLC		2026-03-02 00:00:00	230000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	True		False
+4874726	33922	1006248	0	Google Domains		2026-03-02 00:00:00	26.93	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	True		False
+4874727	33922	1006248	0	ADT Security		2026-02-26 00:00:00	61.69	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874728	33922	1006248	0	ADT Security		2026-02-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4874729	33922	1006248	0	Amazon.com Services, LLC		2026-02-26 00:00:00	105.24	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	True		False
+4874730	33922	1006248	0	Kingdom Branding		2026-02-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	True		False
+4874731	33922	1006248	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874732	33922	1006248	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874733	33922	1006248	0	LC Media LLC		2026-02-24 00:00:00	238000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	True		False
+4874734	33922	1006248	0	LC Media LLC		2026-02-24 00:00:00	25000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	True		False
+4874735	33922	1006248	0	ActBlue		2026-03-04 00:00:00	959.02	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874736	33922	1006248	0	ActBlue		2026-02-25 00:00:00	247.84	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874737	33922	1006248	0	ActBlue		2026-02-19 00:00:00	383.55	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874738	33922	1006248	0	ActBlue		2026-03-11 00:00:00	1143.63	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874739	33922	1006248	0	USPS		2026-03-03 00:00:00	793	793	27W525 High Lake Rd		Winfield	IL	60190     	8B	Postage			False	False	True		False
+4874740	33922	1006248	0	LaSanska	Kylie	2026-02-27 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	True		False
+4874741	33922	1006248	0	Gudiel	Amelia	2026-02-27 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874742	33922	1006248	0	Huspek	Daniel	2026-02-27 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	True		False
+4874743	33922	1006248	0	Illinois Department of Employment Security		2026-02-27 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4874744	33922	1006248	0	Do The Right Thing		2026-02-28 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	True		False
+4874745	33922	1006248	0	ActBlue		2026-03-18 00:00:00	231.44	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874746	33922	1006248	0	ActBlue		2026-03-20 00:00:00	151.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874747	33922	1006248	0	ActBlue		2026-03-25 00:00:00	4.57	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	True		False
+4874748	33922	1006248	0	GoDaddy		2026-02-02 00:00:00	239.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	True		False
+4874749	33922	1006248	0	FNBC Bank and Trust		2026-02-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	True		False
+4874750	33922	1006248	0	LC Media LLC		2026-02-13 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	True		False
+4874751	33922	1006248	0	NWF Strategies		2026-03-17 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	True		False
+4874752	33922	1006248	0	NWF Strategies		2026-02-19 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	True		False
+4874753	33922	1006248	0	Engle Political Strategies		2026-03-10 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	True		False
+4874754	33922	1006248	0	Gudiel	Amelia	2026-03-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4874755	33922	1006248	0	Huspek	Daniel	2026-03-26 00:00:00	1500	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	True		False
+4874756	33922	1006248	0	Paychex		2026-03-31 00:00:00	27.11	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	True		False
 4874757	77	1006251	0	Illinois County Chairs Association		2026-03-17 00:00:00	400	400	P.O. Box 3445		Springfield	IL	62708-3445	8B	Signs			False	False	False		False
 4874758	21038	1006253	0	COMMITTEE TO ELECT ROBERT J. LAVERO		2026-02-03 00:00:00	500	500	2140 S OAK PARK AVE		BERWYN	IL	60402     	8B	Donation			False	False	True		False
 4874759	21038	1006253	0	FRIENDS OF TERRY L MATHEWS		2026-02-03 00:00:00	1000	1000	219 WEST 28TH STREET		CHICAGO	IL	60411     	8B	Donation			False	False	True		False
@@ -298720,12 +298720,12 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4893683	36638	1007543	0	Amtrak		2026-03-04 00:00:00	32	198	60 Massachusetts Ave., NE		Washinton	DC	20002     	8B	Transportation			False	False	False		False
 4893684	36638	1007543	0	Amtrak		2026-03-06 00:00:00	27	198	60 Massachusetts Ave., NE		Washinton	DC	20002     	8B	Transportation			False	False	False		False
 4893685	36638	1007543	0	Advanced Digital Media		2026-03-23 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
-4893686	18004	1007545	0	Bon Manger		2026-01-05 00:00:00	2500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
-4893687	18004	1007545	0	Bon Manger		2026-01-06 00:00:00	1146.5	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
-4893688	18004	1007545	0	S2Grills		2026-01-08 00:00:00	5129.5	5129.5	129 East103rd Street		Chicago	IL	60628     	8B	Meals			False	False	False		False
-4893689	18004	1007545	0	Bon Manger		2026-01-02 00:00:00	3500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
-4893690	18004	1007545	0	Bon Manger		2026-01-04 00:00:00	2000	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
-4893691	18004	1007545	0	Gallion	Richard	2026-01-15 00:00:00	200	200	Best effort			IL	          	8B	Performer			False	False	False		False
+4893686	18004	1007545	0	Bon Manger		2026-01-05 00:00:00	2500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	True		False
+4893687	18004	1007545	0	Bon Manger		2026-01-06 00:00:00	1146.5	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	True		False
+4893688	18004	1007545	0	S2Grills		2026-01-08 00:00:00	5129.5	5129.5	129 East103rd Street		Chicago	IL	60628     	8B	Meals			False	False	True		False
+4893689	18004	1007545	0	Bon Manger		2026-01-02 00:00:00	3500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	True		False
+4893690	18004	1007545	0	Bon Manger		2026-01-04 00:00:00	2000	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	True		False
+4893691	18004	1007545	0	Gallion	Richard	2026-01-15 00:00:00	200	200	Best effort			IL	          	8B	Performer			False	False	True		False
 4893692	9963	1007546	0	Poe's Catering		2025-12-03 00:00:00	850	850	7162 Brittin Road		Springfield	IL	62707     	8B	Food			False	False	False		False
 4893693	9963	1007546	0	Sherman Mini Storage		2025-12-03 00:00:00	615	615	287 E. Andrew Rd.		Springfield	IL	62707     	8B	Dumpster			False	False	False		False
 4893694	9963	1007548	0	Don Tracy for Illinois		2026-03-11 00:00:00	250	250	PO Box 135		Springfield	IL	62705     	6B	donation			False	False	False		False
@@ -330432,39 +330432,39 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4925465	34379	1015295	0	Capitol Compliance Associates		2026-04-06 00:00:00	500	1794.9	600 Pennsylvania Ave SE #15180		Washington	DC	20003     	8B	Compliance Services			False	False	False		False
 4925466	34379	1015295	0	Capitol Compliance Associates		2026-05-22 00:00:00	794.9	1794.9	600 Pennsylvania Ave SE #15180		Washington	DC	20003     	8B	Compliance Services			False	False	False		False
 4925467	34379	1015295	0	Capitol Compliance Associates		2026-06-24 00:00:00	500	1794.9	600 Pennsylvania Ave SE #15180		Washington	DC	20003     	8B	Compliance Services			False	False	False		False
-4925468	33922	1015296	0	Engle Political Strategies		2026-05-23 00:00:00	800	800	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
-4925469	33922	1015296	0	United with Delia for Congress		2026-06-25 00:00:00	1000	1000	PO Box 47026		Chicago	IL	60647     	6B	Contribution			False	False	False		False
-4925470	33922	1015296	0	USPS		2026-04-16 00:00:00	376	376	1130 W Washington St.		West Chicago	IL	60185     	8B	Stamps			False	False	False		False
-4925471	33922	1015296	0	Switchboard		2026-04-09 00:00:00	180.83	180.83	PO Box 33485		Washington	DC	20033     	8B	Digital			False	False	False		False
-4925472	33922	1015296	0	ADT Security		2026-04-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925473	33922	1015296	0	ADT Security		2026-04-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925474	33922	1015296	0	ADT Security		2026-05-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925475	33922	1015296	0	ADT Security		2026-05-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925476	33922	1015296	0	ADT Security		2026-06-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925477	33922	1015296	0	ADT Security		2026-06-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4925478	33922	1015296	0	Paychex		2026-04-01 00:00:00	166.77	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4925479	33922	1015296	0	Paychex		2026-04-09 00:00:00	65.74	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4925480	33922	1015296	0	Paychex		2026-04-09 00:00:00	15.3	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4925481	33922	1015296	0	Paychex		2026-05-12 00:00:00	30	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4925482	33922	1015296	0	Paychex		2026-06-10 00:00:00	85	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4925483	33922	1015296	0	Google Domains		2026-04-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4925484	33922	1015296	0	Google Domains		2026-05-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4925485	33922	1015296	0	Google Domains		2026-06-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4925486	33922	1015296	0	Google Domains		2026-06-08 00:00:00	19.99	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4925487	33922	1015296	0	LC Media LLC		2026-04-07 00:00:00	2032.19	2032.19	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
-4925488	33922	1015296	0	Constant Contact		2026-04-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925489	33922	1015296	0	Constant Contact		2026-04-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925490	33922	1015296	0	Constant Contact		2026-05-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925491	33922	1015296	0	Constant Contact		2026-05-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925492	33922	1015296	0	Constant Contact		2026-06-08 00:00:00	152	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925493	33922	1015296	0	Constant Contact		2026-06-15 00:00:00	375	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4925494	33922	1015296	0	Comcast		2026-04-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4925495	33922	1015296	0	Comcast		2026-05-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4925496	33922	1015296	0	Comcast		2026-06-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4925497	33922	1015296	0	Gudiel	Amelia	2026-04-08 00:00:00	835.92	835.92	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
-4925498	33922	1015296	0	Barba	Gustavo	2026-05-25 00:00:00	500	500	668 Wood St		Aurora	IL	60505     	8B	Graphic design			False	False	False		False
-4925499	33922	1015296	0	Citizens for Ben McAdams		2026-06-08 00:00:00	500	500	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	False		False
-4925500	33922	1015296	0	Local 399 Member Benefits		2026-05-23 00:00:00	600	600	2260 S Grove St		Chicago	IL	60616     	6B	Contribution			False	False	False		False
+4925468	33922	1015296	0	Engle Political Strategies		2026-05-23 00:00:00	800	800	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	True		False
+4925469	33922	1015296	0	United with Delia for Congress		2026-06-25 00:00:00	1000	1000	PO Box 47026		Chicago	IL	60647     	6B	Contribution			False	False	True		False
+4925470	33922	1015296	0	USPS		2026-04-16 00:00:00	376	376	1130 W Washington St.		West Chicago	IL	60185     	8B	Stamps			False	False	True		False
+4925471	33922	1015296	0	Switchboard		2026-04-09 00:00:00	180.83	180.83	PO Box 33485		Washington	DC	20033     	8B	Digital			False	False	True		False
+4925472	33922	1015296	0	ADT Security		2026-04-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925473	33922	1015296	0	ADT Security		2026-04-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925474	33922	1015296	0	ADT Security		2026-05-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925475	33922	1015296	0	ADT Security		2026-05-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925476	33922	1015296	0	ADT Security		2026-06-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925477	33922	1015296	0	ADT Security		2026-06-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4925478	33922	1015296	0	Paychex		2026-04-01 00:00:00	166.77	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4925479	33922	1015296	0	Paychex		2026-04-09 00:00:00	65.74	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4925480	33922	1015296	0	Paychex		2026-04-09 00:00:00	15.3	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4925481	33922	1015296	0	Paychex		2026-05-12 00:00:00	30	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4925482	33922	1015296	0	Paychex		2026-06-10 00:00:00	85	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4925483	33922	1015296	0	Google Domains		2026-04-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4925484	33922	1015296	0	Google Domains		2026-05-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4925485	33922	1015296	0	Google Domains		2026-06-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4925486	33922	1015296	0	Google Domains		2026-06-08 00:00:00	19.99	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4925487	33922	1015296	0	LC Media LLC		2026-04-07 00:00:00	2032.19	2032.19	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	True		False
+4925488	33922	1015296	0	Constant Contact		2026-04-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925489	33922	1015296	0	Constant Contact		2026-04-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925490	33922	1015296	0	Constant Contact		2026-05-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925491	33922	1015296	0	Constant Contact		2026-05-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925492	33922	1015296	0	Constant Contact		2026-06-08 00:00:00	152	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925493	33922	1015296	0	Constant Contact		2026-06-15 00:00:00	375	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4925494	33922	1015296	0	Comcast		2026-04-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4925495	33922	1015296	0	Comcast		2026-05-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4925496	33922	1015296	0	Comcast		2026-06-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4925497	33922	1015296	0	Gudiel	Amelia	2026-04-08 00:00:00	835.92	835.92	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	True		False
+4925498	33922	1015296	0	Barba	Gustavo	2026-05-25 00:00:00	500	500	668 Wood St		Aurora	IL	60505     	8B	Graphic design			False	False	True		False
+4925499	33922	1015296	0	Citizens for Ben McAdams		2026-06-08 00:00:00	500	500	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	True		False
+4925500	33922	1015296	0	Local 399 Member Benefits		2026-05-23 00:00:00	600	600	2260 S Grove St		Chicago	IL	60616     	6B	Contribution			False	False	True		False
 4925501	349	1015298	0	Hall	Dave	2026-04-17 00:00:00	400	800	1529 46th Ave Suite 1		Moline	IL	61265     	8B	Rent			False	False	False		False
 4925502	349	1015298	0	Hall	Dave	2026-05-08 00:00:00	400	800	1529 46th Ave Suite 1		Moline	IL	61265     	8B	Rent- May			False	False	False		False
 4925503	349	1015298	0	Illinois Freedom Civic Coalition		2026-05-30 00:00:00	446.48	2646.78	1529 46th Avenue Suite 6		Moline	IL	61265     	8B	Invoice 2178			False	False	False		False
@@ -353402,15 +353402,15 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4948435	839	1023039	0	Illinois Senate Republican Campaign Committee		2026-09-01 00:00:00	1000	1000	PO Box 3422		Springfield	IL	62708     	6B	Contribution			False	False	False		False
 4948436	23727	1023044	0	Newport Fire Safety Foundation		2026-08-26 00:00:00	220	220	P O Box 528		Wadsworth	IL	60083     	8B	Sponsorship			False	False	False		False
 4948437	23727	1023044	0	Kevin's Klassics/Serenity House		2026-08-17 00:00:00	440	440	891 S. Rohlwing Road		Addison	IL	60101     	8B	Sponsorship			False	False	False		False
-4948438	25424	1023052	0	Munyon	Bobbie	2026-09-27 00:00:00	500	500	1390 N 14500 E RD		Momence	IL	60954     	8B	Raffle winnings			False	False	False		False
-4948439	25424	1023052	0	Irwin	Amanda	2026-09-27 00:00:00	300	300				IL	          	8B				False	False	False		False
-4948440	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	False		False
-4948441	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	False		False
-4948442	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	100	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	False		False
-4948443	25424	1023052	0	Momence Honor Guard		2026-09-29 00:00:00	1375	6550.05	224 East Washington Street		Momence	IL	60954     	8B				False	False	False		False
-4948444	25424	1023052	0	Momence Honor Guard		2026-09-29 00:00:00	5175.05	6550.05	224 East Washington Street		Momence	IL	60954     	8B				False	False	False		False
-4948445	25424	1023052	0	Maxwell	Christian	2026-08-10 00:00:00	500	500				IL	          	6B	Contribution			False	False	False		False
-4948446	25424	1023052	0	Carter-Walters	Danielle	2026-08-12 00:00:00	250	250				IL	          	6B	Contribution			False	False	False		False
+4948438	25424	1023052	0	Munyon	Bobbie	2026-09-27 00:00:00	500	500	1390 N 14500 E RD		Momence	IL	60954     	8B	Raffle winnings			False	False	True		False
+4948439	25424	1023052	0	Irwin	Amanda	2026-09-27 00:00:00	300	300				IL	          	8B				False	False	True		False
+4948440	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	True		False
+4948441	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	True		False
+4948442	25424	1023052	0	IL Federation of Republican Women		2026-08-12 00:00:00	100	160	699 South Blackhawk Boulevard		Rockton	IL	61072     	6B				False	False	True		False
+4948443	25424	1023052	0	Momence Honor Guard		2026-09-29 00:00:00	1375	6550.05	224 East Washington Street		Momence	IL	60954     	8B				False	False	True		False
+4948444	25424	1023052	0	Momence Honor Guard		2026-09-29 00:00:00	5175.05	6550.05	224 East Washington Street		Momence	IL	60954     	8B				False	False	True		False
+4948445	25424	1023052	0	Maxwell	Christian	2026-08-10 00:00:00	500	500				IL	          	6B	Contribution			False	False	True		False
+4948446	25424	1023052	0	Carter-Walters	Danielle	2026-08-12 00:00:00	250	250				IL	          	6B	Contribution			False	False	True		False
 4948447	32528	1023055	0	Greenfire		2026-07-20 00:00:00	34	354.36	6795 E. Riverside Blvd		Rockford	IL	61114     	8B	Campaign staff			False	False	False		False
 4948448	32528	1023055	0	Greenfire		2026-08-17 00:00:00	115.48	354.36	6795 E. Riverside Blvd		Rockford	IL	61114     	8B	Campaign staff			False	False	False		False
 4948449	32528	1023055	0	Greenfire		2026-09-14 00:00:00	64.88	354.36	6795 E. Riverside Blvd		Rockford	IL	61114     	8B	Campaign staff			False	False	False		False
@@ -355773,9 +355773,9 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4950806	249	1023726	0	Blackburn	Rich	2026-09-13 00:00:00	300	300	553 IL Rt 26		Amboy	IL	61310     	8B	Raffle prizes			False	False	True		False
 4950807	249	1023726	0	Kelly	Nancy	2026-09-13 00:00:00	200	200	218 Locust St		Sterling	IL	61081     	8B	Raffle prizes			False	False	True	USA	False
 4950808	249	1023726	0	Seible	Ryan	2026-09-13 00:00:00	500	500	504 W Fulton St		Polo	IL	61064     	8B	Raffle prizes			False	False	True		False
-4950809	18004	1023730	0	Friends of Ronnie Mosley		2026-08-26 00:00:00	500	500	8301 South Holland Av	Ste C 106	Chicago	IL	60620     	6B	Donation			False	False	False		False
-4950810	18004	1023730	0	Brookins	Harrihson B.	2026-08-05 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4950811	18004	1023730	0	Brookins	Harrihson B.	2026-08-10 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4950809	18004	1023730	0	Friends of Ronnie Mosley		2026-08-26 00:00:00	500	500	8301 South Holland Av	Ste C 106	Chicago	IL	60620     	6B	Donation			False	False	True		False
+4950810	18004	1023730	0	Brookins	Harrihson B.	2026-08-05 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4950811	18004	1023730	0	Brookins	Harrihson B.	2026-08-10 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
 4950812	1127	1023731	0	Friends of Michelle Mussman		2026-07-31 00:00:00	300	300	Redaction Requested					6B	Contribution			False	False	False		True
 4950813	1127	1023731	0	Friends of Suzy Glowiak Hilton		2026-07-31 00:00:00	800	800	P.O. Box 3454		Oak Brook	IL	60522-3454	6B	Contribution			False	False	False		False
 4950814	1127	1023731	0	Friends of Emil Jones, III		2026-07-31 00:00:00	800	800	11357 S Lowe Ave		Chicago	IL	60628-4714	6B	Contribution			False	False	False		False
@@ -371504,59 +371504,59 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4966537	39717	1026146	0	Mailchimp		2026-07-01 00:00:00	51.75	155.25	405 N Angier Ave NE		Atlanta	GA	30308     	8B	Subscription			False	False	False		False
 4966538	39717	1026146	0	Mailchimp		2026-08-03 00:00:00	51.75	155.25	405 N Angier Ave NE		Atlanta	GA	30308     	8B	Subscription			False	False	False		False
 4966539	39717	1026146	0	Mailchimp		2026-09-01 00:00:00	51.75	155.25	405 N Angier Ave NE		Atlanta	GA	30308     	8B	Subscription			False	False	False		False
-4966540	33922	1026147	0	Gina Hinojosa Campaign		2026-07-22 00:00:00	250	250	PO Box 300095		Austin	TX	78703     	6B	Contribution			False	False	False		False
-4966541	33922	1026147	0	Latinos Progresando		2026-07-23 00:00:00	250	250	2724 W Cermak Rd		Chicago	IL	60608     	8B	Donation			False	False	False		False
-4966542	33922	1026147	0	Sandoval for Arizona		2026-07-22 00:00:00	250	250	PO Box 5021		Goodyear	AZ	85338     	6B	Contribution			False	False	False		False
-4966543	33922	1026147	0	Aurora Fastprint, Inc.		2026-08-20 00:00:00	670.1	670.1	54 E Galena Blvd		Aurora	IL	60505     	8B	Printing			False	False	False		False
-4966544	33922	1026147	0	Giordano's		2026-08-03 00:00:00	416.27	416.27	730 N Rush St		Chicago	IL	60611     	8B	Meals			False	False	False		False
-4966545	33922	1026147	0	Leal	Marissa	2026-08-27 00:00:00	360	360	8317 S Commercial Ave		Chicago	IL	60617     	8B	Graphic design			False	False	False		False
-4966546	33922	1026147	0	Chicago Federation of Labor		2026-08-11 00:00:00	1000	1000	130 E Randolph St	Ste 2600	Chicago	IL	60601     	6B	Contribution			False	False	False		False
-4966547	33922	1026147	0	Comcast		2026-07-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4966548	33922	1026147	0	Comcast		2026-08-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4966549	33922	1026147	0	Comcast		2026-09-21 00:00:00	102.35	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
-4966550	33922	1026147	0	Citizens for Ben McAdams		2026-08-12 00:00:00	1000	1000	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	False		False
-4966551	33922	1026147	0	Gente for Graciela Guzman		2026-09-05 00:00:00	1000	1000	2637 N Kimball Ave	#2	Chicago	IL	60647     	6B	Contribution			False	False	False		False
-4966552	33922	1026147	0	United Neighbors of the 35th Ward		2026-07-01 00:00:00	200	200	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	False		False
-4966553	33922	1026147	0	Constant Contact		2026-07-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966554	33922	1026147	0	Constant Contact		2026-07-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966555	33922	1026147	0	Constant Contact		2026-08-07 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966556	33922	1026147	0	Constant Contact		2026-08-17 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966557	33922	1026147	0	Constant Contact		2026-09-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966558	33922	1026147	0	Constant Contact		2026-09-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
-4966559	33922	1026147	0	ADT Security		2026-07-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966560	33922	1026147	0	ADT Security		2026-07-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966561	33922	1026147	0	ADT Security		2026-08-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966562	33922	1026147	0	ADT Security		2026-08-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966563	33922	1026147	0	ADT Security		2026-09-28 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966564	33922	1026147	0	ADT Security		2026-09-28 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
-4966565	33922	1026147	0	ActBlue		2026-07-01 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966566	33922	1026147	0	ActBlue		2026-07-08 00:00:00	1.98	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966567	33922	1026147	0	ActBlue		2026-07-15 00:00:00	33.58	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966568	33922	1026147	0	ActBlue		2026-07-22 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966569	33922	1026147	0	ActBlue		2026-08-05 00:00:00	37.54	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966570	33922	1026147	0	ActBlue		2026-08-12 00:00:00	67.17	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966571	33922	1026147	0	ActBlue		2026-08-26 00:00:00	4.94	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966572	33922	1026147	0	ActBlue		2026-09-09 00:00:00	23.71	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966573	33922	1026147	0	ActBlue		2026-09-16 00:00:00	36.55	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966574	33922	1026147	0	ActBlue		2026-09-23 00:00:00	138.35	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966575	33922	1026147	0	ActBlue		2026-09-30 00:00:00	9.88	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
-4966576	33922	1026147	0	GoDaddy		2026-08-05 00:00:00	419.88	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
-4966577	33922	1026147	0	GoDaddy		2026-09-11 00:00:00	23.19	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
-4966578	33922	1026147	0	Chi-Town Printing Inc.		2026-08-18 00:00:00	325	325	6025 N. Cicero Ave		Chicago	IL	60646     	8B	Printing			False	False	False		False
-4966579	33922	1026147	0	Paychex		2026-07-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4966580	33922	1026147	0	Paychex		2026-08-10 00:00:00	85	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4966581	33922	1026147	0	Paychex		2026-09-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
-4966582	33922	1026147	0	Democratic Party of Illinois		2026-08-31 00:00:00	5000	5000	P.O. Box 10692		Chicago	IL	60610     	6B	Contribution			False	False	False		False
-4966583	33922	1026147	0	Google Domains		2026-07-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4966584	33922	1026147	0	Google Domains		2026-08-03 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4966585	33922	1026147	0	Google Domains		2026-08-27 00:00:00	12	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4966586	33922	1026147	0	Google Domains		2026-09-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
-4966587	33922	1026147	0	Community for Claudia		2026-09-30 00:00:00	1000	1000	PO Box 30174		Chicago	IL	60630     	6B	Contribution			False	False	False		False
-4966588	33922	1026147	0	Roosevelt-Aurora American Legion Post 84		2026-09-07 00:00:00	200	200	1677 Montgomery Rd Ste 106-108		Aurora	IL	60504     	8B	Donation			False	False	False		False
-4966589	33922	1026147	0	Awesome Campaigns, Inc		2026-09-17 00:00:00	1123.87	1123.87	1220 St. Charles St		Elgin	IL	60120     	8B	Printing			False	False	False		False
-4966590	33922	1026147	0	Liselena Restaurant		2026-09-20 00:00:00	5000	5000	440 E Roosevelt Rd		West Chicago	IL	60185     	8B	Fundraiser venue, food & drinks			False	False	False		False
-4966591	33922	1026147	0	Blood Cancer United (Friends of Katelyn)		2026-08-25 00:00:00	200	200	PO Box 22324		New York	NY	10087     	8B	Donation			False	False	False		False
-4966592	33922	1026147	0	LaSanska	Kylie	2026-07-06 00:00:00	10000	10000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Campaign staff salaries			False	False	False		False
+4966540	33922	1026147	0	Gina Hinojosa Campaign		2026-07-22 00:00:00	250	250	PO Box 300095		Austin	TX	78703     	6B	Contribution			False	False	True		False
+4966541	33922	1026147	0	Latinos Progresando		2026-07-23 00:00:00	250	250	2724 W Cermak Rd		Chicago	IL	60608     	8B	Donation			False	False	True		False
+4966542	33922	1026147	0	Sandoval for Arizona		2026-07-22 00:00:00	250	250	PO Box 5021		Goodyear	AZ	85338     	6B	Contribution			False	False	True		False
+4966543	33922	1026147	0	Aurora Fastprint, Inc.		2026-08-20 00:00:00	670.1	670.1	54 E Galena Blvd		Aurora	IL	60505     	8B	Printing			False	False	True		False
+4966544	33922	1026147	0	Giordano's		2026-08-03 00:00:00	416.27	416.27	730 N Rush St		Chicago	IL	60611     	8B	Meals			False	False	True		False
+4966545	33922	1026147	0	Leal	Marissa	2026-08-27 00:00:00	360	360	8317 S Commercial Ave		Chicago	IL	60617     	8B	Graphic design			False	False	True		False
+4966546	33922	1026147	0	Chicago Federation of Labor		2026-08-11 00:00:00	1000	1000	130 E Randolph St	Ste 2600	Chicago	IL	60601     	6B	Contribution			False	False	True		False
+4966547	33922	1026147	0	Comcast		2026-07-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4966548	33922	1026147	0	Comcast		2026-08-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4966549	33922	1026147	0	Comcast		2026-09-21 00:00:00	102.35	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	True		False
+4966550	33922	1026147	0	Citizens for Ben McAdams		2026-08-12 00:00:00	1000	1000	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	True		False
+4966551	33922	1026147	0	Gente for Graciela Guzman		2026-09-05 00:00:00	1000	1000	2637 N Kimball Ave	#2	Chicago	IL	60647     	6B	Contribution			False	False	True		False
+4966552	33922	1026147	0	United Neighbors of the 35th Ward		2026-07-01 00:00:00	200	200	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	True		False
+4966553	33922	1026147	0	Constant Contact		2026-07-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966554	33922	1026147	0	Constant Contact		2026-07-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966555	33922	1026147	0	Constant Contact		2026-08-07 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966556	33922	1026147	0	Constant Contact		2026-08-17 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966557	33922	1026147	0	Constant Contact		2026-09-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966558	33922	1026147	0	Constant Contact		2026-09-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	True		False
+4966559	33922	1026147	0	ADT Security		2026-07-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966560	33922	1026147	0	ADT Security		2026-07-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966561	33922	1026147	0	ADT Security		2026-08-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966562	33922	1026147	0	ADT Security		2026-08-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966563	33922	1026147	0	ADT Security		2026-09-28 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966564	33922	1026147	0	ADT Security		2026-09-28 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	True		False
+4966565	33922	1026147	0	ActBlue		2026-07-01 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966566	33922	1026147	0	ActBlue		2026-07-08 00:00:00	1.98	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966567	33922	1026147	0	ActBlue		2026-07-15 00:00:00	33.58	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966568	33922	1026147	0	ActBlue		2026-07-22 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966569	33922	1026147	0	ActBlue		2026-08-05 00:00:00	37.54	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966570	33922	1026147	0	ActBlue		2026-08-12 00:00:00	67.17	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966571	33922	1026147	0	ActBlue		2026-08-26 00:00:00	4.94	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966572	33922	1026147	0	ActBlue		2026-09-09 00:00:00	23.71	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966573	33922	1026147	0	ActBlue		2026-09-16 00:00:00	36.55	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966574	33922	1026147	0	ActBlue		2026-09-23 00:00:00	138.35	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966575	33922	1026147	0	ActBlue		2026-09-30 00:00:00	9.88	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	True		False
+4966576	33922	1026147	0	GoDaddy		2026-08-05 00:00:00	419.88	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	True		False
+4966577	33922	1026147	0	GoDaddy		2026-09-11 00:00:00	23.19	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	True		False
+4966578	33922	1026147	0	Chi-Town Printing Inc.		2026-08-18 00:00:00	325	325	6025 N. Cicero Ave		Chicago	IL	60646     	8B	Printing			False	False	True		False
+4966579	33922	1026147	0	Paychex		2026-07-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4966580	33922	1026147	0	Paychex		2026-08-10 00:00:00	85	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4966581	33922	1026147	0	Paychex		2026-09-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	True		False
+4966582	33922	1026147	0	Democratic Party of Illinois		2026-08-31 00:00:00	5000	5000	P.O. Box 10692		Chicago	IL	60610     	6B	Contribution			False	False	True		False
+4966583	33922	1026147	0	Google Domains		2026-07-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4966584	33922	1026147	0	Google Domains		2026-08-03 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4966585	33922	1026147	0	Google Domains		2026-08-27 00:00:00	12	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4966586	33922	1026147	0	Google Domains		2026-09-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	True		False
+4966587	33922	1026147	0	Community for Claudia		2026-09-30 00:00:00	1000	1000	PO Box 30174		Chicago	IL	60630     	6B	Contribution			False	False	True		False
+4966588	33922	1026147	0	Roosevelt-Aurora American Legion Post 84		2026-09-07 00:00:00	200	200	1677 Montgomery Rd Ste 106-108		Aurora	IL	60504     	8B	Donation			False	False	True		False
+4966589	33922	1026147	0	Awesome Campaigns, Inc		2026-09-17 00:00:00	1123.87	1123.87	1220 St. Charles St		Elgin	IL	60120     	8B	Printing			False	False	True		False
+4966590	33922	1026147	0	Liselena Restaurant		2026-09-20 00:00:00	5000	5000	440 E Roosevelt Rd		West Chicago	IL	60185     	8B	Fundraiser venue, food & drinks			False	False	True		False
+4966591	33922	1026147	0	Blood Cancer United (Friends of Katelyn)		2026-08-25 00:00:00	200	200	PO Box 22324		New York	NY	10087     	8B	Donation			False	False	True		False
+4966592	33922	1026147	0	LaSanska	Kylie	2026-07-06 00:00:00	10000	10000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Campaign staff salaries			False	False	True		False
 4966593	32198	1026157	0	Illinois County Treasurers Association		2026-07-28 00:00:00	355	355	908 Buchanan St.		Carthage	IL	62321     	8B	Conferece registration			False	False	True		False
 4966594	32198	1026157	0	Committee to Elect Lucy Evans		2026-09-28 00:00:00	200	200	1221 River Oak Dr		Naperville	IL	60565     	6B	Contribution			False	False	True		False
 4966595	32198	1026157	0	Associated Graphics		2026-07-01 00:00:00	276.04	276.04	525 N Lake St, Mundelein		Mundelein	IL	60060     	8B	T-Shirts			False	False	True		False
@@ -379507,67 +379507,67 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4974539	37395	1026632	0	Kane County Democrats		2026-08-04 00:00:00	250	250	PO Box 365		North Aurora	IL	60542     	8B				False	False	False		False
 4974540	37395	1026632	0	Friends of Anthony		2026-07-14 00:00:00	1000	1000	519 Wilber Street		Elgin	IL	60123     	8B				False	False	False		False
 4974541	37395	1026632	0	Friends of Tish Powell		2026-08-04 00:00:00	1000	1000	2070 Muirfield Circle		Elgin	IL	60123     	8B				False	False	False		False
-4974542	376	1026635	0	Beverly Bank & Trust Company		2026-09-16 00:00:00	69.32	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
-4974543	376	1026635	0	Beverly Bank & Trust Company		2026-08-17 00:00:00	91.75	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
-4974544	376	1026635	0	Beverly Bank & Trust Company		2026-07-16 00:00:00	250.15	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
-4974545	376	1026635	0	Lakeshore Recycling		2026-09-21 00:00:00	450.97	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
-4974546	376	1026635	0	Lakeshore Recycling		2026-08-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
-4974547	376	1026635	0	Lakeshore Recycling		2026-07-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
-4974548	376	1026635	0	Solution 3 Graphics		2026-09-17 00:00:00	156	156	10547 S. Western		Chicago	IL	60643     	8B	Printing			False	False	False		False
-4974549	376	1026635	0	Constant Contact		2026-07-10 00:00:00	549.36	549.36	1601 Trapela		Waltham	MA	02451     	8B	Utilities			False	False	False		False
-4974550	376	1026635	0	Jeff Waggoner Graphic Design		2026-07-21 00:00:00	650	650	4501 Kingston Avenue		Lisle	IL	60532     	8B	Graphic design			False	False	False		False
-4974551	376	1026635	0	Peoples Energy		2026-08-03 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
-4974552	376	1026635	0	Peoples Energy		2026-09-28 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
-4974553	376	1026635	0	Peoples Energy		2026-08-27 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
-4974554	376	1026635	0	First Communication		2026-08-05 00:00:00	85.53	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
-4974555	376	1026635	0	First Communication		2026-08-28 00:00:00	83.96	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
-4974556	376	1026635	0	First Communication		2026-07-09 00:00:00	167.35	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
-4974557	376	1026635	0	Pappas	Chris	2026-09-11 00:00:00	9942.2	9942.2	10456 S. Seeley		Chicago	IL	60643     	8B	Rent			False	False	False		False
-4974558	376	1026635	0	Ford Motor Company Civic Action Fund		2026-08-05 00:00:00	1033.3	1033.3	The American Road		Dearborn	MI	48121     	8B	Utilities			False	False	False		False
-4974559	376	1026635	0	Katie Gainer Murphy Consulting		2026-07-02 00:00:00	1750	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	False		False
-4974560	376	1026635	0	Katie Gainer Murphy Consulting		2026-07-23 00:00:00	500	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	False		False
-4974561	376	1026635	0	Murphy	James	2026-08-12 00:00:00	240	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4974562	376	1026635	0	Murphy	James	2026-09-23 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4974563	376	1026635	0	Murphy	James	2026-08-20 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4974564	376	1026635	0	Murphy	James	2026-08-27 00:00:00	430	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4974565	376	1026635	0	Murphy	James	2026-07-01 00:00:00	330	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
-4974566	376	1026635	0	ComEd Bill Payment		2026-08-12 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
-4974567	376	1026635	0	ComEd Bill Payment		2026-09-10 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
-4974568	376	1026635	0	ComEd Bill Payment		2026-07-13 00:00:00	226	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
-4974569	376	1026635	0	The Argus Internet Company		2026-08-13 00:00:00	2490.5	2490.5	10142 S. Bell Ave.		Chicago	IL	60643     	8B	Website design			False	False	False		False
-4974570	376	1026635	0	Office Depot Office Max		2026-09-30 00:00:00	25.35	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
-4974571	376	1026635	0	Office Depot Office Max		2026-07-01 00:00:00	19.65	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
-4974572	376	1026635	0	Office Depot Office Max		2026-07-16 00:00:00	280.56	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
-4974573	376	1026635	0	ActBlue		2026-07-07 00:00:00	242.01	242.01	P.O. Box 441146		Somerville	ME	02144     	8B	Fees			False	False	False		False
-4974574	376	1026635	0	Notary Public Assocation		2026-09-25 00:00:00	71	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	False		False
-4974575	376	1026635	0	Notary Public Assocation		2026-09-25 00:00:00	99.35	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	False		False
-4974576	376	1026635	0	NovenTech		2026-07-08 00:00:00	82.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
-4974577	376	1026635	0	NovenTech		2026-09-24 00:00:00	247.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
-4974578	376	1026635	0	NovenTech		2026-07-22 00:00:00	165	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
-4974579	376	1026635	0	AT&T Bill Payment		2026-08-07 00:00:00	282.83	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
-4974580	376	1026635	0	AT&T Bill Payment		2026-09-08 00:00:00	284.85	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
-4974581	376	1026635	0	AT&T Bill Payment		2026-08-28 00:00:00	302.77	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
-4974582	376	1026635	0	AT&T Bill Payment		2026-07-07 00:00:00	282.48	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
-4974583	376	1026635	0	R2 Message and Media Inc		2026-07-21 00:00:00	1000	1000	111 W. Jackson Blvd.	Suite 1700	Chicago	IL	60604     	8B	Petitions			False	False	False		False
-4974584	376	1026635	0	Microsoft Payment		2026-07-28 00:00:00	25.36	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974585	376	1026635	0	Microsoft Payment		2026-07-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974586	376	1026635	0	Microsoft Payment		2026-09-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974587	376	1026635	0	Microsoft Payment		2026-09-28 00:00:00	28.75	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974588	376	1026635	0	Microsoft Payment		2026-08-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974589	376	1026635	0	Microsoft Payment		2026-08-28 00:00:00	28.68	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
-4974590	376	1026635	0	Comcast Billing		2026-09-29 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
-4974591	376	1026635	0	Comcast Billing		2026-08-31 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
-4974592	376	1026635	0	Comcast Billing		2026-07-29 00:00:00	425.5	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
-4974593	376	1026635	0	Sheila King Public Relations		2026-08-03 00:00:00	3500	3500	PO Box 10425		Chicago	IL	60610     	8B	Consulting			False	False	False		False
-4974594	376	1026635	0	State Farm Insurance		2026-09-18 00:00:00	266.16	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
-4974595	376	1026635	0	State Farm Insurance		2026-08-19 00:00:00	266.17	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
-4974596	376	1026635	0	State Farm Insurance		2026-07-20 00:00:00	189.02	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
-4974597	376	1026635	0	Langenfeld & Associates		2026-08-26 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
-4974598	376	1026635	0	Langenfeld & Associates		2026-07-01 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
-4974599	376	1026635	0	Langenfeld & Associates		2026-07-22 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
-4974600	376	1026635	0	Best Buy		2026-09-21 00:00:00	662.77	662.77	4925 Cal Sag Road		Crestwood	IL	60445     	8B	Office supplies			False	False	False		False
-4974601	376	1026635	0	McCarthy Ford		2026-07-06 00:00:00	12000	12000	11400 S. Pulaski Ave.		Chicago	IL	60655     	8B	Car lease payment			False	False	False		False
-4974602	376	1026635	0	Franklin	Curtis	2026-09-14 00:00:00	876	876	8937 S Clyde Ave		Chicago	IL	60617     	8B	Election day expense			False	False	False		False
+4974542	376	1026635	0	Beverly Bank & Trust Company		2026-09-16 00:00:00	69.32	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4974543	376	1026635	0	Beverly Bank & Trust Company		2026-08-17 00:00:00	91.75	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4974544	376	1026635	0	Beverly Bank & Trust Company		2026-07-16 00:00:00	250.15	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4974545	376	1026635	0	Lakeshore Recycling		2026-09-21 00:00:00	450.97	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4974546	376	1026635	0	Lakeshore Recycling		2026-08-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4974547	376	1026635	0	Lakeshore Recycling		2026-07-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4974548	376	1026635	0	Solution 3 Graphics		2026-09-17 00:00:00	156	156	10547 S. Western		Chicago	IL	60643     	8B	Printing			False	False	True		False
+4974549	376	1026635	0	Constant Contact		2026-07-10 00:00:00	549.36	549.36	1601 Trapela		Waltham	MA	02451     	8B	Utilities			False	False	True		False
+4974550	376	1026635	0	Jeff Waggoner Graphic Design		2026-07-21 00:00:00	650	650	4501 Kingston Avenue		Lisle	IL	60532     	8B	Graphic design			False	False	True		False
+4974551	376	1026635	0	Peoples Energy		2026-08-03 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4974552	376	1026635	0	Peoples Energy		2026-09-28 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4974553	376	1026635	0	Peoples Energy		2026-08-27 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4974554	376	1026635	0	First Communication		2026-08-05 00:00:00	85.53	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4974555	376	1026635	0	First Communication		2026-08-28 00:00:00	83.96	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4974556	376	1026635	0	First Communication		2026-07-09 00:00:00	167.35	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4974557	376	1026635	0	Pappas	Chris	2026-09-11 00:00:00	9942.2	9942.2	10456 S. Seeley		Chicago	IL	60643     	8B	Rent			False	False	True		False
+4974558	376	1026635	0	Ford Motor Company Civic Action Fund		2026-08-05 00:00:00	1033.3	1033.3	The American Road		Dearborn	MI	48121     	8B	Utilities			False	False	True		False
+4974559	376	1026635	0	Katie Gainer Murphy Consulting		2026-07-02 00:00:00	1750	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	True		False
+4974560	376	1026635	0	Katie Gainer Murphy Consulting		2026-07-23 00:00:00	500	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	True		False
+4974561	376	1026635	0	Murphy	James	2026-08-12 00:00:00	240	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4974562	376	1026635	0	Murphy	James	2026-09-23 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4974563	376	1026635	0	Murphy	James	2026-08-20 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4974564	376	1026635	0	Murphy	James	2026-08-27 00:00:00	430	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4974565	376	1026635	0	Murphy	James	2026-07-01 00:00:00	330	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4974566	376	1026635	0	ComEd Bill Payment		2026-08-12 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4974567	376	1026635	0	ComEd Bill Payment		2026-09-10 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4974568	376	1026635	0	ComEd Bill Payment		2026-07-13 00:00:00	226	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4974569	376	1026635	0	The Argus Internet Company		2026-08-13 00:00:00	2490.5	2490.5	10142 S. Bell Ave.		Chicago	IL	60643     	8B	Website design			False	False	True		False
+4974570	376	1026635	0	Office Depot Office Max		2026-09-30 00:00:00	25.35	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4974571	376	1026635	0	Office Depot Office Max		2026-07-01 00:00:00	19.65	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4974572	376	1026635	0	Office Depot Office Max		2026-07-16 00:00:00	280.56	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4974573	376	1026635	0	ActBlue		2026-07-07 00:00:00	242.01	242.01	P.O. Box 441146		Somerville	ME	02144     	8B	Fees			False	False	True		False
+4974574	376	1026635	0	Notary Public Assocation		2026-09-25 00:00:00	71	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	True		False
+4974575	376	1026635	0	Notary Public Assocation		2026-09-25 00:00:00	99.35	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	True		False
+4974576	376	1026635	0	NovenTech		2026-07-08 00:00:00	82.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4974577	376	1026635	0	NovenTech		2026-09-24 00:00:00	247.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4974578	376	1026635	0	NovenTech		2026-07-22 00:00:00	165	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4974579	376	1026635	0	AT&T Bill Payment		2026-08-07 00:00:00	282.83	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4974580	376	1026635	0	AT&T Bill Payment		2026-09-08 00:00:00	284.85	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4974581	376	1026635	0	AT&T Bill Payment		2026-08-28 00:00:00	302.77	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4974582	376	1026635	0	AT&T Bill Payment		2026-07-07 00:00:00	282.48	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4974583	376	1026635	0	R2 Message and Media Inc		2026-07-21 00:00:00	1000	1000	111 W. Jackson Blvd.	Suite 1700	Chicago	IL	60604     	8B	Petitions			False	False	True		False
+4974584	376	1026635	0	Microsoft Payment		2026-07-28 00:00:00	25.36	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974585	376	1026635	0	Microsoft Payment		2026-07-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974586	376	1026635	0	Microsoft Payment		2026-09-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974587	376	1026635	0	Microsoft Payment		2026-09-28 00:00:00	28.75	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974588	376	1026635	0	Microsoft Payment		2026-08-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974589	376	1026635	0	Microsoft Payment		2026-08-28 00:00:00	28.68	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4974590	376	1026635	0	Comcast Billing		2026-09-29 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4974591	376	1026635	0	Comcast Billing		2026-08-31 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4974592	376	1026635	0	Comcast Billing		2026-07-29 00:00:00	425.5	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4974593	376	1026635	0	Sheila King Public Relations		2026-08-03 00:00:00	3500	3500	PO Box 10425		Chicago	IL	60610     	8B	Consulting			False	False	True		False
+4974594	376	1026635	0	State Farm Insurance		2026-09-18 00:00:00	266.16	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4974595	376	1026635	0	State Farm Insurance		2026-08-19 00:00:00	266.17	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4974596	376	1026635	0	State Farm Insurance		2026-07-20 00:00:00	189.02	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4974597	376	1026635	0	Langenfeld & Associates		2026-08-26 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4974598	376	1026635	0	Langenfeld & Associates		2026-07-01 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4974599	376	1026635	0	Langenfeld & Associates		2026-07-22 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4974600	376	1026635	0	Best Buy		2026-09-21 00:00:00	662.77	662.77	4925 Cal Sag Road		Crestwood	IL	60445     	8B	Office supplies			False	False	True		False
+4974601	376	1026635	0	McCarthy Ford		2026-07-06 00:00:00	12000	12000	11400 S. Pulaski Ave.		Chicago	IL	60655     	8B	Car lease payment			False	False	True		False
+4974602	376	1026635	0	Franklin	Curtis	2026-09-14 00:00:00	876	876	8937 S Clyde Ave		Chicago	IL	60617     	8B	Election day expense			False	False	True		False
 4974603	32122	1026637	0	Citizens for Jackie Haas		2026-09-10 00:00:00	500	500	PO Box 782		Kankakee	IL	60901     	6B	Contribution			False	False	False		False
 4974604	32122	1026637	0	Kankakee County Republican Central Committee		2026-08-17 00:00:00	500	500	PO Box 2321		Kankakee	IL	60901     	6B	Contribution			False	False	False		False
 4974605	32122	1026637	0	Marlene Rittmanic Memorial Golf Outing		2026-08-27 00:00:00	540	540	243 Willow St		Momence	IL	60954     	8B	Golf outing			False	False	False		False
@@ -400189,5 +400189,413 @@ ark	IL	60499     	8B	Fuel			False	False	False		False
 4995231	25659	1030889	0	Verizon		2026-08-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
 4995232	25659	1030889	0	Verizon		2026-09-18 00:00:00	60.47	0	PO Box 489		Newarj	NJ	07101     	8B	Cell Phone			False	False	False		False
 4995233	25659	1030889	0	Win Red		2026-09-30 00:00:00	232.12	0	1776 Wilson Blvd Ste 530		Arlington	VA	22209     	8B	Credit Card Fees			False	False	False		False
-4995234	25424	1030891	0	Jackie Haas for 79th State Rep		2026-06-24 00:00:00	500	500	162 Meadows Road S		Bourbonnais	IL	60914     	6B	Contribution			False	False	False		False
+4995234	25424	1030891	0	Jackie Haas for 79th State Rep		2026-06-24 00:00:00	500	500	Redaction Requested					6B	Contribution			False	False	False		True
 4995235	25424	1030891	0	Hendrickson	Dan	2026-04-13 00:00:00	500	500	325 Mohawk Drive		Bourbonnais	IL	60914     	6B	Contribution			False	False	False		False
+4995236	18004	1030911	0	Committee to Elect Howard B. Brookins, Jr.		2024-03-25 00:00:00	1750	1750	9612 South Halsted Street		Chicago	IL	60628     	6B	Donation			False	False	False		False
+4995237	18004	1030911	0	McBride	Yolanda	2024-01-05 00:00:00	400	400	7721 S Carpenter St.	2	Chicago	IL	60620     	8B	Food			False	False	False		False
+4995238	32198	1030922	0	Friends of Anthony Vega		2026-10-23 00:00:00	7000	7000	PO Box 877		Grayslake	IL	60030     	6B	Contribution			False	False	False		False
+4995239	32198	1030922	0	Friends of Andrew Goczkowski		2026-10-29 00:00:00	2000	2000	560 Webford Avenue		Des Plaines	IL	60016     	6B	Contribution			False	False	False		False
+4995240	32198	1030922	0	Chicago Galbi House		2026-10-02 00:00:00	3093.25	3175.98	340 W. Half Day rd		Buffalo Grove	IL	60089     	8B	Fundraiser food			False	False	False		False
+4995241	32198	1030922	0	Chicago Galbi House		2026-11-09 00:00:00	82.73	3175.98	340 W. Half Day rd		Buffalo Grove	IL	60089     	8B	Food			False	False	False		False
+4995242	32198	1030922	0	Brass Pig		2026-10-10 00:00:00	151.92	151.92	602 N Main St		Bloomington	IL	61701     	8B	Meals			False	False	False		False
+4995243	32198	1030922	0	Primo Italian		2026-10-26 00:00:00	500	500	720 Milwaukee Ave		Gurnee	IL	60031     	8B	Food			False	False	False		False
+4995244	32198	1030922	0	CLC Foundation		2026-11-02 00:00:00	263.26	263.26	19351 W. Washington St		Grayslake	IL	60030     	8B	Donation			False	False	False		False
+4995245	32198	1030922	0	Antioch Traveling Closet		2026-11-12 00:00:00	1000	1000	311 Depot St, Suite A,		Antioch	IL	60002     	8B	Donation			False	False	False		False
+4995246	32198	1030922	0	Andy Kim for New Jersey		2026-11-19 00:00:00	250	250	PO Box 65322		Washington DC	IL	20035     	8B	Donation			False	False	False		False
+4995247	32198	1030922	0	Keumsil Cultural Society		2026-10-05 00:00:00	300	300	4934 North Pulaski Road		Chicago	IL	60630     	8B	Donation			False	False	False		False
+4995248	32198	1030922	0	Citizens for Cassidy		2026-11-02 00:00:00	225	225	PO Box 408061		Chicago	IL	60640     	6B	Contribution			False	False	False		False
+4995249	18004	1030946	0	S2Grills		2026-01-08 00:00:00	5129.5	5129.5	129 East103rd Street		Chicago	IL	60628     	8B	Meals			False	False	False		False
+4995250	18004	1030946	0	Bon Manger		2026-01-05 00:00:00	2500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
+4995251	18004	1030946	0	Bon Manger		2026-01-06 00:00:00	1146.5	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
+4995252	18004	1030946	0	Bon Manger		2026-01-02 00:00:00	3500	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
+4995253	18004	1030946	0	Bon Manger		2026-01-04 00:00:00	2000	9146.5	1973 West 111th Street		Chicago	IL	60643     	8B	Meals			False	False	False		False
+4995254	18004	1030946	0	Gallion	Richard	2026-01-15 00:00:00	200	200	Best effort			IL	          	8B	Performer			False	False	False		False
+4995255	18004	1030948	0	Friends of Ronnie Mosley		2026-08-26 00:00:00	500	500	8301 South Holland Av	Ste C 106	Chicago	IL	60620     	6B	Donation			False	False	False		False
+4995256	18004	1030948	0	Brookins	Harrihson B.	2026-08-05 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995257	18004	1030948	0	Brookins	Harrihson B.	2026-08-10 00:00:00	500	1000	9636 South Winston A.		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995258	25424	1030961	0	Munyon	Bobbie	2026-09-27 00:00:00	500	500	1390 N 14500 E RD		Momence	IL	60954     	8B	Raffle winnings			False	False	False		False
+4995259	25424	1030961	0	Momence Honor Guard		2026-09-29 00:00:00	1375	6550.05	224 East Washington Street		Momence	IL	60954     	8B	Donation			False	False	False		False
+4995260	25424	1030961	0	Momence Honor Guard		2026-09-29 00:00:00	5175.05	6550.05	224 East Washington Street		Momence	IL	60954     	8B	Donation			False	False	False		False
+4995261	25424	1030961	0	Irwin	Amanda	2026-09-27 00:00:00	300	300	PO Box 353		Momence	IL	60954     	8B	Raffle winnings			False	False	False		False
+4995262	25424	1030961	0	IL Federation of Republican Women		2026-08-12 00:00:00	100	160	4-89 Beachcomebr Lane		Lanark	IL	61046     	6B	Contribution			False	False	False		False
+4995263	25424	1030961	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	4-89 Beachcomebr Lane		Lanark	IL	61046     	6B	Membership Dues			False	False	False		False
+4995264	25424	1030961	0	IL Federation of Republican Women		2026-08-12 00:00:00	30	160	4-89 Beachcomebr Lane		Lanark	IL	61046     	6B	Membership Dues			False	False	False		False
+4995265	25424	1030961	0	Christian Maxwell for congress	Christian	2026-08-10 00:00:00	500	500	14740 Cicero		Midlothian	IL	60445     	6B	Contribution			False	False	False		False
+4995266	25424	1030961	0	Carter-Walters	Danielle	2026-08-12 00:00:00	250	250	2840 W Marquette Road		Chicago	IL	60629     	6B	Contribution			False	False	False		False
+4995267	31912	1030968	0	Bob for Illinois		2026-10-06 00:00:00	250	750	910 W. Van Buren #100		Chicago	IL	60607     	6B	Contribution			False	False	False		False
+4995268	31912	1030968	0	Bob for Illinois		2026-10-30 00:00:00	500	750	910 W. Van Buren #100		Chicago	IL	60607     	6B	Contribution			False	False	False		False
+4995269	31912	1030968	0	Citizens for Alice Hu		2026-10-30 00:00:00	250	250	1730 West Fullerton Ave #29		Chicago	IL	60614     	6B	Contribution			False	False	False		False
+4995270	31912	1030968	0	Mandell	Gary	2026-11-30 00:00:00	528.12	528.12	4243 North Claremont Avenue		Chicago	IL	60618-2905	8B	Principal payment, Mandell			False	False	False		False
+4995271	31912	1030968	0	Angel Oakley for Congress		2026-10-06 00:00:00	250	250	425 E. Harrison Avenue		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
+4995272	31912	1030968	0	Drew for Illinois		2026-10-09 00:00:00	250	250	PO Box 1013		Benton	IL	62812     	6B	Contribution			False	False	False		False
+4995273	31912	1030968	0	Northside GOP Club		2026-10-30 00:00:00	224.5	249.5	2463 N. Lincoln Avenue		Chicago	IL	60614     	8B	Text Blast to 47th Ward Voters			False	False	False		False
+4995274	31912	1030968	0	Northside GOP Club		2026-10-10 00:00:00	25	249.5	2463 N. Lincoln Avenue		Chicago	IL	60614     	9B	Fund raising - hall rental	GOP Ticket in November 2026 General Election	Many state and local	True	False	False		False
+4995275	376	1030972	0	Beverly Bank & Trust Company		2026-09-16 00:00:00	69.32	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4995276	376	1030972	0	Beverly Bank & Trust Company		2026-08-17 00:00:00	91.75	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4995277	376	1030972	0	Beverly Bank & Trust Company		2026-07-16 00:00:00	250.15	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	True		False
+4995278	376	1030972	0	Lakeshore Recycling		2026-07-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4995279	376	1030972	0	Lakeshore Recycling		2026-09-21 00:00:00	450.97	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4995280	376	1030972	0	Lakeshore Recycling		2026-08-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	True		False
+4995281	376	1030972	0	Solution 3 Graphics		2026-09-17 00:00:00	156	156	10547 S. Western		Chicago	IL	60643     	8B	Printing			False	False	True		False
+4995282	376	1030972	0	Constant Contact		2026-07-10 00:00:00	549.36	549.36	1601 Trapela		Waltham	MA	02451     	8B	Utilities			False	False	True		False
+4995283	376	1030972	0	Jeff Waggoner Graphic Design		2026-07-21 00:00:00	650	650	4501 Kingston Avenue		Lisle	IL	60532     	8B	Graphic design			False	False	True		False
+4995284	376	1030972	0	Peoples Energy		2026-08-03 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4995285	376	1030972	0	Peoples Energy		2026-09-28 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4995286	376	1030972	0	Peoples Energy		2026-08-27 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	True		False
+4995287	376	1030972	0	First Communication		2026-08-05 00:00:00	85.53	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4995288	376	1030972	0	First Communication		2026-07-09 00:00:00	167.35	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4995289	376	1030972	0	First Communication		2026-08-28 00:00:00	83.96	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	True		False
+4995290	376	1030972	0	Pappas	Chris	2026-09-11 00:00:00	9942.2	9942.2	10456 S. Seeley		Chicago	IL	60643     	8B	Rent			False	False	True		False
+4995291	376	1030972	0	Katie Gainer Murphy Consulting		2026-07-23 00:00:00	500	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	True		False
+4995292	376	1030972	0	Katie Gainer Murphy Consulting		2026-07-02 00:00:00	1750	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	True		False
+4995293	376	1030972	0	Murphy	James	2026-08-12 00:00:00	240	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4995294	376	1030972	0	Murphy	James	2026-09-23 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4995295	376	1030972	0	Murphy	James	2026-08-20 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4995296	376	1030972	0	Murphy	James	2026-08-27 00:00:00	430	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4995297	376	1030972	0	Murphy	James	2026-07-01 00:00:00	330	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	True		False
+4995298	376	1030972	0	ComEd Bill Payment		2026-08-12 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4995299	376	1030972	0	ComEd Bill Payment		2026-07-13 00:00:00	226	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4995300	376	1030972	0	ComEd Bill Payment		2026-09-10 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	True		False
+4995301	376	1030972	0	Comcast Billing		2026-07-29 00:00:00	425.5	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4995302	376	1030972	0	Comcast Billing		2026-09-29 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4995303	376	1030972	0	Comcast Billing		2026-08-31 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	True		False
+4995304	376	1030972	0	Sheila King Public Relations		2026-08-03 00:00:00	3500	3500	PO Box 10425		Chicago	IL	60610     	8B	Consulting			False	False	True		False
+4995305	376	1030972	0	State Farm Insurance		2026-09-18 00:00:00	266.16	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4995306	376	1030972	0	State Farm Insurance		2026-08-19 00:00:00	266.17	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4995307	376	1030972	0	State Farm Insurance		2026-07-20 00:00:00	189.02	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	True		False
+4995308	376	1030972	0	Langenfeld & Associates		2026-07-22 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4995309	376	1030972	0	Langenfeld & Associates		2026-08-26 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4995310	376	1030972	0	Langenfeld & Associates		2026-07-01 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	True		False
+4995311	376	1030972	0	Best Buy		2026-09-21 00:00:00	662.77	662.77	4925 Cal Sag Road		Crestwood	IL	60445     	8B	Office supplies			False	False	True		False
+4995312	376	1030972	0	McCarthy Ford		2026-07-06 00:00:00	12000	12000	11400 S. Pulaski Ave.		Chicago	IL	60655     	8B	Car lease payment			False	False	True		False
+4995313	376	1030972	0	The Argus Internet Company		2026-08-13 00:00:00	2490.5	2490.5	10142 S. Bell Ave.		Chicago	IL	60643     	8B	Website design			False	False	True		False
+4995314	376	1030972	0	Office Depot Office Max		2026-07-16 00:00:00	280.56	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4995315	376	1030972	0	Office Depot Office Max		2026-09-30 00:00:00	25.35	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4995316	376	1030972	0	Office Depot Office Max		2026-07-01 00:00:00	19.65	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	True		False
+4995317	376	1030972	0	ActBlue		2026-07-07 00:00:00	242.01	242.01	P.O. Box 441146		Somerville	ME	02144     	8B	Fees			False	False	True		False
+4995318	376	1030972	0	Ford Credit		2026-08-05 00:00:00	1033.3	1033.3	P.O. Box 790093		Saint Louis	IL	63179-0093	8B	Car lease payment			False	False	True		False
+4995319	376	1030972	0	Notary Public Assocation		2026-09-25 00:00:00	99.35	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	True		False
+4995320	376	1030972	0	Notary Public Assocation		2026-09-25 00:00:00	71	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	True		False
+4995321	376	1030972	0	NovenTech		2026-07-08 00:00:00	82.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4995322	376	1030972	0	NovenTech		2026-07-22 00:00:00	165	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4995323	376	1030972	0	NovenTech		2026-09-24 00:00:00	247.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	True		False
+4995324	376	1030972	0	AT&T Bill Payment		2026-08-07 00:00:00	282.83	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4995325	376	1030972	0	AT&T Bill Payment		2026-07-07 00:00:00	282.48	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4995326	376	1030972	0	AT&T Bill Payment		2026-09-08 00:00:00	284.85	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4995327	376	1030972	0	AT&T Bill Payment		2026-08-28 00:00:00	302.77	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	True		False
+4995328	376	1030972	0	R2 Message and Media Inc		2026-07-21 00:00:00	1000	1000	111 W. Jackson Blvd.	Suite 1700	Chicago	IL	60604     	8B	Petitions			False	False	True		False
+4995329	376	1030972	0	Microsoft Payment		2026-07-28 00:00:00	25.36	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995330	376	1030972	0	Microsoft Payment		2026-07-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995331	376	1030972	0	Microsoft Payment		2026-09-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995332	376	1030972	0	Microsoft Payment		2026-09-28 00:00:00	28.75	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995333	376	1030972	0	Microsoft Payment		2026-08-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995334	376	1030972	0	Microsoft Payment		2026-08-28 00:00:00	28.68	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	True		False
+4995335	376	1030972	0	Franklin	Curtis	2026-09-14 00:00:00	876	876	8937 S Clyde Ave		Chicago	IL	60617     	8B	Election day expense			False	False	True		False
+4995336	376	1030974	0	Beverly Bank & Trust Company		2026-09-16 00:00:00	69.32	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
+4995337	376	1030974	0	Beverly Bank & Trust Company		2026-08-17 00:00:00	91.75	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
+4995338	376	1030974	0	Beverly Bank & Trust Company		2026-07-16 00:00:00	250.15	411.22	10258 S. Western Ave.		Chicago	IL	60643     	8B	Bank charges			False	False	False		False
+4995339	376	1030974	0	Lakeshore Recycling		2026-07-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
+4995340	376	1030974	0	Lakeshore Recycling		2026-09-21 00:00:00	450.97	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
+4995341	376	1030974	0	Lakeshore Recycling		2026-08-20 00:00:00	432.79	1316.55	5500 Pearl Street		Rosemont	IL	60018     	8B	Utilities			False	False	False		False
+4995342	376	1030974	0	Solution 3 Graphics		2026-09-17 00:00:00	156	156	10547 S. Western		Chicago	IL	60643     	8B	Printing			False	False	False		False
+4995343	376	1030974	0	Constant Contact		2026-07-10 00:00:00	549.36	549.36	1601 Trapela		Waltham	MA	02451     	8B	Utilities			False	False	False		False
+4995344	376	1030974	0	Jeff Waggoner Graphic Design		2026-07-21 00:00:00	650	650	4501 Kingston Avenue		Lisle	IL	60532     	8B	Graphic design			False	False	False		False
+4995345	376	1030974	0	Peoples Energy		2026-08-03 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
+4995346	376	1030974	0	Peoples Energy		2026-09-28 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
+4995347	376	1030974	0	Peoples Energy		2026-08-27 00:00:00	289	867	Bill Processing Center		Chicago	IL	60687     	8B	Utilities			False	False	False		False
+4995348	376	1030974	0	First Communication		2026-08-05 00:00:00	85.53	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
+4995349	376	1030974	0	First Communication		2026-07-09 00:00:00	167.35	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
+4995350	376	1030974	0	First Communication		2026-08-28 00:00:00	83.96	336.84	P.O. Box 182263		Columbus	OH	43218-2263	8B	Utilities			False	False	False		False
+4995351	376	1030974	0	Pappas	Chris	2026-09-11 00:00:00	9942.2	9942.2	10456 S. Seeley		Chicago	IL	60643     	8B	Rent			False	False	False		False
+4995352	376	1030974	0	Katie Gainer Murphy Consulting		2026-07-23 00:00:00	500	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	False		False
+4995353	376	1030974	0	Katie Gainer Murphy Consulting		2026-07-02 00:00:00	1750	2250	10402 S. Western Ave.		Chicago	IL	60643     	8B	Consulting			False	False	False		False
+4995354	376	1030974	0	Murphy	James	2026-08-12 00:00:00	240	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995355	376	1030974	0	Murphy	James	2026-09-23 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995356	376	1030974	0	Murphy	James	2026-08-20 00:00:00	300	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995357	376	1030974	0	Murphy	James	2026-08-27 00:00:00	430	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995358	376	1030974	0	Murphy	James	2026-07-01 00:00:00	330	1600	10529 S. Claremont		Chicago	IL	60643     	8B	Campaign Work			False	False	False		False
+4995359	376	1030974	0	ComEd Bill Payment		2026-08-12 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
+4995360	376	1030974	0	ComEd Bill Payment		2026-07-13 00:00:00	226	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
+4995361	376	1030974	0	ComEd Bill Payment		2026-09-10 00:00:00	175	576	Bill Payment Center		Chicago	IL	60668     	8B	Utilities			False	False	False		False
+4995362	376	1030974	0	Comcast Billing		2026-07-29 00:00:00	425.5	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
+4995363	376	1030974	0	Comcast Billing		2026-09-29 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
+4995364	376	1030974	0	Comcast Billing		2026-08-31 00:00:00	425.82	1277.14	29777 Telegraph		Southfield	MI	48034     	8B	Utilities			False	False	False		False
+4995365	376	1030974	0	Sheila King Public Relations		2026-08-03 00:00:00	3500	3500	PO Box 10425		Chicago	IL	60610     	8B	Consulting			False	False	False		False
+4995366	376	1030974	0	State Farm Insurance		2026-09-18 00:00:00	266.16	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
+4995367	376	1030974	0	State Farm Insurance		2026-08-19 00:00:00	266.17	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
+4995368	376	1030974	0	State Farm Insurance		2026-07-20 00:00:00	189.02	721.35	3329 W. 115th St.		Merrionette Park	IL	60803-4556	8B	Insurance			False	False	False		False
+4995369	376	1030974	0	Langenfeld & Associates		2026-07-22 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
+4995370	376	1030974	0	Langenfeld & Associates		2026-08-26 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
+4995371	376	1030974	0	Langenfeld & Associates		2026-07-01 00:00:00	1000	3000	1424 W. Farragut	2E	Chicago	IL	60640     	8B	Consulting			False	False	False		False
+4995372	376	1030974	0	Best Buy		2026-09-21 00:00:00	662.77	662.77	4925 Cal Sag Road		Crestwood	IL	60445     	8B	Office supplies			False	False	False		False
+4995373	376	1030974	0	McCarthy Ford		2026-07-06 00:00:00	12000	12000	11400 S. Pulaski Ave.		Chicago	IL	60655     	8B	Car lease payment			False	False	False		False
+4995374	376	1030974	0	The Argus Internet Company		2026-08-13 00:00:00	2490.5	2490.5	10142 S. Bell Ave.		Chicago	IL	60643     	8B	Website design			False	False	False		False
+4995375	376	1030974	0	Office Depot Office Max		2026-07-16 00:00:00	280.56	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
+4995376	376	1030974	0	Office Depot Office Max		2026-09-30 00:00:00	25.35	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
+4995377	376	1030974	0	Office Depot Office Max		2026-07-01 00:00:00	19.65	325.56	2660 W. 95th St.		Evergreen Park	IL	60805     	8B	Office supplies			False	False	False		False
+4995378	376	1030974	0	ActBlue		2026-07-07 00:00:00	242.01	242.01	P.O. Box 441146		Somerville	ME	02144     	8B	Fees			False	False	False		False
+4995379	376	1030974	0	Ford Credit		2026-08-05 00:00:00	1033.3	1033.3	P.O. Box 790093		Saint Louis	IL	63179-0093	8B	Car lease payment			False	False	False		False
+4995380	376	1030974	0	Notary Public Assocation		2026-09-25 00:00:00	99.35	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	False		False
+4995381	376	1030974	0	Notary Public Assocation		2026-09-25 00:00:00	71	170.35	PO Box 1101		Crystal Lake	IL	60039     	8B	Fees			False	False	False		False
+4995382	376	1030974	0	NovenTech		2026-07-08 00:00:00	82.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
+4995383	376	1030974	0	NovenTech		2026-07-22 00:00:00	165	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
+4995384	376	1030974	0	NovenTech		2026-09-24 00:00:00	247.5	495	760 Creel Drive		Wood Dale	IL	60191     	8B	Computer - services			False	False	False		False
+4995385	376	1030974	0	AT&T Bill Payment		2026-08-07 00:00:00	282.83	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
+4995386	376	1030974	0	AT&T Bill Payment		2026-07-07 00:00:00	282.48	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
+4995387	376	1030974	0	AT&T Bill Payment		2026-09-08 00:00:00	284.85	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
+4995388	376	1030974	0	AT&T Bill Payment		2026-08-28 00:00:00	302.77	1152.93	5145 W. 95th St.		Oak Lawn	IL	60453     	8B	Utilities			False	False	False		False
+4995389	376	1030974	0	R2 Message and Media Inc		2026-07-21 00:00:00	1000	1000	111 W. Jackson Blvd.	Suite 1700	Chicago	IL	60604     	8B	Petitions			False	False	False		False
+4995390	376	1030974	0	Microsoft Payment		2026-07-28 00:00:00	25.36	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995391	376	1030974	0	Microsoft Payment		2026-07-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995392	376	1030974	0	Microsoft Payment		2026-09-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995393	376	1030974	0	Microsoft Payment		2026-09-28 00:00:00	28.75	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995394	376	1030974	0	Microsoft Payment		2026-08-28 00:00:00	59.8	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995395	376	1030974	0	Microsoft Payment		2026-08-28 00:00:00	28.68	262.19	A2A Payment	One Microsoft Way	Redmond	VA	98052     	8B	Computer - software			False	False	False		False
+4995396	376	1030974	0	Franklin	Curtis	2026-09-14 00:00:00	876	876	8937 S Clyde Ave		Chicago	IL	60617     	8B	Consulting			False	False	False		False
+4995397	33922	1030976	0	PVR Events LLC		2026-03-17 00:00:00	2650	2650	65 W. North Ave.		West Chicago	IL	60185     	8B	Election day expense			False	False	False		False
+4995398	33922	1030976	0	Substrate Creative Agency		2026-02-04 00:00:00	500	500	1450 Menton St.		Danville	CA	94506     	8B	Digital Marketing			False	False	False		False
+4995399	33922	1030976	0	Engle Political Strategies		2026-02-24 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
+4995400	33922	1030976	0	Engle Political Strategies		2026-03-23 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
+4995401	33922	1030976	0	Engle Political Strategies		2026-03-10 00:00:00	800	2400	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
+4995402	33922	1030976	0	USPS-PO		2026-03-05 00:00:00	1098	1098	310 N. LaFox St. STE 5		South Elgin	IL	60177     	8B	Postage			False	False	False		False
+4995403	33922	1030976	0	USPS Glen Ellyn		2026-03-04 00:00:00	268.4	268.4	528 Pennsyvania Blvd.		Glen Ellyn	IL	60137     	8B	Postage			False	False	False		False
+4995404	33922	1030976	0	USPS-Naperville		2026-03-04 00:00:00	244	244	1750 W. Ogden		Napeville	IL	60540     	8B	Postage			False	False	False		False
+4995405	33922	1030976	0	USPS Elgin		2026-03-04 00:00:00	183	183	66 Grove Ct.		Elgin	IL	60120     	8B	Postage			False	False	False		False
+4995406	33922	1030976	0	Demi For Illinois		2026-02-23 00:00:00	1000	1000	4802 N. Broadway, Suite 200		Chcago	IL	60640     	6B	Contribution			False	False	False		False
+4995407	33922	1030976	0	USPS		2026-03-03 00:00:00	793	793	27W525 High Lake Rd		Winfield	IL	60190     	8B	Postage			False	False	False		False
+4995408	33922	1030976	0	Kingdom Branding		2026-01-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
+4995409	33922	1030976	0	Kingdom Branding		2026-02-03 00:00:00	937.5	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
+4995410	33922	1030976	0	Kingdom Branding		2026-03-25 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
+4995411	33922	1030976	0	Kingdom Branding		2026-02-26 00:00:00	149	1384.5	1801 W Belle Plaine Ave	Suite 101	Chicago	IL	60613     	8B	Website design			False	False	False		False
+4995412	33922	1030976	0	Comcast		2026-02-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995413	33922	1030976	0	Comcast		2026-03-23 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995414	33922	1030976	0	Comcast		2026-01-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995415	33922	1030976	0	Gudiel	Amelia	2026-01-15 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995416	33922	1030976	0	Gudiel	Amelia	2026-01-28 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995417	33922	1030976	0	Gudiel	Amelia	2026-02-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995418	33922	1030976	0	Gudiel	Amelia	2026-03-26 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995419	33922	1030976	0	Gudiel	Amelia	2026-02-27 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995420	33922	1030976	0	Gudiel	Amelia	2026-03-12 00:00:00	250	1500	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995421	33922	1030976	0	Ford Motor		2026-01-07 00:00:00	400	400	PO Box 650574		Dallas	TX	75265     	8B	Transportation			False	False	False		False
+4995422	33922	1030976	0	Zoom		2026-03-16 00:00:00	16.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
+4995423	33922	1030976	0	Zoom		2026-01-20 00:00:00	159.9	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web Services			False	False	False		False
+4995424	33922	1030976	0	Zoom		2026-01-14 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
+4995425	33922	1030976	0	Zoom		2026-02-17 00:00:00	64.99	306.87	55 Almaden Blvd	6th Fl	San Jose	CA	95113     	8B	Web services			False	False	False		False
+4995426	33922	1030976	0	FNBC Bank and Trust		2026-02-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995427	33922	1030976	0	FNBC Bank and Trust		2026-02-10 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995428	33922	1030976	0	FNBC Bank and Trust		2026-03-17 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995429	33922	1030976	0	FNBC Bank and Trust		2026-03-16 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995430	33922	1030976	0	FNBC Bank and Trust		2026-03-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995431	33922	1030976	0	FNBC Bank and Trust		2026-03-11 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995432	33922	1030976	0	FNBC Bank and Trust		2026-03-09 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995433	33922	1030976	0	FNBC Bank and Trust		2026-01-13 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995434	33922	1030976	0	FNBC Bank and Trust		2026-03-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995435	33922	1030976	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995436	33922	1030976	0	FNBC Bank and Trust		2026-02-24 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995437	33922	1030976	0	FNBC Bank and Trust		2026-03-04 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995438	33922	1030976	0	FNBC Bank and Trust		2026-02-02 00:00:00	30	390	600 East Washington Street		West Chicago	IL	60185     	8B	Bank charges			False	False	False		False
+4995439	33922	1030976	0	Counsel Media		2026-01-13 00:00:00	15000	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital advertising			False	False	False		False
+4995440	33922	1030976	0	Counsel Media		2026-03-26 00:00:00	12793.9	27793.9	181 Front Street		Brooklynn	NY	11201     	8B	Digital Advertising			False	False	False		False
+4995441	33922	1030976	0	Taylor Media		2026-02-03 00:00:00	1000	1000	1200 W. 35th Street	Suite 4E3025	Chicago	IL	60609     	8B	Advertising			False	False	False		False
+4995442	33922	1030976	0	LC Media LLC		2026-03-17 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995443	33922	1030976	0	LC Media LLC		2026-03-16 00:00:00	20000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995444	33922	1030976	0	LC Media LLC		2026-03-13 00:00:00	30000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995445	33922	1030976	0	LC Media LLC		2026-03-11 00:00:00	35860	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995446	33922	1030976	0	LC Media LLC		2026-03-09 00:00:00	268000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995447	33922	1030976	0	LC Media LLC		2026-02-02 00:00:00	100000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	False		False
+4995448	33922	1030976	0	LC Media LLC		2026-03-02 00:00:00	230000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
+4995449	33922	1030976	0	LC Media LLC		2026-02-24 00:00:00	238000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
+4995450	33922	1030976	0	LC Media LLC		2026-02-24 00:00:00	25000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
+4995451	33922	1030976	0	LC Media LLC		2026-02-10 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
+4995452	33922	1030976	0	LC Media LLC		2026-03-04 00:00:00	35500	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Advertising			False	False	False		False
+4995453	33922	1030976	0	LC Media LLC		2026-02-13 00:00:00	75000	1152360	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital Advertising			False	False	False		False
+4995454	33922	1030976	0	United Neighbors of the 35th Ward		2026-02-06 00:00:00	1000	1000	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4995455	33922	1030976	0	Huspek	Daniel	2026-03-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
+4995456	33922	1030976	0	Huspek	Daniel	2026-02-12 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
+4995457	33922	1030976	0	Huspek	Daniel	2026-02-27 00:00:00	3000	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
+4995458	33922	1030976	0	Huspek	Daniel	2026-03-26 00:00:00	1500	10500	1025 W Hollywood Ave, Unit 505		Chicago	IL	60660     	8B	Staff salaries			False	False	False		False
+4995459	33922	1030976	0	Beyond Visionary		2026-02-20 00:00:00	400	400	800 W. 5th Avenue	Suite 203B	Naperville	IL	60563     	8B	Promotional items			False	False	False		False
+4995460	33922	1030976	0	Prompt.io.inc		2026-02-19 00:00:00	5000	5000	14419Greenwood Ave.	Suite A-373	Seattle	WA	98133     	8B	Telephone polling			False	False	False		False
+4995461	33922	1030976	0	NWF Strategies		2026-01-23 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
+4995462	33922	1030976	0	NWF Strategies		2026-03-17 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
+4995463	33922	1030976	0	NWF Strategies		2026-02-19 00:00:00	3500	10500	5255 Stephens Creek	Suite 358	Santa Clara	CA	95051     	8B	Consulting			False	False	False		False
+4995464	33922	1030976	0	Latino Caucus Foundation		2026-02-11 00:00:00	334.12	334.12	320 S Canal St.	Suite 3300	Chicago	IL	60606     	6B	Ticket purchase			False	False	False		False
+4995465	33922	1030976	0	Senior Wizdom Consulting		2026-02-20 00:00:00	500	500	1300 Iroquios Ave.		Naperville	IL	60563     	8B	Consulting			False	False	False		False
+4995466	33922	1030976	0	Illinois Federation of Teachers COPE		2026-03-31 00:00:00	1500	1500	500 Oakmont Lane		Westmont	IL	60559     	6B	Returned Contribution			False	False	False		False
+4995467	33922	1030976	0	Constant Contact		2026-02-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web Expenses			False	False	False		False
+4995468	33922	1030976	0	Constant Contact		2026-03-09 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995469	33922	1030976	0	Constant Contact		2026-03-16 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995470	33922	1030976	0	Constant Contact		2026-02-17 00:00:00	325	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer services			False	False	False		False
+4995471	33922	1030976	0	Constant Contact		2026-01-08 00:00:00	131	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Computer - services			False	False	False		False
+4995472	33922	1030976	0	Constant Contact		2026-01-15 00:00:00	275	1318	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995473	33922	1030976	0	Amazon.com Services, LLC		2026-03-03 00:00:00	178.14	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
+4995474	33922	1030976	0	Amazon.com Services, LLC		2026-02-26 00:00:00	105.24	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
+4995475	33922	1030976	0	Amazon.com Services, LLC		2026-03-03 00:00:00	231.98	515.36	P.O. Box 80683		Seattle	WA	98108     	8B	Office supplies			False	False	False		False
+4995476	33922	1030976	0	SPD Press Printing LLC		2026-03-17 00:00:00	1685.38	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
+4995477	33922	1030976	0	SPD Press Printing LLC		2026-03-17 00:00:00	1123.97	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Digital advertising			False	False	False		False
+4995478	33922	1030976	0	SPD Press Printing LLC		2026-02-19 00:00:00	5791.02	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
+4995479	33922	1030976	0	SPD Press Printing LLC		2026-03-26 00:00:00	439.32	9039.69	1444 W 37th St		Chicago	IL	60609     	8B	Printing			False	False	False		False
+4995480	33922	1030976	0	Switchboard		2026-02-09 00:00:00	256.75	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	False		False
+4995481	33922	1030976	0	Switchboard		2026-03-09 00:00:00	164.34	580.25	PO Box 33485		Washington	DC	20033     	8B	Web services			False	False	False		False
+4995482	33922	1030976	0	Switchboard		2026-01-08 00:00:00	159.16	580.25	PO Box 33485		Washington	DC	20033     	8B	Web Services			False	False	False		False
+4995483	33922	1030976	0	ADT Security		2026-01-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995484	33922	1030976	0	ADT Security		2026-01-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995485	33922	1030976	0	ADT Security		2026-03-26 00:00:00	61.99	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995486	33922	1030976	0	ADT Security		2026-03-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995487	33922	1030976	0	ADT Security		2026-02-26 00:00:00	61.69	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995488	33922	1030976	0	ADT Security		2026-02-26 00:00:00	48.29	330.54	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995489	33922	1030976	0	ActBlue		2026-01-07 00:00:00	514.31	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995490	33922	1030976	0	ActBlue		2026-01-05 00:00:00	239.61	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995491	33922	1030976	0	ActBlue		2026-01-06 00:00:00	113.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995492	33922	1030976	0	ActBlue		2026-01-14 00:00:00	349.22	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995493	33922	1030976	0	ActBlue		2026-01-30 00:00:00	219.45	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995494	33922	1030976	0	ActBlue		2026-01-22 00:00:00	90.48	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995495	33922	1030976	0	ActBlue		2026-01-28 00:00:00	96.71	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995496	33922	1030976	0	ActBlue		2026-02-04 00:00:00	329.13	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995497	33922	1030976	0	ActBlue		2026-02-11 00:00:00	281.09	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995498	33922	1030976	0	ActBlue		2026-03-04 00:00:00	959.02	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995499	33922	1030976	0	ActBlue		2026-02-25 00:00:00	247.84	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995500	33922	1030976	0	ActBlue		2026-02-19 00:00:00	383.55	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995501	33922	1030976	0	ActBlue		2026-03-11 00:00:00	1143.63	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995502	33922	1030976	0	ActBlue		2026-03-18 00:00:00	231.44	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995503	33922	1030976	0	ActBlue		2026-03-20 00:00:00	151.1	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995504	33922	1030976	0	ActBlue		2026-03-25 00:00:00	4.57	5354.25	PO Box 441146		Somerville	MA	02144-0031	8B	Bank charges			False	False	False		False
+4995505	33922	1030976	0	GoDaddy		2026-01-29 00:00:00	44.38	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	False		False
+4995506	33922	1030976	0	GoDaddy		2026-01-05 00:00:00	95.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Computer - services			False	False	False		False
+4995507	33922	1030976	0	GoDaddy		2026-02-02 00:00:00	239.88	380.14	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
+4995508	33922	1030976	0	Paychex		2026-01-30 00:00:00	67.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995509	33922	1030976	0	Paychex		2026-01-26 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995510	33922	1030976	0	Paychex		2026-02-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995511	33922	1030976	0	Paychex		2026-02-06 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995512	33922	1030976	0	Paychex		2026-01-27 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
+4995513	33922	1030976	0	Paychex		2026-01-28 00:00:00	10	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
+4995514	33922	1030976	0	Paychex		2026-02-12 00:00:00	26.74	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll Fees			False	False	False		False
+4995515	33922	1030976	0	Paychex		2026-03-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995516	33922	1030976	0	Paychex		2026-03-12 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995517	33922	1030976	0	Paychex		2026-03-02 00:00:00	32.57	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995518	33922	1030976	0	Paychex		2026-01-16 00:00:00	21.66	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995519	33922	1030976	0	Paychex		2026-01-06 00:00:00	294.72	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995520	33922	1030976	0	Paychex		2026-01-06 00:00:00	5.83	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995521	33922	1030976	0	Paychex		2026-01-02 00:00:00	25.47	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995522	33922	1030976	0	Paychex		2026-01-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995523	33922	1030976	0	Paychex		2026-01-16 00:00:00	150.49	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995524	33922	1030976	0	Paychex		2026-01-16 00:00:00	587.52	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995525	33922	1030976	0	Paychex		2026-02-13 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995526	33922	1030976	0	Paychex		2026-03-02 00:00:00	145.45	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995527	33922	1030976	0	Paychex		2026-03-03 00:00:00	59.22	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995528	33922	1030976	0	Paychex		2026-03-31 00:00:00	27.11	2053.29	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll			False	False	False		False
+4995529	33922	1030976	0	United States Treasury		2026-01-15 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995530	33922	1030976	0	United States Treasury		2026-02-12 00:00:00	471.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995531	33922	1030976	0	United States Treasury		2026-02-27 00:00:00	459.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995532	33922	1030976	0	United States Treasury		2026-03-12 00:00:00	447.38	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995533	33922	1030976	0	United States Treasury		2026-03-26 00:00:00	326.63	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995534	33922	1030976	0	United States Treasury		2026-01-28 00:00:00	226.88	2158.53	1500 Pennsylvania Ave NW		Washington	DC	20229     	8B	Taxes - federal			False	False	False		False
+4995535	33922	1030976	0	Illinois Department of Employment Security		2026-01-15 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995536	33922	1030976	0	Illinois Department of Employment Security		2026-02-12 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995537	33922	1030976	0	Illinois Department of Employment Security		2026-03-12 00:00:00	192.63	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995538	33922	1030976	0	Illinois Department of Employment Security		2026-03-26 00:00:00	117.26	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995539	33922	1030976	0	Illinois Department of Employment Security		2026-02-27 00:00:00	209.88	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995540	33922	1030976	0	Illinois Department of Employment Security		2026-01-28 00:00:00	100.38	930.41	PO Box 19300		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4995541	33922	1030976	0	Google Domains		2026-02-02 00:00:00	222.07	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	False		False
+4995542	33922	1030976	0	Google Domains		2026-02-02 00:00:00	206.47	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	False		False
+4995543	33922	1030976	0	Google Domains		2026-01-02 00:00:00	194	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Services			False	False	False		False
+4995544	33922	1030976	0	Google Domains		2026-03-02 00:00:00	26.93	649.47	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web services			False	False	False		False
+4995545	33922	1030976	0	Conference of Women Legislators		2026-01-12 00:00:00	156	156	PO Box 10161		Springfield	IL	62791     	8B	Donation			False	False	False		False
+4995546	33922	1030976	0	Do The Right Thing		2026-01-05 00:00:00	5000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
+4995547	33922	1030976	0	Do The Right Thing		2026-02-05 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
+4995548	33922	1030976	0	Do The Right Thing		2026-02-28 00:00:00	7000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
+4995549	33922	1030976	0	Do The Right Thing		2026-01-26 00:00:00	1000	20000	1624 Boulder Ridge		Bolingbrook	IL	60490     	8B	Staff salaries			False	False	False		False
+4995550	33922	1030976	0	Awesome Campaigns, Inc.		2026-02-23 00:00:00	8010	8010	300 John M Boor Dr.		Gilberts, Il.	IL	60136-4059	8B	Yard signs			False	False	False		False
+4995551	33922	1030976	0	Friends of Michael D Rodriguez		2026-02-23 00:00:00	1000	1000	4035 W. 26th Street, 2nd Floor		Chicago	IL	60623     	6B	Mailings			False	False	False		False
+4995552	33922	1030976	0	LaSanska	Kylie	2026-01-15 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995553	33922	1030976	0	LaSanska	Kylie	2026-01-28 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995554	33922	1030976	0	LaSanska	Kylie	2026-02-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995555	33922	1030976	0	LaSanska	Kylie	2026-03-12 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995556	33922	1030976	0	LaSanska	Kylie	2026-03-26 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995557	33922	1030976	0	LaSanska	Kylie	2026-02-27 00:00:00	2500	15000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Staff salaries			False	False	False		False
+4995558	33922	1030978	0	Barba	Gustavo	2026-05-25 00:00:00	500	500	668 Wood St		Aurora	IL	60505     	8B	Graphic design			False	False	False		False
+4995559	33922	1030978	0	Citizens for Ben McAdams		2026-06-08 00:00:00	500	500	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	False		False
+4995560	33922	1030978	0	Local 399 Member Benefits		2026-05-23 00:00:00	600	600	2260 S Grove St		Chicago	IL	60616     	6B	Contribution			False	False	False		False
+4995561	33922	1030978	0	Engle Political Strategies		2026-05-23 00:00:00	800	800	2164 N. Talman Ave.		Chicago	IL	60647     	8B	Consulting			False	False	False		False
+4995562	33922	1030978	0	United with Delia for Congress		2026-06-25 00:00:00	1000	1000	PO Box 47026		Chicago	IL	60647     	6B	Contribution			False	False	False		False
+4995563	33922	1030978	0	Comcast		2026-05-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995564	33922	1030978	0	Comcast		2026-06-22 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995565	33922	1030978	0	Comcast		2026-04-21 00:00:00	102.28	306.84	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995566	33922	1030978	0	Gudiel	Amelia	2026-04-08 00:00:00	835.92	835.92	2467 Red Bud Lane		Aurora	IL	60502     	8B	Staff salaries			False	False	False		False
+4995567	33922	1030978	0	USPS		2026-04-16 00:00:00	376	376	1130 W Washington St.		West Chicago	IL	60185     	8B	Stamps			False	False	False		False
+4995568	33922	1030978	0	LC Media LLC		2026-04-07 00:00:00	2032.19	2032.19	1604 Fawn Lane		Huntington Valley	PA	19006     	8B	Digital advertising			False	False	False		False
+4995569	33922	1030978	0	Constant Contact		2026-05-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995570	33922	1030978	0	Constant Contact		2026-05-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995571	33922	1030978	0	Constant Contact		2026-06-08 00:00:00	152	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995572	33922	1030978	0	Constant Contact		2026-06-15 00:00:00	375	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995573	33922	1030978	0	Constant Contact		2026-04-15 00:00:00	325	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995574	33922	1030978	0	Constant Contact		2026-04-08 00:00:00	131	1439	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995575	33922	1030978	0	Switchboard		2026-04-09 00:00:00	180.83	180.83	PO Box 33485		Washington	DC	20033     	8B	Digital			False	False	False		False
+4995576	33922	1030978	0	ADT Security		2026-05-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995577	33922	1030978	0	ADT Security		2026-05-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995578	33922	1030978	0	ADT Security		2026-06-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995579	33922	1030978	0	ADT Security		2026-06-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995580	33922	1030978	0	ADT Security		2026-04-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995581	33922	1030978	0	ADT Security		2026-04-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995582	33922	1030978	0	Paychex		2026-05-12 00:00:00	30	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995583	33922	1030978	0	Paychex		2026-06-10 00:00:00	85	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995584	33922	1030978	0	Paychex		2026-04-01 00:00:00	166.77	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995585	33922	1030978	0	Paychex		2026-04-09 00:00:00	65.74	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995586	33922	1030978	0	Paychex		2026-04-09 00:00:00	15.3	362.81	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995587	33922	1030978	0	Google Domains		2026-05-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995588	33922	1030978	0	Google Domains		2026-06-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995589	33922	1030978	0	Google Domains		2026-06-08 00:00:00	19.99	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995590	33922	1030978	0	Google Domains		2026-04-01 00:00:00	252	775.99	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995591	33922	1030979	0	Citizens for Ben McAdams		2026-08-12 00:00:00	1000	1000	1 Bloomingdale Pl Apt 718		Bloomingdale	IL	60108     	6B	Contribution			False	False	False		False
+4995592	33922	1030979	0	Gente for Graciela Guzman		2026-09-05 00:00:00	1000	1000	2637 N Kimball Ave	#2	Chicago	IL	60647     	6B	Contribution			False	False	False		False
+4995593	33922	1030979	0	Gina Hinojosa Campaign		2026-07-22 00:00:00	250	250	PO Box 300095		Austin	TX	78703     	6B	Contribution			False	False	False		False
+4995594	33922	1030979	0	Latinos Progresando		2026-07-23 00:00:00	250	250	2724 W Cermak Rd		Chicago	IL	60608     	8B	Donation			False	False	False		False
+4995595	33922	1030979	0	Sandoval for Arizona		2026-07-22 00:00:00	250	250	PO Box 5021		Goodyear	AZ	85338     	6B	Contribution			False	False	False		False
+4995596	33922	1030979	0	Aurora Fastprint, Inc.		2026-08-20 00:00:00	670.1	670.1	54 E Galena Blvd		Aurora	IL	60505     	8B	Printing			False	False	False		False
+4995597	33922	1030979	0	Giordano's		2026-08-03 00:00:00	416.27	416.27	730 N Rush St		Chicago	IL	60611     	8B	Meals			False	False	False		False
+4995598	33922	1030979	0	Leal	Marissa	2026-08-27 00:00:00	360	360	8317 S Commercial Ave		Chicago	IL	60617     	8B	Graphic design			False	False	False		False
+4995599	33922	1030979	0	Chicago Federation of Labor		2026-08-11 00:00:00	1000	1000	130 E Randolph St	Ste 2600	Chicago	IL	60601     	6B	Contribution			False	False	False		False
+4995600	33922	1030979	0	Comcast		2026-07-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995601	33922	1030979	0	Comcast		2026-08-21 00:00:00	102.28	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995602	33922	1030979	0	Comcast		2026-09-21 00:00:00	102.35	306.91	57 S Randall Rd		Batavia	IL	60510     	8B	Internet access			False	False	False		False
+4995603	33922	1030979	0	United Neighbors of the 35th Ward		2026-07-01 00:00:00	200	200	2934 N Milwaukee Ave. Unit D		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4995604	33922	1030979	0	Constant Contact		2026-07-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995605	33922	1030979	0	Constant Contact		2026-07-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995606	33922	1030979	0	Constant Contact		2026-08-17 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995607	33922	1030979	0	Constant Contact		2026-09-08 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995608	33922	1030979	0	Constant Contact		2026-09-15 00:00:00	375	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995609	33922	1030979	0	Constant Contact		2026-08-07 00:00:00	152	1581	Reservoir Place	1601 Trapelo Road	Waltham	MA	02451     	8B	Web expenses			False	False	False		False
+4995610	33922	1030979	0	ADT Security		2026-08-26 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995611	33922	1030979	0	ADT Security		2026-08-26 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995612	33922	1030979	0	ADT Security		2026-09-28 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995613	33922	1030979	0	ADT Security		2026-09-28 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995614	33922	1030979	0	ADT Security		2026-07-27 00:00:00	61.99	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995615	33922	1030979	0	ADT Security		2026-07-27 00:00:00	48.29	330.84	1501 Yamato Rd		Boca Raton	FL	33431     	8B	Security			False	False	False		False
+4995616	33922	1030979	0	ActBlue		2026-07-01 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995617	33922	1030979	0	ActBlue		2026-07-08 00:00:00	1.98	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995618	33922	1030979	0	ActBlue		2026-07-15 00:00:00	33.58	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995619	33922	1030979	0	ActBlue		2026-07-22 00:00:00	3.95	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995620	33922	1030979	0	ActBlue		2026-08-05 00:00:00	37.54	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995621	33922	1030979	0	ActBlue		2026-08-12 00:00:00	67.17	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995622	33922	1030979	0	ActBlue		2026-08-26 00:00:00	4.94	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995623	33922	1030979	0	ActBlue		2026-09-09 00:00:00	23.71	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995624	33922	1030979	0	ActBlue		2026-09-16 00:00:00	36.55	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995625	33922	1030979	0	ActBlue		2026-09-23 00:00:00	138.35	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995626	33922	1030979	0	ActBlue		2026-09-30 00:00:00	9.88	361.6	PO Box 441146		Somerville	MA	02144-0031	8B	Credit card processing fees			False	False	False		False
+4995627	33922	1030979	0	GoDaddy		2026-09-11 00:00:00	23.19	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
+4995628	33922	1030979	0	GoDaddy		2026-08-05 00:00:00	419.88	443.07	14455 N. Hayden Rd	Ste. 226	Scottsdale	AZ	85260     	8B	Web services			False	False	False		False
+4995629	33922	1030979	0	Chi-Town Printing Inc.		2026-08-18 00:00:00	325	325	6025 N. Cicero Ave		Chicago	IL	60646     	8B	Printing			False	False	False		False
+4995630	33922	1030979	0	Paychex		2026-07-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995631	33922	1030979	0	Paychex		2026-09-10 00:00:00	65	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995632	33922	1030979	0	Paychex		2026-08-10 00:00:00	85	215	911 Panorama Trail South		Rochester	NY	14625     	8B	Payroll fees			False	False	False		False
+4995633	33922	1030979	0	Democratic Party of Illinois		2026-08-31 00:00:00	5000	5000	P.O. Box 10692		Chicago	IL	60610     	6B	Contribution			False	False	False		False
+4995634	33922	1030979	0	Google Domains		2026-07-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995635	33922	1030979	0	Google Domains		2026-08-27 00:00:00	12	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995636	33922	1030979	0	Google Domains		2026-09-01 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995637	33922	1030979	0	Google Domains		2026-08-03 00:00:00	252	768	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web expenses			False	False	False		False
+4995638	33922	1030979	0	Community for Claudia		2026-09-30 00:00:00	1000	1000	PO Box 30174		Chicago	IL	60630     	6B	Contribution			False	False	False		False
+4995639	33922	1030979	0	Roosevelt-Aurora American Legion Post 84		2026-09-07 00:00:00	200	200	1677 Montgomery Rd Ste 106-108		Aurora	IL	60504     	8B	Donation			False	False	False		False
+4995640	33922	1030979	0	Awesome Campaigns, Inc		2026-09-17 00:00:00	1123.87	1123.87	1220 St. Charles St		Elgin	IL	60120     	8B	Printing			False	False	False		False
+4995641	33922	1030979	0	Liselena Restaurant		2026-09-20 00:00:00	5000	5000	440 E Roosevelt Rd		West Chicago	IL	60185     	8B	Fundraiser venue, food & drinks			False	False	False		False
+4995642	33922	1030979	0	Blood Cancer United (Friends of Katelyn)		2026-08-25 00:00:00	200	200	PO Box 22324		New York	NY	10087     	8B	Donation			False	False	False		False
+4995643	33922	1030979	0	LaSanska	Kylie	2026-07-06 00:00:00	10000	10000	1252 Walsh Dr		Yorkville	IL	60560     	8B	Campaign staff salaries			False	False	False		False

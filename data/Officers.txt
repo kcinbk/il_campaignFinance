@@ -1121,7 +1121,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 21694	Anderson	Brad	16516 Iroquois Trail Rd		Cuba	IL	61427     	Chair	309/784-6551        	False
 32225	Anderson	Bradley	23406 N Mohawk Cr		Cuba	IL	61427     	Treasurer	309/789-6551        	False
 56863	Anderson	Brandon	3816 7th St		East Moline	IL	61244     	Chair	309.269.5868        	False
-99642	Anderson	Brenda	474 Lake Shore Dr	Unit 3906	Chicago	IL	60611     	Chair	4235041163          	False
+99642	Anderson	Brenda	474 N. Lake Shore Dr	Unit 3906	Chicago	IL	60611     	Chair	4235041163          	False
+100766	Anderson	Brenda	474 N. Lake Shore Dr	Unit 3906	Chicago	IL	60611     	Treasurer	4235041163          	False
 83233	Anderson	Brian	1230 Newberry Avenue		La Grange Park	IL	60526     	Chair	708.846.8312        	False
 83234	Anderson	Brian	1230 Newberry Avenue		La Grange Park	IL	60526     	Treasurer	708.846.8312        	False
 24703	Anderson	Bruce	1215 Rue Orleans		Danville	IL	61832     	Treasurer	217/477-3207        	False
@@ -4162,6 +4163,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 4363	Beltramini	Janelle	1005 Marquette		Princeton	IL	61356     	Chair	                    	False
 99385	Beltran	Jennifer	1921 Gunderson Ave		Berwyn	IL	60402     	Chair	708.310.0038        	False
 9201	Beltran	Jose	923 N. Sacramento		Chicago	IL	60622     	Chair	(312)772-5006       	False
+100770	Beltran	Manuel Andres	2740 West 24th St.		Chicago	IL	60608     	Chair	773.993.9444        	False
+100771	Beltran	Manuel Andres	2740 West 24th St.		Chicago	IL	60608     	Treasurer	773.993.9444        	False
 53704	Beltran	Ricardo	P O Box 29074		Chicago	IL	60629     	Account	815-355-0290        	False
 79342	Beltran	Steven	9458 Leaf River Road		Leaf River	IL	61047     	Treasurer	                    	False
 84715	Beltran-Osgood	Yarela	173 Seminole Dr		Springfield	IL	62704     	Treasurer	217.494.5265        	False
@@ -5677,6 +5680,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 85185	Bohac	Jacki	PO Box 194		Essex	IL	60935     	Treasurer	815.791.0177        	False
 13379	Bohannon	Eva	2130 W Kettelle		Peoria	IL	61605     	Treasurer	673-3370            	False
 27989	Bohde	Kim	2005 VFW Rd		Cairo	IL	62914     	Treasurer	270/334-3576        	False
+100769	Bohler	Brad	1433 Price St.		Ottawa	IL	61350     	Treasurer	                    	False
 30349	Bohler	Jerry	310 Lincoln Road		Canton	Il	61520-1076	Treasurer	309-647-4143        	False
 30348	Bohler	Jerry	805 N 7th Ave		Canton	Il	61520-1076	Chair	309-647-4143        	False
 23010	Bohler	Nancy R	529 Westwood Blvd		Canton	IL	61520     	Chair	                    	False
@@ -11913,6 +11917,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 9633	Conboy	Patrick M	763 Haish Blvd		Dekalb	IL	60115     	Chair	815/758-2610        	False
 81329	Concannon	Shawn M	5300 North Ludlum Avenue		Chicago	IL	60630     	Treasurer	708-609-6322        	False
 39380	Conci	Jan	Rte 1 Box 41		Golconda	IL	62938     	Treasurer	618/683-2702        	False
+100777	Conclin	Corey	PO Box 13103		Springfield	IL	62791     	Treasurer	217.299.3377        	False
 54274	Conder	Daniel R	114 W Jefferson St		Vandalia	IL	62471     	Treasurer	618.367.1886        	False
 54273	Conder	Vicky L	114 W Jefferson St		Vandalia	IL	62471     	Chair	618.267.7807        	False
 13281	Condit	Jeffrey J	2303   16th Ave		Moline	IL	61265     	Chair	309/797-8132        	False
@@ -17971,6 +17976,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 100614	Eldridge	Kimberly	4747 Lincoln Mall Drive	Ste 501	Matteson	IL	60443     	Chair	224.224.2798        	False
 29079	Eldridge	Steve	12844 Cold Springs		Huntley	IL	60142     	Co-Chair	847/515-7575        	False
 1262	Eldridge	Thelma	R.R.1 Box 101-a		Greenview	IL	62642     	Treasurer	                    	False
+100782	Eldringhoff	Polly	200 E. Randolph St., 23rd Floor		Chicago	IL	60601     	Treasurer	                    	False
 13168	Eli	Stephen	Route 1   Box 543		Johnston City	IL	62951     	Chair	618/983-8250        	False
 44069	Elias	John S	416 Main St, ste 1400		Peoria	IL	61602     	Treasurer	309/637-6000        	False
 42183	Elias	Juan	2201 Maplewood		Chicago	IL	60647     	Treasurer	773.592.0411        	False
@@ -19011,6 +19017,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 15810	Farrell	Grant B	40357 N Sunset Dr		Antioch	IL	60002     	Chair	708/395-6546        	False
 8305	Farrell	James P	8125 S Whipple		Chicago	IL	60652     	Treasurer	(312)925-4569       	False
 9715	Farrell	James P	8125 S  Whipple		Chicago	IL	60652     	Chair	(312)925-4569       	False
+100780	Farrell	James P.	436 N. Grove Ave.		Oak Park	IL	60302     	Chair	                    	False
+100781	Farrell	James P.	436 N. Grove Ave.		Oak Park	IL	60302     	Treasurer	                    	False
 34645	Farrell	Jim	159 Blue Heron Ct		Round Lake	IL	60073     	Chair	847/740-7502        	False
 47664	Farrell	John B	2178 Greenbriar Rd		Springfield	IL	62704     	Treasurer	217.793.4916        	False
 91359	Farrell	Kevin	1103 Silver St		Urbana	IL	61801     	Treasurer	                    	False
@@ -27868,6 +27876,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 86011	Hernandez	Bailey	959 Main Street, Suite 1		Antioch	IL	60002     	Treasurer	847.395.6633        	False
 80494	Hernandez	Barbara	PO Box 7263		Aurora	IL	60507     	Chair	630.881.8175        	False
 80495	Hernandez	Barbara	PO Box 7263		Aurora	IL	60507     	Treasurer	630.881.8175        	False
+100772	Hernandez	Bobby	455 W. Diversey Ave.		Addison	IL	60101     	Chair	872.265.2535        	False
+100773	Hernandez	Bobby	455 W. Diversey Ave.		Addison	IL	60101     	Treasurer	872.265.2535        	False
 14327	Hernandez	Bonnie	1015 Somerset Acres		New Lenox	IL	60451     	Chair	(815)485-0341       	False
 36538	Hernandez	Carmen	3456 S Western Ave		Chicago	IL	60608     	Chair	773/447-8654        	False
 21126	Hernandez	Charles G	3605 S 59th Ave		Cicero	IL	60804     	Chair	(708) 780-8445      	False
@@ -30344,6 +30354,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 57951	Hynes	Kevin	713 E Bauer Rd		Naperville	IL	60563     	Treasurer	630-464-9676        	False
 24837	Hynes	Mary Ann	734 N Wells St		Chicago	IL	60610     	Chair	(312)255-8400       	False
 83045	Hynes	Nicole	913 61st St.		Downers Grove	IL	60516     	Treasurer	708.870.3464        	False
+100767	Hynes	Patrick	3940 Forest Ave.		Western Springs	IL	60558     	Chair	773.259.2934        	False
+100768	Hynes	Patrick	3940 Forest Ave.		Western Springs	IL	60558     	Treasurer	773.259.2934        	False
 15042	Hynes	Susan W	2269 Keim Rd		Naperville	IL	60565     	Chair	(708)416-9756       	False
 170	Hynes	Thomas	P.O. Box 5026		Springfield	IL	62704     	Chair	                    	False
 1385	Hynes	Thomas C.	10231 South Western Ave.		Chicago	IL	60643     	Chair	(312)238-8766       	False
@@ -45735,6 +45747,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 46950	Morrison	Sean	12334 S Keeler Ave		Alsip	IL	60803     	Chair	708.389.2400        	False
 56703	Morrison	Sean	12334 S Keeler Ave		Alsip	IL	60803     	Treasurer	708.389.2400        	False
 50868	Morrison	Sean M	35 Romiga Ln		Palos Park	IL	60464     	Chair	                    	False
+100776	Morrison	Seth	PO Box 9205		Springfield	IL	62791     	Chair	217.341.4446        	False
 80317	Morrison	SJ	219  Coventry Pl.		Edwardsville	IL	62025     	Chair	618.558.3062        	False
 6779	Morrison	Stephen W	Po Box 1177		Springfield	IL	62705     	Chair	                    	False
 6780	Morrison	Stephen W	Po Box 1177		Springfield	IL	62705     	Treasurer	                    	False
@@ -68570,6 +68583,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 4062	Vrdolyak	Peter	11455 S. Avenue J.		Chicago	IL	60617     	Chair	                    	False
 85853	Vrett	Jack	519 S Pine Ave		Arlington Heights	IL	60005     	Chair	202.716.9889        	False
 48074	Vroman	Susan E	2 S 335 Arrowhead Dr		Wheaton	IL	60189     	Chair	630-462-7414        	False
+100778	Vruble	Debra	527 Arlington Ave.		Elgin	IL	60120     	Chair	847.331.5273        	False
+100779	Vruble	Debra	527 Arlington Ave.		Elgin	IL	60120     	Treasurer	847.331.5273        	False
 3367	Vujovich	Michael	9003 Krunfus Drive		Harvard	IL	60033     	Chair	                    	False
 32398	Vukas	Ronald	120 S LaSalle St		Chicago	IL	60603     	Treasurer		False
 3178	Vukovich	Patricia E.	103 Dorchester Ct.		Waukegan	IL	60085     	Chair	(708)662-0073       	False
@@ -69032,6 +69047,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 27635	Walsh	John C	9800 W Joliet Rd	4 Ash	Countryside	IL	60525     	Chair	708/579-1900        	False
 8203	Walsh	John J.	129 Spruce	Unit 202	Wood Dale	IL	60191     	Treasurer	630-595-0798        	False
 49871	Walsh	John R	508 E Washington St		Tolono	IL	61880     	Treasurer	217.621.8480        	False
+100774	Walsh	Joshua	826 Deerpath Ln		Elwood	IL	60421     	Chair	815.592.0880        	False
+100775	Walsh	Joshua	826 Deerpath Ln		Elwood	IL	60421     	Treasurer	815.592.0880        	False
 9286	Walsh	Julia	611 E. Charles Street		Arl. Hts.	IL	60004     	Chair	(708)259-8856       	False
 24894	Walsh	Kathy	3325 S Carpenter		Chicago	IL	60608     	Chair	773/847-0424        	False
 13008	Walsh	Lawrence	18801 Brown Rd.		Elwood	IL	60421     	Chair	(815) 423-5372      	False

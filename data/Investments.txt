@@ -21109,7 +21109,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 30294	17718	917091	Investment purchase	2017-11-03 00:00:00	0	210000	458474.69	0		Vanguard Total Stock Market Index Fund Institutional Shares		c/o Vanguard	P.O. Box 1110	Valley Forge	PA	19482-1110	False	
 30295	17718	917091	Investment purchase	2017-11-03 00:00:00	0	390000	429844.12	0		Baird Intermediate Bond Fund Institutional Shares		c/o U.S. Bancorp Fund Services LLC	P.O. Box 701	Milwaukee	WI	53201-0701	False	
 30296	17718	917091	Investment purchase	2017-12-01 00:00:00	0	47.03	1204022.12	0		Goldman Financial Square Gov't-A FD# 465		Goldman Sachs Asset Management	71 S. Wacker Drive	Chicago	IL	60606     	False	
-30297	18004	917098	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+30297	18004	917098	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 30298	22344	917206	Investment purchase	2016-01-08 00:00:00	0	25000	21422.74	0		IAA Credit Union		808 IAA Drive	PO Box 2901	Bloomington	IL	60702     	False	
 30299	22344	917206	Investment purchase, Country Trust and Bank	2022-01-25 00:00:00	0	36000	112729.67	0		Country Trust Bank		1705 Towanda Ave		Bloomington	IL	61701     	False	
 30300	26217	917209	Loan made	2021-11-12 00:00:00	0	2971.96	2971.96	0		USPS		3639 W 79th St		Chicago	IL	60652     	False	
@@ -21431,7 +21431,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 30616	1334	925214	CD  purchase	2024-02-06 00:00:00	0	500000	500000	0		Commerce Bank		5701 W. Main		Belleville	IL	62223     	False	
 30617	1334	925214	CD purchase	2024-02-06 00:00:00	0	500000	500000	0		Commerce Bank		5701 W. Main		Belleville	IL	62223     	False	
 30618	4669	925244	Loan made	2021-04-14 00:00:00	0	3000	3000	0		Citizens For Better Education		PO BOX 115		South Holland	IL	60473     	True	
-30619	18004	925266	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+30619	18004	925266	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 30620	35104	925294	Bank charges	2022-06-17 00:00:00	0	22.05	22.05	0		Wheaton Bank & Trust		100 N Wheaton Ave		Wheaton	IL	60187     	False	
 30621	37101	925301	Loan made	2022-08-18 00:00:00	0	100	100	0		Englebrecht	Andrew	16441 Newcastle Way		Lockport	IL	60441     	False	
 30622	37101	925301	Printing	2022-10-10 00:00:00	0	0	86.54	0		Advance offset Press		710 E Ogden Ave	Suite 340	Naperville	IL	60563     	False	
@@ -21660,7 +21660,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 30846	23670	938802	certificate of deposit	2024-05-03 00:00:00	0	500	0	500.84	2024-08-06 00:00:00	BCU		300 N Milwaukee Ave		Vernon Hills	IL	60061     	False	
 30847	13999	938878	Certificate of Deposit	2023-05-15 00:00:00	0	100000	100000	0		Harris Bank		10 Huntington Lane		Wheeling	IL	60090     	False	
 30848	4271	938894	Certificate of Deposit	2002-05-06 00:00:00	0	100000	20000	0		Standard Bank & Trust/First Midwest Bank		2400  W. 95th St.		Evergreen Park	IL	60805     	False	
-30849	18004	939051	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+30849	18004	939051	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 30850	211	939137	Raffle prizes	2022-03-16 00:00:00	0	25	25	0		Childs	Thomas	2683 NE Beaman		Mountian Home	ID	83547     	False	
 30851	24514	939154	Promotional items	2017-01-07 00:00:00	0	25	25	0		Newmans Gun Club		Valier Lake Rd		Sesser	IL	62884     	False	
 31851	30618	940233	Investment purchase	2023-05-18 00:00:00	0	7172.5	7172.5	0		Money Metals		P.O. Box 2599		Eagle	ID	83616     	False	
@@ -21994,7 +21994,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 34170	7985	959949	Addition to FB&T CD	2015-06-18 00:00:00	0	2400	2405.88	0		First Bank & Trust		1403 Walnut		Murphysboro	IL	62966     	False	
 34171	70	959952	Mutual Fund Investment	2015-09-30 00:00:00	0	1200000	1174621	0		Gofen & Glossberg LLC		455 City Front Plaza		Chicago	IL	60611     	False	
 34172	4815	959971	Transfered Funds from West Suburban Bank Money Market	2019-08-28 00:00:00	0	216096.59	165900.31	0		Bolingbrook Bank & Trust		198 S Bolingbrook Drive		Bolingbrook	IL	60440     	False	
-34173	18004	960057	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+34173	18004	960057	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 34174	23955	960192	CD	2023-05-02 00:00:00	0	75000	80273.1	0		Beverly Bank & Trust		10258 S. Western Ave.		Chicago	IL	60643     	False	
 34175	35635	960219	Loan made	2022-05-24 00:00:00	0	6600	6000	0		Friends of Yumeka Brown		P.O. Box 1843		Matteson	IL	60443     	False	
 34176	1334	960239	Loan made	2021-08-19 00:00:00	0	9000	9000	0		Jones for State Representative		289 Paxton Ave		Calumet City	IL	60409     	True	
@@ -22330,7 +22330,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 34506	12444	970859	Investment purchase	2004-03-17 00:00:00	0	48811.12	954.15	0		AG Edwards		One North Jefferson Ave		St Louis	MO	63103     	False	
 34507	12444	970859	50 sh. Verisign purchased 3/7/2000	2004-06-30 00:00:00	0	968.5	13720	0		AG Edwards		One North Jefferson Ave		St Louis	MO	63103     	False	
 34508	17003	970862	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
-34509	18004	970864	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+34509	18004	970864	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 34510	35555	970921	Advertising	2024-03-11 00:00:00	0	1500	1500	0		The Big O' Networks, Inc.		917 W. 18th St.		Chicago	IL	60608     	True	
 34511	23112	970976	Loan made	2023-12-18 00:00:00	0	2500	2500	0		Chicago Community Alliance		2622 W Jackson		Chicago	IL	60612     	False	
 34512	1132	970998	Certificate of Deposit investment	2024-01-05 00:00:00	0	10000	10582.51	0		Clocktower Community Bank		3050 Wabash Avenue		Springfield	IL	62704     	False	
@@ -22664,7 +22664,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 34844	25556	978959	Investment purchase	2025-05-19 00:00:00	0	15000	15000	0		Old Plank Trail  Community Bank		20012 Wolf Rd.		Mokena	IL	60448     	False	
 34845	25556	978959	Investment purchase	2025-05-19 00:00:00	0	15000	15000	0		Old Plank Trail  Community Bank		20012 Wolf Rd.		Mokena	IL	60448     	False	
 34846	17003	978966	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
-34847	18004	978969	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+34847	18004	978969	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 34848	25450	979001	Loan made	2022-06-23 00:00:00	0	10000	10000	0		Niles Township Democrats United		5340 Main Street		Skokie	IL	60077     	False	
 34849	25450	979001	Loan made	2022-08-20 00:00:00	0	5000	5000	0		Niles Township Democrats United		5340 Main Street		Skokie	IL	60077     	False	
 34850	25450	979001	Loan made	2022-12-29 00:00:00	0	10000	10000	0		Niles Township Democrats United		5340 Main Street		Skokie	IL	60077     	False	
@@ -23080,7 +23080,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 35260	7985	986868	Certificate of Deposit due 6/3/10 2.6%	2009-06-03 00:00:00	0	5000	5399.86	0		First Southern Bank		301 E. Main St.		Carbondale	IL	62901     	False	
 35261	7985	986868	Investment purchase	2013-06-18 00:00:00	0	25500	20922.57	0		First Bank & Trust		1403 Walnut		Murphysboro	IL	62966     	False	
 35262	7985	986868	Addition to FB&T CD	2015-06-18 00:00:00	0	2400	2405.88	0		First Bank & Trust		1403 Walnut		Murphysboro	IL	62966     	False	
-35263	18004	986870	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+35263	18004	986870	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 35264	54	986883	certificate of deposit	2000-01-01 00:00:00	0	3585.22	5285.22	0		State Bank of Ashland		Route 123 & 125		Ashland	IL	62612     	False	
 35265	11344	986913	Purchase CD	2022-11-16 00:00:00	0	334377.1	0	366218.22	2025-08-20 00:00:00	Bank & Trust Company		401 N Madison St	PO Box 410	Litchfield	IL	62056     	False	
 35266	11344	986913	CD Purchase	2025-08-20 00:00:00	0	356218.22	356218.22	0		Bank & Trust Company		401 N Madison St	PO Box 410	Litchfield	IL	62056     	False	
@@ -23415,7 +23415,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 35595	4815	996083	Transfered Funds from West Suburban Bank Money Market	2019-08-28 00:00:00	0	216096.59	170513.63	0		Bolingbrook Bank & Trust		198 S Bolingbrook Drive		Bolingbrook	IL	60440     	False	
 35596	25095	996096	Transfer to short term CD	2023-07-25 00:00:00	0	250000	268729.72	0		BMO Harris Bank		12534 S Harlem Ave		Palos Heights	IL	60419     	False	
 35597	17003	996196	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
-35598	18004	996197	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+35598	18004	996197	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 35599	35635	996327	Loan made	2022-05-24 00:00:00	0	6600	6000	0		Friends of Yumeka Brown		P.O. Box 1843		Matteson	IL	60443     	False	
 35600	8081	996389	CD Purchase	2023-10-24 00:00:00	0	150000	221448.84	0		First Community Credit Union		6079 E. Riverside Blvd.		Rockford	IL	61114     	False	
 35601	8081	996389	CD Purchase	2024-03-27 00:00:00	0	50000	53858.29	0		First Community Credit Union		6079 E. Riverside Blvd.		Rockford	IL	61114     	False	
@@ -24013,7 +24013,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 36193	25653	1007474	Parking	2025-06-18 00:00:00	0	21	21	0		iParkIT		200 N LaSalle		Chicago	IL	60601     	False	
 36194	37243	1007511	Loan Made	2025-10-03 00:00:00	0	1106.41	206.26	0		Caparelli-Ruff	Lisa	15048 W OCONNELL DR		HOMER GLEN	IL	60491-9783	False	
 36195	34262	1007530	Computer - maintenance	2023-07-07 00:00:00	0	6	6	0		Microsoft  E mail cost		Oakbrook Center		Oakbrook	IL	60523     	False	
-36196	18004	1007545	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+36196	18004	1007545	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 36197	36448	1007569	Loan made	2025-05-23 00:00:00	0	1500	1500	0		Casillas	Vince	2302 Mayfield		Joliet	IL	60435     	False	
 36198	23871	1007594	Investment purchase	2019-01-22 00:00:00	0	50006	818.61	0		CEFCU		3301 N Woodford		Decatur	IL	62526     	False	
 36199	23871	1007594	Investment purchase	2020-01-23 00:00:00	0	51077.02	53968.22	0		CEFCU		3301 N Woodford		Decatur	IL	62526     	False	
@@ -24520,7 +24520,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 36700	24663	1016025	Loan made	2023-12-28 00:00:00	0	19770.25	19770.25	0		Chicago Community Alliance		2622 W Jackson Blvd		Chicago	IL	60612     	False	
 36701	17003	1016081	Contractual	2020-12-23 00:00:00	0	235	235	0		Davis	Roland	5603 South Ada St		Chicago	IL	60636-1409	False	
 36702	279	1016093	7 month CD for purpose of creating a scholarship dedicated to Libby Chumley	2023-07-25 00:00:00	0	1000.82	-21.75	0		Taylorville Community Credit Union		422 West Main Cross		Taylorville	IL	62569     	True	
-36703	18004	1016094	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+36703	18004	1016094	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 36704	23112	1016105	Loan made	2023-12-18 00:00:00	0	2500	2500	0		Chicago Community Alliance		2622 W Jackson		Chicago	IL	60612     	False	
 36705	23112	1016105	Investment	2026-02-13 00:00:00	0	8500	8500	0		One World Products - OWPC		6605 Grand Montecito Pkwy		Las Vegas	NV	89149     	False	
 36706	23112	1016105	Loan Made	2026-01-12 00:00:00	0	25000	25000	0		28th Ward Democratic Organization		2602 W 16th Street, Suite 101		Chicago	IL	60608     	False	
@@ -24659,7 +24659,7 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 36839	39922	1023536	Investment purchase	2025-02-27 00:00:00	0	5000	5328.35	0		Busey Bank		100 W University Ave		Champaign	IL	61820     	False	
 36840	35758	1023600	Messaging Services	2022-06-10 00:00:00	0	800	800	0		Prompt.IO		14419 Greenwood Ave N	Ste. A-373	Seattle	WA	98133     	False	
 36841	1029	1023656	Contribution Processing Fee	2025-11-05 00:00:00	0	118.05	118.05	0		Act Blue		P.O. Box 382110		Cambridge	MA	02238     	True	
-36842	18004	1023730	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	False	
+36842	18004	1023730	Bank charges	2021-08-01 00:00:00	0	29.95	29.95	0		Bank of America		250 W 83rd Street		Chicago	IL	60620     	True	
 36843	211	1023751	Raffle prizes	2022-03-16 00:00:00	0	25	25	0		Childs	Thomas	2683 NE Beaman		Mountian Home	ID	83547     	False	
 36844	126	1023773	Mutual Fund	2007-12-31 00:00:00	0	10174.55	3777.95	0		Am Cent Invest - Ultra		PO Box 419385		Kansas City	MO	64141     	False	
 36845	126	1023773	Mutual Fund	2007-12-31 00:00:00	0	11075.3	3774.48	0		Am Cent Invest - Growth		PO Box 419385		Kansas City	MO	64141     	False	
@@ -24968,3 +24968,4 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 37148	32198	1028545	CHKN TOKEN 1 share = $0.000935703494927 initial purchase 8.87 million shares	2024-11-30 00:00:00	0	8299.69	20.49	0		CHKN TOKEN		262 Market Square Ct Ste D		Lake Forest	IL	60045     	False	
 37149	23813	1029161	Investment purchase	2023-04-25 00:00:00	0	300000	300000	0		Byline Bank		10 S Madison St		Oswego	IL	60543     	False	
 37150	1205	1029711	Merrill Lynch Initial Payment	2022-12-13 00:00:00	0	5000	66807.32	0		The Maurer Group		110 North Wacker Drive 17th Fl		Chicago	IL	60606     	False	
+37151	32198	1030922	CHKN TOKEN 1 share = $0.000935703494927 initial purchase 8.87 million shares	2024-11-30 00:00:00	0	8299.69	0	20.49	2026-11-30 00:00:00	CHKN TOKEN		262 Market Square Ct Ste D		Lake Forest	IL	60045     	False	

@@ -30968,9 +30968,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 77627	16940	GE	2020	Inc 	nob 	True	True	Self Funding Disclosure
 81606	16940	GP	2022	Inc 	Won 	False	True	Self Funding Disclosure
 83736	16940	GE	2022	Inc 	Won 	False	True	Limits Off for Race
-86771	16940	GP	2024	Inc 	nob 	False	True	Self Funding Disclosure
 98188	16940	GP	2026	Inc 	Won 	False	True	Self Funding Disclosure
-100560	16940	GE	2026	Inc 	    	False	True	Limits Off for Race
+100560	16940	GE	2026	Inc 	Won 	False	True	Limits Off for Race
 37220	16941	CE	2001		Won 	False	False	 
 37893	16941	CE	1997		Won 	False	False	 
 30336	16942	GP	2002		Won 	True	False	 
@@ -31809,7 +31808,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87813	17153	GP	2024	Inc 	Won 	False	False	
 89891	17153	GE	2024	Inc 	Won 	False	False	
 100019	17153	GP	2026	Inc 	Won 	False	False	
-100722	17153	GE	2026	Inc 	    	False	False	
+100722	17153	GE	2026	Inc 	Won 	False	False	
 46067	17154	GP	2010	Open	Lost	False	False	 
 30721	17154	GP	2002	Open	Lost	True	False	 
 30722	17155	GP	2002		Won 	False	False	 
@@ -32176,7 +32175,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87874	17270	GP	2024	Inc 	Won 	False	False	
 89890	17270	GE	2024	Inc 	Won 	False	False	
 99978	17270	GP	2026	Inc 	Won 	False	False	
-100720	17270	GE	2026	Inc 	    	False	False	
+100720	17270	GE	2026	Inc 	Won 	False	False	
 46440	17271	GP	2010	Inc 	Won 	False	False	 
 30858	17271	GP	2002	Open	Won 	True	False	 
 32573	17271	GE	2002	Open	Won 	False	False	 
@@ -32517,6 +32516,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87000	17424	CE	2019	Inc 	Won 	False	False	
 87001	17424	CP	2023	Inc 	Won 	False	False	
 87157	17424	CE	2023	Inc 	Won 	False	False	
+102099	17424	CE	2027	Inc 	    	False	False	
+102100	17424	CE	1987	Inc 	Won 	False	False	
 31037	17425	GP	2002		Won 	True	False	 
 32208	17425	GE	2002		Lost	True	False	 
 31038	17426	GP	2002	Chal	Lost	True	False	 
@@ -33917,7 +33918,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82956	18164	GP	2022	Inc 	Won 	True	False	
 83900	18164	GE	2022	Inc 	Won 	True	False	
 100619	18164	GP	2026	Inc 	Won 	False	False	
-100620	18164	GE	2026	Inc 	    	False	False	
+100620	18164	GE	2026	Inc 	Won 	False	False	
 33237	18165	CE	2003		Won 	False	False	 
 40260	18165	CE	2007		Lost	False	False	 
 33238	18166	CE	2003		Won 	False	False	 
@@ -38267,7 +38268,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87201	20580	GP	2024	Inc 	Won 	False	True	Self Funding Disclosure
 89249	20580	GE	2024	Inc 	Won 	False	True	Limits Off for Race
 98205	20580	GP	2026	Inc 	Won 	False	True	Self Funding Disclosure
-100561	20580	GE	2026	Inc 	    	False	True	Limits Off for Race
+100561	20580	GE	2026	Inc 	Won 	False	True	Limits Off for Race
 38124	20581	GP	2006	Open	Lost	True	False	 
 41742	20582	GP	2008	Chal	Lost	True	False	 
 38126	20583	GP	2006	Inc 	Won 	True	False	 
@@ -38387,7 +38388,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87839	20619	GP	2024	Inc 	Won 	False	False	
 89902	20619	GE	2024	Inc 	Won 	False	False	
 100067	20619	GP	2026	Inc 	Won 	False	False	
-100739	20619	GE	2026	Inc 	    	False	False	
+100739	20619	GE	2026	Inc 	Won 	False	False	
 38351	20621	GP	2006	Chal	Won 	False	False	 
 38942	20621	GE	2006	Chal	Lost	False	False	 
 38352	20622	GP	2006	Open	Won 	True	False	 
@@ -38425,7 +38426,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87811	20627	GP	2024	Inc 	Won 	False	False	
 89565	20627	GE	2024	Inc 	Won 	False	False	
 99979	20627	GP	2026	Inc 	Won 	False	False	
-100721	20627	GE	2026	Inc 	    	False	False	
+100721	20627	GE	2026	Inc 	Won 	False	False	
 39424	20628	GP	2006	Open	Lost	False	False	 
 82950	20629	GP	2022	    	Lost	False	False	
 38376	20630	GP	2006	Chal	Lost	True	False	 
@@ -41203,7 +41204,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87790	22143	GP	2024	Inc 	Won 	False	False	
 89691	22143	GE	2024	Inc 	Won 	False	False	
 99984	22143	GP	2026	Inc 	Won 	False	False	
-100820	22143	GE	2026	Inc 	    	False	False	
+100820	22143	GE	2026	Inc 	Won 	False	False	
 41691	22144	GP	2008	Open	Lost	False	False	 
 41690	22145	GP	2008	Open	Won 	False	False	 
 42383	22145	GE	2008	Open	Won 	False	False	 
@@ -42183,7 +42184,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82967	22613	GP	2022	Inc 	Won 	False	False	
 83950	22613	GE	2022	Inc 	Won 	False	False	
 99763	22613	GP	2026	Inc 	Won 	False	True	Board Determination
-100629	22613	GE	2026	Inc 	    	False	False	
+100629	22613	GE	2026	Inc 	Won 	False	False	
 43282	22614	CE	2009	    	Won 	False	False	 
 53263	22614	CE	2013	Inc 	Won 	False	False	
 43285	22615	GP	2008	Inc 	Won 	False	False	 
@@ -44013,7 +44014,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89806	23804	GP	2024	Inc 	Won 	False	False	
 89807	23804	GE	2024	Inc 	Won 	False	False	
 100066	23804	GP	2026	Inc 	Won 	False	False	
-100795	23804	GE	2026	Inc 	    	False	False	
+100795	23804	GE	2026	Inc 	Won 	False	False	
 45409	23806	CE	2009	    	Won 	False	False	 
 45422	23807	GP	2010	    	Lost	False	False	 
 45359	23808	CE	2009	    	Won 	False	False	 
@@ -44368,7 +44369,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87761	23990	GP	2024	Inc 	Won 	False	False	
 89883	23990	GE	2024	Inc 	Won 	False	False	
 100706	23990	GP	2026	Inc 	Won 	False	False	
-100707	23990	GE	2026	Inc 	    	False	False	
+100707	23990	GE	2026	Inc 	Won 	False	False	
 45651	23991	GP	2010	Chal	Lost	False	False	 
 49760	23991	GP	2012	Open	Won 	True	False	 
 51000	23991	GE	2012	Inc 	Won 	True	False	
@@ -44522,7 +44523,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87858	24057	GP	2024	Inc 	Won 	False	False	
 89329	24057	GE	2024	Inc 	Won 	False	False	
 100049	24057	GP	2026	Inc 	Won 	False	False	
-100779	24057	GE	2026	Inc 	    	False	False	
+100779	24057	GE	2026	Inc 	Won 	False	False	
 45715	24058	GP	2010	Open	Lost	False	False	 
 54290	24059	GP	2014	Open	Lost	False	False	
 45716	24060	GP	2010	Open	Lost	True	False	 
@@ -44543,8 +44544,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 83969	24062	GE	2022	Inc 	Won 	False	False	
 87882	24062	GP	2024	Inc 	Won 	False	False	
 89875	24062	GE	2024	Inc 	Won 	False	False	
-100695	24062	GE	2026	Inc 	    	False	False	
 100696	24062	GP	2026	Inc 	Won 	False	False	
+100695	24062	GE	2026	Inc 	Won 	False	False	
 45719	24063	GP	2010	Open	Lost	True	False	 
 45720	24064	GP	2010	    	Won 	False	False	 
 46876	24064	GE	2010	    	Won 	False	False	 
@@ -44582,7 +44583,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87779	24073	GP	2024	Inc 	Won 	False	False	
 89430	24073	GE	2024	Inc 	Won 	False	False	
 99963	24073	GP	2026	Inc 	Won 	False	False	
-100760	24073	GE	2026	Inc 	    	False	False	
+100760	24073	GE	2026	Inc 	Won 	False	False	
 45753	24074	GP	2010	Open	Lost	True	False	 
 50057	24074	GP	2012	Open	Lost	False	False	 
 45731	24075	GP	2010	Open	Lost	True	False	 
@@ -45354,7 +45355,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87822	24923	GP	2024	Inc 	Won 	False	False	
 89906	24923	GE	2024	Inc 	Won 	False	False	
 99993	24923	GP	2026	Inc 	Won 	False	False	
-100793	24923	GE	2026	Inc 	    	False	False	
+100793	24923	GE	2026	Inc 	Won 	False	False	
 47698	24924	CP	2011	    	Lost	False	False	 
 47696	24925	GP	2010	Open	Won 	False	False	 
 47697	24925	GE	2010	Open	Won 	False	False	 
@@ -45598,7 +45599,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87802	25048	GP	2024	Inc 	Won 	False	False	
 89601	25048	GE	2024	Inc 	Won 	False	False	
 100032	25048	GP	2026	Inc 	Won 	False	False	
-100764	25048	GE	2026	Inc 	    	False	False	
+100764	25048	GE	2026	Inc 	Won 	False	False	
 47837	25049	CP	2011	Chal	Lost	False	False	 
 47839	25050	GP	2010	    	Won 	False	False	 
 47840	25050	GE	2010	    	Won 	False	False	 
@@ -47012,7 +47013,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87853	25918	GP	2024	Inc 	Won 	False	False	
 89879	25918	GE	2024	Inc 	Won 	False	False	
 100005	25918	GP	2026	Inc 	Won 	False	False	
-100701	25918	GE	2026	Inc 	    	False	False	
+100701	25918	GE	2026	Inc 	Won 	False	False	
 49388	25919	GP	2012	Open	Lost	False	False	 
 54505	25919	GP	2014	Open	Lost	False	False	
 49390	25920	GP	2012	Open	Lost	False	False	 
@@ -47147,7 +47148,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87831	25979	GP	2024	Inc 	Won 	False	False	
 89900	25979	GE	2024	Inc 	Won 	False	False	
 99958	25979	GP	2026	Inc 	Won 	False	False	
-100732	25979	GE	2026	Inc 	    	False	False	
+100732	25979	GE	2026	Inc 	Won 	False	False	
 49478	25980	GP	2012	Open	Lost	True	False	 
 49484	25981	GP	2012	Open	Won 	False	False	 
 50875	25981	GE	2012	Open	Won 	False	False	
@@ -47205,7 +47206,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82979	26009	GP	2022	Inc 	Won 	False	False	
 84005	26009	GE	2022	Inc 	Won 	False	False	
 99336	26009	GP	2026	Inc 	Won 	False	False	
-100649	26009	GE	2026	Inc 	    	False	False	
+100649	26009	GE	2026	Inc 	Won 	False	False	
 49510	26010	GP	2012	Chal	Lost	False	False	 
 49509	26011	GP	2012	    	Lost	False	False	 
 51050	26012	GE	2012	Chal	Lost	False	False	
@@ -47248,7 +47249,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87800	26024	GP	2024	Inc 	Won 	False	False	
 89869	26024	GE	2024	Inc 	Won 	False	False	
 100027	26024	GP	2026	Inc 	Won 	False	False	
-100688	26024	GE	2026	Inc 	    	False	False	
+100688	26024	GE	2026	Inc 	Won 	False	False	
 49853	26026	GP	2012	Open	Won 	False	False	 
 50889	26026	GE	2012	Open	Lost	False	False	
 49524	26027	GP	2012	Open	Won 	False	False	 
@@ -47512,7 +47513,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87847	26116	GP	2024	Inc 	Won 	False	False	
 89363	26116	GE	2024	Inc 	Won 	False	False	
 99157	26116	GP	2026	Inc 	Won 	False	False	
-100824	26116	GE	2026	Inc 	    	False	False	
+100824	26116	GE	2026	Inc 	Won 	False	False	
 49607	26117	GP	2012	Open	Lost	False	False	 
 49608	26118	GP	2012	    	Lost	False	False	 
 49611	26119	GP	2012	Open	Lost	False	False	 
@@ -47788,7 +47789,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87849	26225	GP	2024	Inc 	Won 	False	False	
 89810	26225	GE	2024	Inc 	Won 	False	False	
 99987	26225	GP	2026	Inc 	Won 	False	False	
-100828	26225	GE	2026	Inc 	    	False	False	
+100828	26225	GE	2026	Inc 	Won 	False	False	
 49711	26227	GP	2012	Open	Won 	False	False	 
 51047	26227	GE	2012	Open	Won 	False	False	
 62804	26227	GP	2016	Inc 	Lost	False	False	
@@ -47981,7 +47982,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82968	26294	GP	2022	Inc 	Won 	True	False	
 84023	26294	GE	2022	Inc 	Won 	True	False	
 100010	26294	GP	2026	Inc 	Won 	False	False	
-100594	26294	GE	2026	Inc 	    	False	False	
+100594	26294	GE	2026	Inc 	Won 	False	False	
 49817	26295	GP	2012	Open	Won 	False	False	 
 50675	26295	GE	2012	Open	Won 	False	False	
 54338	26295	GP	2014	Inc 	Won 	False	False	
@@ -48010,7 +48011,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82986	26302	GP	2022	Inc 	Won 	True	False	
 83855	26302	GE	2022	Inc 	Won 	True	False	
 100058	26302	GP	2026	Inc 	Won 	False	False	
-100657	26302	GE	2026	Inc 	    	False	False	
+100657	26302	GE	2026	Inc 	Won 	False	False	
 49841	26303	GP	2012	Inc 	Won 	False	False	
 50884	26303	GE	2012	Inc 	Won 	False	False	
 62624	26303	GP	2016	Inc 	Won 	False	False	
@@ -48020,7 +48021,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82989	26303	GP	2022	Inc 	Won 	True	False	
 83962	26303	GE	2022	Inc 	Won 	True	False	
 100078	26303	GP	2026	Inc 	Won 	False	False	
-100661	26303	GE	2026	Inc 	    	False	False	
+100661	26303	GE	2026	Inc 	Won 	False	False	
 49845	26304	GP	2012	Chal	Lost	True	False	 
 49854	26306	GP	2012	Open	Won 	False	False	 
 50704	26306	GE	2012	Open	Won 	False	False	
@@ -48040,7 +48041,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82999	26309	GP	2022	Inc 	Won 	True	False	
 83888	26309	GE	2022	Inc 	Won 	True	False	
 100673	26309	GP	2026	Inc 	Won 	False	False	
-100674	26309	GE	2026	Inc 	    	False	False	
+100674	26309	GE	2026	Inc 	Won 	False	False	
 49864	26310	GP	2012	Inc 	Lost	False	False	 
 49865	26311	GP	2012	Chal	Won 	False	False	 
 50602	26311	GE	2012	Chal	Won 	False	False	
@@ -48144,7 +48145,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89218	26338	GP	2024	Inc 	Won 	True	False	
 89648	26338	GE	2024	Inc 	Won 	True	False	
 100130	26338	GP	2026	Inc 	Won 	True	False	
-100849	26338	GE	2026	Inc 	    	True	False	
+100849	26338	GE	2026	Inc 	Won 	True	False	
 49973	26339	GP	2012	Open	Lost	False	False	 
 49990	26340	GP	2012	Open	Lost	False	False	 
 50225	26341	GP	2012	Open	Lost	False	False	 
@@ -48793,7 +48794,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87816	26612	GP	2024	Inc 	Won 	False	False	
 89894	26612	GE	2024	Inc 	Won 	False	False	
 100023	26612	GP	2026	Inc 	Won 	False	False	
-100725	26612	GE	2026	Inc 	    	False	False	
+100725	26612	GE	2026	Inc 	Won 	False	False	
 50924	26613	GP	2012	Chal	Won 	False	False	 
 50957	26613	GE	2012	Chal	Lost	False	False	
 50959	26614	GP	2012	Inc 	Won 	False	False	 
@@ -48871,7 +48872,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87782	26637	GP	2024	Inc 	Won 	False	False	
 89809	26637	GE	2024	Inc 	Won 	False	False	
 100810	26637	GP	2026	Inc 	Won 	False	False	
-100811	26637	GE	2026	Inc 	    	False	False	
+100811	26637	GE	2026	Inc 	Won 	False	False	
 51252	26639	GE	2012	Open	Lost	False	False	
 51254	26640	GP	2012	Chal	Won 	False	False	 
 51255	26640	GE	2012	Chal	Lost	False	False	
@@ -50128,7 +50129,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87792	27366	GP	2024	Inc 	Won 	True	False	
 89316	27366	GE	2024	Inc 	Won 	True	False	
 99201	27366	GP	2026	Inc 	Won 	False	False	
-100830	27366	GE	2026	Inc 	    	False	False	
+100830	27366	GE	2026	Inc 	Won 	False	False	
 52300	27367	GE	2012	Open	Lost	False	False	
 52302	27368	CE	2013	    	Won 	False	False	
 52322	27369	CE	2013	    	Won 	False	False	
@@ -51185,7 +51186,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87975	28013	GP	2024	Inc 	Won 	False	False	
 89396	28013	GE	2024	Inc 	Won 	False	False	
 100042	28013	GP	2026	Inc 	Won 	True	False	
-100768	28013	GE	2026	Inc 	    	False	False	
+100768	28013	GE	2026	Inc 	Won 	False	False	
 54886	28015	GE	2014	Chal	Lost	True	False	
 53948	28015	GP	2014	Chal	Won 	True	False	
 53949	28016	GP	2014	    	Won 	False	False	
@@ -51525,7 +51526,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87794	28158	GP	2024	Inc 	Won 	False	False	
 89348	28158	GE	2024	Inc 	Won 	False	False	
 99946	28158	GP	2026	Inc 	Won 	False	False	
-100834	28158	GE	2026	Inc 	    	False	False	
+100834	28158	GE	2026	Inc 	Won 	False	False	
 54097	28159	GP	2014	Open	Won 	False	False	
 54970	28159	GE	2014	Open	Won 	False	False	
 79802	28159	GE	2020	Ret 	Won 	False	False	
@@ -51561,7 +51562,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87826	28167	GP	2024	Inc 	Won 	True	False	
 89460	28167	GE	2024	Inc 	Won 	True	False	
 100037	28167	GP	2026	Inc 	Won 	True	False	
-100772	28167	GE	2026	Inc 	    	False	False	
+100772	28167	GE	2026	Inc 	Lost	False	False	
 54107	28168	GP	2014	    	Won 	False	False	
 54973	28168	GE	2014	    	Won 	False	False	
 80136	28168	GP	2018	Inc 	Won 	False	False	
@@ -51920,7 +51921,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87837	28349	GP	2024	Inc 	Won 	False	False	
 89533	28349	GE	2024	Inc 	Won 	False	False	
 100737	28349	GP	2026	Inc 	Won 	False	False	
-100738	28349	GE	2026	Inc 	    	False	False	
+100738	28349	GE	2026	Inc 	Won 	False	False	
 56460	28353	GE	2014	Chal	Lost	False	False	
 54584	28356	GP	2014	Chal	Won 	False	False	
 55029	28356	GE	2014	Chal	Lost	False	False	
@@ -53437,7 +53438,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89339	33200	GP	2024	Inc 	Won 	False	False	
 89340	33200	GE	2024	Inc 	Won 	False	False	
 99989	33200	GP	2026	Inc 	Won 	False	False	
-100784	33200	GE	2026	Inc 	    	False	False	
+100784	33200	GE	2026	Inc 	Won 	False	False	
 72779	33201	GP	2018	Open	Won 	False	False	
 74303	33201	GE	2018	Open	Won 	False	False	
 64493	33202	GE	2016	    	Lost	False	False	
@@ -53471,8 +53472,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84125	33216	GE	2022	Inc 	Won 	False	False	
 89870	33216	GP	2024	Inc 	Won 	False	False	
 89871	33216	GE	2024	Inc 	Won 	False	False	
-100689	33216	GE	2026	Inc 	    	False	False	
 100690	33216	GP	2026	Inc 	Won 	False	False	
+100689	33216	GE	2026	Inc 	Won 	False	False	
 61540	33217	GP	2016	Open	Won 	False	True	Limits Off for Race
 64484	33217	GE	2016	Open	Won 	False	True	Limits Off for Race
 72713	33217	GP	2018	Inc 	Won 	False	False	
@@ -53615,13 +53616,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82955	34269	GP	2022	Inc 	Won 	True	False	
 84105	34269	GE	2022	Inc 	Won 	True	False	
 100617	34269	GP	2026	Inc 	Won 	False	False	
-100618	34269	GE	2026	Inc 	    	False	False	
+100618	34269	GE	2026	Inc 	Won 	False	False	
 62608	34270	GP	2016	Chal	Lost	False	False	
 87972	34270	GP	2024	Chal	Lost	False	False	
 82975	34271	GP	2022	Open	Won 	True	False	
 84081	34271	GE	2022	Open	Won 	True	False	
 99804	34271	GP	2026	Inc 	Won 	False	False	
-100646	34271	GE	2026	Inc 	    	False	True	Self Funding Disclosure
+100646	34271	GE	2026	Inc 	Lost	False	True	Self Funding Disclosure
 62640	34272	GP	2016	    	Won 	False	False	
 64516	34272	GE	2016	    	Won 	False	False	
 62639	34273	GP	2016	    	Lost	False	False	
@@ -53630,7 +53631,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87727	34276	GP	2024	Chal	Won 	False	False	
 89892	34276	GE	2024	Chal	Won 	False	False	
 100021	34276	GP	2026	Inc 	Won 	False	False	
-100723	34276	GE	2026	Inc 	    	False	False	
+100723	34276	GE	2026	Inc 	Won 	False	False	
 62741	34277	GP	2016	    	Lost	False	False	
 62748	34278	GP	2016	Open	Lost	False	True	Limits Off for Race
 62764	34279	GP	2016	Chal	Lost	False	False	
@@ -53682,7 +53683,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87763	34297	GP	2024	Inc 	Won 	False	False	
 89647	34297	GE	2024	Inc 	Won 	False	False	
 99759	34297	GP	2026	Inc 	Won 	False	False	
-100847	34297	GE	2026	Inc 	    	False	False	
+100847	34297	GE	2026	Inc 	Won 	False	False	
 62816	34298	GP	2016	    	Won 	False	False	
 64520	34298	GE	2016	    	Lost	False	False	
 62819	34299	GP	2016	Open	Lost	False	False	
@@ -54664,7 +54665,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87820	37754	GP	2024	Chal	Won 	False	False	
 89461	37754	GE	2024	Chal	Lost	False	False	
 100056	37754	GP	2026	Chal	Won 	True	False	
-100792	37754	GE	2026	Chal	    	True	False	
+100792	37754	GE	2026	Chal	Lost	True	False	
 67008	37755	CE	2017	Open	Lost	False	False	
 67012	37756	GE	2016	Open	Won 	False	False	
 67011	37756	GP	2016	Open	Won 	False	False	
@@ -55450,7 +55451,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87873	39292	GP	2024	Inc 	Won 	False	False	
 89803	39292	GE	2024	Inc 	Won 	False	False	
 99976	39292	GP	2026	Inc 	Won 	False	False	
-100719	39292	GE	2026	Inc 	    	False	False	
+100719	39292	GE	2026	Inc 	Won 	False	False	
 68769	39294	CE	2017	Chal	Lost	False	False	
 68799	39295	CE	2017	Open	Lost	False	False	
 68807	39297	CE	2017	    	Lost	False	False	
@@ -55804,7 +55805,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87760	40498	GP	2024	Inc 	Won 	False	False	
 89882	40498	GE	2024	Inc 	Won 	False	False	
 100069	40498	GP	2026	Inc 	Won 	False	False	
-100704	40498	GE	2026	Inc 	    	False	False	
+100704	40498	GE	2026	Inc 	Won 	False	False	
 72298	40500	GP	2018	Open	Lost	False	True	Limits Off for Race
 72297	40501	GP	2018	Chal	Lost	True	False	
 72299	40503	GP	2018	Chal	Won 	False	False	
@@ -55859,7 +55860,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87644	40522	GP	2024	Inc 	Won 	True	False	
 89381	40522	GE	2024	Inc 	Won 	True	False	
 99267	40522	GP	2026	Inc 	Won 	True	False	
-100781	40522	GE	2026	Inc 	    	False	False	
+100781	40522	GE	2026	Inc 	Won 	True	False	
 72324	40523	GP	2018	Open	Won 	False	False	
 74426	40523	GE	2018	Open	Won 	False	False	
 72329	40526	CE	2017	Chal	Won 	False	False	
@@ -55939,7 +55940,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82972	40561	GP	2022	Inc 	Won 	False	False	
 84190	40561	GE	2022	Inc 	Won 	False	False	
 99968	40561	GP	2026	Inc 	Won 	False	False	
-100641	40561	GE	2026	Inc 	    	False	False	
+100641	40561	GE	2026	Inc 	Won 	False	False	
 72368	40562	GP	2018	Open	Won 	True	False	
 74448	40562	GE	2018	Open	Won 	True	False	
 97593	40562	GE	2024	Ret 	Won 	False	False	
@@ -55959,7 +55960,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87803	40568	GP	2024	Inc 	Won 	False	False	
 89602	40568	GE	2024	Inc 	Won 	False	False	
 100033	40568	GP	2026	Inc 	Won 	False	False	
-100765	40568	GE	2026	Inc 	    	False	False	
+100765	40568	GE	2026	Inc 	Won 	False	False	
 72374	40569	GP	2018	Open	Lost	False	False	
 72375	40570	GP	2018	Chal	Lost	False	False	
 72377	40572	GP	2018	Chal	Won 	True	False	
@@ -56018,7 +56019,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87870	40594	GP	2024	Inc 	Won 	False	False	
 89889	40594	GE	2024	Inc 	Won 	False	False	
 99973	40594	GP	2026	Inc 	Won 	False	False	
-100716	40594	GE	2026	Inc 	    	False	False	
+100716	40594	GE	2026	Inc 	Won 	False	False	
 74467	40595	GE	2018	Chal	Won 	True	False	
 72406	40595	GP	2018	Open	Won 	True	False	
 84751	40595	GP	2022	Inc 	Won 	False	False	
@@ -56095,7 +56096,6 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 74696	40636	GE	2018	Chal	Won 	False	False	
 83194	40636	GP	2022	Inc 	Won 	False	False	
 84148	40636	GE	2022	Inc 	Won 	False	False	
-99173	40636	GP	2026	Inc 	    	False	False	
 72463	40637	GP	2018	Open	Won 	False	False	
 74485	40637	GE	2018	Open	Won 	False	False	
 72464	40638	GP	2018	Open	Won 	True	False	
@@ -56126,7 +56126,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87767	40648	GP	2024	Inc 	Won 	False	False	
 89433	40648	GE	2024	Inc 	Won 	False	False	
 100797	40648	GP	2026	Inc 	Won 	False	False	
-100798	40648	GE	2026	Inc 	    	False	False	
+100798	40648	GE	2026	Inc 	Won 	False	False	
 72476	40649	GP	2018	Open	Lost	False	False	
 72478	40651	GP	2018	Open	Won 	True	False	
 74494	40651	GE	2018	Open	Won 	True	False	
@@ -56232,13 +56232,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 83003	40699	GP	2022	Inc 	Won 	False	False	
 84212	40699	GE	2022	Inc 	Won 	False	False	
 99752	40699	GP	2026	Inc 	Won 	False	False	
-100680	40699	GE	2026	Inc 	    	False	False	
+100680	40699	GE	2026	Inc 	Won 	False	False	
 72523	40700	GP	2018	Chal	Won 	False	False	
 74511	40700	GE	2018	Chal	Won 	False	False	
 82961	40700	GP	2022	Inc 	Won 	False	False	
 84214	40700	GE	2022	Inc 	Won 	False	False	
 99980	40700	GP	2026	Inc 	Won 	False	False	
-100623	40700	GE	2026	Inc 	    	False	False	
+100623	40700	GE	2026	Inc 	Won 	False	False	
 72524	40701	GP	2018	Open	Lost	False	False	
 72525	40702	GP	2018	Open	Won 	True	False	
 74512	40702	GE	2018	Chal	Won 	True	False	
@@ -56265,7 +56265,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87762	40709	GP	2024	Inc 	Won 	False	False	
 89600	40709	GE	2024	Inc 	Won 	False	False	
 100026	40709	GP	2026	Inc 	Won 	False	False	
-100763	40709	GE	2026	Inc 	    	False	False	
+100763	40709	GE	2026	Inc 	Won 	False	False	
 72537	40710	GP	2018	Chal	Won 	False	False	
 74517	40710	GE	2018	Chal	Won 	False	False	
 83209	40710	GP	2022	Inc 	Won 	False	False	
@@ -56354,13 +56354,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82983	40760	GP	2022	Inc 	Won 	False	False	
 84137	40760	GE	2022	Inc 	Won 	False	False	
 100057	40760	GP	2026	Inc 	Won 	False	False	
-100653	40760	GE	2026	Inc 	    	False	False	
+100653	40760	GE	2026	Inc 	Lost	False	False	
 72642	40761	GP	2018	Chal	Won 	False	False	
 74166	40761	GE	2018	Chal	Won 	False	False	
 82991	40761	GP	2022	Inc 	Won 	True	False	
 83910	40761	GE	2022	Inc 	Won 	True	False	
 98457	40761	GP	2026	Inc 	Won 	False	True	Self Funding Disclosure
-100566	40761	GE	2026	Inc 	    	False	True	Limits Off for Race
+100566	40761	GE	2026	Inc 	Won 	False	True	Limits Off for Race
 72645	40762	GP	2018	Open	Won 	True	False	
 74264	40762	GE	2018	Open	Won 	True	False	
 72650	40763	GP	2018	    	Lost	False	False	
@@ -56377,7 +56377,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87830	40768	GP	2024	Inc 	Won 	False	False	
 89805	40768	GE	2024	Inc 	Won 	False	False	
 99957	40768	GP	2026	Inc 	Won 	False	False	
-100731	40768	GE	2026	Inc 	    	False	False	
+100731	40768	GE	2026	Inc 	Won 	False	False	
 72705	40769	GP	2018	Open	Won 	False	False	
 74361	40769	GE	2018	Open	Won 	False	False	
 76836	40769	GP	2020	Inc 	Won 	False	False	
@@ -56387,7 +56387,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87780	40769	GP	2024	Inc 	Won 	False	False	
 89599	40769	GE	2024	Inc 	Won 	False	False	
 100025	40769	GP	2026	Inc 	Won 	False	False	
-100762	40769	GE	2026	Inc 	    	False	False	
+100762	40769	GE	2026	Inc 	Won 	False	False	
 72709	40770	GP	2018	Open	Won 	True	False	
 74220	40770	GE	2018	Open	Won 	True	False	
 76842	40770	GP	2020	Inc 	Won 	False	False	
@@ -56397,7 +56397,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87806	40770	GP	2024	Inc 	Won 	True	False	
 89397	40770	GE	2024	Inc 	Won 	True	False	
 100035	40770	GP	2026	Inc 	Won 	True	False	
-100770	40770	GE	2026	Inc 	    	False	False	
+100770	40770	GE	2026	Inc 	Won 	False	False	
 72749	40771	GP	2018	Chal	Won 	True	True	Limits Off for Race
 74241	40771	GE	2018	Chal	Won 	True	False	
 76904	40771	GP	2020	Inc 	Won 	False	False	
@@ -56409,7 +56409,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 72755	40776	GP	2018	Open	Won 	False	False	
 74539	40776	GE	2018	Open	Won 	False	False	
 99868	40777	GP	2026	Chal	Won 	True	False	
-100750	40777	GE	2026	Chal	    	False	False	
+100750	40777	GE	2026	Chal	Lost	False	False	
 72754	40778	GP	2018	Open	Won 	False	False	
 74538	40778	GE	2018	Open	Lost	False	False	
 72759	40779	GP	2018	Open	Won 	False	False	
@@ -56454,7 +56454,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87876	40796	GP	2024	Inc 	Won 	False	False	
 89865	40796	GE	2024	Inc 	Won 	False	False	
 99317	40796	GP	2026	Inc 	Won 	False	False	
-100683	40796	GE	2026	Inc 	    	False	False	
+100683	40796	GE	2026	Inc 	Won 	False	False	
 72804	40797	GP	2018	Open	Lost	False	True	Limits Off for Race
 72808	40798	GP	2018	Open	Lost	False	False	
 72811	40801	GP	2018	Open	Won 	True	False	
@@ -56718,7 +56718,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82969	41930	GP	2022	Inc 	Won 	False	False	
 83961	41930	GE	2022	Inc 	Won 	False	False	
 100633	41930	GP	2026	Inc 	Won 	False	False	
-100634	41930	GE	2026	Inc 	    	False	False	
+100634	41930	GE	2026	Inc 	Won 	False	False	
 73980	41931	GP	2018	Open	Won 	True	False	
 74609	41931	GE	2018	Open	Lost	True	False	
 76894	41931	GP	2020	Chal	Won 	False	False	
@@ -56972,7 +56972,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87857	42049	GP	2024	Inc 	Won 	False	False	
 89841	42049	GE	2024	Inc 	Won 	False	False	
 100041	42049	GP	2026	Inc 	Won 	False	False	
-100775	42049	GE	2026	Inc 	    	False	False	
+100775	42049	GE	2026	Inc 	Won 	False	False	
 74691	42050	GP	2018	Chal	Lost	False	False	
 74784	42051	GP	2018	    	Won 	False	False	
 75559	42051	GE	2018	    	Won 	False	False	
@@ -57712,7 +57712,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87872	42508	GP	2024	Inc 	Won 	True	False	
 89804	42508	GE	2024	Inc 	Won 	True	False	
 99974	42508	GP	2026	Inc 	Won 	False	True	Board Determination
-100718	42508	GE	2026	Inc 	    	False	False	
+100718	42508	GE	2026	Inc 	Won 	False	False	
 75611	42509	CE	2019	    	Lost	False	False	
 75603	42510	CP	2019	    	Won 	False	False	
 76106	42510	CE	2019	    	Won 	False	False	
@@ -57796,6 +57796,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 75788	42558	CE	2019	    	Lost	False	False	
 75787	42559	CE	2019	    	Lost	False	False	
 75789	42560	CE	2019	    	Won 	False	False	
+102097	42560	CE	2023	Inc 	Won 	False	False	
+102098	42560	CE	2027	Inc 	    	False	False	
 75790	42561	CE	2019	    	Lost	False	False	
 75791	42562	CE	2019	    	Lost	False	False	
 75792	42563	CE	2019	    	Won 	False	False	
@@ -58297,8 +58299,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84263	42880	GE	2022	Inc 	Won 	False	False	
 87861	42880	GP	2024	Inc 	Won 	False	False	
 89874	42880	GE	2024	Inc 	Won 	False	False	
-100693	42880	GE	2026	Inc 	    	False	False	
 100694	42880	GP	2026	Inc 	Won 	False	False	
+100693	42880	GE	2026	Inc 	Won 	False	False	
 76374	42881	CE	2019	Inc 	Lost	False	False	
 76375	42882	GP	2020	    	    	False	False	
 76376	42883	GP	2020	Open	Lost	True	False	
@@ -58342,7 +58344,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87879	42899	GP	2024	Inc 	Won 	False	False	
 89327	42899	GE	2024	Inc 	Won 	False	False	
 99319	42899	GP	2026	Inc 	Won 	False	False	
-100776	42899	GE	2026	Inc 	    	False	False	
+100776	42899	GE	2026	Inc 	Won 	False	False	
 76400	42900	GP	2020	Open	Won 	False	False	
 78001	42900	GE	2020	Open	Lost	False	False	
 76411	42902	GP	2020	Chal	Lost	False	False	
@@ -58440,7 +58442,6 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 76451	42942	GP	2020	Open	    	False	False	
 76452	42943	GP	2020	Open	Won 	True	False	
 78022	42943	GE	2020	Open	Won 	True	False	
-101465	42943	GE	2026	Ret 	    	False	False	
 76454	42944	GP	2022	Open	Lost	False	False	
 76455	42946	GP	2020	Inc 	Won 	True	False	
 78024	42946	GE	2020	Inc 	Won 	True	True	Self Funding Disclosure
@@ -58468,7 +58469,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101476	42954	GE	2026	Ret 	    	False	False	
 76467	42955	GP	2020	Open	Lost	False	False	
 100609	42956	GP	2026	Open	Won 	False	False	
-100610	42956	GE	2026	Open	    	False	False	
+100610	42956	GE	2026	Open	Won 	False	False	
 76469	42957	GP	2020	Open	Won 	True	False	
 78016	42957	GE	2020	Open	Lost	True	False	
 76472	42958	GP	2020	Open	Won 	False	False	
@@ -58486,7 +58487,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89884	42961	GP	2024	Inc 	Won 	False	False	
 89885	42961	GE	2024	Inc 	Won 	False	False	
 100708	42961	GP	2026	Inc 	Won 	False	False	
-100709	42961	GE	2026	Inc 	    	False	False	
+100709	42961	GE	2026	Inc 	Won 	False	False	
 76482	42963	CE	2021	Open	Won 	False	False	
 98535	42963	CP	2025	Inc 	Won 	False	False	
 98536	42963	CE	2025	Inc 	Won 	False	False	
@@ -58506,7 +58507,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87878	42971	GP	2024	Inc 	Won 	False	False	
 89967	42971	GE	2024	Inc 	Won 	False	False	
 99965	42971	GP	2026	Inc 	Won 	False	False	
-100710	42971	GE	2026	Inc 	    	False	False	
+100710	42971	GE	2026	Inc 	Won 	False	False	
 76492	42972	GP	2020	Chal	Lost	False	False	
 76487	42973	GP	2020	Open	Won 	False	True	Limits Off for Race
 77719	42973	GE	2020	Open	Won 	False	False	
@@ -58678,7 +58679,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87753	43069	GP	2024	Inc 	Won 	False	False	
 89998	43069	GE	2024	Inc 	Won 	False	False	
 100493	43069	GP	2026	Inc 	Won 	False	False	
-100851	43069	GE	2026	Inc 	    	False	True	Board Determination
+100851	43069	GE	2026	Inc 	Lost	False	True	Board Determination
 76660	43070	GP	2020	Chal	Lost	False	False	
 76625	43071	GP	2020	Open	Lost	False	False	
 76626	43072	GP	2020	Open	Lost	False	False	
@@ -58690,7 +58691,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 76630	43075	GP	2020	Chal	Won 	True	False	
 77931	43075	GE	2020	Chal	Lost	True	False	
 99227	43075	GP	2026	Chal	Won 	False	False	
-100799	43075	GE	2026	Chal	    	False	False	
+100799	43075	GE	2026	Chal	Lost	False	False	
 76629	43077	GP	2020	Open	Lost	True	False	
 76631	43078	GP	2020	Chal	Won 	False	False	
 78059	43078	GE	2020	Chal	Won 	False	False	
@@ -58728,7 +58729,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89427	43091	GP	2024	Inc 	Won 	False	False	
 89428	43091	GE	2024	Inc 	Won 	False	False	
 99867	43091	GP	2026	Inc 	Won 	False	False	
-100749	43091	GE	2026	Inc 	    	False	False	
+100749	43091	GE	2026	Inc 	Won 	False	False	
 76644	43092	GP	2020	Open	Lost	False	True	Limits Off for Race
 76645	43093	GP	2020	Chal	Won 	True	False	
 77942	43093	GE	2020	Chal	Won 	True	True	Board Determination
@@ -58737,7 +58738,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87864	43093	GP	2024	Inc 	Won 	True	False	
 89997	43093	GE	2024	Inc 	Won 	True	False	
 100375	43093	GP	2026	Inc 	Won 	False	False	
-100846	43093	GE	2026	Inc 	    	False	False	
+100846	43093	GE	2026	Inc 	Won 	False	False	
 77052	43094	GP	2020	Open	Won 	False	False	
 77795	43094	GE	2020	Open	Lost	False	False	
 76649	43095	GP	2020	Open	Won 	False	False	
@@ -58786,8 +58787,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84297	43112	GE	2022	Inc 	Won 	False	False	
 87889	43112	GP	2024	Inc 	Won 	True	False	
 89395	43112	GE	2024	Inc 	Won 	True	False	
-100540	43112	GE	2026	Inc 	    	True	True	Self Funding Disclosure
 99318	43112	GP	2026	Inc 	Won 	True	False	
+100540	43112	GE	2026	Inc 	Lost	True	True	Self Funding Disclosure
 76668	43113	GP	2020	Open	Lost	False	False	
 76669	43114	GP	2020	Open	Lost	True	False	
 76671	43115	GP	2020	Open	Won 	False	False	
@@ -58880,7 +58881,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87758	43155	GP	2024	Inc 	Won 	False	False	
 89881	43155	GE	2024	Inc 	Won 	False	False	
 100097	43155	GP	2026	Inc 	Won 	False	False	
-100703	43155	GE	2026	Inc 	    	False	False	
+100703	43155	GE	2026	Inc 	Won 	False	False	
 76719	43156	GP	2020	Inc 	Won 	True	True	Board Determination
 78055	43156	GE	2020	Inc 	Won 	True	True	Board Determination
 82990	43156	GP	2022	Inc 	Won 	False	False	
@@ -58895,7 +58896,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87781	43158	GP	2024	Inc 	Won 	False	False	
 89436	43158	GE	2024	Inc 	Won 	False	False	
 100073	43158	GP	2026	Inc 	Won 	False	False	
-100808	43158	GE	2026	Inc 	    	False	False	
+100808	43158	GE	2026	Inc 	Won 	False	False	
 76722	43159	GP	2020	Open	Lost	False	False	
 76724	43160	GP	2020	Chal	Lost	False	True	Limits Off for Race
 76723	43161	GP	2020	Open	Won 	False	False	
@@ -58960,8 +58961,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84309	43188	GE	2022	Inc 	Won 	False	False	
 87832	43188	GP	2024	Inc 	Won 	False	False	
 89867	43188	GE	2024	Inc 	Won 	False	False	
-100685	43188	GE	2026	Inc 	    	False	False	
 100686	43188	GP	2026	Inc 	Won 	False	False	
+100685	43188	GE	2026	Inc 	Won 	False	False	
 76751	43189	GP	2020	Chal	    	True	False	
 76752	43190	GP	2020	Open	Won 	True	False	
 78090	43190	GE	2020	Open	Won 	True	False	
@@ -59011,7 +59012,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87827	43208	GP	2024	Inc 	Won 	False	False	
 89412	43208	GE	2024	Inc 	Won 	False	False	
 100038	43208	GP	2026	Inc 	Won 	False	False	
-100773	43208	GE	2026	Inc 	    	False	False	
+100773	43208	GE	2026	Inc 	Won 	False	False	
 76852	43209	GP	2020	Chal	Lost	False	True	Limits Off for Race
 76853	43210	GP	2020	Chal	Lost	False	True	Limits Off for Race
 83468	43210	GP	2022	    	Won 	False	False	
@@ -59091,7 +59092,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87836	43242	GP	2024	Inc 	Won 	False	False	
 89421	43242	GE	2024	Inc 	Won 	False	False	
 100075	43242	GP	2026	Inc 	Won 	False	False	
-100734	43242	GE	2026	Inc 	    	False	False	
+100734	43242	GE	2026	Inc 	Won 	False	False	
 77086	43243	GP	2020	Chal	Lost	False	False	
 77088	43244	GP	2020	Chal	Won 	False	False	
 77951	43244	GE	2020	Chal	Lost	False	False	
@@ -59202,7 +59203,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87824	43281	GP	2024	Inc 	Won 	False	False	
 89505	43281	GE	2024	Inc 	Won 	False	False	
 99994	43281	GP	2026	Inc 	Won 	True	False	
-100794	43281	GE	2026	Inc 	    	True	False	
+100794	43281	GE	2026	Inc 	Won 	True	False	
 77418	43282	GP	2020	Chal	Lost	False	False	
 77420	43283	GP	2020	Chal	Won 	False	False	
 78109	43283	GE	2020	Chal	Lost	False	False	
@@ -59370,7 +59371,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82959	43363	GP	2022	Inc 	Won 	False	False	
 83857	43363	GE	2022	Inc 	Won 	False	False	
 100527	43363	GP	2026	Inc 	Won 	False	True	Board Determination
-100622	43363	GE	2026	Inc 	    	False	False	
+100622	43363	GE	2026	Inc 	Won 	False	False	
 77547	43364	GP	2020	Open	Won 	False	False	
 78082	43364	GE	2020	Open	Lost	False	False	
 77549	43365	GP	2020	Chal	Lost	False	False	
@@ -59872,7 +59873,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82591	43631	GP	2022	Inc 	Won 	False	False	
 84340	43631	GE	2022	Inc 	Won 	False	False	
 100020	43631	GP	2026	Inc 	Won 	False	False	
-100651	43631	GE	2026	Inc 	    	False	False	
+100651	43631	GE	2026	Inc 	Won 	False	False	
 78635	43632	CE	2021	Chal	Lost	False	False	
 87382	43632	CE	2023	    	Lost	False	False	
 99734	43632	CE	2025	Chal	Lost	False	False	
@@ -60719,7 +60720,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82994	45204	GP	2022	Inc 	Won 	True	False	
 84347	45204	GE	2022	Inc 	Won 	True	False	
 100664	45204	GP	2026	Inc 	Won 	False	False	
-100665	45204	GE	2026	Inc 	    	False	False	
+100665	45204	GE	2026	Inc 	Won 	False	False	
 81400	45205	CE	2021	Open	Won 	False	False	
 94450	45205	CE	2025	Inc 	Won 	False	False	
 81402	45206	CE	2021	Open	Lost	False	False	
@@ -61132,8 +61133,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84356	45479	GE	2022	Open	Won 	False	False	
 82851	45480	GP	2022	Inc 	Won 	False	False	
 83879	45480	GE	2022	Inc 	Won 	False	True	Limits Off for Race
-100669	45480	GE	2026	Inc 	    	False	False	
 100670	45480	GP	2026	Inc 	Won 	False	False	
+100669	45480	GE	2026	Inc 	Won 	False	False	
 82187	45481	CE	2021	    	Won 	False	False	
 82188	45482	CE	2021	Inc 	Won 	False	False	
 82189	45483	CE	2021	    	Won 	False	False	
@@ -61288,7 +61289,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87776	45576	GP	2024	Inc 	Won 	False	False	
 89904	45576	GE	2024	Inc 	Won 	False	False	
 99962	45576	GP	2026	Inc 	Won 	False	False	
-100757	45576	GE	2026	Inc 	    	False	False	
+100757	45576	GE	2026	Inc 	Won 	False	False	
 82560	45577	GP	2022	Open	Lost	False	False	
 82561	45578	GP	2022	Open	Won 	False	False	
 84164	45578	GE	2022	Open	Lost	False	False	
@@ -61322,7 +61323,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87860	45593	GP	2024	Inc 	Won 	False	False	
 89887	45593	GE	2024	Inc 	Won 	False	False	
 99969	45593	GP	2026	Inc 	Won 	False	False	
-100713	45593	GE	2026	Inc 	    	False	False	
+100713	45593	GE	2026	Inc 	Won 	False	False	
 83471	45595	GP	2022	    	Won 	False	False	
 84156	45595	GE	2022	    	Won 	False	False	
 82581	45597	GP	2022	Chal	Lost	False	False	
@@ -61391,7 +61392,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89123	45627	GP	2024	Inc 	Won 	False	False	
 89718	45627	GE	2024	Inc 	Won 	False	False	
 99988	45627	GP	2026	Inc 	Won 	False	False	
-100783	45627	GE	2026	Inc 	    	False	False	
+100783	45627	GE	2026	Inc 	Won 	False	False	
 82618	45629	GP	2022	Chal	Lost	False	False	
 83037	45630	GP	2022	Inc 	Won 	False	False	
 84411	45630	GE	2022	Inc 	Won 	False	False	
@@ -61417,7 +61418,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87828	45645	GP	2024	Inc 	Won 	False	False	
 89383	45645	GE	2024	Inc 	Won 	False	False	
 99755	45645	GP	2026	Inc 	Won 	True	False	
-100788	45645	GE	2026	Inc 	    	True	False	
+100788	45645	GE	2026	Inc 	Won 	True	False	
 101569	45647	GE	2026	Inc 	    	False	True	Board Determination
 87560	45648	GP	2024	Open	Won 	True	False	
 89928	45648	GE	2024	Open	Won 	True	False	
@@ -61506,7 +61507,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87875	45689	GP	2024	Inc 	Won 	False	False	
 89880	45689	GE	2024	Inc 	Won 	False	False	
 100009	45689	GP	2026	Inc 	Won 	False	False	
-100702	45689	GE	2026	Inc 	    	False	False	
+100702	45689	GE	2026	Inc 	Won 	False	False	
 82688	45691	GP	2022	Chal	Won 	False	False	
 84429	45691	GE	2022	Chal	Won 	False	False	
 101273	45691	GP	2026	Inc 	Won 	False	False	
@@ -61624,13 +61625,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87770	45756	GP	2024	Inc 	Won 	False	False	
 89868	45756	GE	2024	Inc 	Won 	False	False	
 100077	45756	GP	2026	Inc 	Won 	False	False	
-100687	45756	GE	2026	Inc 	    	False	False	
+100687	45756	GE	2026	Inc 	Won 	False	False	
 82755	45757	GP	2022	Chal	Won 	False	False	
 83908	45757	GE	2022	Chal	Lost	False	False	
 82756	45758	GP	2022	Open	Won 	False	False	
 84015	45758	GE	2022	Open	Won 	True	False	
 99537	45758	GP	2026	Inc 	Won 	False	False	
-100658	45758	GE	2026	Inc 	    	False	False	
+100658	45758	GE	2026	Inc 	Won 	False	False	
 82759	45759	GP	2022	Chal	Lost	False	True	Limits Off for Race
 82760	45760	GP	2022	Open	Won 	True	False	
 84063	45760	GE	2022	Open	Won 	True	False	
@@ -61652,7 +61653,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82771	45769	GP	2022	Open	Won 	True	True	Self Funding Disclosure
 83737	45769	GE	2022	Open	Won 	True	True	Limits Off for Race
 100053	45769	GP	2026	Inc 	Won 	False	False	
-100588	45769	GE	2026	Inc 	    	False	False	
+100588	45769	GE	2026	Inc 	Won 	False	False	
 83130	45770	GP	2022	Open	Lost	False	False	
 82774	45771	GP	2022	Open	Lost	False	False	
 82796	45773	GP	2022	Open	Won 	False	False	
@@ -61698,7 +61699,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87804	45798	GP	2024	Inc 	Won 	False	False	
 89603	45798	GE	2024	Inc 	Won 	False	False	
 100034	45798	GP	2026	Inc 	Won 	False	False	
-100767	45798	GE	2026	Inc 	    	False	False	
+100767	45798	GE	2026	Inc 	Won 	False	False	
 82797	45799	GP	2022	Open	Won 	False	True	Self Funding Disclosure
 83822	45799	GE	2022	Open	Won 	False	True	Limits Off for Race
 82800	45800	GP	2022	Open	Won 	False	False	
@@ -61706,7 +61707,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87791	45800	GP	2024	Inc 	Won 	True	False	
 89512	45800	GE	2024	Inc 	Won 	True	False	
 99985	45800	GP	2026	Inc 	Won 	False	False	
-100821	45800	GE	2026	Inc 	    	False	False	
+100821	45800	GE	2026	Inc 	Won 	False	False	
 82801	45801	GP	2022	Open	Won 	True	False	
 84174	45801	GE	2022	Open	Lost	True	True	Board Determination
 82803	45802	GP	2022	    	Won 	False	False	
@@ -61746,7 +61747,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87783	45818	GP	2024	Inc 	Won 	True	False	
 89387	45818	GE	2024	Inc 	Won 	True	False	
 100812	45818	GP	2026	Inc 	Won 	False	False	
-100813	45818	GE	2026	Inc 	    	False	False	
+100813	45818	GE	2026	Inc 	Won 	False	False	
 82819	45819	GP	2022	Chal	Won 	True	False	
 83842	45819	GE	2022	Chal	Lost	True	False	
 82823	45820	GP	2022	Chal	Lost	True	False	
@@ -61770,7 +61771,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87821	45829	GP	2024	Inc 	Won 	False	False	
 89432	45829	GE	2024	Inc 	Won 	False	False	
 99992	45829	GP	2026	Inc 	Won 	False	False	
-100791	45829	GE	2026	Inc 	    	False	False	
+100791	45829	GE	2026	Inc 	Won 	False	False	
 82829	45830	GP	2022	Inc 	Won 	True	False	
 84488	45830	GE	2022	Inc 	Won 	True	False	
 101327	45830	GP	2026	Inc 	Won 	False	False	
@@ -61806,7 +61807,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82846	45847	GP	2022	Open	Won 	False	False	
 84150	45847	GE	2022	Chal	Won 	False	True	Board Determination
 100001	45847	GP	2026	Inc 	Won 	False	False	
-100678	45847	GE	2026	Inc 	    	False	False	
+100678	45847	GE	2026	Inc 	Lost	False	False	
 82847	45848	GP	2022	Open	Won 	True	False	
 84491	45848	GE	2022	Open	Won 	True	False	
 82848	45849	GP	2022	Open	Won 	True	False	
@@ -61814,7 +61815,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87881	45849	GP	2024	Inc 	Won 	False	False	
 89458	45849	GE	2024	Inc 	Won 	False	False	
 100488	45849	GP	2026	Inc 	Won 	False	False	
-100748	45849	GE	2026	Inc 	    	False	False	
+100748	45849	GE	2026	Inc 	Lost	False	False	
 82849	45850	GP	2022	Chal	Lost	True	False	
 82850	45851	GP	2022	Chal	Won 	False	False	
 84116	45851	GE	2022	Chal	Lost	False	False	
@@ -61847,7 +61848,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82862	45862	GP	2022	    	Won 	False	False	
 84500	45862	GE	2022	    	Lost	False	False	
 82863	45863	GP	2022	Chal	Lost	True	False	
-101429	45863	GE	2026	Chal	    	False	False	
+101429	45863	GE	2026	Chal	Lost	False	False	
 82864	45864	GP	2022	Open	Lost	True	False	
 87796	45864	GP	2024	Chal	Lost	True	False	
 82866	45865	GP	2022	    	Won 	False	False	
@@ -61893,7 +61894,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87789	45888	GP	2024	Inc 	Won 	False	False	
 89664	45888	GE	2024	Inc 	Won 	False	False	
 99983	45888	GP	2026	Inc 	Won 	False	False	
-100819	45888	GE	2026	Inc 	    	False	False	
+100819	45888	GE	2026	Inc 	Won 	False	False	
 82889	45890	GP	2022	Open	Lost	False	True	Limits Off for Race
 84791	45891	GP	2022	    	Won 	False	False	
 83163	45892	GP	2022	Chal	Won 	False	True	Limits Off for Race
@@ -61923,7 +61924,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87841	45905	GP	2024	Inc 	Won 	False	False	
 89424	45905	GE	2024	Inc 	Won 	False	False	
 100503	45905	GP	2026	Inc 	Won 	False	False	
-100743	45905	GE	2026	Inc 	    	False	False	
+100743	45905	GE	2026	Inc 	Won 	False	False	
 82906	45906	GP	2022	Chal	Lost	True	False	
 83010	45907	GP	2022	Open	Won 	False	False	
 84211	45907	GE	2022	Open	Won 	False	False	
@@ -61939,13 +61940,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87854	45912	GP	2024	Inc 	Won 	False	True	Self Funding Disclosure
 89247	45912	GE	2024	Inc 	Won 	False	True	Limits Off for Race
 100045	45912	GP	2026	Inc 	Won 	False	False	
-100831	45912	GE	2026	Inc 	    	False	False	
+100831	45912	GE	2026	Inc 	Won 	False	False	
 82911	45913	GP	2022	Open	Won 	True	True	Limits Off for Race
 84052	45913	GE	2022	Open	Won 	True	False	
 87639	45913	GP	2024	Inc 	Won 	True	False	
 89495	45913	GE	2024	Inc 	Won 	True	False	
 99166	45913	GP	2026	Inc 	Won 	False	False	
-100857	45913	GE	2026	Inc 	    	False	False	
+100857	45913	GE	2026	Inc 	Won 	False	False	
 82913	45914	GP	2022	Open	Won 	False	True	Limits Off for Race
 84224	45914	GE	2022	Open	Won 	False	False	
 87665	45914	GP	2024	Inc 	Won 	False	False	
@@ -61979,36 +61980,36 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 82996	45936	GP	2022	Open	Won 	True	False	
 84093	45936	GE	2022	Open	Won 	True	False	
 99215	45936	GP	2026	Inc 	Won 	False	False	
-100668	45936	GE	2026	Inc 	    	False	False	
+100668	45936	GE	2026	Inc 	Won 	False	False	
 82998	45937	GP	2022	Open	Won 	False	False	
 84119	45937	GE	2022	Open	Won 	False	False	
 99164	45937	GP	2026	Inc 	Won 	False	False	
-100672	45937	GE	2026	Inc 	    	False	False	
+100672	45937	GE	2026	Inc 	Won 	False	False	
 83007	45938	GP	2022	Open	Won 	False	False	
 83896	45938	GE	2022	Open	Won 	False	False	
 87812	45938	GP	2024	Inc 	Won 	False	False	
 89866	45938	GE	2024	Inc 	Won 	False	False	
 99540	45938	GP	2026	Inc 	Won 	False	False	
-100684	45938	GE	2026	Inc 	    	False	False	
+100684	45938	GE	2026	Inc 	Won 	False	False	
 85301	45939	GE	2022	Chal	Lost	False	False	
 83026	45940	GP	2022	Open	Won 	False	False	
 84318	45940	GE	2022	Open	Won 	False	False	
 87718	45940	GP	2024	Inc 	Won 	False	False	
 89996	45940	GE	2024	Inc 	Won 	False	False	
 99970	45940	GP	2026	Inc 	Won 	False	False	
-100714	45940	GE	2026	Inc 	    	False	False	
+100714	45940	GE	2026	Inc 	Won 	False	False	
 83027	45941	GP	2022	Open	Won 	False	False	
 83897	45941	GE	2022	Open	Won 	False	False	
 87869	45941	GP	2024	Inc 	Won 	False	False	
 89888	45941	GE	2024	Inc 	Won 	False	False	
 99972	45941	GP	2026	Inc 	Won 	False	False	
-100715	45941	GE	2026	Inc 	    	False	False	
+100715	45941	GE	2026	Inc 	Won 	False	False	
 83029	45942	GP	2022	Open	Won 	False	False	
 84097	45942	GE	2022	Open	Won 	False	True	Board Determination
 87768	45942	GP	2024	Inc 	Won 	False	False	
 89534	45942	GE	2024	Inc 	Won 	False	False	
 100802	45942	GP	2026	Inc 	Won 	False	False	
-100803	45942	GE	2026	Inc 	    	False	False	
+100803	45942	GE	2026	Inc 	Won 	False	False	
 83030	45943	GP	2022	Open	Won 	False	False	
 84522	45943	GE	2022	Open	Won 	False	False	
 100313	45943	GP	2026	Inc 	Won 	False	False	
@@ -62035,7 +62036,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87772	45950	GP	2024	Inc 	Won 	False	False	
 89429	45950	GE	2024	Inc 	Won 	False	False	
 100751	45950	GP	2026	Inc 	Won 	False	False	
-100752	45950	GE	2026	Inc 	    	False	False	
+100752	45950	GE	2026	Inc 	Won 	False	False	
 83054	45951	GP	2022	Open	Won 	False	False	
 84096	45951	GE	2022	Open	Lost	False	True	Board Determination
 83075	45953	GP	2022	Open	Won 	True	False	
@@ -62046,7 +62047,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89219	45955	GP	2024	Inc 	Won 	False	False	
 89511	45955	GE	2024	Inc 	Won 	False	False	
 99283	45955	GP	2026	Inc 	Won 	True	False	
-100782	45955	GE	2026	Inc 	    	True	False	
+100782	45955	GE	2026	Inc 	Won 	True	False	
 83078	45956	GP	2022	Open	Lost	False	False	
 83085	45957	GP	2022	Chal	Won 	True	False	
 84202	45957	GE	2022	Chal	Lost	True	True	Board Determination
@@ -62057,13 +62058,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87785	45960	GP	2024	Inc 	Won 	True	False	
 89284	45960	GE	2024	Inc 	Won 	True	True	Self Funding Disclosure
 99010	45960	GP	2026	Inc 	Won 	False	True	Self Funding Disclosure
-100570	45960	GE	2026	Inc 	    	False	True	Limits Off for Race
+100570	45960	GE	2026	Inc 	Won 	False	True	Limits Off for Race
 83094	45961	GP	2022	Open	Won 	True	False	
 83963	45961	GE	2022	Open	Won 	True	False	
 87787	45961	GP	2024	Inc 	Won 	False	False	
 89330	45961	GE	2024	Inc 	Won 	False	False	
 99982	45961	GP	2026	Inc 	Won 	True	False	
-100817	45961	GE	2026	Inc 	    	False	False	
+100817	45961	GE	2026	Inc 	Won 	False	False	
 83095	45962	GP	2022	Open	Won 	True	False	
 84064	45962	GE	2022	Open	Lost	True	True	Board Determination
 83664	45963	GP	2022	Open	Lost	False	False	
@@ -62077,19 +62078,19 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87673	45967	GP	2024	Inc 	Won 	False	False	
 89366	45967	GE	2024	Inc 	Won 	False	False	
 100839	45967	GP	2026	Inc 	Won 	False	False	
-100838	45967	GE	2026	    	Won 	False	False	
+100838	45967	GE	2026	Inc 	Won 	False	False	
 83110	45968	GP	2022	Open	Won 	False	False	
 84033	45968	GE	2022	Open	Won 	False	False	
 87799	45968	GP	2024	Inc 	Won 	True	False	
 89322	45968	GE	2024	Inc 	Won 	True	False	
 99197	45968	GP	2026	Inc 	Won 	True	False	
-100842	45968	GE	2026	Inc 	    	True	False	
+100842	45968	GE	2026	Inc 	Won 	True	False	
 83115	45969	GP	2022	Open	Won 	True	False	
 84142	45969	GE	2022	Open	Won 	True	False	
 87883	45969	GP	2024	Inc 	Won 	False	False	
 89494	45969	GE	2024	Inc 	Won 	False	False	
 100518	45969	GP	2026	Inc 	Won 	False	False	
-100854	45969	GE	2026	Inc 	    	False	False	
+100854	45969	GE	2026	Inc 	Won 	False	False	
 83116	45970	GP	2022	    	Won 	False	False	
 84527	45970	GE	2022	    	Won 	False	False	
 100342	45970	GP	2026	Inc 	Won 	False	False	
@@ -62102,7 +62103,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89199	45975	GP	2024	Inc 	Won 	False	True	Board Determination
 89372	45975	GE	2024	Inc 	Won 	False	False	
 100832	45975	GP	2026	Inc 	Won 	False	False	
-100833	45975	GE	2026	Inc 	    	False	False	
+100833	45975	GE	2026	Inc 	Won 	False	False	
 86526	45976	GP	2022	    	Won 	False	False	
 86527	45976	GE	2022	    	Lost	False	False	
 83141	45977	GP	2022	Chal	nob 	False	False	
@@ -62110,13 +62111,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 83144	45979	GP	2022	Open	Won 	True	False	
 84197	45979	GE	2022	Open	Won 	True	False	
 100676	45979	GP	2026	Inc 	Won 	False	False	
-100677	45979	GE	2026	Inc 	    	False	False	
+100677	45979	GE	2026	Inc 	Won 	False	False	
 83145	45980	GP	2022	Open	Won 	False	False	
 84200	45980	GE	2022	Open	Won 	False	False	
 87863	45980	GP	2024	Inc 	Won 	False	True	Board Determination
 89323	45980	GE	2024	Inc 	Won 	False	False	
 100052	45980	GP	2026	Inc 	Won 	False	False	
-100844	45980	GE	2026	Inc 	    	False	False	
+100844	45980	GE	2026	Inc 	Won 	False	False	
 83147	45981	GP	2022	Open	Won 	False	True	Self Funding Disclosure
 84153	45981	GE	2022	Open	Lost	False	True	Limits Off for Race
 83148	45982	GP	2022	Open	Lost	False	True	Limits Off for Race
@@ -62124,12 +62125,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84291	45983	GE	2022	Open	Won 	False	False	
 83154	45985	GP	2022	Open	Won 	False	False	
 84528	45985	GE	2022	Open	Won 	False	False	
-100625	45985	GE	2026	Inc 	    	False	False	
 100626	45985	GP	2026	Inc 	Won 	False	False	
+100625	45985	GE	2026	Inc 	Won 	False	False	
 83152	45986	GP	2022	Open	Won 	False	False	
 84250	45986	GE	2022	Open	Won 	False	False	
 100627	45986	GP	2026	Inc 	Won 	False	False	
-100628	45986	GE	2026	Inc 	    	False	False	
+100628	45986	GE	2026	Inc 	Won 	False	False	
 83155	45988	GP	2022	Open	Won 	True	False	
 83995	45988	GE	2022	Open	Won 	True	False	
 87845	45988	GP	2024	Inc 	Won 	False	False	
@@ -62140,7 +62141,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87755	45989	GP	2024	Inc 	Won 	True	False	
 89521	45989	GE	2024	Inc 	Won 	True	False	
 100852	45989	GP	2026	Inc 	Won 	False	False	
-100853	45989	GE	2026	Inc 	    	False	False	
+100853	45989	GE	2026	Inc 	Won 	False	False	
 83159	45990	GP	2022	Chal	Won 	True	False	
 83927	45990	GE	2022	Chal	Lost	True	False	
 83161	45991	GP	2022	Chal	Lost	False	False	
@@ -62176,7 +62177,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87865	46009	GP	2024	Inc 	Won 	False	False	
 89886	46009	GE	2024	Inc 	Won 	False	False	
 99967	46009	GP	2026	Inc 	Won 	False	False	
-100711	46009	GE	2026	Inc 	    	False	False	
+100711	46009	GE	2026	Inc 	Won 	False	False	
 83226	46010	GP	2022	Chal	Lost	False	False	
 83227	46011	GP	2022	Chal	Lost	False	False	
 83229	46012	GP	2022	Chal	Won 	False	False	
@@ -62218,7 +62219,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87798	46029	GP	2024	Inc 	Won 	True	False	
 89391	46029	GE	2024	Inc 	Won 	True	False	
 100840	46029	GP	2026	Inc 	Won 	False	False	
-100841	46029	GE	2026	Inc 	    	False	False	
+100841	46029	GE	2026	Inc 	Won 	False	False	
 83571	46030	GP	2022	Open	Won 	False	True	Self Funding Disclosure
 83818	46030	GE	2022	Open	Won 	False	True	Limits Off for Race
 83318	46031	GP	2022	Chal	Lost	False	False	
@@ -62338,7 +62339,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87867	46089	GP	2024	Inc 	Won 	False	False	
 89382	46089	GE	2024	Inc 	Won 	False	False	
 99585	46089	GP	2026	Inc 	Won 	False	False	
-100786	46089	GE	2026	Inc 	    	False	False	
+100786	46089	GE	2026	Inc 	Won 	False	False	
 83506	46090	GP	2022	    	Lost	False	False	
 83507	46091	GP	2022	Chal	Won 	False	False	
 84552	46091	GE	2022	Chal	Lost	False	False	
@@ -62380,7 +62381,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 83534	46112	GP	2022	Chal	Won 	True	False	
 83973	46112	GE	2022	Chal	Lost	True	False	
 100071	46112	GP	2026	Chal	Won 	False	False	
-100729	46112	GE	2026	Chal	    	False	False	
+100729	46112	GE	2026	Chal	Lost	False	False	
 83535	46113	GP	2022	Open	Won 	False	False	
 84446	46113	GE	2022	Open	Lost	False	False	
 83552	46114	GP	2022	    	Won 	False	False	
@@ -62794,7 +62795,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 84087	46346	GP	2022	Open	Won 	True	False	
 84088	46346	GE	2022	Open	Won 	True	False	
 99971	46346	GP	2026	Inc 	Won 	False	False	
-100643	46346	GE	2026	Inc 	    	False	False	
+100643	46346	GE	2026	Inc 	Won 	False	False	
 84089	46347	GP	2022	    	Won 	False	False	
 85485	46348	GP	2022	    	Won 	False	False	
 85486	46348	GE	2022	    	Won 	False	False	
@@ -62924,7 +62925,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87866	46423	GP	2024	Chal	Won 	True	False	
 89328	46423	GE	2024	Chal	Lost	True	False	
 100048	46423	GP	2026	Chal	Won 	False	False	
-100778	46423	GE	2026	Chal	    	False	False	
+100778	46423	GE	2026	Chal	Lost	False	False	
 84834	46424	GP	2022	Inc 	Won 	False	False	
 84835	46424	GE	2022	Inc 	Won 	False	False	
 100397	46424	GP	2026	Inc 	Won 	False	False	
@@ -63275,6 +63276,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 85201	46644	CE	2023	    	Lost	False	False	
 85200	46645	CE	2023	    	Lost	False	False	
 85203	46650	CE	2023	Open	Won 	False	False	
+102111	46650	CE	2027	Inc 	    	False	False	
 85204	46651	CP	2023	Open	Won 	False	False	
 85205	46652	CE	2023	    	Lost	True	False	
 85206	46653	CE	2023	Chal	Lost	False	False	
@@ -63399,7 +63401,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87846	46767	GP	2024	Inc 	Won 	False	False	
 89364	46767	GE	2024	Inc 	Won 	False	False	
 99986	46767	GP	2026	Inc 	Won 	False	False	
-100823	46767	GE	2026	Inc 	    	False	False	
+100823	46767	GE	2026	Inc 	Won 	False	False	
 86727	46768	CE	2023	    	Lost	False	False	
 86729	46769	CE	2023	    	Lost	False	False	
 86728	46770	CE	2023	    	Won 	False	False	
@@ -63566,6 +63568,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 86909	46905	CE	2023	    	Won 	False	False	
 86910	46906	CE	2023	    	Lost	False	False	
 86911	46907	CE	2023	Inc 	Won 	False	False	
+102112	46907	CE	2027	Inc 	    	False	False	
 86915	46908	CE	2019	    	Won 	False	False	
 86918	46908	CE	2023	Inc 	Won 	False	False	
 86916	46909	CE	2019	    	Won 	False	False	
@@ -63859,7 +63862,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87819	47134	GP	2024	Inc 	Won 	False	False	
 89895	47134	GE	2024	Inc 	Won 	False	False	
 99954	47134	GP	2026	Inc 	Won 	False	False	
-100727	47134	GE	2026	Inc 	    	False	False	
+100727	47134	GE	2026	Inc 	Won 	False	False	
 87306	47135	CE	2023	    	Won 	False	False	
 87307	47136	CE	2023	    	Won 	False	False	
 87308	47137	CE	2023	    	Won 	False	False	
@@ -63882,7 +63885,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87797	47148	GP	2024	Inc 	Won 	True	False	
 89489	47148	GE	2024	Inc 	Won 	True	False	
 99764	47148	GP	2026	Inc 	Won 	True	False	
-100837	47148	GE	2026	Inc 	    	True	False	
+100837	47148	GE	2026	Inc 	Won 	True	False	
 87322	47149	GP	2024	Open	Won 	False	False	
 89715	47149	GE	2024	Open	Won 	False	False	
 87323	47150	CE	2023	    	Won 	False	False	
@@ -63899,7 +63902,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87655	47159	GP	2024	Chal	Won 	True	False	
 89410	47159	GE	2024	Chal	Lost	True	False	
 99156	47159	GP	2026	Chal	Won 	True	False	
-100579	47159	GE	2026	Chal	    	True	True	Limits Off for Race
+100579	47159	GE	2026	Chal	Won 	True	True	Limits Off for Race
 87399	47160	GP	2024	Open	Lost	False	False	
 87404	47161	GP	2024	Open	Won 	True	False	
 89916	47161	GE	2024	Open	Won 	True	False	
@@ -63917,13 +63920,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87420	47168	GP	2024	Inc 	Won 	False	False	
 89598	47168	GE	2024	Inc 	Won 	False	False	
 100024	47168	GP	2026	Inc 	Won 	False	False	
-100596	47168	GE	2026	Inc 	    	False	False	
+100596	47168	GE	2026	Inc 	Won 	False	False	
 87428	47169	CE	2023	    	Lost	False	False	
 87453	47170	GP	2024	Chal	Lost	True	False	
 87496	47172	GP	2024	Open	Won 	True	False	
 89388	47172	GE	2024	Open	Won 	True	False	
 100814	47172	GP	2026	Inc 	Won 	False	False	
-100815	47172	GE	2026	Inc 	    	False	False	
+100815	47172	GE	2026	Inc 	Won 	False	False	
 87501	47173	GP	2024	Open	Won 	False	False	
 89922	47173	GE	2024	Open	Won 	False	False	
 87527	47175	GP	2024	Chal	Won 	False	False	
@@ -63951,7 +63954,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87540	47186	GP	2024	Chal	Won 	True	False	
 89582	47186	GE	2024	Chal	Lost	True	True	Self Funding Disclosure
 99882	47186	GP	2026	Chal	Won 	False	False	
-100826	47186	GE	2026	Open	    	False	False	
+100826	47186	GE	2026	Chal	Lost	False	False	
 87558	47187	GP	2024	Open	Won 	False	False	
 89924	47187	GE	2024	Open	Won 	False	False	
 87542	47188	GP	2024	Open	Won 	False	False	
@@ -63965,7 +63968,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87548	47193	GP	2024	Chal	Won 	False	True	Limits Off for Race
 89863	47193	GE	2024	Chal	Won 	False	False	
 99966	47193	GP	2026	Inc 	Won 	False	False	
-100640	47193	GE	2026	Inc 	    	False	False	
+100640	47193	GE	2026	Inc 	Won 	False	False	
 87549	47194	GP	2024	Open	Won 	True	False	
 89561	47194	GE	2024	Open	Won 	True	False	
 87552	47196	CE	2023	    	Lost	True	False	
@@ -63979,7 +63982,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89828	47202	GE	2024	    	Won 	False	False	
 87562	47203	GP	2024	Open	Lost	False	False	
 100036	47204	GP	2026	Chal	Won 	False	False	
-100771	47204	GE	2026	Chal	    	False	False	
+100771	47204	GE	2026	Chal	Won 	False	False	
 87703	47205	GP	2024	Inc 	Lost	False	True	Limits Off for Race
 87564	47206	GP	2024	Open	Won 	False	False	
 89564	47206	GE	2024	Open	Won 	False	False	
@@ -64010,11 +64013,11 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87594	47221	GP	2024	Open	Won 	False	False	
 89377	47221	GE	2024	Open	Won 	False	True	Limits Off for Race
 99991	47221	GP	2026	Inc 	Won 	False	False	
-100790	47221	GE	2026	Inc 	    	False	True	Limits Off for Race
+100790	47221	GE	2026	Inc 	Won 	False	True	Limits Off for Race
 87595	47222	GP	2024	Chal	Won 	True	False	
 89808	47222	GE	2024	Chal	Lost	True	False	
 100065	47222	GP	2026	Chal	Won 	True	False	
-100796	47222	GE	2026	Chal	    	True	False	
+100796	47222	GE	2026	Chal	Lost	True	False	
 87596	47224	GP	2024	Chal	Lost	False	True	Limits Off for Race
 89440	47225	GE	2024	Chal	Lost	False	False	
 87597	47225	GP	2024	Chal	Won 	False	False	
@@ -64022,7 +64025,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87598	47226	GP	2024	Open	Won 	False	False	
 89488	47226	GE	2024	Open	Won 	False	False	
 99961	47226	GP	2026	Inc 	Won 	False	False	
-100675	47226	GE	2026	Inc 	    	False	False	
+100675	47226	GE	2026	Inc 	Won 	False	False	
 87599	47227	GP	2024	Inc 	Won 	False	False	
 89679	47227	GE	2024	Inc 	Won 	False	False	
 87604	47228	CE	2021	Open	Won 	False	False	
@@ -64034,7 +64037,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87801	47232	GP	2024	Inc 	Won 	False	False	
 89857	47232	GE	2024	Inc 	Won 	False	False	
 99345	47232	GP	2026	Inc 	Won 	False	False	
-100621	47232	GE	2026	Inc 	    	False	False	
+100621	47232	GE	2026	Inc 	Won 	False	False	
 87608	47233	GP	2024	Open	Won 	False	True	Self Funding Disclosure
 89246	47233	GE	2024	Open	Won 	False	True	Limits Off for Race
 87607	47234	GP	2024	Open	Won 	False	False	
@@ -64077,7 +64080,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87633	47257	GP	2024	Open	Won 	True	False	
 89463	47257	GE	2024	Open	Won 	True	True	Board Determination
 100800	47257	GP	2026	Inc 	Won 	False	False	
-100801	47257	GE	2026	Inc 	    	False	False	
+100801	47257	GE	2026	Inc 	Won 	False	False	
 87632	47258	GP	2024	Chal	Lost	False	False	
 88021	47259	GP	2024	Chal	Won 	False	False	
 89633	47259	GE	2024	Chal	Won 	False	False	
@@ -64104,7 +64107,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87647	47274	GP	2024	Inc 	Won 	False	False	
 89873	47274	GE	2024	Inc 	Won 	False	False	
 100013	47274	GP	2026	Inc 	Won 	False	False	
-100692	47274	GE	2026	Inc 	    	False	False	
+100692	47274	GE	2026	Inc 	Won 	False	False	
 87648	47275	GP	2024	Chal	Won 	False	False	
 87650	47277	GP	2024	Open	Lost	False	False	
 87652	47278	GP	2024	Open	Won 	True	False	
@@ -64113,7 +64116,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87654	47280	GP	2024	Open	Won 	True	False	
 89378	47280	GE	2024	Open	Lost	True	True	Self Funding Disclosure
 99990	47280	GP	2026	Chal	Won 	True	False	
-100605	47280	GE	2026	Chal	    	True	True	Limits Off for Race
+100605	47280	GE	2026	Chal	Lost	True	True	Limits Off for Race
 87658	47281	GP	2024	Open	Lost	True	False	
 87659	47283	GP	2024	Open	Lost	False	False	
 87661	47284	GP	2024	Open	Won 	False	False	
@@ -64152,7 +64155,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87683	47304	GP	2024	Open	Won 	True	False	
 89703	47304	GE	2024	Open	Won 	True	False	
 99869	47305	GP	2026	Open	Won 	False	False	
-100582	47305	GE	2026	Open	    	False	False	
+100582	47305	GE	2026	Open	Won 	False	False	
 89280	47306	CP	2025	Chal	Lost	False	False	
 87958	47308	GP	2024	Chal	Lost	False	False	
 87687	47309	GP	2024	Open	Lost	False	True	Limits Off for Race
@@ -64194,7 +64197,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87711	47344	GP	2024	Open	Won 	False	False	
 89423	47344	GE	2024	Open	Won 	False	False	
 100523	47344	GP	2026	Inc 	Won 	False	False	
-100741	47344	GE	2026	Inc 	    	False	False	
+100741	47344	GE	2026	Inc 	Won 	False	False	
 87712	47345	GP	2024	Open	Won 	False	False	
 89941	47345	GE	2024	Open	Won 	False	False	
 87713	47346	GP	2024	Open	Lost	False	True	Limits Off for Race
@@ -64204,8 +64207,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98458	47348	CE	2025	Open	Won 	False	False	
 87716	47349	GP	2024	Open	Won 	False	False	
 89898	47349	GE	2024	Open	Won 	False	False	
-100728	47349	GE	2026	Inc 	    	False	False	
 99955	47349	GP	2026	Inc 	Won 	False	False	
+100728	47349	GE	2026	Inc 	Won 	False	False	
 87722	47351	GP	2024	Open	Lost	True	False	
 87721	47352	GP	2024	    	Won 	False	False	
 89591	47352	GE	2024	    	Lost	False	False	
@@ -64223,7 +64226,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87729	47358	GP	2024	Open	Won 	True	False	
 89893	47358	GE	2024	Open	Won 	True	False	
 100022	47358	GP	2026	Inc 	Won 	False	False	
-100724	47358	GE	2026	Inc 	    	False	False	
+100724	47358	GE	2026	Inc 	Won 	False	False	
 90064	47359	GP	2024	Open	Won 	True	False	
 97873	47359	GE	2024	Open	Won 	True	False	
 87731	47360	GP	2024	Chal	Lost	False	False	
@@ -64265,7 +64268,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87850	47387	GP	2024	Open	Won 	False	False	
 89315	47387	GE	2024	Open	Won 	False	False	
 99750	47387	GP	2026	Inc 	Won 	False	False	
-100829	47387	GE	2026	Inc 	    	False	False	
+100829	47387	GE	2026	Inc 	Won 	False	False	
 87884	47388	GP	2024	Chal	Won 	True	False	
 89362	47388	GE	2024	Chal	Lost	True	False	
 87891	47389	GP	2024	Chal	Won 	False	False	
@@ -64294,7 +64297,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 87999	47404	GP	2024	Chal	Won 	False	False	
 89398	47404	GE	2024	Chal	Lost	False	False	
 100063	47404	GP	2026	Chal	Won 	False	False	
-100774	47404	GE	2026	Chal	    	False	False	
+100774	47404	GE	2026	Chal	Lost	False	False	
 88014	47405	GP	2016	Chal	Won 	False	False	
 88015	47405	GE	2016	Chal	Lost	False	False	
 88018	47405	GP	2020	Chal	Won 	False	False	
@@ -64309,7 +64312,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89087	47409	GP	2024	Inc 	Won 	False	False	
 89359	47409	GE	2024	Inc 	Won 	False	False	
 100544	47409	GP	2026	Inc 	Won 	False	False	
-100836	47409	GE	2026	Inc 	    	False	False	
+100836	47409	GE	2026	Inc 	Lost	False	False	
 89115	47410	GP	2024	Chal	Lost	False	True	Board Determination
 89116	47411	GP	2024	Chal	Won 	False	False	
 89335	47411	GE	2024	Chal	Lost	False	False	
@@ -64484,7 +64487,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 89699	47511	GE	2024	Chal	Won 	False	False	
 89235	47512	GE	2024	Chal	Lost	False	False	
 100074	47512	GP	2026	Chal	Won 	False	False	
-100761	47512	GE	2026	Chal	    	False	False	
+100761	47512	GE	2026	Chal	Lost	False	False	
 89259	47513	GE	2024	Open	Lost	False	True	Limits Off for Race
 89263	47514	GP	2018	Open	Won 	False	False	
 89264	47514	GE	2018	Open	Won 	False	False	
@@ -64528,7 +64531,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 91133	47542	CE	2025	    	Lost	False	False	
 89305	47543	GE	2024	Inc 	Won 	False	True	Limits Off for Race
 99956	47543	GP	2026	Inc 	Won 	True	False	
-100730	47543	GE	2026	Inc 	    	True	False	
+100730	47543	GE	2026	Inc 	Won 	True	False	
 89306	47544	GP	2024	Open	Won 	False	False	
 89674	47544	GE	2024	Open	Lost	True	False	
 89307	47545	GE	2024	Chal	Lost	False	False	
@@ -64595,7 +64598,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 90013	47583	GP	2024	Chal	Won 	False	False	
 90012	47583	GE	2024	Chal	Lost	False	False	
 100072	47583	GP	2026	Chal	Won 	False	False	
-100809	47583	GE	2026	Chal	    	False	False	
+100809	47583	GE	2026	Chal	Lost	False	False	
 90017	47584	GE	2024	Open	Won 	False	True	Limits Off for Race
 101567	47584	GE	2026	Inc 	    	False	False	
 90024	47585	GP	2024	Open	Won 	False	False	
@@ -64618,7 +64621,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 90042	47598	GE	2024	Open	Lost	True	False	
 90044	47600	GE	2024	Inc 	Won 	False	False	
 99807	47600	GP	2026	Inc 	Won 	False	False	
-100755	47600	GE	2026	Inc 	    	False	False	
+100755	47600	GE	2026	Inc 	Won 	False	False	
 90049	47601	GP	2024	Chal	Won 	True	False	
 90048	47601	GE	2024	Chal	Lost	False	False	
 90046	47602	GP	2024	Open	Won 	True	False	
@@ -64729,7 +64732,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 92174	47686	GP	2024	Open	Won 	False	False	
 92175	47686	GE	2024	Open	Lost	False	False	
 100043	47686	GP	2026	Open	Won 	False	False	
-100867	47686	GE	2026	Open	    	False	False	
+100867	47686	GE	2026	Open	Lost	False	False	
 92180	47687	CE	2021	    	Won 	False	False	
 92179	47687	CE	2025	Inc 	Lost	True	False	
 92181	47688	CE	2021	    	Won 	False	False	
@@ -64786,7 +64789,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 93217	48720	GE	2024	Chal	Lost	False	False	
 93218	48721	GE	2024	Chal	Lost	False	False	
 100062	48721	GP	2026	Open	Won 	False	True	Limits Off for Race
-100700	48721	GE	2026	Open	    	False	False	
+100700	48721	GE	2026	Open	Lost	False	False	
 93219	48722	CE	2025	    	    	False	False	
 93220	48723	CP	2025	Chal	Lost	False	False	
 93225	48725	CE	2025	Chal	Lost	False	False	
@@ -65159,7 +65162,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 97854	53002	GE	2024	Chal	Lost	False	False	
 97855	53002	GP	2024	Chal	Won 	False	False	
 100068	53002	GP	2026	Chal	Won 	False	False	
-100705	53002	GE	2026	Chal	    	False	False	
+100705	53002	GE	2026	Chal	Lost	False	False	
 98768	53003	CP	2025	    	Lost	False	False	
 97861	53005	CE	2021	Open	Won 	False	False	
 97862	53005	CE	2025	Inc 	Won 	False	False	
@@ -65591,7 +65594,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98404	53362	CE	2025	    	Won 	False	False	
 98406	53363	CE	2025	Open	Lost	True	False	
 98702	53364	GP	2026	Inc 	Won 	False	True	Self Funding Disclosure
-100558	53364	GE	2026	Inc 	    	False	True	Limits Off for Race
+100558	53364	GE	2026	Inc 	Lost	False	True	Limits Off for Race
 98410	53365	CE	2025	    	Won 	False	False	
 98816	53366	CE	2025	    	Won 	False	False	
 98407	53367	CE	2025	Inc 	Won 	False	False	
@@ -65730,7 +65733,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98664	53472	CE	2021	Inc 	Won 	False	False	
 98665	53472	CE	2025	Inc 	Won 	False	False	
 98666	53473	GP	2026	Open	Won 	False	True	Self Funding Disclosure
-100557	53473	GE	2026	Open	    	False	True	Limits Off for Race
+100557	53473	GE	2026	Open	Won 	False	True	Limits Off for Race
 98672	53476	CE	2021	Open	Won 	False	False	
 98673	53476	CE	2025	Inc 	Won 	False	False	
 98675	53478	CE	2025	Open	Lost	False	False	
@@ -65749,12 +65752,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98693	53487	CE	2023	Chal	Won 	False	False	
 98695	53488	CE	2025	Chal	Won 	False	False	
 98694	53489	GP	2026	Chal	Won 	False	False	
-100736	53489	GE	2026	Chal	    	False	False	
+100736	53489	GE	2026	Chal	Lost	False	False	
 101937	53490	CE	2027	Inc 	    	False	False	
 98699	53491	GP	2026	Open	Won 	False	False	
 101157	53491	GE	2026	Open	Lost	False	False	
 98701	53492	GP	2026	Open	Won 	True	False	
-100866	53492	GE	2026	Open	    	True	False	
+100866	53492	GE	2026	Open	Won 	True	False	
 98700	53493	GP	2026	Open	Won 	False	False	
 100888	53493	GE	2026	Open	    	False	False	
 98705	53494	CE	2025	    	Lost	False	False	
@@ -65764,11 +65767,11 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100191	53497	GP	2026	Inc 	Won 	False	False	
 100598	53497	GE	2026	Inc 	    	False	False	
 98709	53498	GP	2026	Open	Won 	False	False	
-100583	53498	GE	2026	Open	    	False	False	
+100583	53498	GE	2026	Open	Won 	False	False	
 98710	53499	CE	2025	    	Lost	False	False	
 98835	53500	CE	2025	    	Lost	False	False	
 98713	53501	GP	2026	Open	Won 	False	False	
-100591	53501	GE	2026	Open	    	False	False	
+100591	53501	GE	2026	Open	Won 	False	False	
 98714	53502	CE	2025	Chal	Lost	False	False	
 98715	53503	GP	2026	Open	Lost	False	False	
 98717	53504	GP	2026	Open	Won 	False	False	
@@ -65776,7 +65779,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98718	53505	CE	2025	Open	Won 	True	False	
 98719	53506	GP	2026	Chal	Lost	False	False	
 98720	53507	GP	2026	Open	Won 	False	False	
-100589	53507	GE	2026	Open	    	False	False	
+100589	53507	GE	2026	Open	Won 	False	False	
 98811	53508	CE	2025	    	Won 	False	False	
 98814	53509	CE	2021	    	Won 	False	False	
 98812	53509	CE	2025	Inc 	Won 	False	False	
@@ -65795,7 +65798,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 98734	53519	CE	2025	    	Lost	False	False	
 98735	53520	CE	2025	Chal	Lost	False	False	
 98736	53521	GP	2026	Open	Won 	False	False	
-100858	53521	GE	2026	Open	    	False	False	
+100858	53521	GE	2026	Open	Lost	False	False	
 98739	53523	CE	2025	    	Won 	False	False	
 98741	53524	GP	2026	Inc 	Won 	False	False	
 101158	53524	GE	2026	Inc 	    	False	False	
@@ -65846,9 +65849,9 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101164	53557	GE	2026	Inc 	    	False	False	
 101165	53557	GP	2026	Inc 	Won 	False	False	
 99008	53558	GP	2026	Chal	Won 	False	False	
-100766	53558	GE	2026	Chal	    	False	False	
+100766	53558	GE	2026	Chal	Lost	False	False	
 99011	53559	GP	2026	Open	Won 	False	True	Limits Off for Race
-100871	53559	GE	2026	Open	    	False	False	
+100871	53559	GE	2026	Open	Won 	False	False	
 99012	53560	GP	2026	Chal	Lost	False	False	
 99013	53561	GP	2026	Open	Won 	False	True	Self Funding Disclosure
 100573	53561	GE	2026	Open	    	False	True	Limits Off for Race
@@ -65887,7 +65890,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100986	53584	GE	2026	Chal	    	False	False	
 99137	53585	GP	2026	Open	Lost	True	False	
 99138	53586	GP	2026	Chal	Won 	False	False	
-100580	53586	GE	2026	Chal	    	False	False	
+100580	53586	GE	2026	Chal	Lost	False	False	
 99144	53587	CE	2025	Chal	Lost	False	False	
 100039	53588	GP	2026	Open	Lost	False	False	
 99154	53590	GP	2026	Chal	Won 	True	False	
@@ -65895,7 +65898,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99161	53593	GP	2026	Open	Won 	False	False	
 101170	53593	GE	2026	Open	    	False	False	
 99162	53594	GP	2026	Chal	Won 	False	False	
-100667	53594	GE	2026	Chal	    	False	False	
+100667	53594	GE	2026	Chal	Lost	False	False	
 99167	53596	GP	2026	Open	Lost	False	False	
 99799	53598	GP	2026	Chal	Lost	False	False	
 99169	53599	GP	2026	Open	Won 	False	False	
@@ -65928,7 +65931,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99212	53620	CE	2025	    	Won 	False	False	
 100356	53621	GP	2026	Open	Lost	False	False	
 99218	53623	GP	2026	Chal	Won 	True	False	
-100712	53623	GE	2026	Chal	    	True	False	
+100712	53623	GE	2026	Chal	Lost	True	False	
 99220	53626	GP	2026	Open	Won 	False	False	
 101174	53626	GE	2026	Open	    	False	False	
 99221	53627	GP	2026	Open	Lost	False	False	
@@ -65939,25 +65942,25 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99228	53633	GP	2026	Open	Won 	False	False	
 101176	53633	GE	2026	Open	Won 	False	False	
 99229	53634	GP	2026	Open	Won 	False	False	
-100745	53634	GE	2026	Open	    	False	False	
+100745	53634	GE	2026	Open	Won 	False	False	
 99230	53635	GP	2026	Chal	Lost	False	False	
 99231	53636	GP	2026	Open	Won 	False	False	
 100613	53636	GE	2026	Open	    	False	False	
 99232	53638	GP	2026	Open	Lost	True	False	
 99234	53639	GP	2026	Open	Lost	False	False	
 99233	53640	GP	2026	Open	Won 	True	True	Limits Off for Race
-100699	53640	GE	2026	Open	    	True	False	
+100699	53640	GE	2026	Open	Won 	True	False	
 99236	53641	GP	2026	Open	Lost	False	True	Limits Off for Race
 99237	53642	GP	2026	Open	Lost	False	True	Limits Off for Race
 99238	53643	GP	2026	Chal	Won 	False	False	
-100804	53643	GE	2026	Chal	    	False	False	
+100804	53643	GE	2026	Chal	Lost	False	False	
 99240	53645	GP	2026	Open	Won 	False	True	Limits Off for Race
-100697	53645	GE	2026	Open	    	False	False	
+100697	53645	GE	2026	Open	Won 	False	False	
 101178	53646	GE	2026	Open	    	False	False	
 101177	53646	GP	2026	Open	Won 	False	False	
 99242	53647	GP	2026	Open	Lost	False	False	
 99243	53648	GP	2026	Open	Won 	False	False	
-100577	53648	GE	2026	Open	    	False	False	
+100577	53648	GE	2026	Open	Won 	False	False	
 99244	53649	GP	2026	Open	Won 	True	False	
 100581	53649	GE	2026	Open	    	True	False	
 101967	53650	CP	2027	Inc 	    	False	False	
@@ -65973,11 +65976,11 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100228	53656	GP	2018	    	Won 	False	False	
 99252	53656	GP	2026	Inc 	Won 	False	False	
 99253	53657	GP	2026	Chal	Won 	False	False	
-100642	53657	GE	2026	Chal	    	False	False	
+100642	53657	GE	2026	Chal	Lost	False	False	
 99254	53658	GP	2026	Chal	Won 	False	False	
-100663	53658	GE	2026	Open	    	False	False	
+100663	53658	GE	2026	Chal	Lost	False	False	
 99257	53659	GP	2026	Chal	Won 	True	False	
-100827	53659	GE	2026	Chal	    	True	False	
+100827	53659	GE	2026	Chal	Lost	True	False	
 99256	53660	GP	2026	Open	Lost	True	False	
 99258	53661	GP	2026	Chal	Won 	False	False	
 100975	53661	GE	2026	Chal	    	False	False	
@@ -65986,7 +65989,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99259	53663	GP	2026	Chal	Won 	False	False	
 101183	53663	GE	2026	Chal	Won 	False	False	
 99260	53664	GP	2026	Open	Won 	False	True	Board Determination
-100691	53664	GE	2026	Open	    	False	False	
+100691	53664	GE	2026	Open	Won 	False	False	
 99262	53665	GP	2026	Open	Lost	True	True	Limits Off for Race
 101285	53666	GP	2026	Open	Lost	False	False	
 100631	53667	GP	2026	Chal	Won 	False	False	
@@ -65995,16 +65998,16 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101184	53668	GE	2026	Open	    	False	False	
 99268	53670	GP	2026	Open	Lost	True	False	
 99266	53671	GP	2026	Chal	Won 	False	False	
-100780	53671	GE	2026	Chal	    	False	False	
+100780	53671	GE	2026	Chal	Lost	False	False	
 99269	53672	GP	2026	Open	Lost	False	False	
 99270	53674	GP	2026	Chal	Won 	False	True	Limits Off for Race
-100559	53674	GE	2026	Chal	    	False	True	Limits Off for Race
+100559	53674	GE	2026	Chal	Won 	False	True	Limits Off for Race
 99977	53675	GP	2026	Open	Won 	False	False	
-100647	53675	GE	2026	Open	    	False	False	
+100647	53675	GE	2026	Open	Won 	False	False	
 99272	53677	GP	2026	Chal	Won 	False	False	
 100599	53677	GE	2026	Chal	Won 	False	False	
 99274	53678	GP	2026	Open	Won 	False	False	
-100869	53678	GE	2026	Open	    	False	False	
+100869	53678	GE	2026	Open	Won 	False	False	
 100150	53680	GP	2026	Open	Lost	True	True	Limits Off for Race
 100197	53681	GP	2026	Open	Won 	False	False	
 99276	53682	GP	2026	Chal	Won 	False	False	
@@ -66024,7 +66027,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100882	53689	GE	2026	Open	    	False	False	
 100883	53689	GP	2026	Open	Won 	False	False	
 99313	53690	GP	2026	Open	Won 	False	False	
-100753	53690	GE	2026	Open	    	False	False	
+100753	53690	GE	2026	Open	Won 	False	False	
 99312	53691	GP	2026	Open	Lost	True	True	Limits Off for Race
 99316	53694	GP	2026	Open	Won 	False	False	
 101120	53694	GE	2026	Open	    	False	False	
@@ -66033,40 +66036,40 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99323	53696	GP	2026	Chal	Lost	False	True	Limits Off for Race
 99326	53698	GP	2026	Open	Won 	False	False	
 99327	53699	GP	2026	Open	Won 	True	False	
-100584	53699	GE	2026	Open	    	True	False	
+100584	53699	GE	2026	Open	Won 	True	False	
 100300	53701	GP	2026	Open	Won 	False	False	
 101148	53701	GE	2026	Open	    	False	False	
 99329	53702	GP	2026	Chal	Lost	False	True	Limits Off for Race
 99335	53705	GP	2026	Chal	Won 	False	False	
-100650	53705	GE	2026	Chal	    	False	False	
+100650	53705	GE	2026	Chal	Lost	False	False	
 99334	53706	GP	2026	Open	Won 	False	False	
 101126	53706	GE	2026	Open	    	False	False	
 99332	53707	GP	2026	Open	Lost	False	False	
 99333	53708	GP	2026	Open	Won 	False	False	
 101070	53708	GE	2026	Open	    	False	False	
 99338	53709	GP	2026	Open	Won 	False	False	
-100868	53709	GE	2026	Open	    	False	False	
+100868	53709	GE	2026	Open	Won 	False	False	
 100205	53711	GP	2022	Inc 	Won 	False	False	
 100206	53711	GP	2018	    	Won 	False	False	
 100204	53711	GP	2026	Inc 	Won 	False	False	
 99342	53714	GP	2026	Open	Won 	True	True	Limits Off for Race
-100698	53714	GE	2026	Open	    	True	False	
+100698	53714	GE	2026	Open	Lost	True	False	
 99341	53715	GP	2026	Open	Lost	False	True	Limits Off for Race
 99343	53717	GP	2026	Open	Lost	False	True	Limits Off for Race
 99346	53718	GP	2026	Chal	Won 	True	False	
-100659	53718	GE	2026	Chal	    	False	False	
+100659	53718	GE	2026	Chal	Lost	False	False	
 100299	53719	GP	2026	Open	Won 	True	False	
 100938	53719	GE	2026	Open	    	True	False	
 99347	53720	GP	2026	Open	Won 	False	False	
 101187	53720	GE	2026	Open	    	False	False	
 99348	53721	GP	2026	Open	Won 	False	False	
-100648	53721	GE	2026	Open	    	False	False	
+100648	53721	GE	2026	Open	Lost	False	False	
 99349	53722	GP	2026	Open	Won 	False	False	
 101188	53722	GE	2026	Open	Won 	False	False	
 99357	53723	GP	2026	Open	Won 	False	False	
-100576	53723	GE	2026	Open	    	False	False	
+100576	53723	GE	2026	Open	Won 	False	False	
 99362	53724	GP	2026	Chal	Won 	False	False	
-100652	53724	GE	2026	Chal	    	False	False	
+100652	53724	GE	2026	Chal	Won 	False	False	
 99381	53725	GP	2026	Open	Lost	False	True	Self Funding Disclosure
 99396	53726	GP	2026	Open	Won 	False	False	
 101189	53726	GE	2026	Open	    	False	False	
@@ -66076,16 +66079,16 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99466	53729	CE	2025	Chal	Lost	False	False	
 99498	53731	CE	2025	Chal	Lost	False	False	
 99531	53733	GP	2026	Open	Won 	True	False	
-100655	53733	GE	2026	Open	    	False	False	
+100655	53733	GE	2026	Open	Lost	False	False	
 99532	53734	GP	2026	Chal	Won 	False	False	
-100740	53734	GE	2026	Chal	    	False	False	
+100740	53734	GE	2026	Chal	Lost	False	False	
 99533	53735	GP	2026	Chal	Lost	False	False	
 99534	53736	GP	2026	Open	Won 	False	False	
 101190	53736	GE	2026	Open	    	False	False	
 100533	53737	GP	2026	Chal	Won 	False	False	
 100993	53737	GE	2026	Chal	    	False	False	
 99538	53738	GP	2026	Open	Won 	False	True	Limits Off for Race
-100807	53738	GE	2026	Open	    	False	False	
+100807	53738	GE	2026	Open	Lost	False	False	
 99539	53739	GP	2026	Chal	Lost	True	True	Self Funding Disclosure
 99541	53740	GP	2026	Open	Lost	False	True	Limits Off for Race
 99542	53741	GP	2026	Open	Lost	False	False	
@@ -66094,12 +66097,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99544	53743	GP	2026	Open	Won 	True	False	
 100877	53743	GE	2026	Open	    	True	False	
 99546	53744	GP	2026	Chal	Won 	True	False	
-100777	53744	GE	2026	Chal	    	False	False	
+100777	53744	GE	2026	Chal	Lost	True	False	
 99547	53745	GP	2026	Chal	Lost	False	True	Limits Off for Race
 99548	53746	GP	2026	Open	Won 	False	False	
 101192	53746	GE	2026	Open	    	False	False	
 99549	53747	GP	2026	Chal	Won 	False	False	
-100671	53747	GE	2026	Chal	    	False	False	
+100671	53747	GE	2026	Chal	Lost	False	False	
 99580	53748	CE	2025	Chal	Lost	False	False	
 99591	53749	GP	2026	Chal	Lost	False	False	
 99592	53750	GP	2026	Chal	Won 	False	False	
@@ -66115,13 +66118,13 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99749	53758	GP	2026	Open	Won 	True	True	Limits Off for Race
 100586	53758	GE	2026	Open	    	True	False	
 99751	53759	GP	2026	Chal	Won 	False	False	
-100681	53759	GE	2026	Chal	    	False	False	
+100681	53759	GE	2026	Chal	Lost	False	False	
 99753	53760	GP	2026	Chal	Won 	True	False	
 100607	53760	GE	2026	Chal	Lost	True	True	Limits Off for Race
 99754	53761	GP	2026	Chal	Won 	True	False	
-100789	53761	GE	2026	Chal	    	False	False	
+100789	53761	GE	2026	Chal	Lost	False	False	
 99756	53762	GP	2026	Open	Won 	False	False	
-100654	53762	GE	2026	Open	    	False	False	
+100654	53762	GE	2026	Open	Won 	False	False	
 99758	53763	GP	2026	Open	Lost	False	True	Limits Off for Race
 99762	53764	GP	2026	Chal	Won 	False	False	
 101195	53764	GE	2026	Chal	    	False	False	
@@ -66141,10 +66144,10 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100872	53774	GE	2026	Open	    	False	False	
 99788	53776	GP	2026	Chal	Lost	False	True	Self Funding Disclosure
 99780	53778	GP	2026	Open	Won 	True	False	
-100859	53778	GE	2026	Open	    	True	False	
+100859	53778	GE	2026	Open	Won 	True	False	
 99776	53779	GP	2026	Open	Lost	True	False	
 99781	53780	GP	2026	Open	Won 	False	False	
-100592	53780	GE	2026	Inc 	    	False	False	
+100592	53780	GE	2026	Inc 	Won 	False	False	
 99784	53781	GP	2026	Open	Won 	True	False	
 101199	53781	GE	2026	Open	Won 	True	False	
 99783	53782	CE	2025	    	    	False	False	
@@ -66166,7 +66169,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99801	53796	CE	2021	Open	Won 	False	False	
 99802	53796	CE	2025	Inc 	Won 	False	False	
 99808	53797	GP	2026	Chal	Won 	False	False	
-100756	53797	GE	2026	Chal	    	False	False	
+100756	53797	GE	2026	Chal	Lost	False	False	
 99803	53798	GP	2026	    	    	False	False	
 99819	53799	GP	2018	Inc 	Won 	False	False	
 99820	53799	GE	2018	Inc 	Won 	False	False	
@@ -66175,10 +66178,10 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99823	53799	GP	2026	Inc 	Won 	True	False	
 101204	53799	GE	2026	Inc 	Won 	True	False	
 100546	53800	GP	2026	Open	Won 	False	False	
-100637	53800	GE	2026	Open	    	False	False	
+100637	53800	GE	2026	Open	Won 	False	False	
 100514	53801	GP	2026	Open	Lost	False	True	Limits Off for Race
 99865	53802	GP	2026	Chal	Won 	False	False	
-100822	53802	GE	2026	Chal	    	False	False	
+100822	53802	GE	2026	Chal	Won 	False	False	
 99866	53803	GP	2026	Open	Lost	False	False	
 100453	53804	CP	2027	Chal	    	False	True	Limits Off for Race
 99870	53805	GP	2026	Chal	Lost	False	False	
@@ -66190,9 +66193,9 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100587	53809	GE	2026	Open	    	True	False	
 100014	53810	GP	2026	    	Lost	False	False	
 99886	53811	GP	2026	Chal	Won 	False	False	
-100848	53811	GE	2026	Chal	    	False	False	
+100848	53811	GE	2026	Chal	Lost	False	False	
 99887	53812	GP	2026	Open	Won 	False	False	
-100746	53812	GE	2026	Open	    	False	False	
+100746	53812	GE	2026	Open	Lost	False	False	
 99888	53813	GP	2026	Open	Won 	False	False	
 101206	53813	GE	2026	Open	    	False	False	
 99891	53814	GP	2026	Chal	Lost	False	False	
@@ -66201,7 +66204,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101207	53817	GE	2026	Open	    	False	False	
 99896	53819	GP	2026	Open	Lost	False	False	
 99897	53820	GP	2026	Chal	Won 	False	False	
-100645	53820	GE	2026	Chal	    	False	True	Limits Off for Race
+100645	53820	GE	2026	Chal	Won 	False	True	Limits Off for Race
 100357	53821	GP	2026	Open	Won 	False	False	
 100079	53822	GP	2026	Chal	Won 	False	True	Limits Off for Race
 100894	53822	GE	2026	Chal	Lost	False	True	Limits Off for Race
@@ -66224,14 +66227,14 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99918	53838	GP	2026	Chal	Won 	False	False	
 101042	53838	GE	2026	Chal	    	False	False	
 99917	53839	GP	2026	Inc 	Won 	False	False	
-100735	53839	GE	2026	Inc 	    	False	False	
+100735	53839	GE	2026	Inc 	Won 	False	False	
 99919	53840	GP	2026	    	Won 	False	False	
 101211	53840	GE	2026	    	    	False	False	
 99920	53841	GP	2026	Chal	Lost	True	True	Self Funding Disclosure
 99924	53843	GP	2026	Open	Won 	False	False	
 100890	53843	GE	2026	Open	    	False	False	
 99930	53844	GP	2026	Chal	Won 	False	True	Limits Off for Race
-100733	53844	GE	2026	Chal	    	False	False	
+100733	53844	GE	2026	Chal	Won 	False	False	
 101320	53845	GP	2026	Inc 	Won 	False	False	
 101321	53845	GE	2026	Inc 	Won 	False	False	
 99948	53849	GP	2026	Chal	Won 	False	False	
@@ -66239,14 +66242,14 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 99960	53850	GP	2026	Open	Won 	True	True	Limits Off for Race
 100935	53850	GE	2026	Open	Won 	True	True	Limits Off for Race
 99995	53853	GP	2026	Chal	Won 	True	False	
-100759	53853	GE	2026	Chal	    	True	False	
+100759	53853	GE	2026	Chal	Lost	True	False	
 99996	53854	GP	2026	Open	Won 	False	False	
 100575	53854	GE	2026	Open	    	False	False	
 99997	53855	GP	2026	Open	Lost	False	False	
 99999	53856	GP	2026	Open	Won 	False	True	Limits Off for Race
 100874	53856	GE	2026	Open	    	False	False	
 100002	53857	GP	2026	Chal	Won 	False	False	
-100679	53857	GE	2026	Chal	    	False	False	
+100679	53857	GE	2026	Chal	Won 	False	False	
 100003	53858	GP	2026	Chal	Won 	False	True	Limits Off for Race
 100601	53858	GE	2026	Chal	    	False	False	
 100006	53859	GP	2026	    	Lost	False	False	
@@ -66282,12 +66285,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100887	53887	GE	2026	Open	    	False	False	
 100110	53888	GP	2026	Open	Lost	False	False	
 100111	53889	GP	2026	Open	Lost	False	False	
-100758	53890	GE	2026	Inc 	    	False	False	
 100113	53890	GP	2026	Inc 	Won 	False	False	
+100758	53890	GE	2026	Inc 	Won 	False	False	
 100117	53891	GP	2026	Open	Lost	False	False	
 100118	53892	GP	2026	Open	Lost	False	False	
 100120	53893	GP	2026	Chal	Won 	False	False	
-100787	53893	GE	2026	Chal	    	False	False	
+100787	53893	GE	2026	Chal	Lost	False	False	
 100121	53894	GP	2026	Chal	Lost	False	False	
 100122	53895	GP	2026	Open	Won 	False	False	
 101097	53895	GE	2026	Open	Won 	False	False	
@@ -66319,7 +66322,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100358	53913	GP	2026	    	Won 	False	False	
 100185	53914	GP	2026	Open	Lost	False	False	
 100188	53915	GP	2026	Chal	Won 	False	False	
-100660	53915	GE	2026	Chal	    	False	False	
+100660	53915	GE	2026	Chal	Lost	False	False	
 100187	53916	GP	2026	Chal	Won 	False	False	
 101219	53916	GE	2026	Chal	Lost	False	False	
 100186	53917	GP	2026	Chal	Lost	False	False	
@@ -66361,18 +66364,18 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100320	53934	GP	2026	Chal	Won 	False	False	
 100818	53934	GE	2026	Chal	    	False	False	
 100460	53935	GP	2026	Chal	Won 	False	False	
-100717	53935	GE	2026	Chal	    	False	False	
+100717	53935	GE	2026	Chal	Lost	False	False	
 100448	53937	GP	2026	    	Lost	False	False	
 100374	53938	GP	2026	Chal	Won 	True	False	
 101222	53938	GE	2026	Chal	Won 	True	False	
 101145	53939	GE	2026	Chal	Lost	False	False	
 100373	53939	GP	2026	Chal	Won 	False	False	
 100372	53940	GP	2026	Chal	Won 	False	False	
-100656	53940	GE	2026	Chal	    	False	False	
+100656	53940	GE	2026	Chal	Lost	False	False	
 101223	53941	GE	2026	Inc 	Lost	False	False	
 100371	53941	GP	2026	Inc 	Won 	False	False	
 100376	53942	GP	2026	Chal	Won 	False	False	
-100845	53942	GE	2026	Chal	    	False	False	
+100845	53942	GE	2026	Chal	Lost	False	False	
 100395	53943	GP	2026	Chal	Won 	False	False	
 101224	53943	GE	2026	Chal	Lost	False	False	
 100415	53944	GP	2026	Chal	Won 	False	False	
@@ -66398,7 +66401,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101226	53953	GE	2026	Chal	    	False	False	
 100440	53954	GP	2026	Open	Lost	False	False	
 100441	53955	GP	2026	Chal	Won 	False	True	Limits Off for Race
-100630	53955	GE	2026	Chal	    	False	False	
+100630	53955	GE	2026	Chal	Lost	False	False	
 100600	53956	CP	2027	Chal	    	False	False	
 100443	53957	GP	2026	Inc 	Won 	True	False	
 101227	53957	GE	2026	Inc 	    	True	False	
@@ -66415,7 +66418,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 102063	53963	GE	2026	Chal	Lost	False	False	
 100449	53964	GP	2026	    	Won 	False	False	
 100450	53965	GP	2026	Open	Won 	False	False	
-100754	53965	GE	2026	Open	    	False	False	
+100754	53965	GE	2026	Open	Lost	False	False	
 100451	53967	GP	2026	Open	Won 	False	True	Limits Off for Race
 100593	53967	GE	2026	Open	Lost	False	False	
 100452	53968	GP	2026	Open	Lost	False	False	
@@ -66433,11 +66436,11 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101109	53977	GE	2026	Chal	Won 	False	False	
 100462	53978	GP	2026	Chal	Lost	False	True	Limits Off for Race
 100463	53979	GP	2026	Open	Lost	False	False	
-100726	53981	GE	2026	Open	    	False	False	
 100508	53981	GP	2026	Open	Won 	False	True	Limits Off for Race
+100726	53981	GE	2026	Open	Won 	False	False	
 100985	53982	GP	2026	    	Lost	False	False	
 100464	53983	GP	2026	Chal	Won 	False	False	
-100644	53983	GE	2026	Chal	    	False	False	
+100644	53983	GE	2026	Chal	Lost	False	False	
 100465	53985	GP	2026	Inc 	Won 	False	False	
 100467	53986	GP	2012	    	Won 	False	False	
 100468	53986	GE	2012	    	Won 	False	False	
@@ -66469,18 +66472,18 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100486	53998	GP	2026	Open	Won 	False	False	
 101238	53998	GE	2026	Open	    	False	False	
 100487	53999	GP	2026	Chal	Won 	False	False	
-100747	53999	GE	2026	Chal	    	False	False	
+100747	53999	GE	2026	Chal	Won 	False	False	
 100489	54000	GP	2026	Open	Won 	False	False	
 101194	54000	GE	2026	Open	    	False	False	
-101431	54002	GE	2026	Chal	    	False	False	
+101431	54002	GE	2026	Chal	Lost	False	False	
 101566	54003	GE	2026	Chal	    	False	True	IE Committee Disclosure
 100492	54004	GP	2026	Inc 	Won 	False	False	
 101239	54004	GE	2026	Inc 	    	False	False	
 100494	54005	GP	2026	Chal	Won 	False	False	
-100850	54005	GE	2026	Chal	    	False	True	Board Determination
+100850	54005	GE	2026	Chal	Won 	False	True	Board Determination
 100495	54006	GE	2026	Inc 	    	False	True	Board Determination
 100496	54007	GP	2026	Chal	Won 	False	False	
-100744	54007	GE	2026	Chal	    	False	False	
+100744	54007	GE	2026	Chal	Lost	False	False	
 100497	54008	GP	2026	Chal	Won 	False	False	
 101240	54008	GE	2026	Chal	    	False	False	
 100498	54009	GP	2026	Open	Won 	False	False	
@@ -66489,7 +66492,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100500	54011	GP	2026	Chal	Won 	False	False	
 101241	54011	GE	2026	Chal	    	False	False	
 100501	54012	GP	2026	Chal	Won 	False	False	
-100785	54012	GE	2026	Chal	    	False	False	
+100785	54012	GE	2026	Chal	Lost	False	False	
 100502	54013	GP	2026	    	Won 	False	False	
 100542	54015	CP	2027	Chal	    	False	True	Limits Off for Race
 100504	54016	GP	2026	Chal	Lost	False	True	Limits Off for Race
@@ -66497,7 +66500,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100507	54018	GP	2026	Open	Won 	False	False	
 101243	54018	GE	2026	Open	    	False	False	
 100506	54019	GP	2026	Open	Won 	False	False	
-100682	54019	GE	2026	Chal	    	False	False	
+100682	54019	GE	2026	Chal	Lost	False	False	
 100509	54020	GP	2026	Open	Won 	False	False	
 101244	54020	GE	2026	Open	    	False	False	
 100510	54021	GP	2026	Chal	Won 	False	False	
@@ -66507,7 +66510,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100511	54023	GP	2026	Chal	Won 	False	False	
 101246	54023	GE	2026	Chal	Won 	False	False	
 100516	54026	GP	2026	Chal	Won 	False	False	
-100769	54026	GE	2026	Chal	    	False	False	
+100769	54026	GE	2026	Chal	Lost	False	False	
 100517	54027	GE	2026	Chal	    	False	True	Board Determination
 100519	54029	GE	2026	Chal	    	False	False	
 100520	54030	GE	2026	Open	    	False	True	Self Funding Disclosure
@@ -66515,9 +66518,9 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101247	54031	GE	2026	Open	    	False	False	
 100522	54032	GP	2026	    	Won 	False	False	
 100524	54033	GP	2026	Chal	Won 	False	False	
-100742	54033	GE	2026	Chal	    	False	False	
+100742	54033	GE	2026	Chal	Lost	False	False	
 100525	54034	GP	2026	Open	Won 	False	False	
-100805	54034	GE	2026	Open	    	False	False	
+100805	54034	GE	2026	Open	Won 	False	False	
 100551	54035	CP	2027	Chal	nob 	False	False	Limits Off for Race
 100526	54036	GE	2026	Inc 	    	False	True	Board Determination
 100528	54038	GP	2026	Chal	Lost	False	True	Limits Off for Race
@@ -66536,7 +66539,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101249	54051	GE	2026	Chal	Lost	False	False	
 100541	54051	GP	2026	Chal	Won 	False	False	
 100543	54052	GP	2026	Chal	Won 	False	False	
-100835	54052	GE	2026	Chal	    	False	False	
+100835	54052	GE	2026	Chal	Won 	False	False	
 100547	54053	GP	2026	Chal	Won 	False	False	
 101012	54053	GE	2026	Chal	    	False	False	
 100550	54054	GP	2026	Chal	Won 	False	False	
@@ -66550,9 +66553,9 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 100616	54058	GE	2026	Chal	Lost	False	False	
 101571	54059	GE	2026	Chal	    	False	True	IE Committee Disclosure
 100635	54060	GP	2026	Chal	Won 	False	False	
-100636	54060	GE	2026	Chal	    	False	False	
+100636	54060	GE	2026	Chal	Lost	False	False	
 100638	54061	GP	2026	Open	Won 	False	False	
-100639	54061	GE	2026	Open	    	False	False	
+100639	54061	GE	2026	Open	Lost	False	False	
 100666	54062	GP	2026	Chal	Lost	False	False	
 100860	54063	GP	2026	Chal	Won 	False	False	
 100861	54063	GE	2026	Chal	Lost	False	False	
@@ -66583,7 +66586,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101974	54085	CP	2027	    	    	False	False	
 101309	54086	CE	2027	    	    	True	False	
 101318	54087	GP	2026	Chal	Won 	False	False	
-101319	54087	GE	2026	Chal	    	False	False	
+101319	54087	GE	2026	Chal	Lost	False	False	
 101329	54088	CP	2027	Inc 	    	False	False	
 101330	54089	GE	2026	Inc 	    	False	False	
 101331	54090	GE	2026	Inc 	    	False	False	
@@ -66603,8 +66606,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101351	54095	CE	2027	    	    	False	False	
 101374	54096	GE	2026	Chal	    	False	False	
 101375	54096	GP	2026	Chal	Won 	False	False	
-101378	54097	GE	2026	Chal	    	False	False	
 101379	54097	GP	2026	Chal	Won 	False	False	
+101378	54097	GE	2026	Chal	Lost	False	False	
 101376	54098	GP	2026	Chal	Won 	False	False	
 101377	54098	GE	2026	Chal	    	False	False	
 101404	54099	GE	2026	Open	    	False	True	Limits Off for Race
@@ -66637,7 +66640,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101582	54120	CE	2027	    	    	False	False	
 101585	54121	GP	2026	Chal	Won 	False	False	
 101586	54121	GE	2026	Chal	    	False	False	
-101587	54122	CE	2027	Open	    	False	False	
+101587	54122	CE	2027	Open	    	True	False	
 101589	54123	GE	2026	Chal	    	False	False	
 101590	54123	GP	2026	Chal	Won 	False	False	
 101591	54124	GE	2026	    	    	False	False	
@@ -66692,9 +66695,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101645	54176	CE	2027	    	    	False	False	
 101649	54177	CP	2027	    	    	False	False	
 101646	54178	CP	2027	    	    	True	False	
+102101	54179	GE	2026	Inc 	Won 	False	False	
 101648	54180	GE	2026	Inc 	    	False	False	
 101647	54181	CE	2027	    	    	False	False	
-101671	54183	GE	2026	Inc 	    	False	False	
+101671	54183	GE	2026	Inc 	Won 	False	False	
+102102	54184	GE	2026	Chal	Lost	False	False	
+102103	54184	GP	2026	Chal	Won 	False	False	
 101656	54185	CE	2027	Inc 	    	False	False	
 101658	54186	CP	2027	    	    	False	False	
 101659	54187	CE	2027	    	    	False	False	
@@ -66706,11 +66712,12 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101660	54192	CE	2027	    	    	False	False	
 101666	54193	CE	2027	    	    	False	False	
 101667	54194	GE	2026	Chal	    	False	False	
+102106	54195	GE	2026	    	Lost	False	False	
 101668	54197	CE	2027	    	    	False	False	
 101670	54198	GE	2026	    	    	False	False	
 101672	54199	GE	2026	Open	    	False	False	
 101673	54200	CP	2027	    	    	False	False	
-101674	54201	GE	2026	Chal	    	False	False	
+101674	54201	GE	2026	Chal	Lost	False	False	
 101675	54202	CP	2027	    	    	False	False	
 101676	54203	GE	2026	Chal	Lost	False	False	
 101677	54204	GE	2026	Chal	    	False	False	
@@ -66769,7 +66776,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101751	54254	CE	2027	    	    	False	False	
 101754	54255	CE	2027	    	    	False	False	
 101756	54256	CP	2027	    	    	False	True	Limits Off for Race
-101755	54257	CE	2027	    	    	False	False	
+101755	54257	CE	2027	Chal	    	False	False	
 101757	54258	GP	2026	Open	Won 	False	False	
 101758	54258	GE	2026	Open	    	False	False	
 101759	54259	GE	2026	Chal	    	False	False	
@@ -66862,7 +66869,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101862	54340	CP	2027	    	    	False	False	
 101863	54341	CP	2027	    	    	False	False	
 101864	54342	CE	2027	    	    	False	False	
-101865	54343	CE	2027	    	    	False	False	
+101865	54343	CE	2027	Chal	    	False	False	
 101866	54345	CE	2027	    	    	False	False	
 101868	54346	GE	2026	Chal	    	False	False	
 101869	54347	GE	2026	Chal	Won 	False	False	
@@ -66975,5 +66982,11 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 102092	54483	CE	2027	    	    	False	False	
 102093	54484	CP	2027	    	    	False	False	
 102094	54485	CP	2027	    	    	False	False	
-102095	54486	CE	2027	    	    	False	False	
+102095	54486	CE	2027	Chal	    	False	False	
 102096	54487	CE	2027	    	    	False	False	
+102104	54488	CE	2027	    	    	False	False	
+102105	54489	CP	2027	    	    	False	False	
+102107	54490	CE	2025	Chal	Won 	False	False	
+102108	54491	CE	2027	    	    	False	False	
+102109	54492	CE	2027	    	    	False	False	
+102110	54493	CE	2027	Chal	    	False	False	
