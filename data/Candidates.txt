@@ -11856,7 +11856,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 5993	Hart	Randall A	4611 Hirschberg		Schiller Park	IL	60176	Trustee	Village	Schiller Park	Cook	Non Partisan	False
 8618	Hart	Richard (Floaty	815 N Third St		Monmouth	IL	61462	Sheriff	County	Warren 	Warren	Republican	False
 26380	Hart	Sandra "Sandy"	455 Pine Court		Lake Bluff	IL	60044	Member	County Board	Lake	Lake	Democratic	False
-53719	Hart	Sandy	455 Pine Court		Lake Bluff	IL	60044     	Treasurer	County	Lake	Lake		False
+53719	Hart	Sandy	455 Pine Court		Lake Bluff	IL	60044	Treasurer	County	Lake	Lake	Democratic	False
 3076	Hart	Scheketa	246 N Sumner Ave		Aurora	IL	60505	Alderperson	Ward	Aurora 7  	Kane	Non Partisan	False
 21599	Hart	Suzanne	3707 Celeste Ln		Naperville	IL	60564	Commissioner	Park	Naperville	Will		False
 24902	Hart	Suzanne	3707 Celeste Ln		Naperville	IL	60564	Member	County Board	Will 11 	Will	Republican	False
@@ -21595,7 +21595,6 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 7476	O'Toole	Jean						Trustee	Township	Palos	Cook	Democratic	False
 446	O'Toole	John J						Judge	Circuit Court	Cook	Cook	Democratic	False
 43052	O'Toole	Monique	PO Box 702		Wheaton	IL	60187	Circuit Judge	Circuit Court	18	DuPage	Republican	False
-54297	O'Toole	Monique				  	          	Judge	Circuit Court	Dupage	DuPage		False
 7881	Oakes	William C	720 Karen Ct		Decatur	IL	62526	Member	School	66	Macon		False
 23292	Oakley	Angel	26W475 Churchill Rd		Winfield	IL	60190	President	Village	Winfield	DuPage		False
 19655	Oakley	Ann	945 Sandstone		Libertyville	IL	60048	Trustee	Library	Libertyville	Lake		False
@@ -31407,6 +31406,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 3198	Whisler	Pamela	7404 Walnut Dr		Godfrey	IL	62035	Clerk	Village	Godfrey	Madison	Non Partisan	False
 9197	Whitaker	Al	730 S Grove Ave		Oak Park	IL	60302	Trustee	Village	Oak Park	Cook		False
 42633	Whitaker	Bryan	1437 Commercial St		Belleville	IL	62221	Alderperson	Ward	Belleville 1	St Clair		False
+54494	Whitaker	Christopher	9303 Forestview Rd.		Evanston	IL	60203	Trustee	Village	Skokie	Cook		False
 53700	Whitaker	Ciera	PO Box 198212		Chicago	IL	60619     	Police District Council	City	Chicago	Cook		False
 10461	Whitaker	Judy	3272 Kilarney Dr		Granite City	IL	62040	Clerk	City	Granite City	Madison		False
 23057	Whitaker	Kim	3526-32st		Moline	IL		Trustee	Township	South Moline	Rock Island	Republican	False

@@ -19111,6 +19111,8 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 42636	19300	Sklaney	Lenny	4633 N Damen Ave	Apt. 3	Chicago	IL	60625     	Chair	2025-11-12 13:09:05.417000000	False
 42637	19300	Connelly	Claire	3706 N Fremont St Unit G		Chicago	IL	60613     	Treasurer	2025-11-12 13:09:10.570000000	False
 42685	19300	Kasal	Evan	4038 N Clarendon Ave 2R		Chicago	IL	60613     	Treasurer	2026-01-02 16:10:52.430000000	False
+43342	19300	Dalton	Ashley	925 N. Howe Street		Chicago	IL	60610     	Chair	2026-12-08 08:36:51.157000000	False
+43343	19300	Olp	Nickolas	1727 S. Indiana Ave, Apt 312		Chicago	IL	60616     	Treasurer	2026-12-08 08:36:56.677000000	False
 12464	19303	Roloff	Karen	665 Scott Dr		Elgin	IL	60123     	Chair	2006-12-28 09:47:41	False
 12465	19303	Roloff	Karen	665 Scott Dr		Elgin	IL	60123     	Treasurer	2006-12-28 09:47:43	False
 12766	19304	Dralle	Ann	17025 W Davey		Lemont	IL	60439     	Chair	2007-05-11 10:49:16	False
@@ -20821,6 +20823,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 15592	22883	Griffith	Sherri	7954 S LaSalle St		Chicago	IL	60620     	Treasurer	2011-02-08 15:44:29.497000000	False
 17031	22885	Anderson	Dan.	19029 S Saddlebrook Dr		Shorewood	IL	60404     	Chair	2013-05-30 14:47:20.307000000	False
 17032	22885	McFarland	Jim	P O Box 2501		Joliet	IL	60434     	Treasurer	2013-05-30 14:47:22.117000000	False
+43344	22885	Muentnich	George	802 Butterfield Ct		Shorewood	IL	60404     	Treasurer	2026-12-08 14:22:49.157000000	False
 35010	22889	Shaner	Maureen	42 Champlain Dr		Springfield	IL	62707     	Comptroller	2021-10-20 12:36:01.513000000	False
 35424	22889	Dodds	Shirley	1523 Colonial Dr		Godfrey	IL	62035     	Treasurer	2022-06-07 10:13:29.607000000	False
 35660	22889	Flaherty	John	1106 E Fourth St		Coal Valley	IL	61240     	Chair	2022-08-30 09:25:07.460000000	False
