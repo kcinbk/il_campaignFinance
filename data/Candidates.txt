@@ -4736,6 +4736,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18884	Chavez	Michelle	2412 S 57th Ct		Cicero	IL	60804	State Representative	Representative	24 	Cook	Democratic	False
 42354	Chavez	Renne T	4424 W Parker Ave		Chicago	IL	60639	Alderperson	Ward	Chicago 31	Cook	Republican	False
 25634	Chavez	Robert	21637 Clyde Ave		Sauk Village	IL	60411	Trustee	Village	Sauk Village	Cook		False
+54496	Chavez	Tammy M.Artemiz	4145 W. 80th Place		Chicago	IL	60652     	Alderperson	Ward	Chicago 18	Cook	Non Partisan	False
 46917	Chavez	Tom	523 S. Mitchell Ave		Elmhurst	IL	60126	Member	School	205	DuPage		False
 25417	Chavin	James	627 Drexel Ave		Glencoe	IL	60022	Member	School	35	Cook	Non Partisan	False
 45591	Chavira	Iris Y	Redaction Requested					Judge	Subcircuit Court	14	Cook	Democratic	True
@@ -10493,6 +10494,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 20898	Gonzalez	Rita	534 Valerie Lane	#6	Addison	IL	60101	Member	County Board	DuPage 1  	DuPage	Democratic	False
 27884	Gonzalez	Stella	1747 Briarheath Dr		Aurora	IL	60505	Member	School	131	Kane	Non Partisan	False
 42986	Gonzalez Rodriguez	Angee	3314 W Pierce Ave		Chicago	IL	60651	Committee Person	Ward	Chicago 26	Cook	Democratic	False
+54495	Gonzalez Rosas	Luis Miguel	2861 Arlington Ave.		Highland Park	IL	60035     	Councilman	City	Highland Park	Lake	Independent	False
 13898	Gonzalez Santiage	Leida	2634 N Fairfield		Chicago	IL	60647	Judge	Circuit Court	Cook	Cook	Democratic	False
 45940	Gonzalez, Jr	Edgar	2514 S Whipple St	Apt 2	Chicago	IL	60623	State Representative	Representative	23	Cook	Democratic	False
 19049	Gonzalez-Hatter	Sarah	607 Bellwood Ave		Bellwood	IL	60104	Trustee	Village	Bellwood	Cook		False
@@ -22579,7 +22581,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 2947	Penning	Jake	1119 Hamilton		Pekin	IL	61554	Commissioner	City	Pekin	Tazewell	Democratic	False
 53486	Pennington	Chula	93 Graymoor		Olympia Fields	IL	62704     	Trustee	Village	Olympia Fields	Cook		False
 47622	Pennington	Michelle	2318 W Medill Ave		Chicago	IL	60647	Clerk	County	Cook	Cook	Republican	False
-54188	Pennington	Michelle	2318 W. Medill Ave.		Chicago	IL	60647     	Commissioner	Water Reclamation	Cook County		Republican	False
+54188	Pennington	Michelle	2318 W. Medill Ave.		Chicago	IL	60647	Commissioner	Water Reclamation	Cook County	Cook	Republican	False
 9469	Penny	M Elizabeth	417 N Tyler Rd		St Charles	IL	60174	Alderperson	Ward	St Charles 6  	Kane		False
 6386	Penny	Mary Ellen						Trustee	Township	Rock Island	Rock Island		False
 26573	Penny	Scott	2949 N 63rd St		Fairmont City	IL	62201	State Representative	Representative	113	St Clair	Democratic	False

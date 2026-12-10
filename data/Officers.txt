@@ -10487,6 +10487,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 79307	Chavez	Lorraine	5300 W Quincy St		Chicago	IL	60644     	Chair	312-487-9274        	False
 100636	Chavez	Luz	1615 Ridgeland		Berwyn	IL	60402     	Chair	224.420.0761        	False
 100637	Chavez	Luz	1615 Ridgeland		Berwyn	IL	60402     	Treasurer	224.420.0761        	False
+100790	Chavez	Maria Artemiza	4145 W. 80th Pl.		Chicago	IL	60652-2306	Chair	312.989.8707        	False
+100791	Chavez	Maria Artemiza	4145 W. 80th Pl.		Chicago	IL	60652-2306	Treasurer	312.989.8707        	False
 38407	Chavez	Michelle	2412 S 57th Ct		Cicero	IL	60804     	Chair	708/268-6615        	False
 79757	Chavez	Renne	4424 W. Parker Ave		Chicago	IL	60639     	Chair	773-746-1864        	False
 79758	Chavez	Renne	4424 W. Parker Ave		Chicago	IL	60639     	Treasurer	773-746-1864        	False
@@ -23488,6 +23490,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 99168	Gonzalez Pineiro	Javier J.	Redaction Requested					Treasurer		True
 82280	Gonzalez Rodriguez	Angee	3314 W Pierce Ave		Chicago	IL	60651     	Chair	                    	False
 100066	Gonzalez Rodriguez	Angee	3314 W Pierce Ave		Chicago	IL	60651     	Treasurer	773.829.2192        	False
+100788	Gonzalez Rosas	Luis Miguel	2861 Arlington Ave.		Highland Park	IL	60035     	Chair	                    	False
+100789	Gonzalez Rosas	Luis Miguel	2861 Arlington Ave.		Highland Park	IL	60035     	Treasurer	                    	False
 86022	Gonzalez, Jr.	Juan	5860 W. 111th St.		Chicago	IL	60415     	Chair	                    	False
 36766	Gonzini	Robert	8501 Lisa Ln		Hickory Hills	IL	60457-1341	Chair	(708) 233-1762      	False
 2969	Gooch	William	536 S. York Rd.		Elmhurst	IL	60126     	Treasurer	                    	False
@@ -36955,7 +36959,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 2823	Lasko	Ileen	607 Wrightwood		Chicago	IL	60614     	Chair	                    	False
 26292	Lasko	Norman	205 W Randolph	#630	Chicago	IL	60603     	Treasurer	                    	False
 46162	Laskonis	Charles	6820 Mill Rd	c/o IBEW	Rockford	IL	61108     	Chair	815.398.6282        	False
-37659	Laskonis	Charles H	1815 Vernon St		Rockford	IL	61103     	Chair	815.222.8692        	False
+37659	Laskonis	Charles H	501 Indian Terrace		Rockford	IL	61103     	Chair	815.222.8692        	False
 44454	Laskonis	Charles H.	6820 Mill Rd		Rockford	IL	61108     	Chair	815.398.6282        	False
 37660	Laskonis	Laura C	1815 Vernon St		Rockford	IL	61103     	Treasurer	815.218.3073        	False
 27611	Lasky	Jeffery	1655 S Arlington Heights		Arlington Heights	Il	60005     	Treasurer	847/956-8440        	False
@@ -54525,6 +54529,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 88914	Revis	LeeAnn	17553 Roy St.		Lansing	IL	60438     	Treasurer	630-378.5482        	False
 97592	Revis	LeeAnn	17553 Roy St.		Lansing	IL	60438     	Chair	630-378.5482        	False
 85851	Revis	Mark V.	13713 S. Quail Run Dr.		Plainfield	IL	60544     	Chair	815.557.0252        	False
+100792	Revis	Mark V.	13713 S. Quail Run Dr.		Plainfield	IL	60544     	Treasurer	815.557.0252        	False
 53973	Revollo	Tomas	1639 W Balmoral Ave		Chicago	IL	60640     	Treasurer	773/216-2486        	False
 38229	Revollo	Tomas	1513 N Wood St	Apt 2	Chicago	IL	60622     	Chair	773/216-2486        	False
 86923	Revollo	Tomas.	1639 W Balmoral Ave		Chicago	IL	60640     	Chair	773/216-2486        	False
