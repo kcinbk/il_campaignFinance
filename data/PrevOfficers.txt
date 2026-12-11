@@ -17073,6 +17073,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 32436	15703	Clark	Sherri	3171 Greenhead Drive		Springfield	IL	62711     	Office Mger	2019-03-18 13:15:48.567000000	False
 32580	15703	Johnson	John	3171 Greehhead Drive		Springfield	IL	62711     	Chair	2019-06-18 11:04:45.873000000	False
 43055	15703	Brand	Tina	3171 Greenhead Drive		Springfield	IL	62711     	Office Mnger	2026-06-17 14:45:21.220000000	False
+43346	15703	Stone	Corey	3171 Greenhead Drive		Springfield	IL	62711     	Treasurer	2026-12-10 11:27:45.637000000	False
 9317	15706	Plahm	James F	6431 W Home Ave		Worth	IL	60482     	Treasurer	2002-08-19 12:03:24	False
 12407	15706	Price	Bonnie	6541 W 111th Pl		Worth	IL	60482     	Treasurer	2006-11-06 15:04:14	False
 11228	15709	Burke	Dan J	310 South Humphrey Avenue		Oak Park	IL	60302     	Treasurer	2005-02-10 13:03:18	False
@@ -24410,6 +24411,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 43205	40887	Rauschert	Matthew	468 N 180th Street		Avon	IL	61415     	Chair	2026-08-28 12:55:54.573000000	False
 43060	40914	Koppie	Tom	40W305 Navajo Ln		Huntley	IL	60142-9648	Treasurer	2026-06-22 08:47:10.670000000	False
 42668	40921	Sullivan	Nicole	26671 N. Oakdale Lane		Mundelein	IL	60060     	Treasurer	2025-12-22 08:45:09.553000000	False
+43345	40930	Bushi	Merita	4639 N Central Park Ave	#3N	Chicago	IL	60625     	Chair	2026-12-10 11:02:10.820000000	False
 43324	40940	Faivre	Steve	726 Somonauk Street		Sycamore	IL	60178     	Chair	2026-11-19 15:05:34.443000000	False
 43325	40940	Slingerland	Jack C.	499 East State Street		Sycamore	IL	60178     	Treasurer	2026-11-19 15:05:41.280000000	False
 42819	40953	Gallo	Jessica Linder	201 SW Adams St		Peoria	IL	61602     	Chair	2026-04-02 08:36:04.677000000	False
@@ -24455,3 +24457,4 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 43302	41465	Demarcko	Darlen	4247 W. Division		Chicago	IL	60651     	Chair	2026-10-23 15:43:50.277000000	False
 43340	41484	Roalson	Shelly L.	1202 Briarcrest Drive		Ottawa	IL	61350     	Treasurer	2026-12-07 09:45:28.420000000	False
 43328	41534	Zeigler	Mark	4504 Turtle Bay		Springfield	IL	62711     	Treasurer	2026-11-23 14:25:39.263000000	False
+43347	41565	Joseph	Makeda	3009 Benning Dr.		Springfield	IL	62704     	Chair	2026-12-10 12:31:00.117000000	False

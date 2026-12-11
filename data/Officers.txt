@@ -15365,6 +15365,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 24085	Desmond	Ellen Skinner	111 Hidden Valley Dr		Joplin	MO	64804     	Chair	417/781-3558        	False
 79872	Desmond	JoAnn	1681 Yale Court		Lake Forest	IL	60045     	Chair	847.710.1428        	False
 604	Desmond	Nancy	2204 S. Cottage Grove		Urbana	IL	61801     	Treasurer	                    	False
+100800	Desmond	Stephen D.	8 Black Walnut Trail		Palos Park	IL	60464     	Chair	708.227.6037        	False
+100801	Desmond	Stephen D.	8 Black Walnut Trail		Palos Park	IL	60464     	Treasurer	708.227.6037        	False
 2837	Desmond	Terry	110 E. Sycamore Street		Sycamora	IL	60178     	Chair	                    	False
 52725	Desmond	Tim	8747 S. Moody Avenue		Oak Lawn	IL	60453-1146	Chair	708-945-4094        	False
 52726	Desmond	Tim	8747 S. Moody Avenue		Oak Lawn	IL	60453-1146	Treasurer	708-945-4094        	False
@@ -21510,6 +21512,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 79786	Galbraith	Rebecca	3851 McCormick Ave		Brookfield	IL	60513     	Chair	708.205.8744        	False
 27886	Galbreath	John, DC	4803 Terrace Ln		Godfrey	IL	62035     	Treasurer	618/465-2419        	False
 39161	Galbreath	John, DC	4803 Terrace Ln		Godfrey	IL	62035     	Chair	618/465-2419        	False
+100799	Galbreth	Morgan S.	c/o  2704 Willington Dr.		Springfield	IL	62703     	Chair	                    	False
 12437	Gale	Aldeane	1502 Amber Drive		Wilmington	IL	60481     	Treasurer	                    	False
 19272	Gale	Aldeane	1502 Amber Drive		Wilmington	IL	60481     	Chair	                    	False
 25487	Gale	Don	6034 Il Hwy 1		Paris	IL	61044     	Chair	                    	False
@@ -31599,6 +31602,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 48976	Johnson	Adam	2S309 Riverside Ave		Warrenville	IL	60555     	Chair	630-450-7398        	False
 82787	Johnson	Adriane	2033 N. Milwaukee Ave. #214		Riverwoods	IL	60015     	Chair	                    	False
 40607	Johnson	Adrienne	1512 W 61st St.		Chicago	IL	60636     	Treasurer	773-304-8896        	False
+100793	Johnson	Adrienne	1841 S. Calumet Ave., #1011		Chicago	IL	60616     	Chair	                    	False
+100794	Johnson	Adrienne.	1841 S. Calumet Ave., #1011		Chicago	IL	60616     	Treasurer	                    	False
 18325	Johnson	Al	1734 W 87th St		Chicago	IL	          	Treasurer	                    	False
 4169	Johnson	Albert	990 N. Lake Shore Dr.		Chicago	IL	60610     	Chair	                    	False
 42098	Johnson	Alexis A	18161 Morris Ave		Homewood	IL	60430     	Chair	708-922-1780        	False
@@ -35771,6 +35776,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 46728	Kroh	Greg	7065 Veterans Blvd		Burr Ridge	IL	60527     	Chair	312/384-1220        	False
 5069	Krohn	Don	205 East 1st St.		Trenton	IL	62293     	Chair	                    	False
 5070	Krohn	Kristina	205 East 1st St.		Trenton	IL	62293     	Treasurer	                    	False
+100796	Krok	Maureen	509 Edgebrook Dr.		Shorewood	IL	60604     	Chair	                    	False
 47492	Krol	Jeff	8700 W Bryn Mawr	Suite 810N	Chicago	IL	60631     	Treasurer	312-933-5610        	False
 10374	Krol	Kenneth A.	186 S. Kenilworth		Elmhurst	IL	60126     	Chair	                    	False
 7676	Krol	Kenneth A.	186 S. Kenilworth		Elmhurst	IL	60126     	Treasurer	                    	False
@@ -36425,6 +36431,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 15113	Lakin	L Thomas	251 Old St		Wood River	IL	          	Chair	618/254-1127        	False
 5896	Lakin	Ronald S.	111 W. Washington	Suite 1700	Chicago	IL	60602     	Chair	                    	False
 18526	Lakin	Tracy	2533 State St		Granite City	IL	62040     	Chair	618/876-0623        	False
+100797	Lakota	Jody	6301 Sequoia Ct.		Plainfield	IL	60586     	Treasurer	                    	False
 36613	Lakshmanan	Joseph L	133 S Fourth St, Ste 306		Springfield	IL	62701-1232	Treasurer	217/492-6601        	False
 43979	Lakshmanan	Lakshmi	1507 Maple Ave	Unit 1	Evanston	IL	60201     	Treasurer	312-622-8000        	False
 85168	Laliberte Barnes	Chelsea	1252 N Arbor Ln		Palatine	IL	60067     	Chair	847.814.3988        	False
@@ -56396,6 +56403,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 43473	Rossi	Pat	4540 N Ozanam		Norridge	IL	60706     	Chair	708.456.4242        	False
 17695	Rossi	Raymond E	Redaction Requested					Chair		True
 9421	Rossi	Raymond E	Redaction Requested					Treasurer		True
+100795	Rossi	Rhiannon	2457 W. Cortland St.		Chicago	IL	60647     	Chair	815.353.9942        	False
 48636	Rossi	Robert L	18120 Martin Ave	Suite 1F	Homewood	IL	60430     	Chair	708-798-6779        	False
 48637	Rossi	Robert L	18120 Martin Ave	Suite 1F	Homewood	IL	60430     	Treasurer	708-798-6779        	False
 11450	Rossi	Ronald C.	649 - 209th Street		Dyer	IN	46311     	Chair	                    	False
@@ -69633,6 +69641,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 48300	Watson	Robert L	201 N Main St	PO Box 488	Brighton	IL	62012     	Chair	618.372.8441        	False
 15261	Watson	Robin	857 Trumbull		Chicago	IL	60612     	Chair	                    	False
 68180	Watson	Ronald	116 Ridge Ave		Evanston	IL	60202     	Treasurer	847.733.8607        	False
+100798	Watson	Ryan	3171 Greenhead Dr.		Springfield	IL	62711     	Treasurer	                    	False
 35148	Watson	Sean	210 E Greenwood		Jacksonville	IL	62650     	Chair		False
 40248	Watson	Thomas	4901 W Congress		Chicago	IL	60644     	Chair	(773)936-9944       	False
 27544	Watson	Thomas H	%Troopers Lodge #41	2651 South Fifth Street	Springfield	Il	62703     	Chair		False
