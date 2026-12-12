@@ -2672,6 +2672,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 79496	Balma	Eric	301 E Sycamore St.		Hennepin	IL	61327     	Chair	                    	False
 7776	Balmas	Ana Maria	1406 W. Superior	#2f	Chicago	IL	60622     	Treasurer	(312)230-4896       	False
 98421	Balmer	Brett	Redaction Requested					Treasurer		True
+100806	Balogh	Joe	6307 Hawthorne		Rosemont	IL	60018     	Chair	8478335318          	False
 51182	Balogh	Nancy	2521 Forest Glen Pky		Woodridge	IL	60517     	Treasurer	630.910.6613        	False
 99318	Balonek	Alicia	17010 S. Blackfoot Dr.		Lockport	IL	60441     	Treasurer	708.516.5096        	False
 99317	Balonek	James	17010 S. Blackfoot Dr.		Lockport	IL	60441     	Chair	708.473.0085        	False
@@ -37372,6 +37373,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 97960	Lee	Byron	1046 Woodbine Ave		Oak Park	IL	60302     	Treasurer	                    	False
 11373	Lee	Carol D.	105 East Lane		Lake Barrington	IL	60010     	Treasurer	                    	False
 34759	Lee	Catherine D	445 Shady Ln		Barrington	IL	60010     	Chair		False
+100802	Lee	Christen David	PO Box 21		Springfield	IL	62705-9998	Chair	217.685.1477        	False
+100803	Lee	Christen David	PO Box 21		Springfield	IL	62705-9998	Treasurer	217.685.1477        	False
 62185	Lee	Christine	318 Murray St		Savanna	IL	61074     	Treasurer	815-631-5267        	False
 42126	Lee	Craig	2730 Lorraine Circle		Geneva	IL	60134     	Chair	630/650-0918        	False
 91657	Lee	Daniel	1996 Raleigh Place		Hoffman Estates	IL	60169     	Chair	847-630-2615        	False
@@ -59649,6 +59652,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 12548	Serritelli	James	4004 N. Clarendon Avenue		Chicago	IL	60613     	Treasurer	(312)327-8455       	False
 2442	Serritelli	James T.	4004 North Claredon Ave.		Chicago	IL	60613     	Treasurer	(312)327-8455       	False
 31810	Servatius	Gregory	639 Windsor		Glenview	Il	60025     	Chair		False
+100804	Serves	Felix	100 North Michigan Ave	Suite 1104	Chicago	IL	60605     	Chair	224.432.3805        	False
+100805	Serves	Felix	100 North Michigan Ave	Suite 1104	Chicago	IL	60605     	Treasurer	224.432.3805        	False
 39811	Serviss	Jean	11600 Neenah Ave		Worth	IL	60482     	Chair	708/361-5817        	False
 53812	Serwatka	Paul	9811 Palmer Dr		Lakewood	IL	60014     	Chair	312-388-8000        	False
 53023	Serwatka	Paul	9811 Palmer Dr		Lakewood	IL	60014     	Treasurer	312.388.8000        	False
@@ -64968,6 +64973,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 27920	Takiouchi	Mas	125 S Maple		Oak Park	IL	60302     	Treasurer		False
 8684	Takish	Lorraine E.	10407 So. Avenue "h"		Chicago	IL	60617     	Treasurer	374-8181/734-5341   	False
 22765	Tako	Laslo E	827 N Oak Park Ave		Oak Park	IL	60302     	Chair	(708) 386-7849      	False
+100807	Talaber	Linda	6237 Kirschoff St.		Rosemont	Il	60018     	Treasurer	8474204850          	False
 85749	Talaga	Frank	1420 Sun Tree Court		Naperville	IL	60564     	Treasurer	312.218.3638        	False
 79750	Talaganis	Georgia	3955 W. Estes Avenue		Lincolnwood	IL	60712     	Chair	847.677.6045        	False
 19060	Talarico	Joseph C	1775 K Street, Nw		Washington	DC	20006-1598	Treasurer	202/223-3111        	False

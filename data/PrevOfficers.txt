@@ -7543,6 +7543,8 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 821	4290	Zito	Timothy	9291 W. Bryn Mawr		Rosemont	IL	60018     	Treasurer	1990-10-22 00:00:00	False
 955	4290	Syzdek	Darryl T.	9301 W. Bryn Mawr		Rosemont	IL	60018     	Treasurer	1991-01-22 00:00:00	False
 11085	4290	Adams	Steve	9291 W. Bryn Mawr		Rosemont	IL	60018     	Chair	2005-01-26 13:16:07	False
+43348	4290	Stephens	Mark R	9921 W Norwood St		Rosemont	IL	60018     	Treasurer	2026-12-11 14:14:59.790000000	False
+43349	4290	Houston	David D.	6224 Hawthorne St.		Rosemont	IL	60018     	Chair	2026-12-11 14:15:02.380000000	False
 5188	4292	Barr	Patrice	918 Vern Lane		Flossmoor	IL	60422     	Chair	1997-01-24 00:00:00	False
 5189	4292	Leck	Patricia	17511 Wright St		Lansing	IL	60438     	Treasurer	1997-01-24 00:00:00	False
 4204	4292	Becker	Sandra	25 Strauss Lane		Olympia Fields	IL	60461     	Treasurer	1995-10-11 00:00:00	False

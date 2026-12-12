@@ -293703,23 +293703,23 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4888666	6821	1007283	0	Friends of Rachelle Bauerle		2026-02-13 00:00:00	250	250	P.O. Box 16		Glen Carbon	IL	62034     	6B	Contribution			False	False	False		False
 4888667	6821	1007283	0	Croke for Illinois		2026-01-20 00:00:00	500	500	220 N Green Street		Chicago	IL	60607     	6B	Contribution			False	False	False		False
 4888668	6821	1007283	0	Teamster Local 50 DRIVE		2026-01-20 00:00:00	300	300	1609 N Illinois St		Swansea	IL	62226     	8B	Sponsorship			False	False	False		False
-4888669	40928	1007284	0	Chicago Working Families		2026-02-20 00:00:00	11000	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
-4888670	40928	1007284	0	Chicago Working Families		2026-02-25 00:00:00	11500	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
-4888671	40928	1007284	0	Chicago Working Families		2026-03-12 00:00:00	5000	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
-4888672	40928	1007284	0	Landavorde	Evelyn	2026-03-17 00:00:00	300	300	2826 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
-4888673	40928	1007284	0	Barrea	Raymond	2026-03-17 00:00:00	300	300	4041 W. Parker Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
-4888674	40928	1007284	0	Massion	Jayme	2026-03-17 00:00:00	300	300	4948 N. Kimball Ave.		Chicago	IL	60625     	8B	Election day - pollwatcher			False	False	False		False
-4888675	40928	1007284	0	Rosas	Leslie	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
-4888676	40928	1007284	0	Ugarte	Maria	2026-03-17 00:00:00	300	300	1639 N. Sawyer Ave		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
-4888677	40928	1007284	0	Rosas	Lucio	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
-4888678	40928	1007284	0	Lazer	Mara	2026-03-17 00:00:00	300	300	856 W. Agatite Ave.	Apt. 2	Chicago	IL	60640     	8B	Election day worker			False	False	False		False
-4888679	40928	1007284	0	Rodriguez	Jose	2026-03-17 00:00:00	300	300	1626 N. Lorel Ave		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
-4888680	40928	1007284	0	Hernandez	Jacinto	2026-03-17 00:00:00	300	300	2419 N. Avers Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
-4888681	40928	1007284	0	Juncal	Gilda	2026-03-17 00:00:00	300	300	7215 N. Damen Ave		Chicago	IL	60645     	8B	Election day worker			False	False	False		False
-4888682	40928	1007284	0	Armador	Cindy	2026-03-17 00:00:00	300	300	4546 N. Damen Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
-4888683	40928	1007284	0	Kabobi Grill		2026-03-17 00:00:00	200	200	3224 W. Lawrence Ave.		Chicago	IL	60625     	8B	Tip for Election Day Food			False	False	False		False
-4888684	40928	1007284	0	Todd	Levi	2026-03-17 00:00:00	300	300	1746 N. Kimball		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
-4888685	40928	1007284	0	Chicago Working Families		2026-02-23 00:00:00	15500	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4888669	40928	1007284	0	Chicago Working Families		2026-02-20 00:00:00	11000	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	True		False
+4888670	40928	1007284	0	Chicago Working Families		2026-02-25 00:00:00	11500	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	True		False
+4888671	40928	1007284	0	Chicago Working Families		2026-03-12 00:00:00	5000	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	True		False
+4888672	40928	1007284	0	Landavorde	Evelyn	2026-03-17 00:00:00	300	300	2826 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	True		False
+4888673	40928	1007284	0	Barrea	Raymond	2026-03-17 00:00:00	300	300	4041 W. Parker Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	True		False
+4888674	40928	1007284	0	Massion	Jayme	2026-03-17 00:00:00	300	300	4948 N. Kimball Ave.		Chicago	IL	60625     	8B	Election day - pollwatcher			False	False	True		False
+4888675	40928	1007284	0	Rosas	Leslie	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	True		False
+4888676	40928	1007284	0	Ugarte	Maria	2026-03-17 00:00:00	300	300	1639 N. Sawyer Ave		Chicago	IL	60647     	8B	Election day worker			False	False	True		False
+4888677	40928	1007284	0	Rosas	Lucio	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	True		False
+4888678	40928	1007284	0	Lazer	Mara	2026-03-17 00:00:00	300	300	856 W. Agatite Ave.	Apt. 2	Chicago	IL	60640     	8B	Election day worker			False	False	True		False
+4888679	40928	1007284	0	Rodriguez	Jose	2026-03-17 00:00:00	300	300	1626 N. Lorel Ave		Chicago	IL	60639     	8B	Election day worker			False	False	True		False
+4888680	40928	1007284	0	Hernandez	Jacinto	2026-03-17 00:00:00	300	300	2419 N. Avers Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	True		False
+4888681	40928	1007284	0	Juncal	Gilda	2026-03-17 00:00:00	300	300	7215 N. Damen Ave		Chicago	IL	60645     	8B	Election day worker			False	False	True		False
+4888682	40928	1007284	0	Armador	Cindy	2026-03-17 00:00:00	300	300	4546 N. Damen Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	True		False
+4888683	40928	1007284	0	Kabobi Grill		2026-03-17 00:00:00	200	200	3224 W. Lawrence Ave.		Chicago	IL	60625     	8B	Tip for Election Day Food			False	False	True		False
+4888684	40928	1007284	0	Todd	Levi	2026-03-17 00:00:00	300	300	1746 N. Kimball		Chicago	IL	60647     	8B	Election day worker			False	False	True		False
+4888685	40928	1007284	0	Chicago Working Families		2026-02-23 00:00:00	15500	43000	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	True		False
 4888686	15587	1007289	0	Griffin	Krissi	2026-01-13 00:00:00	278.64	278.64	7512 W Isham Ave		Chicago	IL	60631     	8B	Food			False	False	False		False
 4888687	40937	1007290	0	Democratic Association of Caseyville Township		2025-11-12 00:00:00	250	250	38 Pine Trail		Fairview Heights	IL	62208     	6B	Contribution			False	False	False		False
 4888688	40937	1007290	0	USPS		2025-11-19 00:00:00	268	268	105 N Main St,		Glen Carbon	IL	62034     	8B	Post office box			False	False	False		False
@@ -306118,121 +306118,121 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4901081	39414	1007990	0	Citizens for Cassidy		2026-02-11 00:00:00	500	500	PO Box 408061		Chicago	IL	60640-0001	6B	Contribution			False	False	False		False
 4901082	39414	1007990	0	Preckwinkle for President		2026-02-10 00:00:00	500	500	Ancel Glink, P.C.		Chicago	IL	60603-5202	6B				False	False	False		False
 4901083	39414	1007990	0	Eastern Illinois University Foundation		2026-02-05 00:00:00	2500	2500	860 West Lincoln Avenue		Charleston	IL	61920     	8B	Donation			False	False	False		False
-4901084	40930	1008000	0	Google GSuite		2026-02-02 00:00:00	19.8	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
-4901085	40930	1008000	0	Bonacquisti	Delaney	2026-01-09 00:00:00	480	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901086	40930	1008000	0	Bonacquisti	Delaney	2026-01-12 00:00:00	50	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901087	40930	1008000	0	Bonacquisti	Delaney	2026-01-16 00:00:00	330	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901088	40930	1008000	0	Barrios	Kenneth	2026-01-26 00:00:00	226.73	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901089	40930	1008000	0	Barrios	Kenneth	2026-01-26 00:00:00	230.36	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901090	40930	1008000	0	Bonacquisti	Delaney	2026-02-02 00:00:00	400	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901091	40930	1008000	0	Sommers & Fahrenbach		2026-02-04 00:00:00	11435.64	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
-4901092	40930	1008000	0	HOTCARDS PRINT		2026-01-16 00:00:00	87.93	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
-4901093	40930	1008000	0	Bushi	Merita	2026-01-26 00:00:00	155.5	327.61	Redaction Requested					8B	Postage			False	False	False		True
-4901094	40930	1008000	0	Costco Wholesale		2026-01-28 00:00:00	81.55	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	False		False
-4901095	40930	1008000	0	Costco Wholesale		2026-01-07 00:00:00	41.57	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	False		False
-4901096	40930	1008000	0	Bellona's Pizza		2026-01-12 00:00:00	50.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901097	40930	1008000	0	Bellona's Pizza		2026-01-20 00:00:00	83.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901098	40930	1008000	0	Bellona's Pizza		2026-01-20 00:00:00	83.92	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901099	40930	1008000	0	Bellona's Pizza		2026-01-26 00:00:00	122.79	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901100	40930	1008000	0	Guerrero	Luis	2026-01-26 00:00:00	1500	1500	4346 N Honore St		Chicago	IL	60613     	8B	Graphic design			False	False	False		False
-4901101	40930	1008000	0	Bienasz	Gabrielle	2026-01-26 00:00:00	1000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Graphic design			False	False	False		False
-4901102	40930	1008000	0	StackAdapt Inc		2026-01-16 00:00:00	5000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	False	Canada	False
-4901103	40930	1008000	0	Sommers & Fahrenbach		2026-02-25 00:00:00	11306.72	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
-4901104	40930	1008000	0	HOTCARDS PRINT		2026-02-09 00:00:00	76.69	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
-4901105	40930	1008000	0	Bellona's Pizza		2026-02-09 00:00:00	144.55	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901106	40930	1008000	0	Sommers & Fahrenbach		2026-02-13 00:00:00	11404.78	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
-4901107	40930	1008000	0	Bellona's Pizza		2026-02-17 00:00:00	157.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901108	40930	1008000	0	Bellona's Pizza		2026-02-20 00:00:00	73.67	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901109	40930	1008000	0	Bellona's Pizza		2026-02-23 00:00:00	133	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901110	40930	1008000	0	HOTCARDS PRINT		2026-02-26 00:00:00	76.72	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
-4901111	40930	1008000	0	StackAdapt Inc		2026-02-17 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	False	Canada	False
-4901112	40930	1008000	0	Google GSuite		2026-01-31 00:00:00	2110	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
-4901113	40930	1008000	0	Meta Platforms, Inc.		2026-01-31 00:00:00	2025.85	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
-4901114	40930	1008000	0	Google GSuite		2026-02-28 00:00:00	5601.55	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
-4901115	40930	1008000	0	Meta Platforms, Inc.		2026-02-28 00:00:00	6800	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
-4901116	40930	1008000	0	Google GSuite		2026-03-31 00:00:00	16751.17	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
-4901117	40930	1008000	0	Meta Platforms, Inc.		2026-03-31 00:00:00	11792.5	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
-4901118	40930	1008000	0	Movement on Montrose		2026-01-30 00:00:00	370	370	2951 W Montrose Ave		Chicago	IL	60618     	8B	Rent			False	False	False		False
-4901119	40930	1008000	0	Google GSuite		2026-02-02 00:00:00	23.42	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
-4901120	40930	1008000	0	Google GSuite		2026-03-02 00:00:00	26.4	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
-4901121	40930	1008000	0	Union Signs & Printing		2026-02-25 00:00:00	1350	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
-4901122	40930	1008000	0	Bonacquisti	Delaney	2026-02-18 00:00:00	340	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901123	40930	1008000	0	Tasnim	Jinath	2026-02-17 00:00:00	420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4901124	40930	1008000	0	Tasnim	Jinath	2026-02-17 00:00:00	200	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4901125	40930	1008000	0	Tirado	Veronica	2026-02-17 00:00:00	393.31	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
-4901126	40930	1008000	0	Forst	Elise	2026-02-09 00:00:00	1115	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901127	40930	1008000	0	Union Signs & Printing		2026-02-04 00:00:00	1587.5	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
-4901128	40930	1008000	0	THE SEXTON GROUP		2026-02-23 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	False		False
-4901129	40930	1008000	0	THE SEXTON GROUP		2026-02-12 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	False		False
-4901130	40930	1008000	0	Herrera Cardona	Jorge	2026-01-07 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901131	40930	1008000	0	Herrera Cardona	Jorge	2026-01-26 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901132	40930	1008000	0	Buttons Online - Dr. Don's Print Lab		2026-02-19 00:00:00	225.24	225.24	3906 W Morrow Drive		Glendale	AZ	85308     	8B	Button Pins			False	False	False		False
-4901133	40930	1008000	0	Herrera Cardona	Jorge	2026-02-17 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901134	40930	1008000	0	Herrera Cardona	Jorge	2026-02-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901135	40930	1008000	0	Costco Wholesale		2026-02-10 00:00:00	233.25	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Food			False	False	False		False
-4901136	40930	1008000	0	Brady	Caitlin	2026-02-12 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
-4901137	40930	1008000	0	Brady	Caitlin	2026-03-23 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
-4901138	40930	1008000	0	Bushi	Merita	2026-03-30 00:00:00	172.11	327.61	Redaction Requested					8B	Reimbursement - Food			False	False	False		True
-4901139	40930	1008000	0	Farmer	Stephanie	2026-03-24 00:00:00	407.82	407.82	4203 N Kedvale Ave		Chicago	IL	60641     	8B	Reimbursement - Printing			False	False	False		False
-4901140	40930	1008000	0	Bonacquisti	Delaney	2026-03-23 00:00:00	560	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901141	40930	1008000	0	Bienasz	Gabrielle	2026-03-23 00:00:00	2000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	False		False
-4901142	40930	1008000	0	Dussault	Christine	2026-03-23 00:00:00	388.95	388.95	4424 N Springfield Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
-4901143	40930	1008000	0	Chicago Mahogany LLC		2026-02-06 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	False		False
-4901144	40930	1008000	0	Chicago Mahogany LLC		2026-02-23 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	False		False
-4901145	40930	1008000	0	eBay Inc.		2026-02-20 00:00:00	298.44	298.44	2025 Hamilton Avenue		San Jose	CA	95125     	8B	Office supplies			False	False	False		False
-4901146	40930	1008000	0	Lazer	Mara	2026-03-20 00:00:00	640	640	856 W Agatite Ave		Chicago	IL	60640     	8B	Field Work			False	False	False		False
-4901147	40930	1008000	0	Forst	Elise	2026-03-20 00:00:00	300	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901148	40930	1008000	0	Forst	Elise	2026-03-20 00:00:00	1440	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901149	40930	1008000	0	Weinig	Adina	2026-03-19 00:00:00	437.55	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement - Postage			False	False	False		False
-4901150	40930	1008000	0	Tasnim	Jinath	2026-03-19 00:00:00	300	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4901151	40930	1008000	0	Tasnim	Jinath	2026-03-18 00:00:00	1420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4901152	40930	1008000	0	Webb	Kevin	2026-03-18 00:00:00	300	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901153	40930	1008000	0	Webb	Kevin	2026-03-18 00:00:00	560	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901154	40930	1008000	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	1500	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901155	40930	1008000	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	300	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901156	40930	1008000	0	Potbelly Catering		2026-03-18 00:00:00	408.26	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	False		False
-4901157	40930	1008000	0	Potbelly Catering		2026-03-18 00:00:00	508.3	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	False		False
-4901158	40930	1008000	0	Brick of Chicago		2026-03-16 00:00:00	400	400	Chicago		Chicago	IL	60618     	8B	Event Tour			False	False	False		False
-4901159	40930	1008000	0	Kabobi Grill		2026-03-16 00:00:00	500	500	3224 W Lawrence Ave		Chicago	IL	60625     	8B	Food			False	False	False		False
-4901160	40930	1008000	0	Brady	Caitlin	2026-03-16 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
-4901161	40930	1008000	0	Union Signs & Printing		2026-03-13 00:00:00	1500	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
-4901162	40930	1008000	0	Tirado	Veronica	2026-03-16 00:00:00	28.95	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Food			False	False	False		False
-4901163	40930	1008000	0	Bellona's Pizza		2026-03-16 00:00:00	96.74	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901164	40930	1008000	0	Bellona's Pizza		2026-03-16 00:00:00	61.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901165	40930	1008000	0	Chicago Working Families		2026-03-12 00:00:00	10000	10000	3248 W Montrose		Chicago	IL	60618     	6B	Ad book			False	False	False		False
-4901166	40930	1008000	0	Bellona's Pizza		2026-03-09 00:00:00	177.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901167	40930	1008000	0	Forst	Elise	2026-03-06 00:00:00	1820	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901168	40930	1008000	0	Union Signs & Printing		2026-03-05 00:00:00	495	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
-4901169	40930	1008000	0	Brady	Caitlin	2026-03-05 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
-4901170	40930	1008000	0	Sommers & Fahrenbach		2026-03-05 00:00:00	21598	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	False		False
-4901171	40930	1008000	0	Bellona's Pizza		2026-03-04 00:00:00	32.06	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901172	40930	1008000	0	Bonacquisti	Delaney	2026-03-03 00:00:00	160	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
-4901173	40930	1008000	0	StackAdapt Inc		2026-03-03 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Digital Advertising			False	False	False	Canada	False
-4901174	40930	1008000	0	Tasnim	Jinath	2026-03-03 00:00:00	560	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4901175	40930	1008000	0	Herrera Cardona	Jorge	2026-03-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4901176	40930	1008000	0	Bellona's Pizza		2026-03-02 00:00:00	107.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
-4901177	40930	1008000	0	Bienasz	Gabrielle	2026-03-02 00:00:00	1500	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	False		False
-4901178	40930	1008000	0	Sharp	Caroline	2026-03-17 00:00:00	300	300	1532 N Kedzie		Chicago	IL	60651     	8B	Election day worker			False	False	False		False
-4901179	40930	1008000	0	Hubert	Jakob	2026-03-17 00:00:00	300	300	3041 N Elbridge St		Chicago	IL	60618     	8B	Election day worker			False	False	False		False
-4901180	40930	1008000	0	Vazquez	Juan	2026-03-17 00:00:00	240	240	443 W. Habord Street		best effort	IL	best effor	8B	Election day worker			False	False	False		False
-4901181	40930	1008000	0	Gradilla	Jovita	2026-03-17 00:00:00	300	300	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
-4901182	40930	1008000	0	Gradilla	Julia	2026-03-17 00:00:00	160	160	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
-4901183	40930	1008000	0	Bonacquisti	Delaney	2026-03-17 00:00:00	300	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Election day worker			False	False	False		False
-4901184	40930	1008000	0	IZQ Strategies LLC		2026-03-16 00:00:00	1292.47	1292.47	2712 W. Haddon Ave		Chicago	IL	60622     	8B	Polling			False	False	False		False
-4901185	40930	1008000	0	Gutierrez	Jessica	2026-03-17 00:00:00	300	300	6816 S Karlov Ave		Chicago	IL	60629     	8B	Election day worker			False	False	False		False
-4901186	40930	1008000	0	Denez	Ricardo	2026-03-17 00:00:00	300	300	3333 Wenonah Avenue		Berwyn	IL	60402     	8B	Election day worker			False	False	False		False
-4901187	40930	1008000	0	Cruz	Jazmin	2026-03-17 00:00:00	300	300	3055 N Lockwood		Chicago	IL	60641     	8B	Election day worker			False	False	False		False
-4901188	40930	1008000	0	Hicks	Seth	2026-03-17 00:00:00	300	300	5040 N Marine Dr		Chicago	IL	60640     	8B	Election day worker			False	False	False		False
-4901189	40930	1008000	0	Puebla	Manuel	2026-03-17 00:00:00	300	300	4221 N Kedzie		Chicago	IL	60618     	8B	Election day worker			False	False	False		False
-4901190	40930	1008000	0	Hernandez	Adela	2026-03-17 00:00:00	300	300	4510 W. Wrightwood		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
-4901191	40930	1008000	0	Velazquez	Liliana	2026-03-17 00:00:00	300	300	2419 N Avers		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
-4901192	40930	1008000	0	Colon	Nick	2026-03-17 00:00:00	300	300	6900 N Wayne Ave		Chicago	IL	60613     	8B	Election day worker			False	False	False		False
-4901193	40930	1008000	0	Manon Arellano	Saul	2026-03-17 00:00:00	300	300	5815 S. Sagamon		Chicago	IL	60621     	8B	Election day worker			False	False	False		False
-4901194	40930	1008000	0	Garcia	Marbella	2026-03-17 00:00:00	300	300	243 N Wood Dale Rd		Wood Dale	IL	60191     	8B	Election day worker			False	False	False		False
-4901195	40930	1008000	0	Nunez	Edith	2026-03-17 00:00:00	300	300	4852 N Karlov		Chicago	IL	60630     	8B	Election day worker			False	False	False		False
-4901196	40930	1008000	0	Vaessen	Matthew	2026-03-19 00:00:00	1740	1740	4338 N Kimball Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4901197	40930	1008000	0	Sommers & Fahrenbach		2026-01-14 00:00:00	13027	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	False		False
-4901198	40930	1008000	0	Weinig	Adina	2026-02-19 00:00:00	182.43	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement			False	False	False		False
+4901084	40930	1008000	0	Google GSuite		2026-02-02 00:00:00	19.8	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	True		False
+4901085	40930	1008000	0	Bonacquisti	Delaney	2026-01-09 00:00:00	480	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901086	40930	1008000	0	Bonacquisti	Delaney	2026-01-12 00:00:00	50	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901087	40930	1008000	0	Bonacquisti	Delaney	2026-01-16 00:00:00	330	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901088	40930	1008000	0	Barrios	Kenneth	2026-01-26 00:00:00	226.73	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901089	40930	1008000	0	Barrios	Kenneth	2026-01-26 00:00:00	230.36	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901090	40930	1008000	0	Bonacquisti	Delaney	2026-02-02 00:00:00	400	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901091	40930	1008000	0	Sommers & Fahrenbach		2026-02-04 00:00:00	11435.64	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	True		False
+4901092	40930	1008000	0	HOTCARDS PRINT		2026-01-16 00:00:00	87.93	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	True		False
+4901093	40930	1008000	0	Bushi	Merita	2026-01-26 00:00:00	155.5	327.61	Redaction Requested					8B	Postage			False	False	True		True
+4901094	40930	1008000	0	Costco Wholesale		2026-01-28 00:00:00	81.55	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	True		False
+4901095	40930	1008000	0	Costco Wholesale		2026-01-07 00:00:00	41.57	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	True		False
+4901096	40930	1008000	0	Bellona's Pizza		2026-01-12 00:00:00	50.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901097	40930	1008000	0	Bellona's Pizza		2026-01-20 00:00:00	83.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901098	40930	1008000	0	Bellona's Pizza		2026-01-20 00:00:00	83.92	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901099	40930	1008000	0	Bellona's Pizza		2026-01-26 00:00:00	122.79	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901100	40930	1008000	0	Guerrero	Luis	2026-01-26 00:00:00	1500	1500	4346 N Honore St		Chicago	IL	60613     	8B	Graphic design			False	False	True		False
+4901101	40930	1008000	0	Bienasz	Gabrielle	2026-01-26 00:00:00	1000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Graphic design			False	False	True		False
+4901102	40930	1008000	0	StackAdapt Inc		2026-01-16 00:00:00	5000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	True	Canada	False
+4901103	40930	1008000	0	Sommers & Fahrenbach		2026-02-25 00:00:00	11306.72	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	True		False
+4901104	40930	1008000	0	HOTCARDS PRINT		2026-02-09 00:00:00	76.69	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	True		False
+4901105	40930	1008000	0	Bellona's Pizza		2026-02-09 00:00:00	144.55	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901106	40930	1008000	0	Sommers & Fahrenbach		2026-02-13 00:00:00	11404.78	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	True		False
+4901107	40930	1008000	0	Bellona's Pizza		2026-02-17 00:00:00	157.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901108	40930	1008000	0	Bellona's Pizza		2026-02-20 00:00:00	73.67	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901109	40930	1008000	0	Bellona's Pizza		2026-02-23 00:00:00	133	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901110	40930	1008000	0	HOTCARDS PRINT		2026-02-26 00:00:00	76.72	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	True		False
+4901111	40930	1008000	0	StackAdapt Inc		2026-02-17 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	True	Canada	False
+4901112	40930	1008000	0	Google GSuite		2026-01-31 00:00:00	2110	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	True		False
+4901113	40930	1008000	0	Meta Platforms, Inc.		2026-01-31 00:00:00	2025.85	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	True		False
+4901114	40930	1008000	0	Google GSuite		2026-02-28 00:00:00	5601.55	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	True		False
+4901115	40930	1008000	0	Meta Platforms, Inc.		2026-02-28 00:00:00	6800	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	True		False
+4901116	40930	1008000	0	Google GSuite		2026-03-31 00:00:00	16751.17	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	True		False
+4901117	40930	1008000	0	Meta Platforms, Inc.		2026-03-31 00:00:00	11792.5	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	True		False
+4901118	40930	1008000	0	Movement on Montrose		2026-01-30 00:00:00	370	370	2951 W Montrose Ave		Chicago	IL	60618     	8B	Rent			False	False	True		False
+4901119	40930	1008000	0	Google GSuite		2026-02-02 00:00:00	23.42	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	True		False
+4901120	40930	1008000	0	Google GSuite		2026-03-02 00:00:00	26.4	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	True		False
+4901121	40930	1008000	0	Union Signs & Printing		2026-02-25 00:00:00	1350	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	True		False
+4901122	40930	1008000	0	Bonacquisti	Delaney	2026-02-18 00:00:00	340	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901123	40930	1008000	0	Tasnim	Jinath	2026-02-17 00:00:00	420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4901124	40930	1008000	0	Tasnim	Jinath	2026-02-17 00:00:00	200	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4901125	40930	1008000	0	Tirado	Veronica	2026-02-17 00:00:00	393.31	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	True		False
+4901126	40930	1008000	0	Forst	Elise	2026-02-09 00:00:00	1115	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901127	40930	1008000	0	Union Signs & Printing		2026-02-04 00:00:00	1587.5	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	True		False
+4901128	40930	1008000	0	THE SEXTON GROUP		2026-02-23 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	True		False
+4901129	40930	1008000	0	THE SEXTON GROUP		2026-02-12 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	True		False
+4901130	40930	1008000	0	Herrera Cardona	Jorge	2026-01-07 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901131	40930	1008000	0	Herrera Cardona	Jorge	2026-01-26 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901132	40930	1008000	0	Buttons Online - Dr. Don's Print Lab		2026-02-19 00:00:00	225.24	225.24	3906 W Morrow Drive		Glendale	AZ	85308     	8B	Button Pins			False	False	True		False
+4901133	40930	1008000	0	Herrera Cardona	Jorge	2026-02-17 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901134	40930	1008000	0	Herrera Cardona	Jorge	2026-02-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901135	40930	1008000	0	Costco Wholesale		2026-02-10 00:00:00	233.25	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Food			False	False	True		False
+4901136	40930	1008000	0	Brady	Caitlin	2026-02-12 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	True		False
+4901137	40930	1008000	0	Brady	Caitlin	2026-03-23 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	True		False
+4901138	40930	1008000	0	Bushi	Merita	2026-03-30 00:00:00	172.11	327.61	Redaction Requested					8B	Reimbursement - Food			False	False	True		True
+4901139	40930	1008000	0	Farmer	Stephanie	2026-03-24 00:00:00	407.82	407.82	4203 N Kedvale Ave		Chicago	IL	60641     	8B	Reimbursement - Printing			False	False	True		False
+4901140	40930	1008000	0	Bonacquisti	Delaney	2026-03-23 00:00:00	560	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901141	40930	1008000	0	Bienasz	Gabrielle	2026-03-23 00:00:00	2000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	True		False
+4901142	40930	1008000	0	Dussault	Christine	2026-03-23 00:00:00	388.95	388.95	4424 N Springfield Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	True		False
+4901143	40930	1008000	0	Chicago Mahogany LLC		2026-02-06 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	True		False
+4901144	40930	1008000	0	Chicago Mahogany LLC		2026-02-23 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	True		False
+4901145	40930	1008000	0	eBay Inc.		2026-02-20 00:00:00	298.44	298.44	2025 Hamilton Avenue		San Jose	CA	95125     	8B	Office supplies			False	False	True		False
+4901146	40930	1008000	0	Lazer	Mara	2026-03-20 00:00:00	640	640	856 W Agatite Ave		Chicago	IL	60640     	8B	Field Work			False	False	True		False
+4901147	40930	1008000	0	Forst	Elise	2026-03-20 00:00:00	300	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901148	40930	1008000	0	Forst	Elise	2026-03-20 00:00:00	1440	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901149	40930	1008000	0	Weinig	Adina	2026-03-19 00:00:00	437.55	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement - Postage			False	False	True		False
+4901150	40930	1008000	0	Tasnim	Jinath	2026-03-19 00:00:00	300	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4901151	40930	1008000	0	Tasnim	Jinath	2026-03-18 00:00:00	1420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4901152	40930	1008000	0	Webb	Kevin	2026-03-18 00:00:00	300	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901153	40930	1008000	0	Webb	Kevin	2026-03-18 00:00:00	560	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901154	40930	1008000	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	1500	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901155	40930	1008000	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	300	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901156	40930	1008000	0	Potbelly Catering		2026-03-18 00:00:00	408.26	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	True		False
+4901157	40930	1008000	0	Potbelly Catering		2026-03-18 00:00:00	508.3	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	True		False
+4901158	40930	1008000	0	Brick of Chicago		2026-03-16 00:00:00	400	400	Chicago		Chicago	IL	60618     	8B	Event Tour			False	False	True		False
+4901159	40930	1008000	0	Kabobi Grill		2026-03-16 00:00:00	500	500	3224 W Lawrence Ave		Chicago	IL	60625     	8B	Food			False	False	True		False
+4901160	40930	1008000	0	Brady	Caitlin	2026-03-16 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	True		False
+4901161	40930	1008000	0	Union Signs & Printing		2026-03-13 00:00:00	1500	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	True		False
+4901162	40930	1008000	0	Tirado	Veronica	2026-03-16 00:00:00	28.95	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Food			False	False	True		False
+4901163	40930	1008000	0	Bellona's Pizza		2026-03-16 00:00:00	96.74	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901164	40930	1008000	0	Bellona's Pizza		2026-03-16 00:00:00	61.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901165	40930	1008000	0	Chicago Working Families		2026-03-12 00:00:00	10000	10000	3248 W Montrose		Chicago	IL	60618     	6B	Ad book			False	False	True		False
+4901166	40930	1008000	0	Bellona's Pizza		2026-03-09 00:00:00	177.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901167	40930	1008000	0	Forst	Elise	2026-03-06 00:00:00	1820	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901168	40930	1008000	0	Union Signs & Printing		2026-03-05 00:00:00	495	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	True		False
+4901169	40930	1008000	0	Brady	Caitlin	2026-03-05 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	True		False
+4901170	40930	1008000	0	Sommers & Fahrenbach		2026-03-05 00:00:00	21598	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	True		False
+4901171	40930	1008000	0	Bellona's Pizza		2026-03-04 00:00:00	32.06	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901172	40930	1008000	0	Bonacquisti	Delaney	2026-03-03 00:00:00	160	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	True		False
+4901173	40930	1008000	0	StackAdapt Inc		2026-03-03 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Digital Advertising			False	False	True	Canada	False
+4901174	40930	1008000	0	Tasnim	Jinath	2026-03-03 00:00:00	560	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4901175	40930	1008000	0	Herrera Cardona	Jorge	2026-03-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4901176	40930	1008000	0	Bellona's Pizza		2026-03-02 00:00:00	107.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	True		False
+4901177	40930	1008000	0	Bienasz	Gabrielle	2026-03-02 00:00:00	1500	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	True		False
+4901178	40930	1008000	0	Sharp	Caroline	2026-03-17 00:00:00	300	300	1532 N Kedzie		Chicago	IL	60651     	8B	Election day worker			False	False	True		False
+4901179	40930	1008000	0	Hubert	Jakob	2026-03-17 00:00:00	300	300	3041 N Elbridge St		Chicago	IL	60618     	8B	Election day worker			False	False	True		False
+4901180	40930	1008000	0	Vazquez	Juan	2026-03-17 00:00:00	240	240	443 W. Habord Street		best effort	IL	best effor	8B	Election day worker			False	False	True		False
+4901181	40930	1008000	0	Gradilla	Jovita	2026-03-17 00:00:00	300	300	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	True		False
+4901182	40930	1008000	0	Gradilla	Julia	2026-03-17 00:00:00	160	160	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	True		False
+4901183	40930	1008000	0	Bonacquisti	Delaney	2026-03-17 00:00:00	300	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Election day worker			False	False	True		False
+4901184	40930	1008000	0	IZQ Strategies LLC		2026-03-16 00:00:00	1292.47	1292.47	2712 W. Haddon Ave		Chicago	IL	60622     	8B	Polling			False	False	True		False
+4901185	40930	1008000	0	Gutierrez	Jessica	2026-03-17 00:00:00	300	300	6816 S Karlov Ave		Chicago	IL	60629     	8B	Election day worker			False	False	True		False
+4901186	40930	1008000	0	Denez	Ricardo	2026-03-17 00:00:00	300	300	3333 Wenonah Avenue		Berwyn	IL	60402     	8B	Election day worker			False	False	True		False
+4901187	40930	1008000	0	Cruz	Jazmin	2026-03-17 00:00:00	300	300	3055 N Lockwood		Chicago	IL	60641     	8B	Election day worker			False	False	True		False
+4901188	40930	1008000	0	Hicks	Seth	2026-03-17 00:00:00	300	300	5040 N Marine Dr		Chicago	IL	60640     	8B	Election day worker			False	False	True		False
+4901189	40930	1008000	0	Puebla	Manuel	2026-03-17 00:00:00	300	300	4221 N Kedzie		Chicago	IL	60618     	8B	Election day worker			False	False	True		False
+4901190	40930	1008000	0	Hernandez	Adela	2026-03-17 00:00:00	300	300	4510 W. Wrightwood		Chicago	IL	60639     	8B	Election day worker			False	False	True		False
+4901191	40930	1008000	0	Velazquez	Liliana	2026-03-17 00:00:00	300	300	2419 N Avers		Chicago	IL	60647     	8B	Election day worker			False	False	True		False
+4901192	40930	1008000	0	Colon	Nick	2026-03-17 00:00:00	300	300	6900 N Wayne Ave		Chicago	IL	60613     	8B	Election day worker			False	False	True		False
+4901193	40930	1008000	0	Manon Arellano	Saul	2026-03-17 00:00:00	300	300	5815 S. Sagamon		Chicago	IL	60621     	8B	Election day worker			False	False	True		False
+4901194	40930	1008000	0	Garcia	Marbella	2026-03-17 00:00:00	300	300	243 N Wood Dale Rd		Wood Dale	IL	60191     	8B	Election day worker			False	False	True		False
+4901195	40930	1008000	0	Nunez	Edith	2026-03-17 00:00:00	300	300	4852 N Karlov		Chicago	IL	60630     	8B	Election day worker			False	False	True		False
+4901196	40930	1008000	0	Vaessen	Matthew	2026-03-19 00:00:00	1740	1740	4338 N Kimball Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4901197	40930	1008000	0	Sommers & Fahrenbach		2026-01-14 00:00:00	13027	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	True		False
+4901198	40930	1008000	0	Weinig	Adina	2026-02-19 00:00:00	182.43	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement			False	False	True		False
 4901199	39283	1008008	0	Cash		2026-03-31 00:00:00	441.47	1540.66	1400 Patriot Blvd	900	Glenview	IL	60025     	8B	Supplies			False	False	False		False
 4901200	39283	1008008	0	Cash		2026-03-31 00:00:00	1022.65	1540.66	1400 Patriot Blvd	900	Glenview	IL	60025     	8B	Printing			False	False	False		False
 4901201	39283	1008008	0	Cash		2026-03-31 00:00:00	76.54	1540.66	1400 Patriot Blvd	900	Glenview	IL	60025     	8B	Transportation			False	False	False		False
@@ -316771,7 +316771,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4911804	37056	1013169	0	Donahue Advertising		2026-04-01 00:00:00	1877.5	1877.5	11205 Helber Rd		Logan	OH	43138     	8B	Yard signs			False	False	False		False
 4911805	37056	1013169	0	Customforme		2026-04-16 00:00:00	351.96	351.96	6500 N Lamar Blvd	Unit 3	Austin	TX	78752     	8B	Equipment - purchase			False	False	False		False
 4911806	37056	1013169	0	Amazon Marketplace-Nemgone Store		2026-06-14 00:00:00	274.95	274.95	440 Terry Ave North		Seattle	WA	98109     	8B	Signs			False	False	False		False
-4911807	37214	1013170	0	IMPRINT.COM		2026-06-27 00:00:00	312.77	312.77	14550 BEECHNUT ST		HOUSTON	TX	77083     	8B	Promotional items			False	False	False		False
+4911807	37214	1013170	0	IMPRINT.COM		2026-06-27 00:00:00	312.77	312.77	14550 BEECHNUT ST		HOUSTON	TX	77083     	8B	Promotional items			False	False	True		False
 4911808	37249	1013171	0	Illinois State Democratic Fund		2026-06-25 00:00:00	500	500	6939 W. North Avenue		Oak Park	IL	60302     	6B	Contribution			False	False	False		False
 4911809	37249	1013171	0	Friends of Elgie Sims		2026-06-25 00:00:00	500	500	8142A S. Prairie Park Place		Chicago	IL	60619     	6B	Contribution			False	False	False		False
 4911810	37249	1013171	0	Raoul for Illinois		2026-06-09 00:00:00	500	500	P.O. Box 10600		Chicago	IL	60610     	6B	Contribution			False	False	False		False
@@ -321465,21 +321465,21 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4916498	40797	1014079	0	Democratic Party of Illinois - Federal		2025-08-25 00:00:00	257.25	557.25	PO Box 10692		Chicago	IL	60610     	6B	Ticket			False	False	False		False
 4916499	40797	1014079	0	Forest Printing Company		2025-08-11 00:00:00	83.16	191.73	7214 West Madison St		Forest Park	IL	60130     	8B	Petition Prints			False	False	False		False
 4916500	40797	1014079	0	Forest Printing Company		2025-08-12 00:00:00	108.57	191.73	7214 West Madison St		Forest Park	IL	60130     	8B	Petition Prints			False	False	False		False
-4916501	40930	1014080	0	Bienasz	Gabrielle	2026-04-27 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
-4916502	40930	1014080	0	Bienasz	Gabrielle	2026-04-28 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
-4916503	40930	1014080	0	People for Rossana		2026-04-09 00:00:00	23000	23000	3248 W Montrose		Chicago	IL	60618     	6B	Reimbursement			False	False	False		False
-4916504	40930	1014080	0	Workfriends LLC		2026-04-24 00:00:00	5000	5000	4946 1/2 W Berteau Ave		Chicago	IL	60641     	8B	Media - production			False	False	False		False
-4916505	40930	1014080	0	Pineiro	Javier	2026-06-12 00:00:00	160	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	False		False
-4916506	40930	1014080	0	Pineiro	Javier	2026-06-12 00:00:00	57.56	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	False		False
-4916507	40930	1014080	0	Rossi	Rhiannon	2026-04-29 00:00:00	1200	1200	2457 West Cortland Street		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
-4916508	40930	1014080	0	Tasnim	Jinath	2026-04-28 00:00:00	500	500	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
-4916509	40930	1014080	0	Forst	Elise	2026-04-28 00:00:00	500	500	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
-4916510	40930	1014080	0	Herrera Cardona	Jorge	2026-04-25 00:00:00	500	500	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
-4916511	40930	1014080	0	Brady	Caitlin	2026-05-04 00:00:00	1300	1300	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
-4916512	40930	1014080	0	PNC Bank		2026-04-01 00:00:00	110	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	False		False
-4916513	40930	1014080	0	PNC Bank		2026-05-01 00:00:00	125	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	False		False
-4916514	40930	1014080	0	Changemakers Digital LLC		2026-04-28 00:00:00	5000	5000	2637 N Kimball Ave		Chicago	IL	60647     	8B	Digital Advertising			False	False	False		False
-4916515	40930	1014080	0	Tricia Puskar Consulting LLC		2026-04-30 00:00:00	3228.75	3228.75	1237 N Maplewood Ave		Chicago	IL	60622     	8B	Fund raising - outreach			False	False	False		False
+4916501	40930	1014080	0	Bienasz	Gabrielle	2026-04-27 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	True		False
+4916502	40930	1014080	0	Bienasz	Gabrielle	2026-04-28 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	True		False
+4916503	40930	1014080	0	People for Rossana		2026-04-09 00:00:00	23000	23000	3248 W Montrose		Chicago	IL	60618     	6B	Reimbursement			False	False	True		False
+4916504	40930	1014080	0	Workfriends LLC		2026-04-24 00:00:00	5000	5000	4946 1/2 W Berteau Ave		Chicago	IL	60641     	8B	Media - production			False	False	True		False
+4916505	40930	1014080	0	Pineiro	Javier	2026-06-12 00:00:00	160	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	True		False
+4916506	40930	1014080	0	Pineiro	Javier	2026-06-12 00:00:00	57.56	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	True		False
+4916507	40930	1014080	0	Rossi	Rhiannon	2026-04-29 00:00:00	1200	1200	2457 West Cortland Street		Chicago	IL	60647     	8B	Campaign Work			False	False	True		False
+4916508	40930	1014080	0	Tasnim	Jinath	2026-04-28 00:00:00	500	500	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	True		False
+4916509	40930	1014080	0	Forst	Elise	2026-04-28 00:00:00	500	500	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	True		False
+4916510	40930	1014080	0	Herrera Cardona	Jorge	2026-04-25 00:00:00	500	500	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	True		False
+4916511	40930	1014080	0	Brady	Caitlin	2026-05-04 00:00:00	1300	1300	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	True		False
+4916512	40930	1014080	0	PNC Bank		2026-04-01 00:00:00	110	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	True		False
+4916513	40930	1014080	0	PNC Bank		2026-05-01 00:00:00	125	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	True		False
+4916514	40930	1014080	0	Changemakers Digital LLC		2026-04-28 00:00:00	5000	5000	2637 N Kimball Ave		Chicago	IL	60647     	8B	Digital Advertising			False	False	True		False
+4916515	40930	1014080	0	Tricia Puskar Consulting LLC		2026-04-30 00:00:00	3228.75	3228.75	1237 N Maplewood Ave		Chicago	IL	60622     	8B	Fund raising - outreach			False	False	True		False
 4916516	18464	1014082	0	SAM'S CLUB		2026-04-22 00:00:00	668.29	668.29	2300 WHITE OAKS DRIVE		SPRINGFIELD	IL	62704     	8B	Fund raising - food			False	False	False	USA	False
 4916517	18464	1014082	0	JACKSONVILLE NEWSPAPERS, INC.		2026-04-10 00:00:00	318	318	WEST STATE STREET		JACKSONVILLE	IL	62650     	8B	Advertising - newspaper			False	False	False		False
 4916518	18464	1014082	0	ROUTT CATHOLIC HIGH SCHOOL/OUR SAVIOUR SCHOOL		2026-06-16 00:00:00	250	250	500 EAST COLLEGE		JACKSONVILLE	IL	62650     	8B	Sponsorship			False	False	False	USA	False
@@ -324652,12 +324652,12 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4919685	34409	1014576	0	Fireside Restaurant & Lounge		2026-06-08 00:00:00	1499.64	1599.64	5739 N Ravenswood Ave		Chicago	IL	60660     	8B	Fundraiser			False	False	False		False
 4919686	34409	1014576	0	Fireside Restaurant & Lounge		2026-04-17 00:00:00	100	1599.64	5739 N Ravenswood Ave		Chicago	IL	60660     	8B	Fundraising Event			False	False	False		False
 4919687	34409	1014576	0	Nothing Bundt Cake Chicago		2026-06-02 00:00:00	185.35	185.35	4918 North Clark Street		Chicago	IL	60640     	8B	Fundraising Food			False	False	False		False
-4919688	40928	1014578	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
-4919689	40928	1014578	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
-4919690	40928	1014578	0	Todd	Levi	2026-04-29 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
-4919691	40928	1014578	0	Todd	Levi	2026-05-01 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
-4919692	40928	1014578	0	Todd	Levi	2026-05-11 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
-4919693	40928	1014578	0	J. M. Carr & Associates, Inc.		2026-04-24 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	False		False
+4919688	40928	1014578	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	True		False
+4919689	40928	1014578	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	True		False
+4919690	40928	1014578	0	Todd	Levi	2026-04-29 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	True		False
+4919691	40928	1014578	0	Todd	Levi	2026-05-01 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	True		False
+4919692	40928	1014578	0	Todd	Levi	2026-05-11 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	True		False
+4919693	40928	1014578	0	J. M. Carr & Associates, Inc.		2026-04-24 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	True		False
 4919694	41080	1014581	0	ActBlue		2026-02-08 00:00:00	138.61	169.25	P.O. Box 962017		Boston	MA	02196     	8B	Service fee for donation site			False	False	False		False
 4919695	41080	1014581	0	ActBlue		2026-03-08 00:00:00	27.14	169.25	P.O. Box 962017		Boston	MA	02196     	8B	Service fee for donation site			False	False	False		False
 4919696	41080	1014581	0	ActBlue		2026-03-25 00:00:00	3.5	169.25	P.O. Box 962017		Boston	MA	02196     	8B	Service fee for donation site			False	False	False		False
@@ -351392,9 +351392,9 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4946425	39398	1022390	0	Will & Grundy Building Trades & Council		2026-08-11 00:00:00	200	200	2082 Oak Leaf Street		Joliet	IL	60436     	8B	Ticket			False	False	False		False
 4946426	39398	1022390	0	Chris Brown Campaign Committee		2026-08-13 00:00:00	200	200	2537 Creekside Lane		Morris	IL	60450-8478	6B	Contribution			False	False	False		False
 4946427	39398	1022390	0	International Union of Operating Engineers Local 150 StateCounty&Local		2026-08-18 00:00:00	235	235	6200 Joliet Road		Countryside	IL	60525-3957	8B	Donation			False	False	False		False
-4946428	37214	1022391	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	False		False
-4946429	37214	1022391	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	False		False
-4946430	37214	1022391	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	False		False
+4946428	37214	1022391	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	True		False
+4946429	37214	1022391	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	True		False
+4946430	37214	1022391	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	True		False
 4946431	34555	1022393	0	Union Signs & Printing		2026-07-17 00:00:00	522	522	120 Fir St.		New Lenox	IL	60451     	8B	Printing			False	False	False		False
 4946432	34555	1022393	0	Union Signs  & Printing		2026-09-08 00:00:00	360	360	PO BOX 263		New Lenox	IL	60451     	8B	Yard signs			False	False	False		False
 4946433	1164	1022397	0	Citizens to Elect Steven Reick		2026-08-17 00:00:00	500	500	PO Box 27		Harvard	IL	60033     	6B	Contribution			False	False	False		False
@@ -358769,7 +358769,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4953802	36915	1024535	0	Elk Grove Township Democrats		2026-09-14 00:00:00	250	250	5105 Tollview Dr.	Ste. 160	Elk Grove Village	IL	60008     	6B	Contribution			False	False	False		False
 4953803	40501	1024536	0	Williams Jr	Roy	2026-08-24 00:00:00	250	250	2649 E. Lawrence		Springfield	IL	62703     	8B	Bookeeping			False	False	False		False
 4953804	40501	1024536	0	Lee	Tierra	2026-08-31 00:00:00	1000	1000	2505 Stokebridge		Springfield	IL	62702     	8B	Donation			False	False	False		False
-4953805	40928	1024539	0	J. M. Carr & Associates, Inc.		2026-07-27 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	False		False
+4953805	40928	1024539	0	J. M. Carr & Associates, Inc.		2026-07-27 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	True		False
 4953806	419	1024541	0	Eventbrite		2026-09-30 00:00:00	680.29	680.29	95 3rd St	Fl 2	San Francisco	CA	94103-3103	8B	Credit card and platform fees			False	False	False		False
 4953807	419	1024541	0	Foley	Claire	2026-09-25 00:00:00	482.21	1075.09	1230 N Greenview Ave	Apt 3F	Chicago	IL	60642-3353	8B	Staff time for voter outreach			False	False	False		False
 4953808	419	1024541	0	Foley	Claire	2026-09-30 00:00:00	592.88	1075.09	1230 N Greenview Ave	Apt 3F	Chicago	IL	60642-3353	8B	Staff time for voter outreach			False	False	False		False
@@ -367154,23 +367154,23 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4962187	24638	1025704	0	Bremen Township Regular Democratic Organization		2026-07-02 00:00:00	300	300	3321 Tulip Drive		Hazel Crest	IL	60429     	8B	Donation			False	False	False		False
 4962188	24638	1025704	0	Alsberry	Vernard	2026-07-06 00:00:00	3500	4500	3321 Tulip Drive		Hazel Crest	IL	60429     	8B	Principal payment, Alsberry			False	False	False		False
 4962189	24638	1025704	0	Alsberry	Vernard	2026-07-06 00:00:00	1000	4500	3321 Tulip Drive		Hazel Crest	IL	60429     	8B	Principal payment, Alsberry			False	False	False		False
-4962190	39914	1025706	0	Discount Printers LLC.		2026-09-07 00:00:00	1625	1625	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Signs			False	False	False		False
-4962191	39914	1025706	0	One Hour Tees		2026-07-28 00:00:00	35.26	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
-4962192	39914	1025706	0	One Hour Tees		2026-07-30 00:00:00	6.58	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
-4962193	39914	1025706	0	One Hour Tees		2026-08-06 00:00:00	28.61	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
-4962194	39914	1025706	0	One Hour Tees		2026-09-02 00:00:00	113.72	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
-4962195	39914	1025706	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	1000	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Event ticket - campaigning/fundraising			False	False	False		False
-4962196	39914	1025706	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	30	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Payment processing fees			False	False	False		False
-4962197	39914	1025706	0	Kaiser Tiger		2026-08-12 00:00:00	1331.8	1331.8	1415 W Randolph St		Chicago	IL	60607     	8B	Fund raising event			False	False	False		False
-4962198	39914	1025706	0	Wix		2026-07-08 00:00:00	12.9	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
-4962199	39914	1025706	0	Wix		2026-07-08 00:00:00	174	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
-4962200	39914	1025706	0	Wix		2026-07-15 00:00:00	15	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
-4962201	39914	1025706	0	OfficeMax		2026-07-31 00:00:00	21.59	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Name badge			False	False	False		False
-4962202	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	0.7	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
-4962203	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	13.25	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
-4962204	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	26.14	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
-4962205	39914	1025706	0	OfficeMax		2026-09-14 00:00:00	104.78	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
-4962206	39914	1025706	0	Inn at 835		2026-08-03 00:00:00	159.52	159.52	835 S 2nd Street		Springfield	IL	62704     	8B	Lodging - candidate			False	False	False		False
+4962190	39914	1025706	0	Discount Printers LLC.		2026-09-07 00:00:00	1625	1625	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Signs			False	False	True		False
+4962191	39914	1025706	0	One Hour Tees		2026-07-28 00:00:00	35.26	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	True		False
+4962192	39914	1025706	0	One Hour Tees		2026-07-30 00:00:00	6.58	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	True		False
+4962193	39914	1025706	0	One Hour Tees		2026-08-06 00:00:00	28.61	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	True		False
+4962194	39914	1025706	0	One Hour Tees		2026-09-02 00:00:00	113.72	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	True		False
+4962195	39914	1025706	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	1000	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Event ticket - campaigning/fundraising			False	False	True		False
+4962196	39914	1025706	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	30	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Payment processing fees			False	False	True		False
+4962197	39914	1025706	0	Kaiser Tiger		2026-08-12 00:00:00	1331.8	1331.8	1415 W Randolph St		Chicago	IL	60607     	8B	Fund raising event			False	False	True		False
+4962198	39914	1025706	0	Wix		2026-07-08 00:00:00	12.9	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	True		False
+4962199	39914	1025706	0	Wix		2026-07-08 00:00:00	174	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	True		False
+4962200	39914	1025706	0	Wix		2026-07-15 00:00:00	15	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	True		False
+4962201	39914	1025706	0	OfficeMax		2026-07-31 00:00:00	21.59	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Name badge			False	False	True		False
+4962202	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	0.7	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	True		False
+4962203	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	13.25	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	True		False
+4962204	39914	1025706	0	OfficeMax		2026-08-07 00:00:00	26.14	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	True		False
+4962205	39914	1025706	0	OfficeMax		2026-09-14 00:00:00	104.78	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	True		False
+4962206	39914	1025706	0	Inn at 835		2026-08-03 00:00:00	159.52	159.52	835 S 2nd Street		Springfield	IL	62704     	8B	Lodging - candidate			False	False	True		False
 4962207	34545	1025707	0	Tina Tyson-Dunne for Forest Preserve		2026-08-20 00:00:00	1000	1000	7 S Lewis Ave		Lombard	IL	60148     	6B	portion of fundraiser			False	False	False		False
 4962208	34545	1025707	0	Wayne Township Democratic Party		2026-08-02 00:00:00	250	250	PO Box 8174		Bartlett	IL	60103     	6B	Fundraiser			False	False	False		False
 4962209	34545	1025707	0	Advance Offset Printing		2026-07-27 00:00:00	2000	6301	710 E. Ogden Ave, Suite 340		Naperville	IL	60563     	8B	Printing			False	False	False		False
@@ -400614,3 +400614,255 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4995656	37279	1030993	0	Allegra Printing		2026-09-21 00:00:00	197.24	197.24	1107 N 8th St		Pekin	IL	61554     	8B	Reimburse Mary Shoop - card printing for Friendship parade			False	False	False		False
 4995657	37385	1031003	0	Sinalite		2026-09-25 00:00:00	427.92	427.92	335 Steelcase Road	East	East Markham	ZZ	L3R 1G3   	8B	Yard signs			False	False	False	Canada	False
 4995658	40562	1031028	0	Haque III Legal Practice, LLC		2026-06-13 00:00:00	1880	1880	205 N. Michigan Ave	Ste 810	Chicago	IL	60601     	8B	Legal fees			False	False	False		False
+4995659	39914	1031082	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	1000	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Event ticket - campaigning/fundraising			False	False	False		False
+4995660	39914	1031082	0	Neighborhood Building Owners Alliance		2026-07-23 00:00:00	30	1030	PMB 122 Suite D.	1751 W Howard Street	Chicago	IL	60626     	8B	Payment processing fees			False	False	False		False
+4995661	39914	1031082	0	Kaiser Tiger		2026-08-12 00:00:00	1331.8	1331.8	1415 W Randolph St		Chicago	IL	60607     	8B	Fund raising event			False	False	False		False
+4995662	39914	1031082	0	Wix		2026-07-08 00:00:00	12.9	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
+4995663	39914	1031082	0	Wix		2026-07-08 00:00:00	174	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
+4995664	39914	1031082	0	Wix		2026-07-15 00:00:00	15	201.9	100 Gansevoort St., New York		New York	NY	10014     	8B	Website			False	False	False		False
+4995665	39914	1031082	0	OfficeMax		2026-07-31 00:00:00	21.59	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Name badge			False	False	False		False
+4995666	39914	1031082	0	OfficeMax		2026-08-07 00:00:00	0.7	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
+4995667	39914	1031082	0	OfficeMax		2026-08-07 00:00:00	13.25	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
+4995668	39914	1031082	0	OfficeMax		2026-08-07 00:00:00	26.14	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
+4995669	39914	1031082	0	OfficeMax		2026-09-14 00:00:00	104.78	166.46	1829 W Fullerton Ave		Chicago	IL	773 665 20	8B	Printing			False	False	False		False
+4995670	39914	1031082	0	Inn at 835		2026-08-03 00:00:00	159.52	159.52	835 S 2nd Street		Springfield	IL	62704     	8B	Lodging - candidate			False	False	False		False
+4995671	39914	1031082	0	Discount Printers LLC.		2026-09-07 00:00:00	1625	1625	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Signs			False	False	False		False
+4995672	39914	1031082	0	One Hour Tees		2026-07-28 00:00:00	35.26	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
+4995673	39914	1031082	0	One Hour Tees		2026-07-30 00:00:00	6.58	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
+4995674	39914	1031082	0	One Hour Tees		2026-08-06 00:00:00	28.61	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
+4995675	39914	1031082	0	One Hour Tees		2026-09-02 00:00:00	113.72	184.17	2348 N Damen Ave		Chicago	IL	60647     	8B	T-Shirts			False	False	False		False
+4995676	39914	1031083	0	Pennington	Michelle	2026-12-09 00:00:00	652.7	652.7	2318 W Medill Ave		Chicago	IL	60647     	8B	Principal payment, Pennington			False	False	False		False
+4995677	39914	1031083	0	Discount Printers LLC.		2026-10-13 00:00:00	289	4672	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Printing			False	False	False		False
+4995678	39914	1031083	0	Discount Printers LLC.		2026-10-13 00:00:00	289	4672	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Printing			False	False	False		False
+4995679	39914	1031083	0	Discount Printers LLC.		2026-10-08 00:00:00	2394	4672	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Yard signs			False	False	False		False
+4995680	39914	1031083	0	Discount Printers LLC.		2026-10-21 00:00:00	1700	4672	4444 W Chicago Ave	Chicago	IL	IL	60651     	8B	Banners			False	False	False		False
+4995681	39914	1031083	0	Fine	Callie	2026-10-15 00:00:00	500	1000	3400 W Stonegate Blvd Apt #913		Arlington Heights	IL	60005     	8B	Public Relations			False	False	False		False
+4995682	39914	1031083	0	Fine	Callie	2026-10-22 00:00:00	500	1000	3400 W Stonegate Blvd Apt #913		Arlington Heights	IL	60005     	8B	Public Relations			False	False	False		False
+4995683	39914	1031083	0	Polish American Congress-Illinois Division		2026-10-19 00:00:00	200	200	6021 W. Belmont Ave.		Chicago	IL	60634     	8B	Advertising			False	False	False		False
+4995684	39914	1031083	0	Google Ads		2026-10-26 00:00:00	10	393.52	1600 Amphitheatre Parkway		Mountainview	CA	94043     	8B	Advertising			False	False	False		False
+4995685	39914	1031083	0	Google Ads		2026-10-26 00:00:00	50	393.52	1600 Amphitheatre Parkway		Mountainview	CA	94043     	8B	Advertising			False	False	False		False
+4995686	39914	1031083	0	Google Ads		2026-10-28 00:00:00	100	393.52	1600 Amphitheatre Parkway		Mountainview	CA	94043     	8B	Advertising			False	False	False		False
+4995687	39914	1031083	0	Google Ads		2026-10-29 00:00:00	200	393.52	1600 Amphitheatre Parkway		Mountainview	CA	94043     	8B	Advertising			False	False	False		False
+4995688	39914	1031083	0	Google Ads		2026-11-02 00:00:00	33.52	393.52	1600 Amphitheatre Parkway		Mountainview	CA	94043     	8B	Advertising			False	False	False		False
+4995689	39914	1031083	0	Henderson	Ken	2026-10-30 00:00:00	100	200	189 W 147th St		Harvey	IL	60426     	8B	Campaign Work			False	False	False		False
+4995690	39914	1031083	0	Henderson	Ken	2026-10-26 00:00:00	100	200	189 W 147th St		Harvey	IL	60426     	8B	Campaign Work			False	False	False		False
+4995691	39914	1031083	0	Young	Sammie	2026-10-26 00:00:00	100	200	20801 Thornwood Dr		Olympia Fields	IL	60461     	8B	Campaign Work			False	False	False		False
+4995692	39914	1031083	0	Young	Sammie	2026-10-30 00:00:00	100	200	20801 Thornwood Dr		Olympia Fields	IL	60461     	8B	Campaign Work			False	False	False		False
+4995693	39914	1031083	0	Johnson	Wayland	2026-10-26 00:00:00	100	200	11360 S. Prairie Ave.		Chicago	IL	60628     	8B	Campaign Work			False	False	False		False
+4995694	39914	1031083	0	Johnson	Wayland	2026-10-30 00:00:00	100	200	11360 S. Prairie Ave.		Chicago	IL	60628     	8B	Campaign Work			False	False	False		False
+4995695	40930	1031084	0	Barrios	Kenneth	2026-01-26 00:00:00	226.73	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995696	40930	1031084	0	Barrios	Kenneth	2026-01-26 00:00:00	230.36	457.09	4300 N Bernard St		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995697	40930	1031084	0	Bienasz	Gabrielle	2026-03-02 00:00:00	1500	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	False		False
+4995698	40930	1031084	0	Bienasz	Gabrielle	2026-03-23 00:00:00	2000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Media - production			False	False	False		False
+4995699	40930	1031084	0	Bienasz	Gabrielle	2026-01-26 00:00:00	1000	4500	3426 W Drummond Place		Chicago	IL	60647     	8B	Graphic design			False	False	False		False
+4995700	40930	1031084	0	HOTCARDS PRINT		2026-01-16 00:00:00	87.93	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
+4995701	40930	1031084	0	HOTCARDS PRINT		2026-02-09 00:00:00	76.69	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
+4995702	40930	1031084	0	HOTCARDS PRINT		2026-02-26 00:00:00	76.72	241.34	18 N. Main Street	Floor 3	Chagrin Falls	OH	44022     	8B	Palm cards			False	False	False		False
+4995703	40930	1031084	0	Meta Platforms, Inc.		2026-01-31 00:00:00	2025.85	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
+4995704	40930	1031084	0	Meta Platforms, Inc.		2026-02-28 00:00:00	6800	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
+4995705	40930	1031084	0	Meta Platforms, Inc.		2026-03-31 00:00:00	11792.5	20618.35	1 Meta Way		Menlo Park	CA	94025     	8B	Advertising - newspaper			False	False	False		False
+4995706	40930	1031084	0	Google GSuite		2026-02-02 00:00:00	19.8	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
+4995707	40930	1031084	0	Google GSuite		2026-02-02 00:00:00	23.42	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
+4995708	40930	1031084	0	Google GSuite		2026-03-02 00:00:00	26.4	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Computer - services			False	False	False		False
+4995709	40930	1031084	0	Google GSuite		2026-01-31 00:00:00	2110	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
+4995710	40930	1031084	0	Google GSuite		2026-02-28 00:00:00	5601.55	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
+4995711	40930	1031084	0	Google GSuite		2026-03-31 00:00:00	16751.17	24532.34	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Advertising - newspaper			False	False	False		False
+4995712	40930	1031084	0	Weinig	Adina	2026-02-19 00:00:00	182.43	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement			False	False	False		False
+4995713	40930	1031084	0	Weinig	Adina	2026-03-19 00:00:00	437.55	619.98	4338 N Kimball Ave		Chicago	IL	60618     	8B	Reimbursement - Postage			False	False	False		False
+4995714	40930	1031084	0	Union Signs & Printing		2026-03-13 00:00:00	1500	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
+4995715	40930	1031084	0	Union Signs & Printing		2026-03-05 00:00:00	495	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
+4995716	40930	1031084	0	Union Signs & Printing		2026-02-25 00:00:00	1350	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
+4995717	40930	1031084	0	Union Signs & Printing		2026-02-04 00:00:00	1587.5	4932.5	1 S Eastern Ave		Joilet	IL	60433     	8B	Yard signs			False	False	False		False
+4995718	40930	1031084	0	Farmer	Stephanie	2026-03-24 00:00:00	407.82	407.82	4203 N Kedvale Ave		Chicago	IL	60641     	8B	Reimbursement - Printing			False	False	False		False
+4995719	40930	1031084	0	Dussault	Christine	2026-03-23 00:00:00	388.95	388.95	4424 N Springfield Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
+4995720	40930	1031084	0	Tirado	Veronica	2026-03-16 00:00:00	28.95	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Food			False	False	False		False
+4995721	40930	1031084	0	Tirado	Veronica	2026-02-17 00:00:00	393.31	422.26	4901 N Monticello Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
+4995722	40930	1031084	0	Bonacquisti	Delaney	2026-01-09 00:00:00	480	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995723	40930	1031084	0	Bonacquisti	Delaney	2026-01-12 00:00:00	50	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995724	40930	1031084	0	Bonacquisti	Delaney	2026-01-16 00:00:00	330	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995725	40930	1031084	0	Bonacquisti	Delaney	2026-02-02 00:00:00	400	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995726	40930	1031084	0	Bonacquisti	Delaney	2026-03-03 00:00:00	160	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995727	40930	1031084	0	Bonacquisti	Delaney	2026-03-17 00:00:00	300	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Election day worker			False	False	False		False
+4995728	40930	1031084	0	Bonacquisti	Delaney	2026-02-18 00:00:00	340	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995729	40930	1031084	0	Bonacquisti	Delaney	2026-03-23 00:00:00	560	2620	4941 N Whipple St		Chicago	IL	60625     	8B	Field Work			False	False	False		False
+4995730	40930	1031084	0	Sommers & Fahrenbach		2026-03-05 00:00:00	21598	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	False		False
+4995731	40930	1031084	0	Sommers & Fahrenbach		2026-01-14 00:00:00	13027	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Mailing			False	False	False		False
+4995732	40930	1031084	0	Sommers & Fahrenbach		2026-02-04 00:00:00	11435.64	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
+4995733	40930	1031084	0	Sommers & Fahrenbach		2026-02-25 00:00:00	11306.72	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
+4995734	40930	1031084	0	Sommers & Fahrenbach		2026-02-13 00:00:00	11404.78	68772.14	10498 163rd Pl		Orland Park	IL	60467     	8B	Printing			False	False	False		False
+4995735	40930	1031084	0	Chicago Working Families		2026-03-12 00:00:00	10000	10000	3248 W Montrose		Chicago	IL	60618     	6B	Ad book			False	False	False		False
+4995736	40930	1031084	0	Tasnim	Jinath	2026-03-03 00:00:00	560	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995737	40930	1031084	0	Tasnim	Jinath	2026-02-17 00:00:00	420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995738	40930	1031084	0	Tasnim	Jinath	2026-02-17 00:00:00	200	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995739	40930	1031084	0	Tasnim	Jinath	2026-03-19 00:00:00	300	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995740	40930	1031084	0	Tasnim	Jinath	2026-03-18 00:00:00	1420	2900	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995741	40930	1031084	0	Forst	Elise	2026-03-06 00:00:00	1820	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995742	40930	1031084	0	Forst	Elise	2026-02-09 00:00:00	1115	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995743	40930	1031084	0	Forst	Elise	2026-03-20 00:00:00	300	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995744	40930	1031084	0	Forst	Elise	2026-03-20 00:00:00	1440	4675	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995745	40930	1031084	0	Webb	Kevin	2026-03-18 00:00:00	300	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995746	40930	1031084	0	Webb	Kevin	2026-03-18 00:00:00	560	860	4037 N Mozart		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995747	40930	1031084	0	Lazer	Mara	2026-03-20 00:00:00	640	640	856 W Agatite Ave		Chicago	IL	60640     	8B	Field Work			False	False	False		False
+4995748	40930	1031084	0	Chicago Mahogany LLC		2026-02-06 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	False		False
+4995749	40930	1031084	0	Chicago Mahogany LLC		2026-02-23 00:00:00	500	1000	8530 S Racine		Chicago	IL	60620     	8B	Tour Deposit			False	False	False		False
+4995750	40930	1031084	0	THE SEXTON GROUP		2026-02-23 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	False		False
+4995751	40930	1031084	0	THE SEXTON GROUP		2026-02-12 00:00:00	3500	7000	440 N Wells St		Chicago	IL	60654     	8B	Telephone polling			False	False	False		False
+4995752	40930	1031084	0	Herrera Cardona	Jorge	2026-03-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995753	40930	1031084	0	Herrera Cardona	Jorge	2026-01-07 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995754	40930	1031084	0	Herrera Cardona	Jorge	2026-01-26 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995755	40930	1031084	0	Herrera Cardona	Jorge	2026-02-17 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995756	40930	1031084	0	Herrera Cardona	Jorge	2026-02-02 00:00:00	400	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995757	40930	1031084	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	1500	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995758	40930	1031084	0	Herrera Cardona	Jorge	2026-03-18 00:00:00	300	3800	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995759	40930	1031084	0	Buttons Online - Dr. Don's Print Lab		2026-02-19 00:00:00	225.24	225.24	3906 W Morrow Drive		Glendale	AZ	85308     	8B	Button Pins			False	False	False		False
+4995760	40930	1031084	0	Brady	Caitlin	2026-03-05 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
+4995761	40930	1031084	0	Brady	Caitlin	2026-02-12 00:00:00	2500	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
+4995762	40930	1031084	0	Brady	Caitlin	2026-03-23 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
+4995763	40930	1031084	0	Brady	Caitlin	2026-03-16 00:00:00	5000	15000	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
+4995764	40930	1031084	0	eBay Inc.		2026-02-20 00:00:00	298.44	298.44	2025 Hamilton Avenue		San Jose	CA	95125     	8B	Office supplies			False	False	False		False
+4995765	40930	1031084	0	Potbelly Catering		2026-03-18 00:00:00	408.26	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	False		False
+4995766	40930	1031084	0	Potbelly Catering		2026-03-18 00:00:00	508.3	916.56	211 W Wacker Dr		Chicago	IL	60606     	8B	Food			False	False	False		False
+4995767	40930	1031084	0	Kabobi Grill		2026-03-16 00:00:00	500	500	3224 W Lawrence Ave		Chicago	IL	60625     	8B	Food			False	False	False		False
+4995768	40930	1031084	0	IZQ Strategies LLC		2026-03-16 00:00:00	1292.47	1292.47	2712 W. Haddon Ave		Chicago	IL	60622     	8B	Polling			False	False	False		False
+4995769	40930	1031084	0	Denez	Ricardo	2026-03-17 00:00:00	300	300	3333 Wenonah Avenue		Berwyn	IL	60402     	8B	Election day worker			False	False	False		False
+4995770	40930	1031084	0	Garcia	Marbella	2026-03-17 00:00:00	300	300	243 N Wood Dale Rd		Wood Dale	IL	60191     	8B	Election day worker			False	False	False		False
+4995771	40930	1031084	0	Vaessen	Matthew	2026-03-19 00:00:00	1740	1740	4338 N Kimball Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995772	40930	1031084	0	Brick of Chicago		2026-03-16 00:00:00	400	400	Chicago		Chicago	IL	60618     	8B	Event Tour			False	False	False		False
+4995773	40930	1031084	0	Sharp	Caroline	2026-03-17 00:00:00	300	300	1532 N Kedzie		Chicago	IL	60651     	8B	Election day worker			False	False	False		False
+4995774	40930	1031084	0	Vazquez	Juan	2026-03-17 00:00:00	240	240	443 W. Habord Street		best effort	IL	best effor	8B	Election day worker			False	False	False		False
+4995775	40930	1031084	0	Hubert	Jakob	2026-03-17 00:00:00	300	300	3041 N Elbridge St		Chicago	IL	60618     	8B	Election day worker			False	False	False		False
+4995776	40930	1031084	0	Gradilla	Jovita	2026-03-17 00:00:00	300	300	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
+4995777	40930	1031084	0	Nunez	Edith	2026-03-17 00:00:00	300	300	4852 N Karlov		Chicago	IL	60630     	8B	Election day worker			False	False	False		False
+4995778	40930	1031084	0	Gradilla	Julia	2026-03-17 00:00:00	160	160	2821 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
+4995779	40930	1031084	0	Gutierrez	Jessica	2026-03-17 00:00:00	300	300	6816 S Karlov Ave		Chicago	IL	60629     	8B	Election day worker			False	False	False		False
+4995780	40930	1031084	0	Hernandez	Adela	2026-03-17 00:00:00	300	300	4510 W. Wrightwood		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
+4995781	40930	1031084	0	Cruz	Jazmin	2026-03-17 00:00:00	300	300	3055 N Lockwood		Chicago	IL	60641     	8B	Election day worker			False	False	False		False
+4995782	40930	1031084	0	Colon	Nick	2026-03-17 00:00:00	300	300	6900 N Wayne Ave		Chicago	IL	60613     	8B	Election day worker			False	False	False		False
+4995783	40930	1031084	0	Hicks	Seth	2026-03-17 00:00:00	300	300	5040 N Marine Dr		Chicago	IL	60640     	8B	Election day worker			False	False	False		False
+4995784	40930	1031084	0	Velazquez	Liliana	2026-03-17 00:00:00	300	300	2419 N Avers		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
+4995785	40930	1031084	0	Puebla	Manuel	2026-03-17 00:00:00	300	300	4221 N Kedzie		Chicago	IL	60618     	8B	Election day worker			False	False	False		False
+4995786	40930	1031084	0	Manon Arellano	Saul	2026-03-17 00:00:00	300	300	5815 S. Sagamon		Chicago	IL	60621     	8B	Election day worker			False	False	False		False
+4995787	40930	1031084	0	Movement on Montrose		2026-01-30 00:00:00	370	370	2951 W Montrose Ave		Chicago	IL	60618     	8B	Rent			False	False	False		False
+4995788	40930	1031084	0	StackAdapt Inc		2026-03-03 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Digital Advertising			False	False	False	Canada	False
+4995789	40930	1031084	0	StackAdapt Inc		2026-01-16 00:00:00	5000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	False	Canada	False
+4995790	40930	1031084	0	StackAdapt Inc		2026-02-17 00:00:00	26000	57000	200 Bay St South Tower	Unit #2103	Toronto	ZZ	M5J 2J1   	8B	Advertising - newspaper			False	False	False	Canada	False
+4995791	40930	1031084	0	Costco Wholesale		2026-02-10 00:00:00	233.25	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Food			False	False	False		False
+4995792	40930	1031084	0	Costco Wholesale		2026-01-28 00:00:00	81.55	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	False		False
+4995793	40930	1031084	0	Costco Wholesale		2026-01-07 00:00:00	41.57	356.37	999 Lake Drive		Issaquah	WA	98027     	8B	Office supplies			False	False	False		False
+4995794	40930	1031084	0	Bellona's Pizza		2026-03-16 00:00:00	96.74	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995795	40930	1031084	0	Bellona's Pizza		2026-03-16 00:00:00	61.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995796	40930	1031084	0	Bellona's Pizza		2026-03-09 00:00:00	177.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995797	40930	1031084	0	Bellona's Pizza		2026-03-04 00:00:00	32.06	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995798	40930	1031084	0	Bellona's Pizza		2026-03-02 00:00:00	107.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995799	40930	1031084	0	Bellona's Pizza		2026-01-12 00:00:00	50.12	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995800	40930	1031084	0	Bellona's Pizza		2026-01-20 00:00:00	83.24	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995801	40930	1031084	0	Bellona's Pizza		2026-01-20 00:00:00	83.92	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995802	40930	1031084	0	Bellona's Pizza		2026-01-26 00:00:00	122.79	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995803	40930	1031084	0	Bellona's Pizza		2026-02-09 00:00:00	144.55	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995804	40930	1031084	0	Bellona's Pizza		2026-02-17 00:00:00	157.9	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995805	40930	1031084	0	Bellona's Pizza		2026-02-20 00:00:00	73.67	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995806	40930	1031084	0	Bellona's Pizza		2026-02-23 00:00:00	133	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
+4995807	40930	1031084	0	Guerrero	Luis	2026-01-26 00:00:00	1500	1500	4346 N Honore St		Chicago	IL	60613     	8B	Graphic design			False	False	False		False
+4995808	40930	1031084	0	Bushi	Merita	2026-03-30 00:00:00	172.11	327.61	4639 N Central Park Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
+4995809	40930	1031084	0	Bushi	Merita	2026-01-26 00:00:00	155.5	327.61	4639 N Central Park Ave		Chicago	IL	60625     	8B	Postage			False	False	False		False
+4995810	40930	1031085	0	Changemakers Digital LLC		2026-04-28 00:00:00	5000	5000	2637 N Kimball Ave		Chicago	IL	60647     	8B	Digital Advertising			False	False	False		False
+4995811	40930	1031085	0	Tricia Puskar Consulting LLC		2026-04-30 00:00:00	3228.75	3228.75	1237 N Maplewood Ave		Chicago	IL	60622     	8B	Fund raising - outreach			False	False	False		False
+4995812	40930	1031085	0	Bienasz	Gabrielle	2026-04-27 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
+4995813	40930	1031085	0	Bienasz	Gabrielle	2026-04-28 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
+4995814	40930	1031085	0	People for Rossana		2026-04-09 00:00:00	23000	23000	3248 W Montrose		Chicago	IL	60618     	6B	Reimbursement			False	False	False		False
+4995815	40930	1031085	0	Workfriends LLC		2026-04-24 00:00:00	5000	5000	4946 1/2 W Berteau Ave		Chicago	IL	60641     	8B	Media - production			False	False	False		False
+4995816	40930	1031085	0	Pineiro	Javier	2026-06-12 00:00:00	160	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	False		False
+4995817	40930	1031085	0	Pineiro	Javier	2026-06-12 00:00:00	57.56	217.56	4346 N Honore St	Apt 304	Chicago	IL	60613     	8B	Transportation			False	False	False		False
+4995818	40930	1031085	0	Rossi	Rhiannon	2026-04-29 00:00:00	1200	1200	2457 West Cortland Street		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
+4995819	40930	1031085	0	Tasnim	Jinath	2026-04-28 00:00:00	500	500	3036 W Palmer Blvd		Chicago	IL	60647     	8B	Field Work			False	False	False		False
+4995820	40930	1031085	0	Forst	Elise	2026-04-28 00:00:00	500	500	4329 N Albany Ave		Chicago	IL	60618     	8B	Field Work			False	False	False		False
+4995821	40930	1031085	0	Herrera Cardona	Jorge	2026-04-25 00:00:00	500	500	5304 S Central Ave		Chicago	IL	60638     	8B	Field Work			False	False	False		False
+4995822	40930	1031085	0	Brady	Caitlin	2026-05-04 00:00:00	1300	1300	4300 N Bernard St		Chicago	IL	60618     	8B	Campaign Work			False	False	False		False
+4995823	40930	1031085	0	PNC Bank		2026-04-01 00:00:00	110	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	False		False
+4995824	40930	1031085	0	PNC Bank		2026-05-01 00:00:00	125	235	300 Fifth Avenue		Pittsburgh	PA	15222     	8B	Bank charges			False	False	False		False
+4995825	34320	1031090	0	Waszkowiak	Steven	2026-12-07 00:00:00	505.77	505.77	400 North Avenue		St. Charles	IL	60174     	8B	Principal payment, Waszkowiak			False	False	False		False
+4995826	37214	1031114	0	Milton Township RO		2026-08-04 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	True		False
+4995827	37214	1031114	0	Milton Township RO		2026-07-08 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	True		False
+4995828	37214	1031114	0	Friends of John Curran		2026-09-08 00:00:00	250	250	5926 Grand Ave.		Downers Grove	IL	60516     	6B	Contribution			False	False	True		False
+4995829	37214	1031114	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	True		False
+4995830	37214	1031114	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	True		False
+4995831	37214	1031114	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	True		False
+4995832	37214	1031116	0	IMPRINT.COM		2026-06-27 00:00:00	312.77	312.77	14550 BEECHNUT ST		HOUSTON	TX	77083     	8B	Promotional items			False	False	False		False
+4995833	37214	1031117	0	Milton Township RO		2026-08-04 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
+4995834	37214	1031117	0	Milton Township RO		2026-07-08 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
+4995835	37214	1031117	0	Friends of John Curran		2026-09-08 00:00:00	250	250	5926 Grand Ave.		Downers Grove	IL	60516     	6B	Contribution			False	False	False		False
+4995836	37214	1031117	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	False		False
+4995837	37214	1031117	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	False		False
+4995838	37214	1031117	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	False		False
+4995839	37214	1031127	0	WP Engine, Inc.		2026-10-15 00:00:00	186.67	186.67	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	False		False
+4995840	37214	1031127	0	Addison Township RO		2026-10-20 00:00:00	450	450	PO BOX 90		Addison	IL	60101     	6B	Contribution			False	False	False		False
+4995841	37214	1031127	0	Hurst and Associates, Inc.		2026-10-30 00:00:00	2980.67	2980.67	781 S. Midlothian Rd.	#111	Mundelein	IL	60060     	8B				False	False	False		False
+4995842	37214	1031127	0	Cooper's Corner		2026-10-19 00:00:00	630	630	27W150 Roosevelt Rd		Winfield	IL	60190     	8B	Fund raising - food			False	False	False		False
+4995843	37214	1031127	0	Dynes Design		2026-10-15 00:00:00	2979.23	2979.23	1805 Harding CT		Bettendorf	IA	52722     	8B	Yard signs			False	False	False		False
+4995844	40928	1031174	0	Chicago Working Families		2026-02-20 00:00:00	11000	27500	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4995845	40928	1031174	0	Chicago Working Families		2026-02-25 00:00:00	11500	27500	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4995846	40928	1031174	0	Chicago Working Families		2026-03-12 00:00:00	5000	27500	3248 W. Montrose Ave.		Chicago	IL	60618     	6B	Contribution			False	False	False		False
+4995847	40928	1031174	0	Landavorde	Evelyn	2026-03-17 00:00:00	300	300	2826 S. Spaulding		Chicago	IL	60623     	8B	Election day worker			False	False	False		False
+4995848	40928	1031174	0	Barrea	Raymond	2026-03-17 00:00:00	300	300	4041 W. Parker Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
+4995849	40928	1031174	0	Massion	Jayme	2026-03-17 00:00:00	300	300	4948 N. Kimball Ave.		Chicago	IL	60625     	8B	Election day - pollwatcher			False	False	False		False
+4995850	40928	1031174	0	Rosas	Leslie	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
+4995851	40928	1031174	0	Ugarte	Maria	2026-03-17 00:00:00	300	300	1639 N. Sawyer Ave		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
+4995852	40928	1031174	0	Rosas	Lucio	2026-03-17 00:00:00	300	300	2719 N. Austin Ave.		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
+4995853	40928	1031174	0	Lazer	Mara	2026-03-17 00:00:00	300	300	856 W. Agatite Ave.	Apt. 2	Chicago	IL	60640     	8B	Election day worker			False	False	False		False
+4995854	40928	1031174	0	Rodriguez	Jose	2026-03-17 00:00:00	300	300	1626 N. Lorel Ave		Chicago	IL	60639     	8B	Election day worker			False	False	False		False
+4995855	40928	1031174	0	Hernandez	Jacinto	2026-03-17 00:00:00	300	300	2419 N. Avers Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
+4995856	40928	1031174	0	Juncal	Gilda	2026-03-17 00:00:00	300	300	7215 N. Damen Ave		Chicago	IL	60645     	8B	Election day worker			False	False	False		False
+4995857	40928	1031174	0	Armador	Cindy	2026-03-17 00:00:00	300	300	4546 N. Damen Ave.		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
+4995858	40928	1031174	0	Kabobi Grill		2026-03-17 00:00:00	200	200	3224 W. Lawrence Ave.		Chicago	IL	60625     	8B	Tip for Election Day Food			False	False	False		False
+4995859	40928	1031174	0	Todd	Levi	2026-03-17 00:00:00	300	300	1746 N. Kimball		Chicago	IL	60647     	8B	Election day worker			False	False	False		False
+4995860	40928	1031174	0	StackAdapt		2026-02-23 00:00:00	12547.33	15500	200 Bay Street, South Tower	Suite 2103	Toronto	ZZ	M5J2J1    	8B	Digital Advertising			False	False	False	Canada	False
+4995861	40928	1031174	0	StackAdapt		2026-02-23 00:00:00	2002.4	15500	200 Bay Street, South Tower	Suite 2103	Toronto	ZZ	M5J2J1    	8B	Digital Advertising			False	False	False	Canada	False
+4995862	40928	1031174	0	StackAdapt		2026-02-23 00:00:00	950.27	15500	200 Bay Street, South Tower	Suite 2103	Toronto	ZZ	M5J2J1    	8B	Digital Advertising			False	False	False	Canada	False
+4995863	40928	1031174	0	Meta/Facebook		2026-02-27 00:00:00	159	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995864	40928	1031174	0	Meta/Facebook		2026-03-02 00:00:00	435.91	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995865	40928	1031174	0	Meta/Facebook		2026-03-03 00:00:00	150	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995866	40928	1031174	0	Meta/Facebook		2026-03-04 00:00:00	50	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995867	40928	1031174	0	Meta/Facebook		2026-03-05 00:00:00	50	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995868	40928	1031174	0	Meta/Facebook		2026-03-06 00:00:00	150	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995869	40928	1031174	0	Meta/Facebook		2026-03-09 00:00:00	1305.72	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995870	40928	1031174	0	Meta/Facebook		2026-03-10 00:00:00	450	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995871	40928	1031174	0	Meta/Facebook		2026-03-11 00:00:00	900	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995872	40928	1031174	0	Meta/Facebook		2026-03-12 00:00:00	650	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995873	40928	1031174	0	Meta/Facebook		2026-03-13 00:00:00	176.3	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995874	40928	1031174	0	Meta/Facebook		2026-03-13 00:00:00	173.7	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995875	40928	1031174	0	Meta/Facebook		2026-03-16 00:00:00	450	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995876	40928	1031174	0	Meta/Facebook		2026-03-16 00:00:00	57.61	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995877	40928	1031174	0	Meta/Facebook		2026-03-16 00:00:00	392.39	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995878	40928	1031174	0	Meta/Facebook		2026-03-17 00:00:00	120.94	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995879	40928	1031174	0	Meta/Facebook		2026-03-17 00:00:00	45.67	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995880	40928	1031174	0	Meta/Facebook		2026-03-17 00:00:00	83.39	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995881	40928	1031174	0	Meta/Facebook		2026-03-18 00:00:00	37.11	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995882	40928	1031174	0	Meta/Facebook		2026-03-18 00:00:00	168.65	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995883	40928	1031174	0	Meta/Facebook		2026-03-18 00:00:00	36.67	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995884	40928	1031174	0	Meta/Facebook		2026-03-19 00:00:00	1	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995885	40928	1031174	0	Meta/Facebook		2026-03-19 00:00:00	1.86	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995886	40928	1031174	0	Meta/Facebook		2026-03-19 00:00:00	0.99	6046.91	1 Meta Way		Menlo Park	CA	94025     	8B	Digital Advertising			False	False	False		False
+4995887	40928	1031174	0	Google Ads		2026-03-02 00:00:00	422.4	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995888	40928	1031174	0	Google Ads		2026-03-03 00:00:00	350	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995889	40928	1031174	0	Google Ads		2026-03-04 00:00:00	500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995890	40928	1031174	0	Google Ads		2026-03-06 00:00:00	500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995891	40928	1031174	0	Google Ads		2026-03-09 00:00:00	1500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995892	40928	1031174	0	Google Ads		2026-03-10 00:00:00	500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995893	40928	1031174	0	Google Ads		2026-03-11 00:00:00	500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995894	40928	1031174	0	Google Ads		2026-03-12 00:00:00	500	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995895	40928	1031174	0	Google Ads		2026-03-13 00:00:00	209.91	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995896	40928	1031174	0	Google Ads		2026-03-13 00:00:00	135	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995897	40928	1031174	0	Google Ads		2026-03-13 00:00:00	155.09	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995898	40928	1031174	0	Google Ads		2026-03-16 00:00:00	329.42	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995899	40928	1031174	0	Google Ads		2026-03-16 00:00:00	896	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995900	40928	1031174	0	Google Ads		2026-03-16 00:00:00	274.58	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995901	40928	1031174	0	Google Ads		2026-03-18 00:00:00	135.7	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995902	40928	1031174	0	Google Ads		2026-03-18 00:00:00	439.19	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995903	40928	1031174	0	Google Ads		2026-03-18 00:00:00	80.88	7428.17	Googleplex		Mountain View	CA	94043     	8B	Digital Advertising			False	False	False		False
+4995904	40928	1031175	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
+4995905	40928	1031175	0	Todd	Levi	2026-04-29 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
+4995906	40928	1031175	0	Todd	Levi	2026-05-01 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
+4995907	40928	1031175	0	Todd	Levi	2026-05-11 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
+4995908	40928	1031175	0	Todd	Levi	2026-04-28 00:00:00	500	2500	1746 N. Kimball		Chicago	IL	60647     	8B	Contractual			False	False	False		False
+4995909	40928	1031175	0	J. M. Carr & Associates, Inc.		2026-04-24 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	False		False
+4995910	40928	1031176	0	J. M. Carr & Associates, Inc.		2026-07-27 00:00:00	800	800	2226 E. 70th Place		Chicago	IL	60649     	8B	Accounting fees			False	False	False		False

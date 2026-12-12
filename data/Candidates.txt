@@ -6944,6 +6944,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 40774	Deskin	Darren A	1650 East St		Lockport	IL	60441	State Representative	Representative	85 	Will	Republican	False
 53175	DeSmet	Cheston "Chet"	845 54th Street B		Moline	IL	61265	Member	School	40	Rock Island		False
 42417	Desmond	JoAnn	1681 Yale Court		Lake Forest	IL	60045	Alderperson	Ward	Lake Forest 3	Lake	Non Partisan	False
+54499	Desmond	Stephen D.	8 Black Walnut Trail		Palos Park	IL	60464     	Mayor	City	Palos Park	Cook	Independent	False
 27977	Desmond	Tim	10939 S Ridgeland		Chicago Ridge	IL	60415	Trustee	Village	Oak Lawn	Cook	Independent	False
 53607	DeSmyter	Matthew	2197 18th Street		East Moline	IL	61244     	Sheriff	County	Rock Island	Rock Island	Democratic	False
 6639	Desort	Frank D	26910 N Anderson		Wauconda	IL	60084	Hwy Commissioner	Township	Wauconda	Lake		False
@@ -13969,6 +13970,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 28193	Johnson	Adam	2S309 Riverside Ave		Warrenville	IL	60555	State Representative	Representative	42 	DuPage	Republican	False
 28077	Johnson	Adam	2S309 Riverside Ave		Warrenville	IL	60555	Member	County Board	DuPage 6  	DuPage	Republican	False
 43631	Johnson	Adriane	2033 N. Milwaukee Ave. #214		Riverwoods	IL	60015	State Senator	Senate	30	Lake	Democratic	False
+54497	Johnson	Adrienne	1841 S. Calumet Ave., #1011		Chicago	IL	60616     	Police District Council	City	Chicago	Cook	Non Partisan	False
 54026	Johnson	AJ	PO Box 38		Lake Villa	IL	60046     	State Representative	Representative	64	Lake	Democratic	False
 43327	Johnson	Amy	785 Colony Rd		Dixon	IL	61021	Circuit Clerk	County	Lee	Lee	Republican	False
 53143	Johnson	Amy	472 N Rt 47	Suite F	Sugar Grove	IL	60554     	Sheriff	County	Kane	Kane	Democratic	False
@@ -16034,6 +16036,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 2691	Lakics	Steven J	461 Church Street		West Chicago	IL	60185	Alderperson	Ward	West Chicago 3  	DuPage	Independent	False
 9424	Lakin	Jerry	2230 Edison Ave		Granite City	IL	62040	Street Superintendent	City	Granite City	Madison		False
 28186	Lakin	John	47 Cheshire Dr		Maryville	IL	62062	Sheriff	County	Madison 	Madison	Democratic	False
+54498	Lakota	Anton	6301 Sequoia Ct.		Plainfield	IL	60586     	Member	School	Plainfield	Will	Non Partisan	False
 45597	Laliberte Barnes	Chelsea	1252 N Arbor Ln		Palatine	IL	60067	State Representative	Representative	51	Cook	Democratic	False
 29656	Lalmalani	Gopal	408 Fox Trail Ct		Oak Brook	IL	60523	President	Village	Oak Brook	DuPage	Non Partisan	False
 25196	Lalmalani	Gopal	408 Fox Trail Ct		Oak Brook	IL	60523	President	Village	Oak Brook	DuPage	Republican	False
@@ -21187,7 +21190,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 15025	Nonn	Steve	33 Mikel Dr		Granite City	IL	62040	Coroner	County	Madison 	Madison	Democratic	False
 21076	Noonan	Chris	5209 Eagle Ridge		Springfield	IL	62711	Alderperson	Ward	Springfield 10 	Sangamon	Republican	False
 7174	Noonan	Mary Jo	5212 Wolf Road		Western Springs	IL	60558	Clerk	Township	Lyons	Cook	Democratic	False
-53532	Noonan	Sean	647 S. Bryan Street		Elmhurst	IL	60126     	Sheriff	County	Dupage	DuPage		False
+53532	Noonan	Sean	647 S. Bryan Street		Elmhurst	IL	60126	Sheriff	County	Dupage	DuPage	Republican	False
 26364	Noonan	Sean T	647 S Bryan St		Elmhurst	IL	60126	Member	County Board	Dupage	DuPage	Republican	False
 46360	Noonan	Timothy	2020 W Hopkins Place		Chicago	IL	60643	Alderperson	Ward	Chicago 19	Cook	Non Partisan	False
 25560	Norberg	Elsie	140 Mareng Ave. #303		Forest Park	IL	60130	Commissioner	City	Forest Park	Cook	Non Partisan	False
@@ -26504,6 +26507,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 584	Serritella	Jerry						Judge	Circuit Court	10	Peoria	Democratic	False
 45441	Servant	Cynthia	7702 Cherry Hill Dr.		Roscoe	IL	61073	Assessor	Township	Roscoe	Winnebago	Republican	False
 39282	Servant	Matt	7702 Cherry Hill Dr		Roscoe	IL	61073	Hwy Commissioner	Township	Roscoe	Winnebago	Republican	False
+54500	Serves	Felix	100 North Michigan Ave	Suite 1104	Chicago	IL	60605     	Mayor	City	Chicago	Cook	Non Partisan	False
 33082	Serwatka	Paul	9811 Palmer dr		Lakewood	IL	60014	State Representative	Representative	66 	McHenry	Republican	False
 2641	Serwinski	Martin J	3911 N Nordica		Chicago	IL		Alderperson	Ward	Chicago 38 	Cook	Non Partisan	False
 22987	Sesso	Adam	1107 Boston Harbor		Schaumburg	IL	60193	Trustee	Township	Schaumburg	Cook	Democratic	False
@@ -29653,7 +29657,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 3549	Tribout	Dennis E	1808 Stafford Way		Swansea	IL	62226	Trustee	Village	Swansea	St Clair	Non Partisan	False
 18239	Tricoci	John	642 Marengo		Forest Park	IL	60130	Trustee	Village	Forest Park	Cook		False
 16083	Tricoci	Mario	608 Marengo		Forest Park	IL	60130	Tax Collector	Township	Proviso	Cook	Independent	False
-46620	Tricoci	Nicholas	2506 Burr Oak		North Riverside	IL	60546	Trustee	Village	North Riverside	Cook		False
+46620	Tricoci	Nicholas	2506 Burr Oak Ave.		North Riverside	IL	60546	Trustee	Village	North Riverside	Cook		False
 39136	Triebel	Carol	2629 38th Ave		Moline	IL	61265	Alderperson	Ward	Moline    	Rock Island	Non Partisan	False
 7403	Triebold	Carl R	432 Herman		Crete	IL	60417	Mayor	City	Crete	Will		False
 10223	Triefenbach	Gene	802 S Main		Marissa	IL	62257	Mayor	City	Marissa	St Clair	Democratic	False
