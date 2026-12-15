@@ -234214,7 +234214,7 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1030837	32821	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-03 15:13:44.937000000	I	IDIS3	Ventura	Rachel F.	Bartley	Sarah	6939 W North Ave		Oak Park	IL	60302			False		False
 1030838	13089	  	Statement of Organization	True		2	  	    			S	2026-12-03 15:13:54	D													False		False
 1030839	35843	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-03 15:28:52.523000000	I	IDIS3	Haas	Jackie	Brown	Suzy	954 W. Route 6		Morris	IL	60450			False		False
-1030840	671	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-03 15:43:23.387000000	I	IDIS3	Wild	Darcy										False	Amended information as requested on warnings. Address for Lahood for congress, Adam Mosterts address and added Sams Club for parade candy on 9-14-26.	False
+1030840	671	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-03 15:43:23.387000000	I	IDIS3	Wild	Darcy										True	Amended information as requested on warnings. Address for Lahood for congress, Adam Mosterts address and added Sams Club for parade candy on 9-14-26.	False
 1030841	185	  	A-1	False		4	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-03 15:51:57.417000000	I	IDIS3	Johnson	Bryen	Dunn	Audrey	700 S College St.		Springfield	IL	62704			False		False
 1030842	35786	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-03 16:02:23.890000000	I	NGP VAN	Dimakos	Laurie										False		False
 1030843	41012	  	B-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-03 16:13:54.233000000	I	IDIS3	O'Sullivan	Brendan	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
@@ -234474,30 +234474,30 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1031098	35141	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 12:51:11.113000000	I	IDIS3	Peters	Robert	Mcclain	Jillian	6939 W North Ave		Oak Park	IL	60603			False		False
 1031099	25996	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 13:01:09.400000000	I	IDIS3	Bruner	James										False		False
 1031100	41366	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 13:24:07.617000000	I	IDIS3	Merriman	Theresa										False		False
-1031101	41341	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 13:51:38.573000000	I	IDIS3	Krahn	Dave										False		False
+1031101	41341	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 13:51:38.573000000	I	IDIS3	Krahn	Dave										False		False
 1031102	41607	  	Statement of Organization	False		2	  	    			S	2026-12-10 14:03:01	D													False		False
 1031103	41317	  	B-1	False	B-1	1	  	    	2026-12-04 00:00:00	2026-12-04 00:00:00	S	2026-12-09 14:07:48	D													False		False
-1031104	21008	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:13:10.147000000	I	IDIS3	Greene	Michael	Wurth	Emily	133 S Humphrey		Oak Park	IL	60302			False		False
-1031105	1015	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:14:00.510000000	I	IDIS3	Anderson	Kathleen										False		False
-1031106	38605	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:16:29.297000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
+1031104	21008	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:13:10.147000000	I	IDIS3	Greene	Michael	Wurth	Emily	133 S Humphrey		Oak Park	IL	60302			False		False
+1031105	1015	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:14:00.510000000	I	IDIS3	Anderson	Kathleen										False		False
+1031106	38605	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:16:29.297000000	I	IDIS3	Manaa-Hoppenworth	Leni	Mahoney	Grainne	1520 S Lowell		Springfield	IL	62704			False		False
 1031107	1334	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:31:45	I	IDIS3	Gain Meyer	Jennifer	Mason	Barbara	43 Trailridge Lane		Springfield	IL	62704			False		False
-1031108	20660	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:53:33.147000000	I	IDIS3	Folisi	Joseph										False		False
-1031109	23100	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 15:10:08.990000000	I	IDIS3	EARLS	AUBREY & CARMELITA P	EARLS	Aubrey	37 N Long Ave		Chicago	IL	60644			False		False
+1031108	20660	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 14:53:33.147000000	I	IDIS3	Folisi	Joseph										False		False
+1031109	23100	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 15:10:08.990000000	I	IDIS3	EARLS	AUBREY & CARMELITA P	EARLS	Aubrey	37 N Long Ave		Chicago	IL	60644			False		False
 1031110	35620	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 15:22:43	I	IDIS3	Penney	John										False		False
 1031111	41608	  	Statement of Organization	False		2	  	    			S	2026-12-10 15:36:38	D													False		False
-1031112	40741	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 16:07:36.230000000	I	IDIS3	Granato	Elizabeth	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
-1031113	34947	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 16:08:16.173000000	I	IDIS3	Grieashamer	Francis										False		False
-1031114	37214	  	Quarterly	True		0	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-10 16:26:26.593000000	I	IDIS3	Quirk	Amber										True	Paper checks were not originally included	False
+1031112	40741	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 16:07:36.230000000	I	IDIS3	Granato	Elizabeth	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031113	34947	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 16:08:16.173000000	I	IDIS3	Grieashamer	Francis										False		False
+1031114	37214	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-10 16:26:26.593000000	I	IDIS3	Quirk	Amber										True	Paper checks were not originally included	False
 1031115	41593	  	Statement of Organization	True		2	  	    			S	2026-12-10 16:28:45	D													False		False
-1031116	37214	  	Quarterly	True		0	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-12-10 16:38:15.830000000	I	IDIS3	Quirk	Amber										False	Paper check not previously included	False
-1031117	37214	  	Quarterly	True		0	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-10 16:46:28.767000000	I	IDIS3	Quirk	Amber										False	Paper check previously not included	False
-1031118	41550	  	A-1	False		0	  	    	2026-10-22 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:03:43.573000000	I	IDIS3	Leon	Bruce	Leon	Bruce	2949 W. Fitch Ave		Chicago	IL	60645			False		False
-1031119	553	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:15:56.283000000	I	IDIS3	Stanley	Deborah										False		False
-1031120	40747	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:52:23.657000000	I	IDIS3	Dugas	Taylor	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
-1031121	22279	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:53:11.167000000	I	IDIS3	Slusser	Christopher										False		False
-1031122	22755	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:53:17.690000000	I	IDIS3	Tristan	Homero	Guerrero	Alba	150 N Wacker Drive	Suite 1550	Chicago	IL	60606			False		False
-1031123	41344	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 18:06:42.387000000	I	IDIS3	Mendoza	Stephanie	Cabrera	Maria Nancy	730 Torrington Dr		Naperville	IL	60565			False		False
-1031124	41130	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 22:46:21.670000000	I	IDIS3	Gallagly	Jayden	Gallagly	Jayden	3116 Whip Poor Will Ln		Belvidere	IL	61008			False		False
+1031116	37214	  	Quarterly	True		3	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-12-10 16:38:15.830000000	I	IDIS3	Quirk	Amber										False	Paper check not previously included	False
+1031117	37214	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-10 16:46:28.767000000	I	IDIS3	Quirk	Amber										False	Paper check previously not included	False
+1031118	41550	  	A-1	False		1	  	    	2026-10-22 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:03:43.573000000	I	IDIS3	Leon	Bruce	Leon	Bruce	2949 W. Fitch Ave		Chicago	IL	60645			False		False
+1031119	553	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:15:56.283000000	I	IDIS3	Stanley	Deborah										False		False
+1031120	40747	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:52:23.657000000	I	IDIS3	Dugas	Taylor	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
+1031121	22279	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:53:11.167000000	I	IDIS3	Slusser	Christopher										False		False
+1031122	22755	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 17:53:17.690000000	I	IDIS3	Tristan	Homero	Guerrero	Alba	150 N Wacker Drive	Suite 1550	Chicago	IL	60606			False		False
+1031123	41344	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 18:06:42.387000000	I	IDIS3	Mendoza	Stephanie	Cabrera	Maria Nancy	730 Torrington Dr		Naperville	IL	60565			False		False
+1031124	41130	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-10 22:46:21.670000000	I	IDIS3	Gallagly	Jayden	Gallagly	Jayden	3116 Whip Poor Will Ln		Belvidere	IL	61008			False		False
 1031125	38916	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 08:16:04.153000000	I	IDIS3	Robinson	Mary	Carr Jr.	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
 1031126	580	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 08:50:40.987000000	I	IDIS3	Anderson	Kristopher	Ratliff	Madison	410 N Michigan Ave	Suite 900	Chicago	IL	60611			False		False
 1031127	37214	  	Final	False		4	  	    	2026-10-01 00:00:00	2026-12-11 00:00:00	S	2026-12-11 09:33:06.447000000	I	IDIS3	Quirk	Amber										False		False
@@ -234524,42 +234524,50 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1031148	4290	  	Statement of Organization	True		2	  	    			C	2026-12-11 14:12:48	D													False		False
 1031149	37119	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 14:14:27.023000000	I	IDIS3	Bautista	Caty										False		False
 1031150	22816	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 14:24:21.593000000	I	IDIS3	Robinson	Gwendolyn										False		False
-1031151	25018	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 14:58:45.393000000	I	IDIS3	Small	Michael	Wurth	Emily	133 S humphrey Ave		Oak Park	IL	60302			False		False
-1031152	21074	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:20:16.887000000	I	NGP VAN	Castro	Cristina	Bartley	Sarah	6939 W North Ave		Oak Park	IL	60302			False		False
-1031153	34198	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:20:47.710000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
-1031154	1026	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:31:13.063000000	I	IDIS3	Ramirez	Tatiana	Morgan	William	26011 Compass Rd		Monee	IL	60449			False		False
-1031155	41555	  	A-1	False		0	  	    	2026-11-12 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:38:43.880000000	I	IDIS3	Corwin	Alexandra										False		False
-1031156	39788	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:39:52.647000000	I	IDIS3	Smith	Heather	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
-1031157	25562	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:49:08.443000000	I	IDIS3	Mason	Theodore	Wurth	Emily	133 S Humphrey		Oak Park	IL	60302			False		False
-1031158	37283	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:57:29.113000000	I	IDIS3	Zapala	John	Bartley	Sarah	6939 W North Ave		Oak Park	IL	60302			False		False
+1031151	25018	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 14:58:45.393000000	I	IDIS3	Small	Michael	Wurth	Emily	133 S humphrey Ave		Oak Park	IL	60302			False		False
+1031152	21074	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:20:16.887000000	I	NGP VAN	Castro	Cristina	Bartley	Sarah	6939 W North Ave		Oak Park	IL	60302			False		False
+1031153	34198	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:20:47.710000000	I	NGP VAN	Johnson	Brandon	DeLoatch	Jordan	PO Box 15845		Washington	DC	20003			False		False
+1031154	1026	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:31:13.063000000	I	IDIS3	Ramirez	Tatiana	Morgan	William	26011 Compass Rd		Monee	IL	60449			False		False
+1031155	41555	  	A-1	False		1	  	    	2026-11-12 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:38:43.880000000	I	IDIS3	Corwin	Alexandra										False		False
+1031156	39788	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:39:52.647000000	I	IDIS3	Smith	Heather	Kerouac	Julie	2659 E 74th St		Chicago	IL	60649			False		False
+1031157	25562	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:49:08.443000000	I	IDIS3	Mason	Theodore	Wurth	Emily	133 S Humphrey		Oak Park	IL	60302			False		False
+1031158	37283	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 15:57:29.113000000	I	IDIS3	Zapala	John	Bartley	Sarah	6939 W North Ave		Oak Park	IL	60302			False		False
 1031159	480	  	Raffle Report	False		1	  	    			S	2026-12-11 00:00:00	D													False		False
-1031160	35635	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:41:33.410000000	I	IDIS3	Butler	Cynthia										False		False
-1031161	37460	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:45:22.463000000	I	IDIS3	Butler	Cynthia										False		False
-1031162	40800	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:58:20.533000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
-1031163	23762	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:25:52.063000000	I	IDIS3	Hinde	Linda	Halstead	Carly	4313 W. Cedar Hills Drive		Dunlap	IL	61525			False		False
-1031164	25630	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:31:42.613000000	I	IDIS3	Cullerton	John	Halstead	Carly	1 N LaSalle Suite 2065		Chicago	IL	60602			False		False
-1031165	25909	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:39:47.413000000	I	NGP VAN	Aquino	Omar										False		False
-1031166	41550	  	A-1	False		0	  	    	2026-10-22 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:42:06.287000000	I	IDIS3	Leon	Bruce										False		False
-1031167	41111	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 18:24:36.347000000	I	IDIS3	Gonzalez	Juan Ignacio										False		False
-1031168	40876	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 19:54:23.430000000	I	IDIS3	Holberg	Joe										False		False
-1031169	26000	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 20:53:32.480000000	I	IDIS3	Reyes	Raul										False		False
-1031170	37289	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 21:04:59.147000000	I	NGP VAN	Rashid	Abdelnasser										False		False
-1031171	34669	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 02:22:07.763000000	I	IDIS3	Booker	Nathaniel										False		False
-1031172	34669	  	Quarterly	True		0	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-12 02:23:13.623000000	I	IDIS3	Booker	Nathaniel										False	2 names needed jobs and titles updated	False
-1031173	38831	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 07:16:25.547000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
-1031174	40928	  	Quarterly	True		0	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-12 07:29:51.680000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	Q1 2026 Report amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
-1031175	40928	  	Quarterly	True		0	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-12-12 07:34:19.827000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	The Q1 2026 Report was amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
-1031176	40928	  	Quarterly	True		0	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-12 07:35:38.550000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	The Q1 2026 Report was amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
-1031177	41043	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 08:27:27.850000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
-1031178	17385	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:12:41.647000000	I	IDIS3	Kates-Collins	Patricia	Kates-Collins	Patricia	19150 Pine Dr		Country Club Hills	IL	60478			False		False
-1031179	15622	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:19:51.540000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
-1031180	18118	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:21:24.713000000	I	IDIS3	Davenport	Casandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
-1031181	4852	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:58:09.587000000	I	IDIS3	Hesselmann	Nancy	Jacksack	Laura	4043 N Ravenswood Ste 225		Chicago	IL	60613			False		False
-1031182	124	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 11:49:33.703000000	I	IDIS3	Cullerton	John	Halstead	Carly	625 W. Division		Chicago	IL	60610			False		False
-1031183	39847	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 11:57:20.477000000	I	IDIS3	Stallone	Louie										False		False
-1031184	16776	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 12:37:43.850000000	I	NGP VAN	Hernandez	Lisa	Doyle	Brittany	PO Box 441376		Indianapolis	IN	46244			False		False
-1031185	20086	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 17:07:11.190000000	I	IDIS3	McCoy	Kip										False		False
-1031186	36629	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 20:33:46.970000000	I	IDIS3	Moore	Meghan										False		False
-1031187	20086	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 21:10:51.507000000	I	IDIS3	McCoy	Kip										False		False
-1031188	41352	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 22:34:12.853000000	I	IDIS3	Ennis	Jeremy										False		False
-1031189	28444	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 22:53:20.100000000	I	IDIS3	Ennis	Jeremy										False		False
+1031160	35635	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:41:33.410000000	I	IDIS3	Butler	Cynthia										False		False
+1031161	37460	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:45:22.463000000	I	IDIS3	Butler	Cynthia										False		False
+1031162	40800	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 16:58:20.533000000	I	IDIS3	Geraghty	Bridget	Wurth	Emily	133 S Humphrey Ave		Oak Park	IL	60302			False		False
+1031163	23762	  	A-1	False		3	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:25:52.063000000	I	IDIS3	Hinde	Linda	Halstead	Carly	4313 W. Cedar Hills Drive		Dunlap	IL	61525			False		False
+1031164	25630	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:31:42.613000000	I	IDIS3	Cullerton	John	Halstead	Carly	1 N LaSalle Suite 2065		Chicago	IL	60602			False		False
+1031165	25909	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:39:47.413000000	I	NGP VAN	Aquino	Omar										False		False
+1031166	41550	  	A-1	False		1	  	    	2026-10-22 00:00:00	2026-12-31 00:00:00	S	2026-12-11 17:42:06.287000000	I	IDIS3	Leon	Bruce										False		False
+1031167	41111	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 18:24:36.347000000	I	IDIS3	Gonzalez	Juan Ignacio										False		False
+1031168	40876	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 19:54:23.430000000	I	IDIS3	Holberg	Joe										False		False
+1031169	26000	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 20:53:32.480000000	I	IDIS3	Reyes	Raul										False		False
+1031170	37289	  	A-1	False		6	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-11 21:04:59.147000000	I	NGP VAN	Rashid	Abdelnasser										False		False
+1031171	34669	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 02:22:07.763000000	I	IDIS3	Booker	Nathaniel										False		False
+1031172	34669	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-12 02:23:13.623000000	I	IDIS3	Booker	Nathaniel										False	2 names needed jobs and titles updated	False
+1031173	38831	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 07:16:25.547000000	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
+1031174	40928	  	Quarterly	True		10	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-12 07:29:51.680000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	Q1 2026 Report amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
+1031175	40928	  	Quarterly	True		4	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-12-12 07:34:19.827000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	The Q1 2026 Report was amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
+1031176	40928	  	Quarterly	True		3	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-12 07:35:38.550000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False	The Q1 2026 Report was amended to accurately reflect the expenses incurred on behalf of the supported committees.	False
+1031177	41043	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 08:27:27.850000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
+1031178	17385	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:12:41.647000000	I	IDIS3	Kates-Collins	Patricia	Kates-Collins	Patricia	19150 Pine Dr		Country Club Hills	IL	60478			False		False
+1031179	15622	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:19:51.540000000	I	IDIS3	Davenport	Cassandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031180	18118	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:21:24.713000000	I	IDIS3	Davenport	Casandra	Taetle	Shirley	7800 W Foresthill Ln #207B		Palos Heights	IL	60463			False		False
+1031181	4852	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 09:58:09.587000000	I	IDIS3	Hesselmann	Nancy	Jacksack	Laura	4043 N Ravenswood Ste 225		Chicago	IL	60613			False		False
+1031182	124	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 11:49:33.703000000	I	IDIS3	Cullerton	John	Halstead	Carly	625 W. Division		Chicago	IL	60610			False		False
+1031183	39847	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 11:57:20.477000000	I	IDIS3	Stallone	Louie										False		False
+1031184	16776	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 12:37:43.850000000	I	NGP VAN	Hernandez	Lisa	Doyle	Brittany	PO Box 441376		Indianapolis	IN	46244			False		False
+1031185	20086	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 17:07:11.190000000	I	IDIS3	McCoy	Kip										False		False
+1031186	36629	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 20:33:46.970000000	I	IDIS3	Moore	Meghan										False		False
+1031187	20086	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 21:10:51.507000000	I	IDIS3	McCoy	Kip										False		False
+1031188	41352	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 22:34:12.853000000	I	IDIS3	Ennis	Jeremy										False		False
+1031189	28444	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-12 22:53:20	I	IDIS3	Ennis	Jeremy										False		False
+1031190	40208	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 11:04:46.437000000	I	IDIS3	Krahn	Dave										False		False
+1031191	62	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 11:18:22.860000000	I	IDIS3	Clark	Ken										False		False
+1031192	41188	  	A-1	False		2	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 11:40:11.170000000	I	IDIS3	Nichols	Rick	Nichols	Rick	6252 N Lakewood Ave	FL 1	Chicago	IL	60660			False		False
+1031193	32787	  	A-1	False		3	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 14:45:39.790000000	I	IDIS3	Alpogianis	George	Hurley	Ryan	1225 W 18th St		Chicago	IL	60608			False		False
+1031194	41448	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 15:45:09.533000000	I	IDIS3	Adland	Joshua E.	Adland	Joshua E.	84 Sheridan Rd		Highland Park	IL	60035			False		False
+1031195	8798	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 17:16:23.673000000	I	IDIS3	Gould	Eldon										False		False
+1031196	671	  	Quarterly	True		6	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-12-13 20:41:13.680000000	I	IDIS3	Wild	Darcy										False	Entry of $100 missed on 8-22-26 from Glen Weber	False
+1031197	16892	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-13 22:45:53.747000000	I	IDIS3	Dowell	Patricia	Grant	DeAnna	2008 S. Wabash	Ste Tax Office	Chicago	IL	60616			False		False
