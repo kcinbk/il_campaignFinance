@@ -44223,7 +44223,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 83791	23914	GP	2022	Inc 	Won 	False	False	
 83960	23914	GE	2022	Inc 	Won 	False	False	
 100398	23914	GP	2026	Inc 	Won 	False	False	
-100925	23914	GE	2026	Inc 	    	False	False	
+100925	23914	GE	2026	Inc 	Won 	False	False	
 46044	23916	GP	2010	Chal	Won 	True	False	 
 46916	23916	GE	2010	Chal	Won 	True	False	 
 45570	23917	GP	2010	Open	Lost	True	False	 
@@ -59476,7 +59476,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 97827	43407	GP	2022	Inc 	Won 	False	False	
 97828	43407	GE	2022	Inc 	Won 	False	False	
 101416	43407	GP	2026	Inc 	Won 	False	False	
-101417	43407	GE	2026	Inc 	    	False	False	
+101417	43407	GE	2026	Inc 	Won 	False	False	
 78269	43408	GE	2020	Chal	Won 	False	False	
 83191	43408	GP	2022	Inc 	Won 	False	False	
 84332	43408	GE	2022	Inc 	Won 	False	False	
@@ -63051,7 +63051,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101418	46486	GP	2022	Inc 	Won 	False	False	
 101419	46486	GE	2022	Inc 	Won 	False	False	
 101420	46486	GP	2026	Inc 	Won 	False	False	
-101421	46486	GE	2026	Inc 	    	False	False	
+101421	46486	GE	2026	Inc 	Lost	False	False	
 84968	46487	CP	2023	Open	Won 	False	False	
 87221	46487	CE	2023	Open	Lost	False	False	
 84969	46488	GE	2022	    	    	False	False	
@@ -64983,7 +64983,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 94424	49862	CE	2025	    	Won 	False	False	
 97724	49863	GE	2024	Open	Won 	False	False	
 101367	49863	GP	2026	Inc 	Won 	False	False	
-101368	49863	GE	2026	Inc 	    	False	False	
+101368	49863	GE	2026	Inc 	Won 	False	False	
 94436	49864	CE	2021	    	Won 	False	False	
 94435	49864	CP	2025	Inc 	Lost	False	False	
 94437	49865	CE	2021	Open	Won 	False	False	
@@ -67014,3 +67014,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 102124	54496	CP	2027	Chal	    	False	False	
 102132	54497	CP	2027	Inc 	    	False	False	
 102133	54499	CE	2027	Chal	    	False	False	
+102138	54502	CE	2027	    	    	False	False	
+102139	54503	CE	2027	    	    	False	False	
+102140	54504	CE	2027	    	    	False	False	
+102141	54505	CE	2027	    	    	False	False	

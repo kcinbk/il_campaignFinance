@@ -1370,6 +1370,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 56918	Andolino	Lawrence.	1619 N Nordica		Chiacgo	IL	60707     	Chair	773-552-6532        	False
 39313	Andolino	Patricia	1619 N Nordica		Chiacgo	IL	60707     	Chair		False
 39314	Andolino	Patricia	1619 N Nordica		Chiacgo	IL	60707     	Treasurer	                    	False
+100808	Andolino	Sam	30 N. Brainard St.		Naperville	IL	60540     	Chair	773.456.0016        	False
 23073	Andolino	Steven F	1444 James Court		Elk Grove	IL	60007     	Treasurer	(847)895-3653       	False
 23072	Andolino	Steven F	1444 James Court		Elk Grove	IL	60007     	Chair	(847) 895-3653      	False
 52899	Andrade	Karen M	Redaction Requested					Chair		True
@@ -3976,6 +3977,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 9742	Behrend	Tom	205 North Main Cross St.		Carmi	IL	62821     	Treasurer	618/382-8767        	False
 62532	Behrends	Lyle	2731 N 600 East Rd		Ashkum	IL	60911     	Chair	815.383.3146        	False
 98762	Behrends	Tanner	108 S 2nd St.		Rockford	IL	61104     	Treasurer	                    	False
+100811	Behrens	Alex	9 E. Elm St.		Roselle	IL	60172     	Chair	                    	False
 60707	Behrens	Christina	RR 1 Box 119		Kampsville	IL	62053     	Treasurer	618-653-4641        	False
 25387	Behrens	Doug	612 Chestnut		St Joseph	IL	61873     	Chair	469-8040            	False
 23691	Behrens	George S	1844 Ferry Rd		Naperville	IL	60563     	Treasurer	630/983-8676        	False
@@ -13637,6 +13639,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 8338	Currier	Thomas E.	11911 Warblers Way		Roscoe	IL	61073     	Chair	815/623-6437        	False
 8339	Currier	Thomas E.	11911 Warblers Way		Roscoe	IL	61073     	Treasurer	815/623-6437        	False
 45396	Currin	Jonathan	6020 Warwick Dr		Matteson	IL	60443     	Chair	773-373-9858        	False
+100813	Currin	Marcus	220 Ambria Dr.		Mundelein	IL	60060     	Chair	224.343.9150        	False
 49557	Currire Jr	James A	2557 W Superior		Chicago	IL	60612     	Chair	773-936-5731        	False
 49558	Currire Jr	James A	2557 W Superior		Chicago	IL	60612     	Treasurer	773-936-5731        	False
 3514	Curry	Bernadette	7901 W. 74th St.		Bridgeview	IL	60455     	Treasurer	(708)594-1818       	False
@@ -15703,6 +15706,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 11006	Diersen	Karen	915 Cove Court		Wheaton	IL	60187     	Treasurer	(708)653-0462       	False
 17141	Dies	Darlene	720 Oxbow		Barrington	IL	60010     	Treasurer	708/382-3075        	False
 86039	Diesen	Jeff	11 Primrose Lane		Trenton	IL	62293     	Treasurer	                    	False
+100809	Diestelmeier	Jeff	5832 River Run Parkway		Belvidere	IL	61008     	Chair	                    	False
 32792	Dietchweiler	Ayn	1849 N 1800 East Rd		Watseka	IL	60970     	Chair	815/432-4999        	False
 43629	Dietel	Betsy	1472 Prairie Trail Rd		Grayslake	IL	60030     	Chair	847-548-9853        	False
 79049	Dieterich	Amanda	2627 N Drake Ave		Chicago	IL	60647     	Chair	312.618.0825        	False
@@ -20129,6 +20133,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 27224	Flummer	Rita	PO Box 7	202 N Spencer	Mounds	IL	62964-0007	Vice-Chair	618/745-6867        	False
 26385	Flummer	Rita K	PO Box 7	202 N Spencer St	Mounds	IL	62964-0007	Treasurer	618.306.0041        	False
 9751	Flynn	Alana	227 S. 16th		Quincy	IL	62301     	Treasurer	217/223-5671        	False
+100817	Flynn	Bernadette	200 Park Ave.		New York	NY	10166     	Treasurer	917.520.6351        	False
 79568	Flynn	Beth	1897 E 1700 Ave		Brownstown	IL	62418     	Treasurer	618.267.4488        	False
 50753	Flynn	Brian D	300 W Main St	Ste 4	Belleville	IL	62220     	Treasurer	618/233-0480        	False
 76908	Flynn	Brian D	300 W Main St	Ste 4	Belleville	IL	62220     	Chair	618/233-0480        	False
@@ -24357,6 +24362,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 68439	Greer	Robert	Os502 Madison St		Winfield	IL	60190     	Treasurer	630.605.4020        	False
 688	Greer	Ronald V.	134 N. Lasalle	Suite 1928	Chicago	IL	60602     	Treasurer	                    	False
 26101	Greer	Tracy	1009 Douglas St		Alton	IL	62002     	Treasurer	618/463-3799        	False
+100812	Greetis	Lynn	9 E. Elm St.		Roselle	IL	60172     	Treasurer	                    	False
 31376	Grefe	Lynn S	57 W 57th St	Ste 1101	New York	NY	10019     	Chair		False
 100137	Greger	Steve	717 W Fayette St		Pittsfield	IL	62363     	Chair	217-502-1616        	False
 100138	Greger	Steve	717 W Fayette St		Pittsfield	IL	62363     	Treasurer	217-502-1616        	False
@@ -24878,10 +24884,12 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 2925	Guess	James E.	P. O. Box 184	Second East Street	Chesterfield	IL	62630     	Treasurer	618/753-3242        	False
 2924	Guess	James E.	P. O. Box 184	Second East Street	Chesterfield	IL	62630     	Chair	                    	False
 99545	Guest	Daniel P.	2242 Calgary Dr.		Shiloh	IL	62221     	Chair	314.662.0770        	False
+100816	Guest	Deborah	8841 S. 84th Ave.		Hickory Hills	IL	60457-1303	Treasurer	                    	False
 37089	Guest	Joe	8962 Birch Ln		Hickory Hills	IL	60457     	Chair	708/670-0011        	False
 37090	Guest	Joe	8962 Birch Ln		Hickory Hills	IL	60457     	Treasurer	708/670-0011        	False
 41299	Guest	Patrick	10553 S Ridgeway		Chicago	IL	60655     	Treasurer	773.881.7337        	False
 41298	Guest	Patrick	10553 S Ridgeway		Chicago	IL	60655     	Chair	773.881.7337        	False
+100815	Guest Sr.	Joe	8841 S. 84th Ave.		Hickory Hills	IL	60457-1303	Chair	                    	False
 85984	Guetersloh	Kathy	447 Hoffman Road		Murphysboro	IL	62966     	Treasurer	                    	False
 32479	Guethle	Mark	1566 Hartsburg Ln		North Aurora	IL	60542     	Chair	630/907-1977        	False
 98339	Guevara	Carlos	6560 W. Fullerton Ave.	Unit #C118-B	Chicago	IL	60707     	Treasurer	312.961.9277        	False
@@ -39031,6 +39039,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 4368	Love	Rose-marie	1807 S. Kildare		Chicago	IL	60623     	Chair	(312)522-1488       	False
 45531	Love	Will	6731 S Perry		Chicago	IL	60621     	Chair	312-399-1068        	False
 18782	Love Jr	Frank	900 S Yates		Kankakee	IL	60901     	Chair	(815)932-3292       	False
+100814	Love-Wakaba	Betrand	220 Ambria Dr.		Mundelein	IL	60060     	Treasurer	                    	False
 7309	Loveall	C. Neal	2331 Sands Drive		Decatur	IL	62526     	Chair	                    	False
 100257	Loveberry	Angela	9001 S Jeffery		Chicago	IL	60617     	Treasurer	773-514-6067        	False
 68063	Lovegrove	Elizabeth	215 South Grand Ave. West		Springfield	IL	62704     	Custodian	                    	False
@@ -64652,6 +64661,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 69571	Swanson	Kathryn	698 Asbury Ct.		Antioch	IL	60002     	Treasurer	773.497.5500        	False
 27469	Swanson	Ken	100 E. Edwards St.		Springfield	IL	62704-1999	Vice-Chair	544-0706            	False
 38262	Swanson	Ken	100 E. Edwards St.		Springfield	IL	62704-1999	Chair	544-0706            	False
+100810	Swanson	Ken	3179 Partridge Lane		Belvidere	IL	61008     	Treasurer	                    	False
 98013	Swanson	Ken.	248 Ambrogio Drive		Gurnee	IL	60031     	Chair	                    	False
 10610	Swanson	Kenneth B.	1520 Pearl St.		Belvidere	IL	61008     	Chair	                    	False
 29770	Swanson	Kenneth P	1117 N West St		Galesburg	IL	61401     	Chair	309/343-4677        	False

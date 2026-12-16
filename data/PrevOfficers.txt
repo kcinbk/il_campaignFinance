@@ -10949,6 +10949,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 35277	6351	Clemen	Michele Hilger	1537 Wedgefield Cir.		Naperville	IL	60563     	Chair	2022-03-10 11:55:47.280000000	False
 38977	6351	Hoyert	Mark	6621 Duhnam Rd		Downers Grove	IL	60516     	Chair	2024-09-23 08:31:38.323000000	False
 38978	6351	Edmier	Andrew	210 Baynard Rd.		Addison	IL	60101     	Treasurer	2024-09-23 08:31:44.847000000	False
+43350	6351	McCarthy	Abby	208 S. Beverly St.		Wheaton	IL	60187     	Chair	2026-12-14 08:31:00.723000000	False
 3081	6352	Kicielinski	Tadas	426 Bunker Hill		Collinsville	IL	62234     	Treasurer	1994-03-28 00:00:00	False
 3082	6352	Bauer	Daniel	52 Brenda		Edwardsville	IL	62025     	Chair	1994-03-28 00:00:00	False
 14655	6352	Cumberland, Jr	William L	501 N Main St		Caseyville	IL	62232     	Chair	2010-07-08 11:43:21.503000000	False
@@ -16766,6 +16767,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 11487	15334	Sheridan	Michael J	27-01 Queens Plz N	4th Fl	Long Island City	NY	11101     	Treasurer	2005-07-08 11:16:09	False
 17403	15334	Ring	Tim	1095 Avenue of the Americas		New York	NY	10036-6796	Chair	2014-02-11 10:03:59.273000000	False
 32734	15334	Redmond	Gregory	200 Park Avenue		New York	NY	10166     	Chair	2019-09-09 08:20:29.703000000	False
+43353	15334	Cortes	Clara	200 Park Avenue		New York	NY	10166     	Treasurer	2026-12-14 15:40:06.737000000	False
 7992	15338	Knorps	Karl	1425 Home Ave		Berwyn	IL	60402     	Treasurer	2000-11-02 12:18:27	False
 8060	15338	Borgeaud	John	2702 Clinton Ave		Berwyn	IL	60402     	Treasurer	2001-01-05 13:13:07	False
 8061	15338	Hett	Thomas P	3854 S Grove Ave		Berwyn	IL	60402     	Chair	2001-01-05 13:13:13	False
@@ -24179,6 +24181,8 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 37005	39151	Haley	Kimberly	5834 Hillsbrough Rd.		Rockford	IL	61109     	Chair	2023-02-10 08:36:44.580000000	False
 42212	39151	Simmons	Ronald	2319 Elm St		Rockford	IL	61102     	Chair	2025-02-04 12:37:53.587000000	False
 42213	39151	Lashock	Gwen	1017 Grant Ave		Rockford	IL	61103     	Treasurer	2025-02-04 12:37:55.697000000	False
+43351	39159	Herrera	Jorge	12916 Wild Prairie Close		Belvidere	IL	61008     	Chair	2026-12-14 08:40:59.100000000	False
+43352	39159	Herrera	Jorge	12916 Wild Prairie Close		Belvidere	IL	61008     	Treasurer	2026-12-14 08:41:01.867000000	False
 37103	39173	Oleniczak	Erin	6906 N. Kolmar Avenue		Lincolnwood	IL	60712     	Treasurer	2023-04-04 11:13:11.120000000	False
 42846	39199	Holcombe	Camielle	322 Hale Ave.		Romeoville	IL	60446     	Chair	2026-04-14 16:00:23.900000000	False
 42847	39199	Sly	Kelly	314 Elsie Avenue		Crest Hill	IL	60403     	Treasurer	2026-04-14 16:00:31.540000000	False
@@ -24413,7 +24417,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 43205	40887	Rauschert	Matthew	468 N 180th Street		Avon	IL	61415     	Chair	2026-08-28 12:55:54.573000000	False
 43060	40914	Koppie	Tom	40W305 Navajo Ln		Huntley	IL	60142-9648	Treasurer	2026-06-22 08:47:10.670000000	False
 42668	40921	Sullivan	Nicole	26671 N. Oakdale Lane		Mundelein	IL	60060     	Treasurer	2025-12-22 08:45:09.553000000	False
-43345	40930	Bushi	Merita	4639 N Central Park Ave	#3N	Chicago	IL	60625     	Chair	2026-12-10 11:02:10.820000000	False
+43345	40930	Bushi	Merita	Redaction Requested					Chair	2026-12-10 11:02:10.820000000	True
 43324	40940	Faivre	Steve	726 Somonauk Street		Sycamore	IL	60178     	Chair	2026-11-19 15:05:34.443000000	False
 43325	40940	Slingerland	Jack C.	499 East State Street		Sycamore	IL	60178     	Treasurer	2026-11-19 15:05:41.280000000	False
 42819	40953	Gallo	Jessica Linder	201 SW Adams St		Peoria	IL	61602     	Chair	2026-04-02 08:36:04.677000000	False

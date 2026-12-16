@@ -1794,6 +1794,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 4391	Behr	Richard M	3858 Dorchester		Gurnee	IL	60031	Member	County Board	Lake 7  	Lake	Republican	False
 9850	Behr	Ted			Wilmette	IL	60091	Commissioner	Park	Wilmette	Cook		False
 11501	Behrendt	Laurie	36420 N Wildwood		Lake Villa	IL	60046	Clerk	Township	Lake Villa	Lake		False
+54502	Behrens	Alex	9 E. Elm St.		Roselle	IL	60172     	Trustee	Village	Roselle	DuPage	Independent	False
 6888	Behringer	Mary Lynn			Rockdale	IL	60436	Trustee	Village	Rockdale	Will		False
 46683	Beidler	Prue	20 Stonegate Rd.		Lake Forest	IL	60045	Mayor	City	Lake Forest	Lake	Independent	False
 25689	Beilke	Tina E	126 Holly Ave		Darien	IL	60561	Alderperson	Ward	Darien 2  	DuPage	Non Partisan	False
@@ -4567,6 +4568,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 896	Cavanagh	Bill	2021 Parkview Drive		Springfield	IL	62704	Judge	Circuit Court	7	Sangamon	Republican	False
 12101	Cavanagh	Bill	133 S Douglas		Springfield	IL	62704	Trustee	Township	Capital	Sangamon	Republican	False
 47452	Cavanagh	Colleen Lucas	2014 Illini Rd.		Springfield	IL	62704	Member	County Board	Sangamon	Sangamon	Republican	False
+54505	Cavanagh	Colleen Lucas	2014 Illini Road		Springfield	IL	62704     	Trustee	Comm College	Lincoln Land	Sangamon	Republican	False
 19264	Cavanagh	Pete	Redaction Requested					Commissioner	Park	Springfield	Sangamon	Non Partisan	True
 40894	Cavanagh	Pete	PO Box 5375		Springfield	IL	62705-5375	Judge	Appellate Court	4	Sangamon	Republican	False
 16998	Cavanagh	Tom	2259 S Koke Mill Rd		Springfield	IL	62711	Treasurer	County	Sangamon 	Sangamon	Republican	False
@@ -7094,6 +7096,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 6497	Dieringer, Jr	Charles	150 Grace Lane		Chicago Heights	IL		Hwy Commissioner	Township	Bloom	Cook	Democratic	False
 24263	Dierker	Mary A Ardapple	414 W Altorfer Ln		Peoria	IL	61615	Member	County Board	Peoria	Peoria	Republican	False
 5904	Diers	Ken	832 St Benedict		Cahokia	IL	62206	Trustee	Village	Cahokia	St Clair	Independent	False
+54501	Diesteimeier	Jeff	5382 River Run Parkway		Belvidere	IL	61008     	Member	School	100		Non Partisan	False
 54429	Diestel	Nicole	107 W. George Street		Itasca	IL	60143     	Trustee	Village	Itasca	DuPage		False
 17749	Dietchweiler	Michael L	701 S Harrison Ave		Kankakee	IL	60901	Judge	Circuit Court	21	Iroquois	Democratic	False
 42109	Dieterich	Amanda	2627 N Drake Ave		Chicago	IL	60647	Alderperson	Ward	Chicago 35	Cook	Democratic	False
@@ -11104,6 +11107,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45593	Guerrero-Cuellar	Angie	6500 S. Pulaski		Chicago	IL	60629	State Representative	Representative	22	Cook	Democratic	False
 54017	Guest	Daniel P.	2242 Calgary Dr.		Shiloh	IL	62221     	Member	County Board	St Clair	St Clair	Democratic	False
 19490	Guest	Joseph						Alderperson	Ward	Hickory Hills 3  	Cook	Independent	False
+54504	Guest Sr.	Joseph	8841 S. 84th Ave.		Hickory Hills	IL	60457-1303	Clerk	City	Hickory Hills	Cook	Independent	False
 13707	Guetersloh	Chris	1 Breezy Acres Lane		Murphysboro	IL	62966	Sheriff	County	Jackson 	Jackson	Republican	False
 20613	Guethle	Mark	1566 Hartsburg Ln		North Aurora	IL	60542	Committeeman	Congressional	14 	Kane	Democratic	False
 18075	Guethle	Mark	1566 Hartsburg Ln		North Aurora	IL	60542	Trustee	Village	North Aurora	Kane	Non Partisan	False
@@ -30553,6 +30557,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18427	Wajda	Thomas	585 Kildare St		Gilberts	IL	60136	Trustee	Village	Gilberts	Kane	Independent	False
 11677	Wajda	Tom	A485 Kildare		Gilberts	IL	60136	Trustee	Village	Round Lake Beach	Kane	Independent	False
 54333	Wajid	Ghousia	4072 Broadmoor Circle		Naperville	IL	60564     	Alderperson	City	Aurora	DuPage	Non Partisan	False
+54503	Wakaba	Vuyani	220 Ambria Dr.		Mundelein	IL	60060     	Trustee	Village	Mundelein		Independent	False
 8180	Wakefield	Christopher J	1125 Foster Ave		Lake Bluff	IL	60044	State Representative	Representative	59 	Lake	Democratic	False
 22507	Wakefield	Christopher J	1070 S Talcott Dr		Waukegan	IL	60085	Mayor	City	Waukegan	Lake	Democratic	False
 9934	Wakefield	Christopher J	1125 Foster Ave		Lake Bluff	IL	60044	Mayor	City	Lake Bluff	Lake	Republican	False

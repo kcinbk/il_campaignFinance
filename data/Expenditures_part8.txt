@@ -301779,13 +301779,13 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4896742	38706	1007726	0	ActBlue		2022-09-18 00:00:00	13.83	178.68	366 Summer St		Somerville	MA	02144     	8B	Fundraising website			False	False	False		False
 4896743	38706	1007726	0	ActBlue		2022-09-11 00:00:00	4.94	178.68	366 Summer St		Somerville	MA	02144     	8B	Fundraising website			False	False	False		False
 4896744	38706	1007726	0	ActBlue		2022-09-04 00:00:00	71.97	178.68	366 Summer St		Somerville	MA	02144     	8B	Fundraising website			False	False	False		False
-4896745	34093	1007727	0	Friends of Paula Crouch		2026-01-22 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
-4896746	34093	1007727	0	Citizens for Mike Coffey		2026-02-02 00:00:00	250	250	1604 Hubbard Ln		Springfield	IL	62704     	6B	donation			False	False	False		False
-4896747	34093	1007727	0	Friends for Sally Turner		2026-02-02 00:00:00	500	500	PO Box 124		Elkhart	IL	62634     	6B	donation			False	False	False		False
-4896748	34093	1007727	0	Friends of Paula Crouch		2026-02-11 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
-4896749	34093	1007727	0	Friends of Paula Crouch		2026-03-05 00:00:00	1500	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
-4896750	34093	1007727	0	Don Tracy for Illinois		2026-03-11 00:00:00	2000	2000	PO Box 135		Springfield	IL	62705     	6B	donation			False	False	False		False
-4896751	34093	1007727	0	Friends of Jeff Cox		2026-03-19 00:00:00	250	250	828 S 2nd, Suite 101		Springfield	IL	62704     	6B	donation			False	False	False		False
+4896745	34093	1007727	0	Friends of Paula Crouch		2026-01-22 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	True		False
+4896746	34093	1007727	0	Citizens for Mike Coffey		2026-02-02 00:00:00	250	250	1604 Hubbard Ln		Springfield	IL	62704     	6B	donation			False	False	True		False
+4896747	34093	1007727	0	Friends for Sally Turner		2026-02-02 00:00:00	500	500	PO Box 124		Elkhart	IL	62634     	6B	donation			False	False	True		False
+4896748	34093	1007727	0	Friends of Paula Crouch		2026-02-11 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	True		False
+4896749	34093	1007727	0	Friends of Paula Crouch		2026-03-05 00:00:00	1500	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	True		False
+4896750	34093	1007727	0	Don Tracy for Illinois		2026-03-11 00:00:00	2000	2000	PO Box 135		Springfield	IL	62705     	6B	donation			False	False	True		False
+4896751	34093	1007727	0	Friends of Jeff Cox		2026-03-19 00:00:00	250	250	828 S 2nd, Suite 101		Springfield	IL	62704     	6B	donation			False	False	True		False
 4896752	25018	1007728	0	Breaker Press		2026-02-18 00:00:00	10840	53635	2421 S Western Ave		Chicago	IL	60608     	8B	Direct Mail			False	False	True		False
 4896753	25018	1007728	0	Friends of Bill Lowry		2026-02-09 00:00:00	1000	1000	1507 E. 53rd Street Suite #808		Chicago	IL	60615     	6B	Donation			False	False	True		False
 4896754	25018	1007728	0	Paul for Illinois		2026-02-12 00:00:00	250	250	2506 N Clark, Ste 406		Chicago	IL	60614     	6B	Donation			False	False	True		False
@@ -317804,7 +317804,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4912837	667	1013318	0	Walmart		2026-06-15 00:00:00	291.65	569.65	155 E Courtland Street		Morton	IL	61550     	8B	Parade Candy			False	False	False		False
 4912838	36910	1013321	0	Andrew High School		2026-05-24 00:00:00	250	250	9001 W. 171st St		Tinley Park	IL	60487     	8B	Sponsorship			False	False	False		False
 4912839	36910	1013321	0	PAWS Tinley Park		2026-04-14 00:00:00	500	500	8301 191st St		Tinley Park	IL	60487     	8B	Donation			False	False	False		False
-4912840	34093	1013322	0	Cigars for Troops		2026-06-06 00:00:00	450	450	727 N. Grand Ave. East		Springfield	IL	62702     	8B	Sponsor			False	False	False		False
+4912840	34093	1013322	0	Cigars for Troops		2026-06-06 00:00:00	450	450	727 N. Grand Ave. East		Springfield	IL	62702     	8B	Sponsor			False	False	True		False
 4912841	40209	1013325	0	Five Squared Pizza		2026-06-14 00:00:00	709.46	709.46	1332 N Halsted		Chicago	IL	60642     	8B	Fund raising - food			False	False	True		False
 4912842	40209	1013325	0	All Pro Audio Visual		2026-06-16 00:00:00	1000	1000	2137 W Walnut St		Chicago	IL	60612     	8B	Equipment - rental			False	False	True		False
 4912843	40209	1013325	0	Midwest Coast Brewing Company		2026-06-14 00:00:00	3505.94	3505.94	2137 W Walnut St		Chicago	IL	60612     	8B	Fund raising - hall rental			False	False	True		False
@@ -391456,28 +391456,28 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4986488	1330	1027104	0	Verizon Wireless		2026-08-14 00:00:00	127.06	590.06	PO Box 25505		Lehigh Valley	PA	18002-5505	8B	phone/cc			False	False	False		False
 4986489	1330	1027104	0	Verizon Wireless		2026-08-23 00:00:00	194.44	590.06	PO Box 25505		Lehigh Valley	PA	18002-5505	8B	phone/cc			False	False	False		False
 4986490	1330	1027104	0	Verizon Wireless		2026-09-23 00:00:00	253.57	590.06	PO Box 25505		Lehigh Valley	PA	18002-5505	8B	phone/cc			False	False	False		False
-4986491	36638	1027105	0	Social Security Administration		2026-08-13 00:00:00	163.68	163.68	6401 Security Blvd		Baltimore	MD	21235     	8B	Taxes - federal			False	False	False		False
-4986492	36638	1027105	0	Davidson	Stuart	2026-08-13 00:00:00	624.36	624.36	6237 N. Lakewood Ave	Apt 1A		IL	60660     	8B	Payroll			False	False	False		False
-4986493	36638	1027105	0	Saenger	Heather	2026-08-13 00:00:00	524.4	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	False		False
-4986494	36638	1027105	0	Saenger	Heather	2026-09-08 00:00:00	1200	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	False		False
-4986495	36638	1027105	0	Paychex		2026-08-25 00:00:00	40.54	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
-4986496	36638	1027105	0	Paychex		2026-09-10 00:00:00	50	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
-4986497	36638	1027105	0	Paychex		2026-09-10 00:00:00	65	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
-4986498	36638	1027105	0	Mandate Media		2026-07-31 00:00:00	273.4	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
-4986499	36638	1027105	0	Mandate Media		2026-07-31 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
-4986500	36638	1027105	0	Mandate Media		2026-09-04 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
-4986501	36638	1027105	0	Airbnb		2026-08-13 00:00:00	513.18	513.18	888 Brannan Street		San Francisco	CA	94103     	8B	Lodging			False	False	False		False
-4986502	36638	1027105	0	Google		2026-07-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
-4986503	36638	1027105	0	Google		2026-08-03 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
-4986504	36638	1027105	0	Google		2026-09-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
-4986505	36638	1027105	0	VELE		2026-08-21 00:00:00	151.28	151.28	3241 W Iles Ave		Springfield	IL	62711     	8B	Meals			False	False	False		False
-4986506	36638	1027105	0	Advanced Digital Media		2026-07-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
-4986507	36638	1027105	0	Advanced Digital Media		2026-08-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
-4986508	36638	1027105	0	Advanced Digital Media		2026-09-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
-4986509	36638	1027105	0	Glenwood Arts Festival		2026-08-14 00:00:00	1200	1200	Rogers Park		Chicago	IL	60626     	8B	Sponsorship			False	False	False		False
-4986510	36638	1027105	0	Modern Mailing & Printing LLC		2026-09-16 00:00:00	870.16	870.16	150 Forrest Ave		Springfield	IL	62702     	8B	Printing			False	False	False		False
-4986511	36638	1027105	0	Ascendant App Inc		2026-09-30 00:00:00	1785.69	1785.69	730 Arizona Avenue		Santa Monica	CA	90401     	8B	Communications Services			False	False	False		False
-4986512	36638	1027105	0	Jennings	John	2026-08-05 00:00:00	378	378	204 E Scarritt St		Springfield	IL	62704     	8B	Lodging			False	False	False		False
+4986491	36638	1027105	0	Social Security Administration		2026-08-13 00:00:00	163.68	163.68	6401 Security Blvd		Baltimore	MD	21235     	8B	Taxes - federal			False	False	True		False
+4986492	36638	1027105	0	Davidson	Stuart	2026-08-13 00:00:00	624.36	624.36	6237 N. Lakewood Ave	Apt 1A		IL	60660     	8B	Payroll			False	False	True		False
+4986493	36638	1027105	0	Saenger	Heather	2026-08-13 00:00:00	524.4	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	True		False
+4986494	36638	1027105	0	Saenger	Heather	2026-09-08 00:00:00	1200	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	True		False
+4986495	36638	1027105	0	Paychex		2026-08-25 00:00:00	40.54	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	True		False
+4986496	36638	1027105	0	Paychex		2026-09-10 00:00:00	50	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	True		False
+4986497	36638	1027105	0	Paychex		2026-09-10 00:00:00	65	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	True		False
+4986498	36638	1027105	0	Mandate Media		2026-07-31 00:00:00	273.4	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	True		False
+4986499	36638	1027105	0	Mandate Media		2026-07-31 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	True		False
+4986500	36638	1027105	0	Mandate Media		2026-09-04 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	True		False
+4986501	36638	1027105	0	Airbnb		2026-08-13 00:00:00	513.18	513.18	888 Brannan Street		San Francisco	CA	94103     	8B	Lodging			False	False	True		False
+4986502	36638	1027105	0	Google		2026-07-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	True		False
+4986503	36638	1027105	0	Google		2026-08-03 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	True		False
+4986504	36638	1027105	0	Google		2026-09-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	True		False
+4986505	36638	1027105	0	VELE		2026-08-21 00:00:00	151.28	151.28	3241 W Iles Ave		Springfield	IL	62711     	8B	Meals			False	False	True		False
+4986506	36638	1027105	0	Advanced Digital Media		2026-07-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	True		False
+4986507	36638	1027105	0	Advanced Digital Media		2026-08-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	True		False
+4986508	36638	1027105	0	Advanced Digital Media		2026-09-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	True		False
+4986509	36638	1027105	0	Glenwood Arts Festival		2026-08-14 00:00:00	1200	1200	Rogers Park		Chicago	IL	60626     	8B	Sponsorship			False	False	True		False
+4986510	36638	1027105	0	Modern Mailing & Printing LLC		2026-09-16 00:00:00	870.16	870.16	150 Forrest Ave		Springfield	IL	62702     	8B	Printing			False	False	True		False
+4986511	36638	1027105	0	Ascendant App Inc		2026-09-30 00:00:00	1785.69	1785.69	730 Arizona Avenue		Santa Monica	CA	90401     	8B	Communications Services			False	False	True		False
+4986512	36638	1027105	0	Jennings	John	2026-08-05 00:00:00	378	378	204 E Scarritt St		Springfield	IL	62704     	8B	Lodging			False	False	True		False
 4986513	33924	1027107	0	Crime Stoppers Menard & Sangamon County		2026-07-09 00:00:00	200	200	PO Box 1059		Springfield	IL	62705     	8B	Donation			False	False	False		False
 4986514	34707	1027109	0	Spagnolo	Steve	2018-09-12 00:00:00	750	1500	8417 Crescent Ct		Western Springs	IL	60480     	8B	Field Consulting			False	False	False		False
 4986515	34707	1027109	0	Spagnolo	Steve	2018-08-23 00:00:00	750	1500	8417 Crescent Ct		Western Springs	IL	60480     	8B	Field Consulting			False	False	False		False
@@ -392684,7 +392684,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4987716	40542	1027202	0	USPS		2026-09-21 00:00:00	202	202	112 Shiloh Blvd		Zion	IL	60099     	8B	Post office box			False	False	False		False
 4987717	40542	1027202	0	Sam's Club		2026-07-01 00:00:00	217.59	379.93	3300 Brumback Boulevard,		Kenosha	WI	53144     	8B	Parade candy			False	False	False		False
 4987718	40542	1027202	0	Sam's Club		2026-09-12 00:00:00	162.34	379.93	3300 Brumback Boulevard,		Kenosha	WI	53144     	8B	Parade candy			False	False	False		False
-4987719	34093	1027203	0	Sangamon County Republican Election Committee		2026-08-19 00:00:00	250	250	PO Box 484		Springfield	IL	62705     	6B	donation			False	False	False		False
+4987719	34093	1027203	0	Sangamon County Republican Election Committee		2026-08-19 00:00:00	250	250	PO Box 484		Springfield	IL	62705     	6B	donation			False	False	True		False
 4987720	5564	1027205	0	Carmi Light & Water		2026-09-15 00:00:00	498.4	498.4	225 East Main		Carmi	IL	62821     	8B	Utilities			False	False	False		False
 4987721	5564	1027205	0	White County Collector		2026-08-03 00:00:00	677.82	677.82	PO Box 369		Carmi	IL	62821     	8B	Property Taxes			False	False	False		False
 4987722	5564	1027205	0	Bost	Mike	2026-07-01 00:00:00	250	250	PO Box 1212		Murphysboro	IL	62966     	6B	Campaign contribution			False	False	False		False
@@ -392833,11 +392833,11 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4987865	6051	1027218	0	DC Distributions and Consulting, LLC		2026-08-12 00:00:00	20000	25000	5819 W Washington St		Chicago	IL	60644     	8B	Consulting			False	False	False		False
 4987866	6051	1027218	0	DC Distributions and Consulting, LLC		2026-09-11 00:00:00	5000	25000	5819 W Washington St		Chicago	IL	60644     	8B	Consulting			False	False	False		False
 4987867	6051	1027218	0	Cottrell	Aisha	2026-08-20 00:00:00	600	600	1832 S. 5th Ave.		Maywood	IL	60153     	8B	Field Work			False	False	False		False
-4987868	16273	1027220	0	Madison County Democrat Central Committee		2026-07-08 00:00:00	800	800	P.O. Box 1019		Edwardsville	IL	62025     	8B	Donation			False	False	False		False
-4987869	16273	1027220	0	Northside Dairy Haven		2026-09-16 00:00:00	217.2	217.2	1902 n main		Edwardsville	IL	62025     	8B	Fund raising - food			False	False	False		False
-4987870	16273	1027220	0	Busey Bank		2026-09-04 00:00:00	351.44	351.44	330 West Vandalia		Edwardsville	IL	62025     	8B	Bank charges			False	False	False		False
-4987871	16273	1027220	0	Act Blue IL		2026-09-29 00:00:00	160.84	160.84	366 Summer Street		Somerville	MA	02144     	8B	Fee			False	False	False		False
-4987872	16273	1027220	0	Minuteman Press		2026-09-29 00:00:00	9181.23	9181.23	1019 Century Drive	Suite 10	Edwardsville	IL	62025     	8B	Brochures			False	False	False		False
+4987868	16273	1027220	0	Madison County Democrat Central Committee		2026-07-08 00:00:00	800	800	P.O. Box 1019		Edwardsville	IL	62025     	8B	Donation			False	False	True		False
+4987869	16273	1027220	0	Northside Dairy Haven		2026-09-16 00:00:00	217.2	217.2	1902 n main		Edwardsville	IL	62025     	8B	Fund raising - food			False	False	True		False
+4987870	16273	1027220	0	Busey Bank		2026-09-04 00:00:00	351.44	351.44	330 West Vandalia		Edwardsville	IL	62025     	8B	Bank charges			False	False	True		False
+4987871	16273	1027220	0	Act Blue IL		2026-09-29 00:00:00	160.84	160.84	366 Summer Street		Somerville	MA	02144     	8B	Fee			False	False	True		False
+4987872	16273	1027220	0	Minuteman Press		2026-09-29 00:00:00	9181.23	9181.23	1019 Century Drive	Suite 10	Edwardsville	IL	62025     	8B	Brochures			False	False	True		False
 4987873	35877	1027221	0	Lisle Township Democratic Organization		2026-09-15 00:00:00	250	250	4 Peterson Court		Woodridge	IL	60517     	8B	Donation			False	False	False		False
 4987874	35877	1027221	0	Forest Printing Company		2026-08-06 00:00:00	229.19	2244.46	7214 W. Madison Street		Forest Park	IL	60130     	8B	Post Cards			False	False	False		False
 4987875	35877	1027221	0	Forest Printing Company		2026-07-30 00:00:00	733.23	2244.46	7214 W. Madison Street		Forest Park	IL	60130     	8B	Walk Cards			False	False	False		False
@@ -397515,69 +397515,69 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4992547	177	1028255	0	D. Joseph Sons & Associates Real Estate Co.		2026-04-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
 4992548	177	1028255	0	D. Joseph Sons & Associates Real Estate Co.		2026-05-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
 4992549	177	1028255	0	D. Joseph Sons & Associates Real Estate Co.		2026-06-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
-4992550	177	1028259	0	Digital Copy Systems		2026-07-20 00:00:00	74.24	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
-4992551	177	1028259	0	Digital Copy Systems		2026-08-20 00:00:00	11.92	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
-4992552	177	1028259	0	Digital Copy Systems		2026-09-21 00:00:00	126.65	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
-4992553	177	1028259	0	Ameren Illinois		2026-07-13 00:00:00	203.01	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
-4992554	177	1028259	0	Ameren Illinois		2026-08-11 00:00:00	198.02	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
-4992555	177	1028259	0	Ameren Illinois		2026-09-14 00:00:00	261.91	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
-4992556	177	1028259	0	American Family Insurance		2026-09-08 00:00:00	651	651	PO Box 0001		Madison	WI	53777-0001	8B	Insurance			False	False	False		False
-4992557	177	1028259	0	Kroger's		2026-07-10 00:00:00	98.97	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
-4992558	177	1028259	0	Kroger's		2026-07-10 00:00:00	75.34	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
-4992559	177	1028259	0	Kroger's		2026-07-13 00:00:00	8.88	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
-4992560	177	1028259	0	Kroger's		2026-07-13 00:00:00	7.56	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
-4992561	177	1028259	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-07-29 00:00:00	1075	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	False		False
-4992562	177	1028259	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-09-08 00:00:00	1800	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	False		False
-4992563	177	1028259	0	SurusDH LLC		2026-07-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
-4992564	177	1028259	0	SurusDH LLC		2026-08-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
-4992565	177	1028259	0	SurusDH LLC		2026-09-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
-4992566	177	1028259	0	Coleman Printing Company		2026-09-11 00:00:00	157.31	157.31	1105 E War Memorial Dr.		Peoria Heights	IL	61616     	8B	Printing			False	False	False		False
-4992567	177	1028259	0	T-Mobile		2026-07-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
-4992568	177	1028259	0	T-Mobile		2026-07-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
-4992569	177	1028259	0	T-Mobile		2026-08-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
-4992570	177	1028259	0	T-Mobile		2026-08-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
-4992571	177	1028259	0	T-Mobile		2026-09-03 00:00:00	60.59	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
-4992572	177	1028259	0	T-Mobile		2026-09-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
-4992573	177	1028259	0	NationBuilder		2026-08-31 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992574	177	1028259	0	NationBuilder		2026-07-02 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992575	177	1028259	0	NationBuilder		2026-07-03 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992576	177	1028259	0	NationBuilder		2026-07-06 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992577	177	1028259	0	NationBuilder		2026-07-08 00:00:00	4.11	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992578	177	1028259	0	NationBuilder		2026-07-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992579	177	1028259	0	NationBuilder		2026-07-22 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992580	177	1028259	0	NationBuilder		2026-07-27 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992581	177	1028259	0	NationBuilder		2026-07-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992582	177	1028259	0	NationBuilder		2026-08-03 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992583	177	1028259	0	NationBuilder		2026-08-05 00:00:00	2.06	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992584	177	1028259	0	NationBuilder		2026-08-06 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992585	177	1028259	0	NationBuilder		2026-08-07 00:00:00	1.76	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992586	177	1028259	0	NationBuilder		2026-08-10 00:00:00	2.35	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992587	177	1028259	0	NationBuilder		2026-08-12 00:00:00	7.26	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992588	177	1028259	0	NationBuilder		2026-08-18 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992589	177	1028259	0	NationBuilder		2026-08-19 00:00:00	1.47	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992590	177	1028259	0	NationBuilder		2026-08-24 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992591	177	1028259	0	NationBuilder		2026-08-25 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992592	177	1028259	0	NationBuilder		2026-08-26 00:00:00	6.28	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992593	177	1028259	0	NationBuilder		2026-08-28 00:00:00	5.14	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992594	177	1028259	0	NationBuilder		2026-09-01 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992595	177	1028259	0	NationBuilder		2026-09-02 00:00:00	6.71	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992596	177	1028259	0	NationBuilder		2026-09-03 00:00:00	35.98	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992597	177	1028259	0	NationBuilder		2026-09-04 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992598	177	1028259	0	NationBuilder		2026-09-09 00:00:00	15.7	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992599	177	1028259	0	NationBuilder		2026-09-10 00:00:00	48.54	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992600	177	1028259	0	NationBuilder		2026-09-11 00:00:00	8.15	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992601	177	1028259	0	NationBuilder		2026-09-15 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992602	177	1028259	0	NationBuilder		2026-09-16 00:00:00	10.92	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992603	177	1028259	0	NationBuilder		2026-09-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992604	177	1028259	0	NationBuilder		2026-09-23 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992605	177	1028259	0	NationBuilder		2026-09-25 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992606	177	1028259	0	NationBuilder		2026-09-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992607	177	1028259	0	NationBuilder		2026-07-16 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
-4992608	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-07-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
-4992609	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-08-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
-4992610	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-09-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
-4992611	177	1028259	0	Signarama		2026-09-28 00:00:00	347.15	347.15	710 Western Ave		Lombard	IL	60148     	8B	Signs			False	False	False		False
-4992612	177	1028259	0	Enlow	John	2026-09-21 00:00:00	700	700	109 Cypress Ave		Morton	IL	61550     	8B	Fund raising - entertainment			False	False	False		False
+4992550	177	1028259	0	Digital Copy Systems		2026-07-20 00:00:00	74.24	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	True		False
+4992551	177	1028259	0	Digital Copy Systems		2026-08-20 00:00:00	11.92	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	True		False
+4992552	177	1028259	0	Digital Copy Systems		2026-09-21 00:00:00	126.65	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	True		False
+4992553	177	1028259	0	Ameren Illinois		2026-07-13 00:00:00	203.01	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	True		False
+4992554	177	1028259	0	Ameren Illinois		2026-08-11 00:00:00	198.02	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	True		False
+4992555	177	1028259	0	Ameren Illinois		2026-09-14 00:00:00	261.91	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	True		False
+4992556	177	1028259	0	American Family Insurance		2026-09-08 00:00:00	651	651	PO Box 0001		Madison	WI	53777-0001	8B	Insurance			False	False	True		False
+4992557	177	1028259	0	Kroger's		2026-07-10 00:00:00	98.97	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	True		False
+4992558	177	1028259	0	Kroger's		2026-07-10 00:00:00	75.34	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	True		False
+4992559	177	1028259	0	Kroger's		2026-07-13 00:00:00	8.88	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	True		False
+4992560	177	1028259	0	Kroger's		2026-07-13 00:00:00	7.56	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	True		False
+4992561	177	1028259	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-07-29 00:00:00	1075	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	True		False
+4992562	177	1028259	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-09-08 00:00:00	1800	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	True		False
+4992563	177	1028259	0	SurusDH LLC		2026-07-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	True		False
+4992564	177	1028259	0	SurusDH LLC		2026-08-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	True		False
+4992565	177	1028259	0	SurusDH LLC		2026-09-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	True		False
+4992566	177	1028259	0	Coleman Printing Company		2026-09-11 00:00:00	157.31	157.31	1105 E War Memorial Dr.		Peoria Heights	IL	61616     	8B	Printing			False	False	True		False
+4992567	177	1028259	0	T-Mobile		2026-07-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	True		False
+4992568	177	1028259	0	T-Mobile		2026-07-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	True		False
+4992569	177	1028259	0	T-Mobile		2026-08-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	True		False
+4992570	177	1028259	0	T-Mobile		2026-08-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	True		False
+4992571	177	1028259	0	T-Mobile		2026-09-03 00:00:00	60.59	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	True		False
+4992572	177	1028259	0	T-Mobile		2026-09-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	True		False
+4992573	177	1028259	0	NationBuilder		2026-08-31 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992574	177	1028259	0	NationBuilder		2026-07-02 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992575	177	1028259	0	NationBuilder		2026-07-03 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992576	177	1028259	0	NationBuilder		2026-07-06 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992577	177	1028259	0	NationBuilder		2026-07-08 00:00:00	4.11	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992578	177	1028259	0	NationBuilder		2026-07-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992579	177	1028259	0	NationBuilder		2026-07-22 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992580	177	1028259	0	NationBuilder		2026-07-27 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992581	177	1028259	0	NationBuilder		2026-07-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992582	177	1028259	0	NationBuilder		2026-08-03 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992583	177	1028259	0	NationBuilder		2026-08-05 00:00:00	2.06	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992584	177	1028259	0	NationBuilder		2026-08-06 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992585	177	1028259	0	NationBuilder		2026-08-07 00:00:00	1.76	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992586	177	1028259	0	NationBuilder		2026-08-10 00:00:00	2.35	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992587	177	1028259	0	NationBuilder		2026-08-12 00:00:00	7.26	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992588	177	1028259	0	NationBuilder		2026-08-18 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992589	177	1028259	0	NationBuilder		2026-08-19 00:00:00	1.47	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992590	177	1028259	0	NationBuilder		2026-08-24 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992591	177	1028259	0	NationBuilder		2026-08-25 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992592	177	1028259	0	NationBuilder		2026-08-26 00:00:00	6.28	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992593	177	1028259	0	NationBuilder		2026-08-28 00:00:00	5.14	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992594	177	1028259	0	NationBuilder		2026-09-01 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992595	177	1028259	0	NationBuilder		2026-09-02 00:00:00	6.71	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992596	177	1028259	0	NationBuilder		2026-09-03 00:00:00	35.98	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992597	177	1028259	0	NationBuilder		2026-09-04 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992598	177	1028259	0	NationBuilder		2026-09-09 00:00:00	15.7	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992599	177	1028259	0	NationBuilder		2026-09-10 00:00:00	48.54	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992600	177	1028259	0	NationBuilder		2026-09-11 00:00:00	8.15	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992601	177	1028259	0	NationBuilder		2026-09-15 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992602	177	1028259	0	NationBuilder		2026-09-16 00:00:00	10.92	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992603	177	1028259	0	NationBuilder		2026-09-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992604	177	1028259	0	NationBuilder		2026-09-23 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992605	177	1028259	0	NationBuilder		2026-09-25 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992606	177	1028259	0	NationBuilder		2026-09-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992607	177	1028259	0	NationBuilder		2026-07-16 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	True		False
+4992608	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-07-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	True		False
+4992609	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-08-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	True		False
+4992610	177	1028259	0	D. Joseph Sons & Associates Real Estate Co.		2026-09-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	True		False
+4992611	177	1028259	0	Signarama		2026-09-28 00:00:00	347.15	347.15	710 Western Ave		Lombard	IL	60148     	8B	Signs			False	False	True		False
+4992612	177	1028259	0	Enlow	John	2026-09-21 00:00:00	700	700	109 Cypress Ave		Morton	IL	61550     	8B	Fund raising - entertainment			False	False	True		False
 4992613	41012	1028263	0	Thematic Campaigns		2026-10-19 00:00:00	395521.43	0	1720 W Division St		Chicago	IL	60622     	9B	Digital Ad	Hilario Dominguez	Chicago Board of Education President	False	True	False		False
 4992614	41012	1028263	0	Thematic Campaigns		2026-10-19 00:00:00	395521.43	0	1720 W Division St		Chicago	IL	60622     	9B	Digital Ad	Jessica Biggs	Chicago Board of Education President	True	False	False		False
 4992615	41012	1028263	0	Thematic Campaigns		2026-10-19 00:00:00	20000	0	1720 W Division St		Chicago	IL	60622     	9B	Digital Ad	Carlos Rivas	Chicago Board of Education 3B	True	False	False		False
@@ -400763,8 +400763,8 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4995805	40930	1031084	0	Bellona's Pizza		2026-02-20 00:00:00	73.67	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
 4995806	40930	1031084	0	Bellona's Pizza		2026-02-23 00:00:00	133	1324.25	3447 W Montrose Ave		Chicago	IL	60618     	8B	Food			False	False	False		False
 4995807	40930	1031084	0	Guerrero	Luis	2026-01-26 00:00:00	1500	1500	4346 N Honore St		Chicago	IL	60613     	8B	Graphic design			False	False	False		False
-4995808	40930	1031084	0	Bushi	Merita	2026-03-30 00:00:00	172.11	327.61	4639 N Central Park Ave		Chicago	IL	60625     	8B	Reimbursement - Food			False	False	False		False
-4995809	40930	1031084	0	Bushi	Merita	2026-01-26 00:00:00	155.5	327.61	4639 N Central Park Ave		Chicago	IL	60625     	8B	Postage			False	False	False		False
+4995808	40930	1031084	0	Bushi	Merita	2026-03-30 00:00:00	172.11	327.61	Redaction Requested					8B	Reimbursement - Food			False	False	False		True
+4995809	40930	1031084	0	Bushi	Merita	2026-01-26 00:00:00	155.5	327.61	Redaction Requested					8B	Postage			False	False	False		True
 4995810	40930	1031085	0	Changemakers Digital LLC		2026-04-28 00:00:00	5000	5000	2637 N Kimball Ave		Chicago	IL	60647     	8B	Digital Advertising			False	False	False		False
 4995811	40930	1031085	0	Tricia Puskar Consulting LLC		2026-04-30 00:00:00	3228.75	3228.75	1237 N Maplewood Ave		Chicago	IL	60622     	8B	Fund raising - outreach			False	False	False		False
 4995812	40930	1031085	0	Bienasz	Gabrielle	2026-04-27 00:00:00	750	1500	3426 W Drummond Place		Chicago	IL	60647     	8B	Campaign Work			False	False	False		False
@@ -400783,14 +400783,14 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4995825	34320	1031090	0	Waszkowiak	Steven	2026-12-07 00:00:00	505.77	505.77	400 North Avenue		St. Charles	IL	60174     	8B	Principal payment, Waszkowiak			False	False	False		False
 4995826	37214	1031114	0	Milton Township RO		2026-08-04 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	True		False
 4995827	37214	1031114	0	Milton Township RO		2026-07-08 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	True		False
-4995828	37214	1031114	0	Friends of John Curran		2026-09-08 00:00:00	250	250	5926 Grand Ave.		Downers Grove	IL	60516     	6B	Contribution			False	False	True		False
+4995828	37214	1031114	0	Friends of John Curran		2026-09-08 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	True		True
 4995829	37214	1031114	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	True		False
 4995830	37214	1031114	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	True		False
 4995831	37214	1031114	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	True		False
 4995832	37214	1031116	0	IMPRINT.COM		2026-06-27 00:00:00	312.77	312.77	14550 BEECHNUT ST		HOUSTON	TX	77083     	8B	Promotional items			False	False	False		False
 4995833	37214	1031117	0	Milton Township RO		2026-08-04 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
 4995834	37214	1031117	0	Milton Township RO		2026-07-08 00:00:00	150	300	2096 Willow Run		Wheaton	IL	60187     	6B	Contribution			False	False	False		False
-4995835	37214	1031117	0	Friends of John Curran		2026-09-08 00:00:00	250	250	5926 Grand Ave.		Downers Grove	IL	60516     	6B	Contribution			False	False	False		False
+4995835	37214	1031117	0	Friends of John Curran		2026-09-08 00:00:00	250	250	Redaction Requested					6B	Contribution			False	False	False		True
 4995836	37214	1031117	0	WP Engine, Inc.		2026-07-14 00:00:00	420	420	504 Lavaca Street	Ste 1000	Austin	TX	78701     	8B	Website			False	False	False		False
 4995837	37214	1031117	0	Maximum Printing		2026-09-17 00:00:00	157.8	157.8	911 Burlington Ave		Downers Grove	IL	60515     	8B	Printing			False	False	False		False
 4995838	37214	1031117	0	Carol Ann Marketing		2026-09-02 00:00:00	3999	3999	1601 ATLANTIC DR		West Chicago	IL	60185     	8B	Palm cards			False	False	False		False
@@ -400890,3 +400890,104 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4995932	671	1031196	0	Chmielewski	Gloria and Max	2026-09-14 00:00:00	250	250	9284 W Hart John Rd		Galena	IL	61036     	8B	Sponsorship for Illinois State Fair Rep			False	False	False		False
 4995933	671	1031196	0	Highlands Restaurant		2026-09-10 00:00:00	420	420	109 Eagle Drive		Galena	IL	61036     	8B	Food for Territory Meet and Greet			False	False	False		False
 4995934	671	1031196	0	Stephenson county Republican Party		2026-09-14 00:00:00	400	400	13412 lonesome rd		Pearl city	IL	61062     	8B	Sponsorship for Lincoln Day Dinner table			False	False	False		False
+4995935	36638	1031208	0	Modern Mailing & Printing LLC		2026-09-16 00:00:00	870.16	870.16	150 Forrest Ave		Springfield	IL	62702     	8B	Printing			False	False	False		False
+4995936	36638	1031208	0	Ascendant App Inc		2026-09-30 00:00:00	1785.69	1785.69	730 Arizona Avenue		Santa Monica	CA	90401     	8B	Communications Services			False	False	False		False
+4995937	36638	1031208	0	Jennings	John	2026-08-05 00:00:00	378	378	204 E Scarritt St		Springfield	IL	62704     	8B	Lodging			False	False	False		False
+4995938	36638	1031208	0	Google		2026-07-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
+4995939	36638	1031208	0	Google		2026-09-02 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
+4995940	36638	1031208	0	Google		2026-08-03 00:00:00	96.6	289.8	1600 Amphitheatre Parkway		Mountain View	CA	94043     	8B	Web Hosting			False	False	False		False
+4995941	36638	1031208	0	VELE		2026-08-21 00:00:00	151.28	151.28	3241 W Iles Ave		Springfield	IL	62711     	8B	Meals			False	False	False		False
+4995942	36638	1031208	0	Advanced Digital Media		2026-07-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
+4995943	36638	1031208	0	Advanced Digital Media		2026-09-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
+4995944	36638	1031208	0	Advanced Digital Media		2026-08-21 00:00:00	175	525	1210 E Us Highway 136		Penfield	IL	61862     	8B	Digital Work			False	False	False		False
+4995945	36638	1031208	0	Glenwood Arts Festival		2026-08-14 00:00:00	1200	1200	Rogers Park		Chicago	IL	60626     	8B	Sponsorship			False	False	False		False
+4995946	36638	1031208	0	Social Security Administration		2026-08-13 00:00:00	163.68	163.68	6401 Security Blvd		Baltimore	MD	21235     	8B	Taxes - federal			False	False	False		False
+4995947	36638	1031208	0	Davidson	Stuart	2026-08-13 00:00:00	624.36	624.36	6237 N. Lakewood Ave	Apt 1A		IL	60660     	8B	Payroll			False	False	False		False
+4995948	36638	1031208	0	Saenger	Heather	2026-09-08 00:00:00	1200	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	False		False
+4995949	36638	1031208	0	Saenger	Heather	2026-08-13 00:00:00	524.4	1724.4	5132 Greenleaf St		Skokie	IL	60077     	8B	Payroll			False	False	False		False
+4995950	36638	1031208	0	Paychex		2026-09-10 00:00:00	50	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
+4995951	36638	1031208	0	Paychex		2026-09-10 00:00:00	65	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
+4995952	36638	1031208	0	Paychex		2026-08-25 00:00:00	40.54	155.54	911 Panorama Trail South		Rochester	NY	14625     	8B	Subscription			False	False	False		False
+4995953	36638	1031208	0	Mandate Media		2026-07-31 00:00:00	273.4	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
+4995954	36638	1031208	0	Mandate Media		2026-07-31 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
+4995955	36638	1031208	0	Mandate Media		2026-09-04 00:00:00	807	1887.4	4407 S Corbett Ave		Portland	OR	97239     	8B	Email Services			False	False	False		False
+4995956	36638	1031208	0	Airbnb		2026-08-13 00:00:00	513.18	513.18	888 Brannan Street		San Francisco	CA	94103     	8B	Lodging			False	False	False		False
+4995957	34093	1031214	0	Citizens for Mike Coffey		2026-02-02 00:00:00	250	250	1604 Hubbard Ln		Springfield	IL	62704     	6B	donation			False	False	False		False
+4995958	34093	1031214	0	Friends of Paula Crouch		2026-01-22 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
+4995959	34093	1031214	0	Friends of Paula Crouch		2026-02-11 00:00:00	1000	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
+4995960	34093	1031214	0	Friends of Paula Crouch		2026-03-05 00:00:00	1500	3500	PO Box 3042		Springfield	IL	62708     	6B	donation			False	False	False		False
+4995961	34093	1031214	0	Friends for Sally Turner		2026-02-02 00:00:00	500	500	PO Box 124		Elkhart	IL	62634     	6B	donation			False	False	False		False
+4995962	34093	1031214	0	Don Tracy for Illinois		2026-03-11 00:00:00	2000	2000	PO Box 135		Springfield	IL	62705     	6B	donation			False	False	False		False
+4995963	34093	1031214	0	Friends of Jeff Cox		2026-03-19 00:00:00	250	250	828 S 2nd, Suite 101		Springfield	IL	62704     	6B	donation			False	False	False		False
+4995964	34093	1031215	0	Cigars for Troops		2026-06-06 00:00:00	450	450	727 N. Grand Ave. East		Springfield	IL	62702     	8B	Sponsor			False	False	False		False
+4995965	34093	1031216	0	Sangamon County Republican Election Committee		2026-08-19 00:00:00	250	250	PO Box 484		Springfield	IL	62705     	6B	donation			False	False	False		False
+4995966	34093	1031219	0	Valco Awards & More		2026-12-11 00:00:00	399.83	399.83	405 N MacArthur Blvd		Springfield	IL	62702     	8B	Challenge coins			False	False	False		False
+4995967	16273	1031233	0	Busey Bank		2026-09-04 00:00:00	351.44	351.44	330 West Vandalia		Edwardsville	IL	62025     	8B	Bank charges			False	False	False		False
+4995968	16273	1031233	0	Act Blue IL		2026-09-29 00:00:00	160.84	160.84	366 Summer Street		Somerville	MA	02144     	8B	Fee			False	False	False		False
+4995969	16273	1031233	0	Minuteman Press		2026-09-29 00:00:00	9181.23	9181.23	1019 Century Drive	Suite 10	Edwardsville	IL	62025     	8B	Brochures			False	False	False		False
+4995970	16273	1031233	0	Madison County Democrat Central Committee		2026-07-08 00:00:00	800	800	P.O. Box 1019		Edwardsville	IL	62025     	8B	Donation			False	False	False		False
+4995971	16273	1031233	0	Northside Dairy Haven		2026-09-16 00:00:00	217.2	217.2	1902 n main		Edwardsville	IL	62025     	8B	Fund raising - food			False	False	False		False
+4995972	40704	1031251	0	Schaumburg Area Democrats		2026-12-11 00:00:00	625	625	PO Box 957752		Hoffman Estates	IL	60195     	6B	Contribution			False	False	False		False
+4995973	177	1031254	0	Kroger's		2026-07-10 00:00:00	98.97	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
+4995974	177	1031254	0	Kroger's		2026-07-10 00:00:00	75.34	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
+4995975	177	1031254	0	Kroger's		2026-07-13 00:00:00	8.88	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
+4995976	177	1031254	0	Kroger's		2026-07-13 00:00:00	7.56	190.75	9419 N. Lindbergh		Peoria	IL	61615     	8B	Food			False	False	False		False
+4995977	177	1031254	0	D. Joseph Sons & Associates Real Estate Co.		2026-07-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
+4995978	177	1031254	0	D. Joseph Sons & Associates Real Estate Co.		2026-08-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
+4995979	177	1031254	0	D. Joseph Sons & Associates Real Estate Co.		2026-09-01 00:00:00	500	1500	5001 N. University		Peoria	IL	61614     	8B	Rent			False	False	False		False
+4995980	177	1031254	0	Digital Copy Systems		2026-07-20 00:00:00	74.24	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
+4995981	177	1031254	0	Digital Copy Systems		2026-08-20 00:00:00	11.92	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
+4995982	177	1031254	0	Digital Copy Systems		2026-09-21 00:00:00	126.65	212.81	1619 W. Altorfer Dr.		Peoria	IL	61615     	8B	Printing			False	False	False		False
+4995983	177	1031254	0	Ameren Illinois		2026-07-13 00:00:00	203.01	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
+4995984	177	1031254	0	Ameren Illinois		2026-08-11 00:00:00	198.02	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
+4995985	177	1031254	0	Ameren Illinois		2026-09-14 00:00:00	261.91	662.94	PO Box 66884		StLouis	MO	63166     	8B	Utilities			False	False	False		False
+4995986	177	1031254	0	American Family Insurance		2026-09-08 00:00:00	651	651	PO Box 0001		Madison	WI	53777-0001	8B	Insurance			False	False	False		False
+4995987	177	1031254	0	Signarama		2026-09-28 00:00:00	347.15	347.15	710 Western Ave		Lombard	IL	60148     	8B	Signs			False	False	False		False
+4995988	177	1031254	0	Enlow	John	2026-09-21 00:00:00	700	700	109 Cypress Ave		Morton	IL	61550     	8B	Fund raising - entertainment			False	False	False		False
+4995989	177	1031254	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-07-29 00:00:00	1075	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	False		False
+4995990	177	1031254	0	Peoria Tazewell Lincoln Day Dinner PAC		2026-09-08 00:00:00	1800	2875	8835 Knoxville Ave Suite 8		Peoria	IL	61615     	6B	Contribution			False	False	False		False
+4995991	177	1031254	0	SurusDH LLC		2026-07-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
+4995992	177	1031254	0	SurusDH LLC		2026-08-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
+4995993	177	1031254	0	SurusDH LLC		2026-09-10 00:00:00	625	1875	10 E. Scranton Avenue	Suite 302	Lake Bluff	IL	60044     	8B	Contractual			False	False	False		False
+4995994	177	1031254	0	Coleman Printing Company		2026-09-11 00:00:00	157.31	157.31	1105 E War Memorial Dr.		Peoria Heights	IL	61616     	8B	Printing			False	False	False		False
+4995995	177	1031254	0	T-Mobile		2026-07-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
+4995996	177	1031254	0	T-Mobile		2026-07-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
+4995997	177	1031254	0	T-Mobile		2026-08-03 00:00:00	60.35	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
+4995998	177	1031254	0	T-Mobile		2026-08-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
+4995999	177	1031254	0	T-Mobile		2026-09-03 00:00:00	60.59	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Internet access			False	False	False		False
+4996000	177	1031254	0	T-Mobile		2026-09-17 00:00:00	62.1	367.59	PO Box 742596		Cincinnati	OH	45274-2596	8B	Phone			False	False	False		False
+4996001	177	1031254	0	NationBuilder		2026-08-31 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996002	177	1031254	0	NationBuilder		2026-07-02 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996003	177	1031254	0	NationBuilder		2026-07-03 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996004	177	1031254	0	NationBuilder		2026-07-06 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996005	177	1031254	0	NationBuilder		2026-07-08 00:00:00	4.11	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996006	177	1031254	0	NationBuilder		2026-07-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996007	177	1031254	0	NationBuilder		2026-07-22 00:00:00	1.18	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996008	177	1031254	0	NationBuilder		2026-07-27 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996009	177	1031254	0	NationBuilder		2026-07-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996010	177	1031254	0	NationBuilder		2026-08-03 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996011	177	1031254	0	NationBuilder		2026-08-05 00:00:00	2.06	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996012	177	1031254	0	NationBuilder		2026-08-06 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996013	177	1031254	0	NationBuilder		2026-08-07 00:00:00	1.76	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996014	177	1031254	0	NationBuilder		2026-08-10 00:00:00	2.35	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996015	177	1031254	0	NationBuilder		2026-08-12 00:00:00	7.26	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996016	177	1031254	0	NationBuilder		2026-08-18 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996017	177	1031254	0	NationBuilder		2026-08-19 00:00:00	1.47	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996018	177	1031254	0	NationBuilder		2026-08-24 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996019	177	1031254	0	NationBuilder		2026-08-25 00:00:00	3.78	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996020	177	1031254	0	NationBuilder		2026-08-26 00:00:00	6.28	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996021	177	1031254	0	NationBuilder		2026-08-28 00:00:00	5.14	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996022	177	1031254	0	NationBuilder		2026-09-01 00:00:00	1.75	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996023	177	1031254	0	NationBuilder		2026-09-02 00:00:00	6.71	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996024	177	1031254	0	NationBuilder		2026-09-03 00:00:00	35.98	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996025	177	1031254	0	NationBuilder		2026-09-04 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996026	177	1031254	0	NationBuilder		2026-09-09 00:00:00	15.7	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996027	177	1031254	0	NationBuilder		2026-09-10 00:00:00	48.54	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996028	177	1031254	0	NationBuilder		2026-09-11 00:00:00	8.15	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996029	177	1031254	0	NationBuilder		2026-09-15 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996030	177	1031254	0	NationBuilder		2026-09-16 00:00:00	10.92	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996031	177	1031254	0	NationBuilder		2026-09-21 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996032	177	1031254	0	NationBuilder		2026-09-23 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996033	177	1031254	0	NationBuilder		2026-09-25 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996034	177	1031254	0	NationBuilder		2026-09-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996035	177	1031254	0	NationBuilder		2026-07-16 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
