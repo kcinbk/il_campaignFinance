@@ -9145,6 +9145,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 26367	Campbell	Kenneth (Butch)	1445 N Lawler Ave		Chicago	IL	60651     	Chair	(773) 745-7786      	False
 26368	Campbell	Kenneth (Butch)	1445 N Lawler Ave		Chicago	IL	60651     	Treasurer	(773) 745-7786      	False
 60680	Campbell	Kent	3520 E Cook St		Springfield	IL	62703     	Treasurer	217-528-9659        	False
+100822	Campbell	Kevin	529 Forest		Evanston	IL	60202     	Treasurer	                    	False
 79416	Campbell	Len	2319 County Highway 17		Nashville	IL	62263     	Chair	618.246.6954        	False
 34654	Campbell	Lisa M	921 Berkshire Ct		Sycamore	IL	60178     	Secretary		False
 76853	Campbell	Marcia	449 Bandmour Pl		O'Fallon	IL	62269     	Treasurer	618.830.3972        	False
@@ -17649,6 +17650,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 3080	Eckhoff	Grant	211 N Erie		Wheaton	IL	60187     	Chair	630/510-0660        	False
 31544	Eckhoff	Sheila	211 N Erie		Wheaton	IL	60187     	Treasurer	630/462-9032        	False
 15707	Eckholm	Jacquelyn	200 S. Kenilworth, #2n		Oak Park	IL	60302     	Treasurer	708/386-5478        	False
+100819	Eckhorn	Rachel	430 S. Hawthorne Ave.		Elmhurst	IL	60126     	Chair	708.860.5972        	False
+100820	Eckhorn	Rachel	430 S. Hawthorne Ave.		Elmhurst	IL	60126     	Treasurer	708.860.5972        	False
 29511	Eckhouse	Dave	101 E Third		Alton	IL	62002     	Chair	618/463-3565        	False
 7559	Eckiss	Ronald R.	Route 3		Carbondale	IL	62901     	Chair	964-1257            	False
 19569	Eckley	Robert S	20 Walker Dr		Bloomington	IL	61701     	Chair	309-827-6908        	False
@@ -35505,6 +35508,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 52320	Kozel	Mike	1189 S Northwest Hwy		Barrington	IL	60010     	Treasurer	                    	False
 26288	Kozenczak	Deborah Ann	2021 Midwest Rd #200		Oak Brook	IL	60523     	Chair	                    	False
 26317	Kozenczak	Joseph	24 S Addison St #801		Bensenville	IL	60106     	Treasurer	                    	False
+100821	Kozi-O'Dormell	Maria	8341 Kenton		Skokie	IL	60076     	Chair	                    	False
 25481	Kozicki	Christopher	3736 S Union		Chicago	IL	60609     	Chair	(773) 927-0918      	False
 9550	Kozicki	Ervin F.	9002 Forest Lane		Hickory Hills	IL	60457     	Chair	645-3850/598-0690   	False
 53524	Kozicki	James	17 Southgate Ct		Burr Ridge	IL	60527-6400	Treasurer	708-246-9262        	False
@@ -55904,6 +55908,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 80443	Rogers	Christina L.	1715 N. Laurel Drive		Mount Prospect	IL	60056     	Treasurer	847.827.0929        	False
 37725	Rogers	Dan	610 Adelphia Ave		Lake Bluff	IL	60044     	Chair	847/234-3857        	False
 89028	Rogers	David	225 Nordic Road		Bloomingdale	IL	60108     	Treasurer	630.205.8367        	False
+100818	Rogers	David	225 Nordic Road		Bloomingdale	IL	60108     	Chair	630.205.8367        	False
 3970	Rogers	Derotha H.	9244 Burnside Ave.		Chicago	IL	60619     	Chair	                    	False
 13997	Rogers	Donald	303 E Berkshire		Lombard	IL	60148     	Treasurer	(708)627-0131       	False
 4831	Rogers	Dorothy	334 N. Alabama		Chrisman	IL	61924     	Treasurer	                    	False

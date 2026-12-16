@@ -350298,12 +350298,12 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4945331	12585	1022001	0	St. Clair County Democratic Central Committe		2026-09-22 00:00:00	1500	9500	26  E, Washington St.		Belleville	IL	62220     	6B	Contribution			False	False	False		False
 4945332	12585	1022001	0	St. Clair County Democratic Central Committe		2026-09-23 00:00:00	4000	9500	26  E, Washington St.		Belleville	IL	62220     	6B	Contribution			False	False	False		False
 4945333	12585	1022001	0	St. Clair County Democratic Central Committe		2026-09-24 00:00:00	2500	9500	26  E, Washington St.		Belleville	IL	62220     	6B	Contribution			False	False	False		False
-4945334	29560	1022026	0	United States Postal Service		2026-07-01 00:00:00	216	216	411 E. Monroe St.		Springfield	IL	62701     	8B	Post office box			False	False	False		False
-4945335	29560	1022026	0	Bluehost		2026-07-02 00:00:00	215.4	215.4	5335 Gate Parkway		Jacksonville	FL	32256     	8B	Website			False	False	False		False
-4945336	29560	1022026	0	A & B Printing Service, Inc.		2026-08-31 00:00:00	125	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
-4945337	29560	1022026	0	A & B Printing Service, Inc.		2026-08-14 00:00:00	110	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
-4945338	29560	1022026	0	A & B Printing Service, Inc.		2026-07-20 00:00:00	860	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Lawn signs			False	False	False		False
-4945339	29560	1022026	0	A & B Printing Service, Inc.		2026-09-11 00:00:00	89	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
+4945334	29560	1022026	0	United States Postal Service		2026-07-01 00:00:00	216	216	411 E. Monroe St.		Springfield	IL	62701     	8B	Post office box			False	False	True		False
+4945335	29560	1022026	0	Bluehost		2026-07-02 00:00:00	215.4	215.4	5335 Gate Parkway		Jacksonville	FL	32256     	8B	Website			False	False	True		False
+4945336	29560	1022026	0	A & B Printing Service, Inc.		2026-08-31 00:00:00	125	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	True		False
+4945337	29560	1022026	0	A & B Printing Service, Inc.		2026-08-14 00:00:00	110	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	True		False
+4945338	29560	1022026	0	A & B Printing Service, Inc.		2026-07-20 00:00:00	860	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Lawn signs			False	False	True		False
+4945339	29560	1022026	0	A & B Printing Service, Inc.		2026-09-11 00:00:00	89	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	True		False
 4945340	155	1022029	0	Friends of Michelle Wayne		2026-07-05 00:00:00	308.5	308.5	20 Valley Dr		Decatur	IL	62526     	6B	Campaign signs purchased			False	False	False		False
 4945341	155	1022029	0	Illinois Democratic County Chairmen's Association		2026-07-24 00:00:00	1000	1000	PO Box 3445		Springfield	IL	62708     	8B	Brunch table sponsorship			False	False	False		False
 4945342	155	1022029	0	Mid Illinois Labor Council		2026-08-21 00:00:00	750	750	PO Box 2847		Decatur	IL	62524     	6B	Labor Picnic sponsorship			False	False	False		False
@@ -366839,11 +366839,11 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4961872	41149	1025663	0	The Sounds		2026-09-14 00:00:00	270	270	4541 W. Peterson Ave		Chicago	IL	60646     	8B	Ad book			False	False	False		False
 4961873	41149	1025663	0	US Postal Service		2026-08-24 00:00:00	136.09	266.09			Chicago	IL	          	8B	Postage			False	False	False		False
 4961874	41149	1025663	0	US Postal Service		2026-09-24 00:00:00	130	266.09			Chicago	IL	          	8B	Postage			False	False	False		False
-4961875	41224	1025665	0	Chez Hotel		2026-07-30 00:00:00	500	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	False		False
-4961876	41224	1025665	0	Chez Hotel		2026-08-26 00:00:00	882.4	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	False		False
-4961877	41224	1025665	0	Chez Hotel		2026-08-26 00:00:00	885.59	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - food			False	False	False		False
-4961878	41224	1025665	0	St Stevens Public Relations		2026-08-27 00:00:00	3000	3000	812 W St Johns Place		Palatine	IL	60067     	8B	Consulting			False	False	False		False
-4961879	41224	1025665	0	Jimmy D's		2026-09-16 00:00:00	168.27	168.27	1718 W Northwest Highway		Arlington Heights	IL	60004     	8B	Meals			False	False	False		False
+4961875	41224	1025665	0	Chez Hotel		2026-07-30 00:00:00	500	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	True		False
+4961876	41224	1025665	0	Chez Hotel		2026-08-26 00:00:00	882.4	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	True		False
+4961877	41224	1025665	0	Chez Hotel		2026-08-26 00:00:00	885.59	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - food			False	False	True		False
+4961878	41224	1025665	0	St Stevens Public Relations		2026-08-27 00:00:00	3000	3000	812 W St Johns Place		Palatine	IL	60067     	8B	Consulting			False	False	True		False
+4961879	41224	1025665	0	Jimmy D's		2026-09-16 00:00:00	168.27	168.27	1718 W Northwest Highway		Arlington Heights	IL	60004     	8B	Meals			False	False	True		False
 4961880	39834	1025676	0	Breaker Press		2026-04-15 00:00:00	525	815	2421 S Western Avenue		Chicago	IL	60608     	8B	Printing			False	False	False		False
 4961881	39834	1025676	0	Breaker Press		2026-06-30 00:00:00	290	815	2421 S Western Avenue		Chicago	IL	60608     	8B	Printing			False	False	False		False
 4961882	39834	1025676	0	Moody's pub		2026-06-30 00:00:00	181.63	181.63	5910 n Broadway		Chicago	IL	60660     	8B	Food			False	False	False		False
@@ -400991,3 +400991,17 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996033	177	1031254	0	NationBuilder		2026-09-25 00:00:00	0.59	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
 4996034	177	1031254	0	NationBuilder		2026-09-28 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
 4996035	177	1031254	0	NationBuilder		2026-07-16 00:00:00	0.88	180.73	PO Box 811428		Los Angeles	CA	90081     	8B	Accounting fees			False	False	False		False
+4996036	41224	1031268	0	Chez Hotel		2026-07-30 00:00:00	500	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	False		False
+4996037	41224	1031268	0	Chez Hotel		2026-08-26 00:00:00	882.4	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - hall rental			False	False	False		False
+4996038	41224	1031268	0	Chez Hotel		2026-08-26 00:00:00	885.59	2267.99	519 W Algonquin Rd		Arlington Heights	IL	60005     	8B	Fund raising - food			False	False	False		False
+4996039	41224	1031268	0	St Stevens Public Relations		2026-08-27 00:00:00	3000	3000	812 W St Johns Place		Palatine	IL	60067     	8B	Consulting			False	False	False		False
+4996040	41224	1031268	0	Jimmy D's		2026-09-16 00:00:00	168.27	168.27	1718 W Northwest Highway		Arlington Heights	IL	60004     	8B	Meals			False	False	False		False
+4996041	32688	1031270	0	Thompson	Kyle	2026-12-15 00:00:00	1237.69	1237.69	1023 Woodberry Lane		Charleston	IL	61920     	8B	Principal payment, Thompson			False	False	False		False
+4996042	25575	1031282	0	Huggins	Sally Jo	2026-12-15 00:00:00	350.59	350.59	212 S. Swift St	PO Box 124	Winnebago	IL	61088     	8B	Gift			False	False	False		False
+4996043	25575	1031282	0	Northern Illinois Committee for Good Governance		2026-12-15 00:00:00	500	500	PO Box 583		Freeport	IL	61032     	6B	Contribution			False	False	False		False
+4996044	29560	1031312	0	United States Postal Service		2026-07-01 00:00:00	216	216	411 E. Monroe St.		Springfield	IL	62701     	8B	Post office box			False	False	False		False
+4996045	29560	1031312	0	Bluehost		2026-07-02 00:00:00	215.4	215.4	5335 Gate Parkway		Jacksonville	FL	32256     	8B	Website			False	False	False		False
+4996046	29560	1031312	0	A & B Printing Service, Inc.		2026-08-31 00:00:00	125	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
+4996047	29560	1031312	0	A & B Printing Service, Inc.		2026-08-14 00:00:00	110	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
+4996048	29560	1031312	0	A & B Printing Service, Inc.		2026-07-20 00:00:00	860	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Lawn signs			False	False	False		False
+4996049	29560	1031312	0	A & B Printing Service, Inc.		2026-09-11 00:00:00	89	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False

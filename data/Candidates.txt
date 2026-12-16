@@ -911,7 +911,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 53381	Atkinson	Joshua T	717 W Stephenson St		Freeport	IL	61032	Mayor	City	Freeport	Stephenson	Democratic	False
 23810	Atkinson	Kory	160 Brendon Ct		Roselle	IL	60108	Trustee	Village	Roselle	DuPage	Independent	False
 26416	Atkinson	Kory	160 Brendon Ct		Roselle	IL	60172	Commissioner	Forest Preserve	   	DuPage	Republican	False
-54074	Atkinson	Kory	249 Hillandale Drive		Bloomingdale	IL	60108	Assessor	Township	Bloomingdale	DuPage	Republican	False
+54074	Atkinson	Kory	249 Hillandale Drive		Bloomingdale	IL	60108	Assessor	Township	Bloomingdale	DuPage	Democratic	False
 13569	Atkinson	Wade	PO Box 724		Rosiclare	IL	62982	Sheriff	County	Hardin 	Hardin	Republican	False
 42927	Atkisson	Tim	1901 N. Fair Street		Marion	IL	62959	Commissioner	County Board	Williamson	Williamson	Republican	False
 28003	Atleson	Jeralyn	801 Ambria		Mundelein	IL	60060	Treasurer	County	Lake 	Lake	Republican	False
@@ -7961,6 +7961,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 14889	Eckhardt	Kurt	6007 N Sheridan Rd	Apt 7E	Chicago	IL	60660	Committee Person	Ward	Chicago 48 	Cook	Republican	False
 3929	Eckhoff	Grant	1037 Wigtown Court		Wheaton	IL	60187	State Representative	Representative	40 	DuPage	Republican	False
 8528	Eckhoff	Grant	211 N Erie St		Wheaton	IL	60187	Member	County Board	DuPage 4  	DuPage	Republican	False
+54506	Eckhorn	Rachel	430 S. Hawthorne Ave.		Elmhurst	IL	60126	Alderperson	City	Dupage	DuPage	Non Partisan	False
 7911	Eckiss	Ronald	Rt 3 Box 315		Carbondale	IL	62901	Judge	Circuit Court	1	Williamson	Democratic	False
 6327	Eckmann	Joann	1239 Deer Trail Ln		Libertyville	IL	60048	Mayor	Village	Libertyville	Lake		False
 46653	Eddington	William	1040 N Hill St		Springfield	IL	62702	Alderperson	Ward	Springfield 3	Sangamon	Non Partisan	False
@@ -8215,6 +8216,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18940	Enger	Dirk	0N331 Ethel St		Winfield	IL	60190	State Representative	Representative	95 	DuPage	Democratic	False
 22256	Enger	Dirk	0N331 Ethel St		Winfield	IL	60190	Member	County Board	DuPage 6  	DuPage	Democratic	False
 8515	England	Gerald "Griz"	905 N Seymour		Sullivan	IL	61951	Clerk	County	Moultrie 	Moultrie	Democratic	False
+54507	England	Madeleine	8341 Kenton		Skokie	IL	60076     	Trustee	Village	Skokie	Cook	Non Partisan	False
 12873	England	Richard	1200 S 24th St		Mt Vernon	IL	62864	State Representative	Representative	107	Jefferson	Democratic	False
 18939	England	Scot	620 S Hamilton		Sullivan	IL	61951	State Representative	Representative	101	Moultrie	Republican	False
 20783	England	William (Bill)	RR 2 Box 200W		Pana	IL	62557	Sheriff	County	Shelby 	Shelby	Democratic	False
