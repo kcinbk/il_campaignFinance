@@ -357115,10 +357115,10 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4952148	31918	1024202	0	Wilmington Foundation for Excellence		2026-07-16 00:00:00	700	3500	209U Wildcat Court		Wilmington	IL	60481     	9B	Golf outing	Joe VanDuyne	Will County Board	True	False	True		False
 4952149	32598	1024219	0	METRO EAST PRIDE FEST		2026-08-23 00:00:00	250	250	424 SHERATON DR		BELLEVILLE	IL	62223     	8B	Sponsorship			False	False	False		False
 4952150	655	1024222	0	Foss-Eggemann	Char	2026-07-28 00:00:00	507	507	1123 Melbrook		Munster	IN	46321     	8B	Email			False	False	False		False
-4952151	297	1024223	0	Chris Balkema for Senate		2026-07-14 00:00:00	500	500	Po Box 932		Channahon	IL	60410     	6B	Contribution			False	False	False		False
-4952152	297	1024223	0	Bailey for Illinois		2026-07-18 00:00:00	500	500	PO Box 5		Louisville	IL	62858-9801	6B	Contribution			False	False	False		False
-4952153	297	1024223	0	Friends of Jason Bunting		2026-09-23 00:00:00	500	500	PO Box 52		Emington	IL	60934     	6B	Contribution			False	False	False		False
-4952154	297	1024223	0	SIGNARAMA		2026-09-02 00:00:00	191	191	710 Western AVe		Lombard	IL	60148     	8B	Signs			False	False	False		False
+4952151	297	1024223	0	Chris Balkema for Senate		2026-07-14 00:00:00	500	500	Po Box 932		Channahon	IL	60410     	6B	Contribution			False	False	True		False
+4952152	297	1024223	0	Bailey for Illinois		2026-07-18 00:00:00	500	500	PO Box 5		Louisville	IL	62858-9801	6B	Contribution			False	False	True		False
+4952153	297	1024223	0	Friends of Jason Bunting		2026-09-23 00:00:00	500	500	PO Box 52		Emington	IL	60934     	6B	Contribution			False	False	True		False
+4952154	297	1024223	0	SIGNARAMA		2026-09-02 00:00:00	191	191	710 Western AVe		Lombard	IL	60148     	8B	Signs			False	False	True		False
 4952155	334	1024224	0	Saline County Ag Association - c/o Chris Evans, Harrisburg, IL		2026-07-21 00:00:00	170	170				IL	          	8B	Rent			False	False	False		False
 4952156	11308	1024228	0	Dan Gosa for Iowa	Dan Gosa for Iowa	2026-08-06 00:00:00	400	400	2223 Aspen Dr		Davenport	IA	52806     	6B	Contribution			False	False	False		False
 4952157	11308	1024228	0	Committee to Elect Doerscher		2026-08-06 00:00:00	500	500	2346 Jefferson Ave		Davenport	IA	52803     	6B	Contribution			False	False	False		False
@@ -397844,9 +397844,9 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4992887	32198	1028545	0	Susana for Chicago		2026-07-01 00:00:00	2000	2000	Susana A. Mendoza 6351 W Montrose A		Chicago	IL	60634     	6B	Contribution			False	False	False		False
 4992888	32198	1028545	0	Associated Graphics		2026-07-01 00:00:00	276.04	276.04	525 N Lake St, Mundelein		Mundelein	IL	60060     	8B	T-Shirts			False	False	False		False
 4992879	32198	1028545		Paul Frank for Lake County		2026-09-15 00:00:00	200	200	Redaction Requested					6B				False	False	False		True
-4992889	41510	1028551	0	ClariFi Digital LLC		2026-10-21 00:00:00	100000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Cable Buy	Nabeela Syed	Illinois State Senate	False	True	False		False
-4992890	41510	1028551	0	Strive Strategies Group		2026-10-21 00:00:00	15000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	False		False
-4992891	41510	1028551	0	Strive Strategies Group		2026-10-21 00:00:00	199750	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
+4992889	41510	1028551	0	ClariFi Digital LLC		2026-10-21 00:00:00	100000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Cable Buy	Nabeela Syed	Illinois State Senate	False	True	True		False
+4992890	41510	1028551	0	Strive Strategies Group		2026-10-21 00:00:00	15000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	True		False
+4992891	41510	1028551	0	Strive Strategies Group		2026-10-21 00:00:00	199750	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	True		False
 4992892	26066	1028556	0	THE BALDUZZI GROUP		2026-10-21 00:00:00	33880	0	154 COBBLESTONE COURT DRIVE #133		VICTOR	NY	14564     	9B	Mailing	Margie Luczak	School Board, District 1A	True	False	False		False
 4992893	26066	1028556	0	THE BALDUZZI GROUP		2026-10-21 00:00:00	28918	0	154 COBBLESTONE COURT DRIVE #133		VICTOR	NY	14564     	9B	Mailing	Michelle Pierre	School Board, District 1B	True	False	False		False
 4992894	26066	1028556	0	THE BALDUZZI GROUP		2026-10-21 00:00:00	35772	0	154 COBBLESTONE COURT DRIVE #133		VICTOR	NY	14564     	9B	Mailing	Kyna Lenhof	School Board, District 2B	True	False	False		False
@@ -397911,7 +397911,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4992953	40107	1028657	0	STRIPE		2026-09-22 00:00:00	27.96	366.11	354 OYSTER POINT BLVD		SOUTH SAN FRANCISCO	CA	94080     	8B	Bank charges			False	False	False		False
 4992954	40107	1028657	0	STRIPE		2026-09-23 00:00:00	8.73	366.11	354 OYSTER POINT BLVD		SOUTH SAN FRANCISCO	CA	94080     	8B	Bank charges			False	False	False		False
 4992955	40107	1028657	0	FOREST PRESERVES OF COOK COUNTY		2026-08-07 00:00:00	324	324	536 N Harlem Ave		RIVER FOREST	IL	60305     	8B	Fund raising - hall rental			False	False	False		False
-4992956	41510	1028705	0	Mudshare		2026-10-23 00:00:00	3500	0	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	False		False
+4992956	41510	1028705	0	Mudshare		2026-10-23 00:00:00	3500	0	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	True		False
 4992957	41288	1028736	0	Navigate Campaigns		2026-10-26 00:00:00	8041.44	0	1328 Florida Ave NW		Washington	DC	20009     	9B	Direct mail	Marc Parker	Circuit Judge Madison 3rd Judicial Circuit	True	False	False		False
 4992958	41012	1028738	0	TKO Buying LLC		2026-10-22 00:00:00	15250	0	2800 Abilene Drive		Chevy Chase	MD	20815     	9B	Production	Claudia Peralta	Chicago Board of Education 1B	False	True	False		False
 4992959	41012	1028738	0	TKO Buying LLC		2026-10-22 00:00:00	15250	0	2800 Abilene Drive		Chevy Chase	MD	20815     	9B	Production	Norma Rios-Sierra	Chicago Board of Education 3A	False	True	False		False
@@ -398001,8 +398001,8 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4993043	39901	1028846	0	Validus		2026-10-24 00:00:00	1987.47	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Jesus Ayala, Jr.	Chicago School Board	True	False	False		False
 4993044	39901	1028846	0	Validus		2026-10-24 00:00:00	2288.41	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Erika Diaz-Chavez	Chicago School Board	True	False	False		False
 4993045	39901	1028846	0	Validus		2026-10-24 00:00:00	2065.57	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Patrick Watson	Chicago School Board	True	False	False		False
-4993046	41510	1028887	0	Strive Strategies Group		2026-10-27 00:00:00	15000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	False		False
-4993047	41510	1028887	0	Strive Strategies Group		2026-10-27 00:00:00	150000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
+4993046	41510	1028887	0	Strive Strategies Group		2026-10-27 00:00:00	15000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	True		False
+4993047	41510	1028887	0	Strive Strategies Group		2026-10-27 00:00:00	150000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	True		False
 4993048	41233	1028891	0	MSM Promotions		2026-07-09 00:00:00	250	1347.5	6125 N Northwest Highway		Chicago	IL	60631     	8B	T-Shirts			False	False	False		False
 4993049	41233	1028891	0	Minuteman Press		2026-08-31 00:00:00	1210.25	3630.75	1249 N Clybourn		Chicago	IL	60610     	8B	Lawn signs			False	False	False		False
 4993050	41233	1028891	0	ABT Electronics		2026-09-08 00:00:00	1974.47	1974.47	1200 N Milwaukee Ave		Glenview	IL	60025     	8B	Computer - printer purchase			False	False	False		False
@@ -398059,7 +398059,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4993101	39901	1028986	0	Validus		2026-10-26 00:00:00	2052.78	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Claudia Peralta	Chicago School Board	False	True	False		False
 4993102	39901	1028986	0	Validus		2026-10-26 00:00:00	2753.96	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Brittany Kimble	Chicago School Board	True	False	False		False
 4993103	39901	1028986	0	Validus		2026-10-26 00:00:00	2167.37	0	1400 Patriot Blvd		Glenview	IL	60025     	9B	MMS Text Messaging	Yesenia Lopez	Chicago School Board	False	True	False		False
-4993104	41510	1028993	0	CampaignHQ		2026-10-27 00:00:00	3999.24	0	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	False		False
+4993104	41510	1028993	0	CampaignHQ		2026-10-27 00:00:00	3999.24	0	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	True		False
 4993105	41476	1028998	0	District Two Democrats		2026-10-28 00:00:00	1000	0	PO Box 784		Crystal Lake	IL	60039     	9B	Brochures	Jerry Cook	Regional Superintendent of Schools	True	False	False		False
 4993106	41476	1029013	0	Savvy Communications LLC		2026-10-29 00:00:00	1298.55	0	1910 Thomes Ave		Cheyenne	WY	82001-3527	9B	Phone	Jerry Cook	Regional Superintendent of Schools	True	False	False		False
 4993107	41327	1029027	0	SPD Press Print Solutions, LLC		2026-10-29 00:00:00	9635.47	0	1444 W 37th St		Chicago	IL	60609     	9B	Yard signs	Jessica Biggs	President of the Chicago Board of Education	True	False	False		False
@@ -398191,8 +398191,8 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4993233	24362	1029262	0	The Gentry Group		2026-08-27 00:00:00	6000	6000	9325 South Indiana Avenue		Chicago	IL	60619     	8B	Consulting			False	False	False		False
 4993234	24362	1029262	0	Justice of the Pies		2026-09-17 00:00:00	2330	2330	8655 South Black Stone Avenue		Chicago	IL	60619     	8B	Fund raising - hall rental			False	False	False		False
 4993235	24362	1029262	0	Ramirez for 12		2026-09-29 00:00:00	1500	1500	3949 S. Rockwell St.		Chicago	IL	60632     	6B	Contribution			False	False	False		False
-4993236	41510	1029271	0	ClariFi Digital LLC		2026-10-29 00:00:00	125000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Broadcast Buy	Nabeela Syed	Illinois State Senate	False	True	False		False
-4993237	41510	1029334	0	CampaignHQ		2026-10-31 00:00:00	23436.25	0	PO Box 257		Brooklyn	IA	52211     	9B	Live calls	Darby Hills	Illinois State Senate	True	False	False		False
+4993236	41510	1029271	0	ClariFi Digital LLC		2026-10-29 00:00:00	125000	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Broadcast Buy	Nabeela Syed	Illinois State Senate	False	True	True		False
+4993237	41510	1029334	0	CampaignHQ		2026-10-31 00:00:00	23436.25	0	PO Box 257		Brooklyn	IA	52211     	9B	Live calls	Darby Hills	Illinois State Senate	True	False	True		False
 4993238	41248	1029365	0	Minuteman Press		2026-07-30 00:00:00	918.94	7036.14	5128 N Second Street		Loves Park	IL	61111     	8B	Printing			False	False	False		False
 4993239	41248	1029365	0	Minuteman Press		2026-07-09 00:00:00	3273.38	7036.14	5128 N Second Street		Loves Park	IL	61111     	8B	Printing			False	False	False		False
 4993240	41248	1029365	0	Minuteman Press		2026-09-11 00:00:00	2843.82	7036.14	5128 N Second Street		Loves Park	IL	61111     	8B	Printing			False	False	False		False
@@ -398484,9 +398484,9 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4993526	38671	1029440	0	SQ 'Discount Printers		2026-09-30 00:00:00	1750	1750				IL	          	8B	Yard signs			False	False	False		False
 4993527	41012	1029442	0	Sage Media Planning & Placement		2026-10-29 00:00:00	50000	0	1319 F St NW Ste 301		Washington	DC	20004     	9B	Radio	Jessica Biggs	Chicago Board of Education President	True	False	False		False
 4993528	40406	1029450	0	Illinois Board of Elections		2026-07-20 00:00:00	190.85	190.85	2329 S MacArthur Blvd		Springfield	IL	62704     	8B	Accounting fees			False	False	False		False
-4993529	41510	1029459	0	Strive Strategies Group		2026-11-02 00:00:00	57711	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
-4993530	41510	1029459	0	Mudshare		2026-11-02 00:00:00	3850	0	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	False		False
-4993531	41510	1029459	0	CampaignHQ		2026-11-02 00:00:00	2414.45	0	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	False		False
+4993529	41510	1029459	0	Strive Strategies Group		2026-11-02 00:00:00	57711	0	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	True		False
+4993530	41510	1029459	0	Mudshare		2026-11-02 00:00:00	3850	0	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	True		False
+4993531	41510	1029459	0	CampaignHQ		2026-11-02 00:00:00	2414.45	0	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	True		False
 4993532	509	1029466	0	Cook County Democratic Party		2026-09-21 00:00:00	2000	2000	134 N. LaSalle St	Suite #1420	Chicago	IL	60602     	8B	Cook county table			False	False	False		False
 4993533	509	1029466	0	Peters	Jadie	2026-08-27 00:00:00	700	700	17203 Elm Drive		Hazel Crest	IL	60429     	8B	Event space			False	False	False		False
 4993534	509	1029466	0	Love	Byron	2026-08-27 00:00:00	350	350	731 E 103rd Street		Chicago	IL	60629     	8B	DJ			False	False	False		False
@@ -401005,3 +401005,29 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996047	29560	1031312	0	A & B Printing Service, Inc.		2026-08-14 00:00:00	110	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
 4996048	29560	1031312	0	A & B Printing Service, Inc.		2026-07-20 00:00:00	860	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Lawn signs			False	False	False		False
 4996049	29560	1031312	0	A & B Printing Service, Inc.		2026-09-11 00:00:00	89	1184	2122 N. Republic St.		Springfield	IL	62702     	8B	Printing			False	False	False		False
+4996050	41510	1031338	0	Mudshare		2026-11-04 00:00:00	165.41	7515.41	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Darby Hills	Illinois State Senate	True	False	False		False
+4996051	41510	1031338	0	Strive Strategies Group		2026-11-02 00:00:00	57711	437461	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996052	41510	1031338	0	Mudshare		2026-11-02 00:00:00	3850	7515.41	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996053	41510	1031338	0	CampaignHQ		2026-11-02 00:00:00	2414.45	29849.94	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	False		False
+4996054	41510	1031338	0	CampaignHQ		2026-10-31 00:00:00	23436.25	29849.94	PO Box 257		Brooklyn	IA	52211     	9B	Live calls	Darby Hills	Illinois State Senate	True	False	False		False
+4996055	41510	1031338	0	ClariFi Digital LLC		2026-10-29 00:00:00	125000	225000	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Broadcast Buy	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996056	41510	1031338	0	Strive Strategies Group		2026-10-27 00:00:00	15000	437461	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996057	41510	1031338	0	Strive Strategies Group		2026-10-27 00:00:00	150000	437461	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996058	41510	1031338	0	CampaignHQ		2026-10-27 00:00:00	3999.24	29849.94	PO Box 257		Brooklyn	IA	52211     	9B	Live Calls	Darby Hills	Illinois State Senate	True	False	False		False
+4996059	41510	1031338	0	Mudshare		2026-10-23 00:00:00	3500	7515.41	325 East Jimmie Leeds Road		Galloway	NJ	08205     	9B	Texting	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996060	41510	1031338	0	ClariFi Digital LLC		2026-10-21 00:00:00	100000	225000	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Cable Buy	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996061	41510	1031338	0	Strive Strategies Group		2026-10-21 00:00:00	15000	437461	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Video Production	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996062	41510	1031338	0	Strive Strategies Group		2026-10-21 00:00:00	199750	437461	600 Enterprise Dr		Oak Brook	IL	60523     	9B	Digital Advertising	Nabeela Syed	Illinois State Senate	False	True	False		False
+4996063	40812	1031353	0	Rice	Judith C.	2026-12-15 00:00:00	476.26	476.26	839 Forest Avenue		River Forest	IL	60305     	8B	Principal payment, Rice			False	False	False		False
+4996064	41386	1031354	0	Friends of the O'Fallon Public Library		2026-12-15 00:00:00	7103.49	7103.49	120 Civic Plaza		O'Fallon	IL	62269     	8B	Donation			False	False	False		False
+4996065	41386	1031354	0	Discovery Works Collaborative		2026-10-19 00:00:00	1000	17285.68	1034 S. Brentwood Blvd	Suite 1401	St. Louis	MO	63117     	8B	Voter data			False	False	False		False
+4996066	41386	1031354	0	Discovery Works Collaborative		2026-10-22 00:00:00	1085.82	17285.68	1034 S. Brentwood Blvd	Suite 1401	St. Louis	MO	63117     	8B	Brochures			False	False	False		False
+4996067	41386	1031354	0	Discovery Works Collaborative		2026-12-07 00:00:00	15199.86	17285.68	1034 S. Brentwood Blvd	Suite 1401	St. Louis	MO	63117     	8B	Campaign Work			False	False	False		False
+4996068	41386	1031354	0	Snow Printing		2026-10-19 00:00:00	3570.15	3570.15	6428 Old St. Louis Rd		Belleville	IL	62223     	8B	Mailing			False	False	False		False
+4996069	41386	1031354	0	Advertiser Printing Company		2026-10-22 00:00:00	4107.8	4107.8				IL	          	8B	Printing and postage			False	False	False		False
+4996070	297	1031361	0	Chris Balkema for Senate		2026-07-14 00:00:00	500	500	Po Box 932		Channahon	IL	60410     	6B	Contribution			False	False	False		False
+4996071	297	1031361	0	Bailey for Illinois		2026-07-18 00:00:00	500	500	PO Box 5		Louisville	IL	62858-9801	6B	Contribution			False	False	False		False
+4996072	297	1031361	0	Friends of Jason Bunting		2026-09-23 00:00:00	500	500	PO Box 52		Emington	IL	60934     	6B	Contribution			False	False	False		False
+4996073	297	1031361	0	SIGNARAMA		2026-09-02 00:00:00	191.08	191.08	710 Western AVe		Lombard	IL	60148     	8B	Signs			False	False	False		False
+4996074	297	1031361	0	DRIPRINT PLACE		2026-08-31 00:00:00	215.66	215.66				IL	          	8B	Printing. (flyers)			False	False	False		False
+4996075	297	1031361	0	ULINE		2026-09-01 00:00:00	192.2	192.2				IL	          	8B	Supplies (canvassing)			False	False	False		False

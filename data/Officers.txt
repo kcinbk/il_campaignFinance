@@ -18969,6 +18969,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 13159	Faris	S. Jackson	53 Century Blvd., Suite 300		Nashville	TN	37214     	Treasurer	                    	False
 100287	Farjardo	Sandra	12314 W. Mawman Ave.		Beach Park	IL	60067     	Chair	847.505.8033        	False
 2735	Fark	Samaline J	1021 Laurel Ave		Carbondale	IL	62901     	Chair	                    	False
+100829	Farkas	Earl	333 S. Laramie St.		Cicero	IL	60603     	Secretary	                    	False
 50508	Farkas	Glenn	2482 W Lake Ave		Glenview	IL	60026     	Chair	312.720.3866        	False
 50833	Farkas	Glenn	2482 W Lake Ave		Glenview	IL	60026     	Treasurer	312.720.3866        	False
 15235	Farley	Brian	1547 N. Dearborn		Chicago	IL	60610     	Treasurer	312-649-9416        	False
@@ -22560,6 +22561,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 78455	Gibbons	Thomas P	665 Sacramento Ct		Elgin	IL	60123     	Treasurer	847-741-5721        	False
 39460	Gibbons	Timothy E	9329 114th Ave W		Taylor Ridge	IL	61284-9447	Treasurer	309/798-2994        	False
 3196	Gibbons	William J.	1106 Madison Avenue		Wauconda	IL	60084     	Chair	                    	False
+100827	Gibbons ll	Patrick J.	4933 W. George St.		Chicago	IL	60641     	Chair	773.412.9704        	False
+100828	Gibbons ll	Patrick J.	4933 W. George St.		Chicago	IL	60641     	Treasurer	773.412.9704        	False
 91368	Gibbs	Allison	20 S. Sarah Street		St. Louis	MO	63108     	Chair	305.978.8069        	False
 91369	Gibbs	Allison	20 S. Sarah Street		St. Louis	MO	63108     	Treasurer	305.978.8069        	False
 32291	Gibbs	Bob	114 S Colfax St		Byron	IL	61010     	Chair	815/234-5901        	False
@@ -35515,6 +35518,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 60645	Kozicki	Patricia R	15 N Northwest Hwy		Park Ridge	IL	60068     	Chair	847-286-6347        	False
 60646	Kozicki	Patricia R	15 N Northwest Hwy		Park Ridge	IL	60068     	Treasurer	847-286-6347        	False
 53523	Kozicki	Scott Michael	604 South Grove Avenue		Oak Park	IL	60304     	Chair	773-414-4885        	False
+100823	Kozielska	Agnieszka	3427 N. Opal Ave.		Chicago	IL	60634     	Chair	224.817.2208        	False
+100824	Kozielska	Agnieszka	3427 N. Opal Ave.		Chicago	IL	60634     	Treasurer	224.817.2208        	False
 38621	Koziol	John	1847 Mission Hills Ln		Northbrook	IL	60062     	Treasurer		False
 83096	Koziol	Mark	328 N. 4th Street		Geneva	IL	60134     	Treasurer	630-886-8864        	False
 54023	Koziol	Samantha	5117 W 101st St		Oak Lawn	IL	60453     	Treasurer	815-488-8912        	False
@@ -35848,8 +35853,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 14468	Kruger	Richard K	18 James		Metropolis	IL	62960     	Treasurer	618/524-9302,3872   	False
 10936	Kruger	Thomas	335 Lincolnway		Dixon	IL	61021     	Chair	                    	False
 79399	Krugler	Gretchen	2811 Stacia Ct.		Joliet	IL	60431     	Chair	708.446.7933        	False
-81672	Kruidenier	Jeremy	PO Box 437121		Chicago	IL	60643     	Chair	                    	False
-81673	Kruidenier	Jeremy	PO Box 437121		Chicago	IL	60643     	Treasurer	                    	False
+81672	Kruidenier	Jeremy	224 S. Cuyler Ave.		Oak Park	IL	60302     	Chair	                    	False
+81673	Kruidenier	Jeremy	224 S. Cuyler Ave.		Oak Park	IL	60302     	Treasurer	                    	False
 30990	Kruk	Nancy	MCI Midwest Employees PAC	205 N Michigan Ave #1100	Chicago	IL	60601     	Admin/Assist	312/260-3325        	False
 34308	Krukewitt	Kent	911 CR 2400E		Homer	IL	61849     	Co-Chair	896-2195            	False
 47634	Krukewitt	Kent	911 CR 2400E		Homer	IL	61849     	Member	217.896.2195        	False
@@ -38750,6 +38755,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 23534	Lombardo	Solveig	1768 Woodland Ave		Addison	IL	60101     	Treasurer	(630)620-7828       	False
 23533	Lombardo Sr	James	1768 Woodland Ave		Addison	IL	60101     	Chair	(630)620-7828       	False
 13650	Lombardozzi	Joyce R	1915 Old Orchard Ct		Rockford	IL	61107     	Treasurer	                    	False
+100825	Lomeli	Albert	PO Box 2135		Naperville	IL	60567     	Chair	630.393.2675        	False
 99807	Lomeli	Daniel	2700 Asbury Dr.		Aurora	IL	60504     	Chair	630.605.4768        	False
 16940	Lomelino	Virginia E	2521 Plateau Dr		Springfield	IL	62707     	Treasurer	217/528-6356        	False
 21848	Lomilino	Ginger	2521 Plateau Dr		Springfield	IL	62707     	Chair	                    	False
@@ -48132,6 +48138,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 93172	Nunez	Mariah	140 S Calumet Ave		Aurora	IL	60506     	Treasurer	                    	False
 83194	Nunez	Samuel	1579 Galway Dr		Aurora	IL	60505     	Chair	630.991.6751        	False
 87641	Nunley	Dr. Loren	1116 W. Adams St.	Unit 5E	Chicago	IL	60607     	Chair	410.980.3477        	False
+100831	Nunley	Elizabeth	1234 Hickory Grove Road		Lacon	IL	61540     	Treasurer	630.640.6325        	False
 15805	Nunn	Agnes	1614 E Stanford		Springfield	IL	62703     	Treasurer	217/529-6582        	False
 53169	Nunn	Cathy J (Kate)	PO Box 221		Easton	IL	62633     	Chair	217-753-7368        	False
 4693	Nunn	Paula M.	827 N. Pearl		Havana	IL	62644     	Treasurer	                    	False
@@ -49754,6 +49761,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 18677	Pallat	Dan	8532 Heather Dr		Burr Ridge	IL	60521     	Chair	(708)325-8568       	False
 82808	Paller	Jackson	618 1/2 Sheridan Road	Unit 3N	Evanston	IL	60202     	Chair	847.284.4995        	False
 84453	Paller	Jackson	618 1/2 Sheridan Road	Unit 3N	Evanston	IL	60202     	Treasurer	847.284.4995        	False
+100830	Paller	Jackson.	PO Box 15123		Chicago	IL	60615     	Treasurer	                    	False
 33801	Pallick	Cynthia M	1129 156th Pl		Calumet City	IL	60409     	Chair	(708) 862-8190      	False
 100241	Palm	Noah	809 N Garfield Ave		Peoria	IL	61606     	Chair	                    	False
 87647	Palma	Alexandra	2806 S Union Ave.	Apt 3R	Chicago	IL	60616     	Chair	224.456.3073        	False
@@ -58974,6 +58982,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 51061	Schulz	Adam	71 N Stewart Ave		Freeport	IL	61032     	Chair	                    	False
 51062	Schulz	Adam	71 N Stewart Ave		Freeport	IL	61032     	Treasurer	                    	False
 79800	Schulz	Brain M.	212 Franklin St. Unit 1		Barrington	IL	60010     	Treasurer	630.688.7988        	False
+100826	Schulz	Brian	PO Box 2135		Naperville	IL	60567     	Treasurer	630.393.2665        	False
 13421	Schulz	Edward T	461 Turicum Rd		Lake Forest	IL	60045     	Treasurer	(708)295-3754       	False
 100323	Schulz	Jacob	1440 West Taylor Street, #216		Chicago	IL	60607     	Chair	                    	False
 17050	Schulz	Thomas	4101 W 67th St		Chicago	IL	60629     	Treasurer	(312)585-5215       	False

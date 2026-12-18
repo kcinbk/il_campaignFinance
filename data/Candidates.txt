@@ -2050,7 +2050,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 12363	Berkowicz	Richard F			Justice	IL	60458	Trustee	Village	Justice	Cook		False
 24064	Berkowitz	Maureen	167 Bittersweet Ln		Carbondale	IL	62903	Supervisor of Assessments	County	Jackson	Jackson	Democratic	False
 14393	Berkowitz	Richard	4100 Chester Dr		Glenview	IL	60025	Member	School	31	Cook	Non Partisan	False
-25387	Berlin	Robert (Bob)	131 Arthur Ave		Clarendon Hills	IL	60514	State's Attorney	County	DuPage	DuPage	Republican	False
+25387	Berlin	Robert (Bob)	131 Arthur Ave		Clarendon Hills	IL	60514	State's Attorney	County	Dupage	DuPage	Republican	False
 10396	Berman	Andrew	Redaction Requested					Judge	Circuit Court	Cook	Cook	Democratic	True
 4652	Berman	Arthur L	6007 N Sheridan Rd		Chicago	IL	60660	State Senator	Senate	9  	Cook	Democratic	False
 253	Berman	Arthur L	6007 N Sheridan Rd # 21 E		Chicago	IL	60660-3005	State Senator	Senate	2	Cook	Democratic	False
@@ -10100,6 +10100,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 41959	Gibbons	Thomas P	665 Sacramento Ct		Elgin	IL	60123	Member	County Board	Kane 19 	Kane	Democratic	False
 25828	Gibbons	Tom	PO Box 584		Granite City	IL	62040	State's Attorney	County	Madison	Madison	Democratic	False
 43251	Gibbons	Tom	PO Box 584		Granite City	IL	62040	Judge	Circuit Court	3	Madison	Democratic	False
+54509	Gibbons ll	Patrick J.	4933 W. George St.		Chicago	IL	60641     	Police District Council	City	Chicago-25		Non Partisan	False
 13861	Gibbs	Connie S	Rt 1 Box 16		Golconda	IL	62938	Clerk	County	Pope 	Pope	Republican	False
 5178	Gibbs	Ladonna	10 Tietje		Fairview Heights	IL	62208	Chair	County Board	St Clair 	St Clair	Republican	False
 23365	Gibbs	Michael	527 Monroe		River Forest	IL	60305	Trustee	Village	River Forest	Cook		False
@@ -15631,6 +15632,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 3171	Kozicki	Ervin F			Hickory Hills	IL	60457	Mayor	City	Hickory Hills	Cook		False
 28282	Kozicki	Scott Michael	604 South Grove Avenue		Oak Park	IL	60304	Judge	Subcircuit Court	Cook 11 	Cook	Democratic	False
 33163	Kozicki	Steven A	Redaction Requested					Judge	Subcircuit Court	Cook 12	Cook		True
+54508	Kozielska	Agnieszka	3427 N. Opal Ave.		Chicago	IL	60634     	Alderperson	City	Chicago		Bipartisan	False
 3359	Koziorowski	Edward "Koz"	543 Garys Drive		Antioch	IL	60002	Trustee	Village	Antioch	Lake		False
 29673	Kozlar	John	3158 S Emerald Ave		Chicago	IL	60616	Mayor	City	Chicago	Cook	Non Partisan	False
 42751	Kozlar	John	3158 S Emerald Ave		Chicago	IL	60616	Alderperson	Ward	Chicago 11	Cook		False

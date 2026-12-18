@@ -21211,6 +21211,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 32913	23689	Broton	Diane	27 E Monroe St, Ste 800		Chicago	IL	60603     	Custodian	2019-12-19 08:11:20.910000000	False
 32914	23689	Matura	Karin Lijana	27 East Monroe Street	Suite 800	Chicago	IL	60603     	Treasurer	2019-12-19 08:11:24.560000000	False
 35332	23689	Broton	Diane	27 E Monroe St, Ste 800		Chicago	IL	60603     	Secretary	2022-04-06 14:58:39.973000000	False
+43356	23689	Zenker	Jennifer	600 E. 42nd St.	Ste 1915	New York	NY	10165     	Secretary	2026-12-16 12:12:52.837000000	False
 17334	23694	Ritter	Donnie R	8801 E Milner Ave		Terre Haute	IL	47803     	Chair	2013-12-13 09:32:44.277000000	False
 26018	23694	Thoennes	Greg	8801 E Milner Ave		Terre Haute	IL	47803     	Chair	2017-01-12 10:24:57.250000000	False
 26019	23694	Strange	John B	8801 E Milner Ave		Terre Haute	IL	47803     	Treasurer	2017-01-12 10:26:20.903000000	False
@@ -22274,6 +22275,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 33250	26144	Rodolfo	Jan	850 W Jackson Blvd  #750		Chicago	IL	60607     	Chair	2020-07-09 09:35:55.677000000	False
 33251	26144	Zinn	Kenneth	850 W Jackson Blvd # 750		Chicago	IL	60607     	Treasurer	2020-07-09 09:35:57.410000000	False
 35390	26144	Azemun	Mehrdad	2125 W. North Ave		Chicago	IL	60647     	Treasurer	2022-05-04 08:47:41.137000000	False
+43357	26144	Jacobs	Anne	PO Box 15123		Chicago	IL	60615     	Treasurer	2026-12-16 12:23:50.540000000	False
 21236	26155	Yost	Diane	5626 N Kilbourn		Chicago	IL	60646     	Chair	2015-08-19 12:01:35.463000000	False
 21317	26155	Goode	John	5437 N Christiana		Chicago	IL	60625     	Treasurer	2015-10-13 15:58:00.403000000	False
 31847	26155	Haufschild	Lisa	5039 N Kilbourn Ave		Chicago	IL	60630     	Chair	2018-06-07 12:03:11.810000000	False
