@@ -3925,6 +3925,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 68286	Been	Nicole	10421 Buck Drive		Orland Park	IL	60467     	Chair	708.704.2808        	False
 7964	Beenenga	Lois C	Po Box 462		Tonica	IL	61370     	Treasurer	                    	False
 80131	Beer	Hannah	209 W. Willow St. #4		Norman	IL	61761     	Co-Chair	630.338.2188        	False
+100833	Beer	Joe	314 S Taylor Ave		Oak Park	IL	60302     	Chair	847-772-2337        	False
+100834	Beer	Joe	314 S Taylor Ave		Oak Park	IL	60302     	Treasurer	847-772-2337        	False
 41635	Beer	Johannes	1111 S Dee Rd		Park Ridge	IL	60068     	Treasurer	847/292-6395        	False
 79008	Beer	Patrick	9556 Dogwood Drive		Bartelso	IL	62218     	Chair	618.580.8689        	False
 5230	Beers	Cathy L	4312 Meadows Avenue		Pekin	IL	61554     	Chair	                    	False
@@ -20422,6 +20424,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 38227	Forsyth	Ryan	1604 Fairfield Ct		Normal	IL	61761     	Chair	309/888-9731        	False
 88803	Forsyth-Tuerck	Rachel H	130 Fox Hunt Trl		Barrington	IL	60010     	Chair	                    	False
 19072	Forsythe	Amy	130 E Randolph Dr	23rd Floor	Chicago	IL	60601-6207	Secretary	(312)240-4454       	False
+100837	Forsythe	Dena	50 S Garden Ave		Roselle	IL	60172     	Chair	630-930-2895        	False
+100838	Forsythe	Dena	50 S Garden Ave		Roselle	IL	60172     	Treasurer	630-930-2895        	False
 55540	Forsythe	Edward	7667 W 95th St. 6W		Hickory Hills	IL	60457     	Chair	                    	False
 13364	Fort	Gene	7909 - 42nd St W		Rock Island	IL	61201     	Chair	309/787-4456        	False
 20340	Fort	Gene	7909 - 42nd St W		Rock Island	IL	61201     	Treasurer	309/787-4456        	False
@@ -46765,6 +46769,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 36483	Myatt, Jr.	Gordon J	PO Box 830		Richton Park	IL	60471     	Chair	(312) 603-1123      	False
 53512	Myer	Cindy	PO Box 214		Highland	IL	62249     	Treasurer	618.550.8252        	False
 36051	Myer	James	2303 Deets Rd		Sterling	IL	61081     	Co-Chair	815/626-7909        	False
+100835	Myers	Andy	782 Beetlewood Rd		Flora	IL	62893     	Chair	618.508.3767        	False
 21688	Myers	Barbara L	3408 Greenwood Ln		Godfrey	IL	L62035    	Treasurer	                    	False
 76966	Myers	Bernard	1579 Doe Run Rd		Greenville	IL	62246     	Chair	618.267.1733        	False
 87557	Myers	Bob	PO Box 396		Springfield	IL	62705     	President	217.528.4371        	False
@@ -48889,6 +48894,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 3956	Ohr	Ronald L.	7842 W. Schubert		Elmwood Park	IL	60635     	Treasurer	                    	False
 17613	Ohrenskein	Manfled	430 S Capitol St Se, Suite 420		Washington	DC	20003     	Treasurer	                    	False
 79497	Ohrn	Devron	820 South Maple Street		Virginia	IL	62691     	Chair	217.370.5225        	False
+100836	Ohrn	Devron	9274 Saint Peters Rd		Arenzville	IL	62611     	Treasurer	217.370.5225        	False
 79498	Ohrn	Holly	820 South Maple Street		Virginia	Il	62691     	Treasurer	309.338.9973        	False
 85267	Ohrn Sheriff	Devron	9274 Saint Peters Rd		Arenzville	IL	62611     	Member	217.370.5225        	False
 38542	Oilschlager	Barbara D	818 Jeanne Ct		Grayslake	IL	60030     	Chair	847/223-9155        	False
@@ -73551,6 +73557,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 42603	Ziri	Michael	1524 W Enos Ave		Springfield	IL	62702     	Chair	217.899.7459        	False
 41916	Ziri	Michael	1524 W Enos Ave		Springfield	IL	62702     	Treasurer	217/899-7459        	False
 76413	Ziri	Michael	PO Box 1313		Chicago	IL	60690     	Secretary	773.477.7173        	False
+100832	Ziri	Michael.	17 N State, Ste 500		Chicago	IL	60602     	Treasurer	                    	False
 38023	Zirk	Betty J	11202 Lincoln Street		Huntley	IL	60142     	Treasurer		False
 44144	Zirk	Rick	99 Glenbrook Circle		Gilberts	IL	60136     	Chair	847/417-9256        	False
 6564	Zirkelbach	Jim	302 W. Oak		Benld	IL	62009     	Chair	                    	False

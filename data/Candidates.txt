@@ -1779,6 +1779,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 19026	Beemsterboer	David L	24915 S Foxford Dr		Manhattan	IL	60442	Member	County Board	Will 	Will	Democratic	False
 24950	Been	Nick	14025 W Barr Rd		Manhattan	IL	60442	State Representative	Representative	79 	Will	Republican	False
 43441	Beer	Hannah	321 E Vernon Ave #3		Normal	IL	61761	Member	County Board	McLean	McLean	Democratic	False
+54511	Beer	Joe	314 S Taylor Ave		Oak Park	IL	60302     	Trustee	Village	Oak Park	Cook	Independent	False
 9557	Beer	Michael S			Decatur	IL	62521	Councilman	City	Decatur	Macon		False
 27055	Beeson	Mark	429 Hillside Dr		Island Lake	IL	60042	Trustee	Village	Island Lake			False
 45331	Begani	Laura Ann	4516 W. 100th St.		Oak Lawn	IL	60453	Trustee	Library	Oak Lawn	Cook	Independent	False
@@ -2050,7 +2051,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 12363	Berkowicz	Richard F			Justice	IL	60458	Trustee	Village	Justice	Cook		False
 24064	Berkowitz	Maureen	167 Bittersweet Ln		Carbondale	IL	62903	Supervisor of Assessments	County	Jackson	Jackson	Democratic	False
 14393	Berkowitz	Richard	4100 Chester Dr		Glenview	IL	60025	Member	School	31	Cook	Non Partisan	False
-25387	Berlin	Robert (Bob)	131 Arthur Ave		Clarendon Hills	IL	60514	State's Attorney	County	Dupage	DuPage	Republican	False
+25387	Berlin	Robert (Bob)	602 Grant St.		Downers Grove	IL	60515	State's Attorney	County	Dupage	DuPage	Republican	False
 10396	Berman	Andrew	Redaction Requested					Judge	Circuit Court	Cook	Cook	Democratic	True
 4652	Berman	Arthur L	6007 N Sheridan Rd		Chicago	IL	60660	State Senator	Senate	9  	Cook	Democratic	False
 253	Berman	Arthur L	6007 N Sheridan Rd # 21 E		Chicago	IL	60660-3005	State Senator	Senate	2	Cook	Democratic	False
@@ -9139,6 +9140,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 43905	Forster	Andrew	430 Prairie Ln		Lake Zurich	IL	60047	Trustee	Township	Ela			False
 15245	Forsyth	Abe	#3 Pajim Ln		Springfield	IL	62707	Member	County Board	Sangamon 27 	Sangamon	Republican	False
 46770	Forsyth-Tuerck	Rachel H	130 Fox Hunt Trl		Barrington	IL	60010	Trustee	Library	Barrington		Non Partisan	False
+54512	Forsythe	Dena	50 S Garden Ave		Roselle	IL	60172     	Trustee	Village	Roselle	Cook	Independent	False
 3237	Forte	Carmen	1742 75th Ave		Elmwood Park	IL	60635	Trustee	Village	Elmwood Park	Cook	Independent	False
 9545	Forte	Maureen	17985 Amherst Court		Country Club Hills	IL	60478	Alderperson	Ward	Country Club Hills 2  	Cook	Independent	False
 23221	Forte	Maureen	17429 S Loomis		East Hazel Crest	IL	60429	Trustee	Village	East Hazel Crest	Cook	Independent	False
@@ -17254,6 +17256,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 18957	Luehmann	Charles	4572 Old Edwardsville Rd		Granite City	IL	62040	Trustee	Township	Nameoki	Madison	Non Partisan	False
 13068	Luehr	Terry L	507 E Green St		Steeleville	IL	62288	Commissioner	County Board	Randolph 	Randolph	Democratic	False
 47467	Luers	Jon	4446 N. Forestview Avenue		Chicago	IL	60656	State Senator	Senate	10	Cook	Republican	False
+54510	Luers	Jon	4446 N Forestview Ave		Chicago	IL	60656     	Commissioner	County Board	Cook	Cook	Republican	False
 6350	Luetgert	Donald H	540 Hackberry Rd		Frankfort	IL	60423	Trustee	Township	Frankfort	Will	Republican	False
 21364	Luetkehans	Phillip	1317 Brighton Dr		Wheaton	IL	60187	Commissioner	Park	Wheaton	DuPage		False
 43214	Luft	Mark	1917 Highwood Avenue		Pekin	IL	61554	State Representative	Representative	91		Republican	False

@@ -229159,19 +229159,19 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4824122	37214	995176	0	Quirk	Amber	2025-10-15 00:00:00	2500	2531.56	815  Franklin		Downers Grove	IL	60515     	6B	Reimbursement			False	False	True		False
 4824123	37214	995176	0	JACKSACK LAW OFFICES		2025-11-20 00:00:00	1500	1500	4043 N. Ravenswood	Ste. 225	Chicago	IL	60613     	8B	Legal fees			False	False	True		False
 4824124	37214	995176	0	Quirk	Amber	2025-12-07 00:00:00	31.56	2531.56	815  Franklin		Downers Grove	IL	60515     	8B	Reimbursement, DGTRO Tickets			False	False	True		False
-4824125	1043	995178	0	Sorling Northrup		2025-10-22 00:00:00	1580	1580	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	False		False
-4824126	1043	995178	0	LaPointe, Friends of		2025-10-28 00:00:00	500	500	P.O.Box 30161		Chicago	IL	60630     	6B				False	False	False		False
-4824127	1043	995178	0	Manley, Friends of Natalie		2025-12-11 00:00:00	500	500	1927 Timbers Edge Circle		Joliet	IL	60431     	6B	Contribution			False	False	False		False
-4824128	1043	995178	0	Curran,  Friends of John		2025-12-17 00:00:00	5000	5000	Redaction Requested					6B				False	False	False		True
-4824129	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	250	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Accounting fees			False	False	False		False
-4824130	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	973.8	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Printing			False	False	False		False
-4824131	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	12891.4	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	False		False
-4824132	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	2168.77	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Awards			False	False	False		False
-4824133	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	1628.57	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Promotional items			False	False	False		False
-4824134	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	2669.64	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Bank charges			False	False	False		False
-4824135	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	128.21	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Postage			False	False	False		False
-4824136	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	63.13	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	False		False
-4824137	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	1382.5	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Legal fees			False	False	False		False
+4824125	1043	995178	0	Sorling Northrup		2025-10-22 00:00:00	1580	1580	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	True		False
+4824126	1043	995178	0	LaPointe, Friends of		2025-10-28 00:00:00	500	500	P.O.Box 30161		Chicago	IL	60630     	6B				False	False	True		False
+4824127	1043	995178	0	Manley, Friends of Natalie		2025-12-11 00:00:00	500	500	1927 Timbers Edge Circle		Joliet	IL	60431     	6B	Contribution			False	False	True		False
+4824128	1043	995178	0	Curran,  Friends of John		2025-12-17 00:00:00	5000	5000	Redaction Requested					6B				False	False	True		True
+4824129	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	250	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Accounting fees			False	False	True		False
+4824130	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	973.8	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Printing			False	False	True		False
+4824131	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	12891.4	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	True		False
+4824132	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	2168.77	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Awards			False	False	True		False
+4824133	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	1628.57	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Promotional items			False	False	True		False
+4824134	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	2669.64	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Bank charges			False	False	True		False
+4824135	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	128.21	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Postage			False	False	True		False
+4824136	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	63.13	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	True		False
+4824137	1043	995178	0	Illinois State Dental Society		2025-12-17 00:00:00	1382.5	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Legal fees			False	False	True		False
 4824138	1127	995181	0	Duane Morris LLP		2025-10-06 00:00:00	1300	3900	P.O. Box 787166		Philadelphia	PA	19178-7166	8B	Consulting			False	False	True		False
 4824139	1127	995181	0	Duane Morris LLP		2025-11-05 00:00:00	1300	3900	P.O. Box 787166		Philadelphia	PA	19178-7166	8B	Consulting			False	False	True		False
 4824140	1127	995181	0	Duane Morris LLP		2025-12-09 00:00:00	1300	3900	P.O. Box 787166		Philadelphia	PA	19178-7166	8B	Consulting			False	False	True		False
@@ -268797,7 +268797,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4863760	1043	1003948	0	Neighbors for Hoan		2024-02-20 00:00:00	250	250	PO Box 408158		Chicago	IL	60640     	6B	Contribution			False	False	False		False
 4863761	1043	1003948	0	ADPAC - Educational Fund		2024-03-05 00:00:00	600	7750	1111 14th Street, N.W.	#1100	Washington	DC	20005     	6B	Contribution			False	False	False		False
 4863762	1043	1003948	0	ADPAC		2024-03-05 00:00:00	2500	19450	1111 14th  Street, N.W.	#1100	Washington	DC	20005     	6B	Contribution			False	False	False		False
-4863763	1043	1003949	0	Illinois State Board of Elections		2025-01-16 00:00:00	2000	2000	2329 S MacArthur Blvd		Springfield	IL	62704     	8B	Fines for reporting			False	False	False		False
+4863763	1043	1003949	0	Illinois State Board of Elections		2025-01-16 00:00:00	2000	2000	2329 S MacArthur Blvd		Springfield	IL	62704     	8B	Fines for reporting			False	False	True		False
 4863764	1043	1003951	0	Lowry, Friends of Bill		2026-02-10 00:00:00	1000	1000	1507 E 53rd Street Suite 808		Chicago	IL	60615     	6B	Contribution			False	False	False		False
 4863765	1043	1003951	0	Hammond, Citizens for		2026-02-10 00:00:00	5000	5000	PO Box 694		Macomb	IL	61455     	6B	Contribution			False	False	False		False
 4863766	1043	1003951	0	Illinois Department of Revenue		2026-03-10 00:00:00	1297	2795			Springfield	IL	62707     	8B	Taxes - state			False	False	False		False
@@ -313421,35 +313421,35 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4908454	24650	1012482	0	Crawford County Democrats		2026-05-07 00:00:00	500	500	9423 N 200th St		Oblong	IL	62449     	6B	Contribution			False	False	False		False
 4908455	530	1012483	0	Friends of Juan Moreno		2026-05-14 00:00:00	250	250	3916 Johnathan Simpson Dr		Joliet	IL	60431     	6B	fundraiser			False	False	False		False
 4908456	27248	1012485	0	Menards		2026-04-08 00:00:00	500	500	21630 South Cicero		Matteson	IL	60443     	8B	Donation - Gift Cards for Aroma Park, IL			False	False	False		False
-4908457	1043	1012489	0	Sorling Northrup		2026-06-25 00:00:00	5816.03	5816.03	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	False		False
-4908458	1043	1012489	0	Frerichs, Friends of		2026-06-30 00:00:00	1000	1000	101 W Grand Ave Ste 201		Chicago	IL	60654     	6B	Contribution			False	False	False		False
-4908459	1043	1012489	0	Barnfield	Terry	2026-05-12 00:00:00	400	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	False		False
-4908460	1043	1012489	0	Barnfield	Terry	2026-05-05 00:00:00	100	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	False		False
-4908461	1043	1012489	0	March	Edmund C	2026-05-12 00:00:00	400	400	517 S Governors Hwy		Peotone	IL	60468     	8B	Per diem			False	False	False		False
-4908462	1043	1012489	0	Durbin	Michael	2026-05-12 00:00:00	400	400	1355 E. Golf Rd.		Des Plaines	IL	60016     	8B	Per diem			False	False	False		False
-4908463	1043	1012489	0	Schefke	Philip	2026-05-12 00:00:00	400	400	17125 88th Avenue		Tinley Park	IL	60477     	8B	Per diem			False	False	False		False
-4908464	1043	1012489	0	Halpin, Friends of Mike		2026-06-03 00:00:00	1500	1500	PO Box 6937		Rock Island	IL	61204-6937	6B	Contribution			False	False	False		False
-4908465	1043	1012489	0	Turner, Friends of Doris		2026-06-03 00:00:00	500	500	2100 E Lawrence Ave		Springfield	IL	62705     	6B	Contribution			False	False	False		False
-4908466	1043	1012489	0	McClure, Friends of Steve		2026-06-03 00:00:00	2500	2500	PO Box 83		Springfield	IL	62705     	6B	Contribution			False	False	False		False
-4908467	1043	1012489	0	Friends of Gregg Johnson		2026-06-03 00:00:00	1000	1000	217 32nd Ave		East Moline	IL	61244     	6B	Contribution			False	False	False		False
-4908468	1043	1012489	0	Faraci for Senate		2026-06-03 00:00:00	500	500	1004 Barclay Ct		Champaign	IL	61821     	6B	Contribution			False	False	False		False
-4908469	1043	1012489	0	Porfirio for the People		2026-06-03 00:00:00	1000	1000	PO Box 365		Summit	IL	60501     	6B	Contribution			False	False	False		False
-4908470	1043	1012489	0	Morgan, Friends of Bob		2026-06-25 00:00:00	2500	2500	PO Box 1074		Deerfield	IL	60015     	6B	Contribution			False	False	False		False
-4908471	1043	1012489	0	Tiersky	Terri	2026-05-12 00:00:00	400	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	False		False
-4908472	1043	1012489	0	Tiersky	Terri	2026-05-05 00:00:00	100	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	False		False
-4908473	1043	1012489	0	Chesney for Illinois		2026-06-03 00:00:00	1000	1000	PO Box 633		Freeport	IL	61032-0633	6B	Contribution			False	False	False		False
-4908474	1043	1012489	0	Ursitti	Victoria A	2026-05-12 00:00:00	400	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	False		False
-4908475	1043	1012489	0	Ursitti	Victoria A	2026-05-05 00:00:00	100	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	False		False
-4908476	1043	1012489	0	Guerrero	Jason	2026-05-12 00:00:00	400	400	600 N North Ct Ste 140		Palatine	IL	60067     	8B	Per diem			False	False	False		False
-4908477	1043	1012489	0	Weaver, Friends of Travis		2026-06-25 00:00:00	1500	1500	6221 W Rt 150		Edwards	IL	61528     	6B	Contribution			False	False	False		False
-4908478	1043	1012489	0	United States Treasury		2026-04-10 00:00:00	891.82	891.82				IL	          	8B	Taxes - federal			False	False	False		False
-4908479	1043	1012489	0	Friends of Napoleon Harris		2026-06-03 00:00:00	1000	1000	P.O. Box 429		Flossmoor	IL	60422     	6B	Contribution			False	False	False		False
-4908480	1043	1012489	0	Syverson For Senate		2026-04-21 00:00:00	5000	5000	PO Box 98		Rockford	IL	61105     	6B	Contribution			False	False	False		False
-4908481	1043	1012489	0	Nicole for Illinois	Nicole	2026-06-10 00:00:00	5000	5000	954 W. Rt 6	c/o The Newberg Group	Morris	IL	60450     	6B	Contribution			False	False	False		False
-4908482	1043	1012489	0	Illinois Department of Revenue		2026-05-26 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4908483	1043	1012489	0	Illinois Department of Revenue		2026-05-19 00:00:00	47.15	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4908484	1043	1012489	0	Illinois Department of Revenue		2026-04-01 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
-4908485	1043	1012489	0	Bona	Richard	2026-05-12 00:00:00	400	400	17801 Burnham Ave.		Lansing	IL	60438     	8B	Per diem			False	False	False		False
+4908457	1043	1012489	0	Sorling Northrup		2026-06-25 00:00:00	5816.03	5816.03	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	True		False
+4908458	1043	1012489	0	Frerichs, Friends of		2026-06-30 00:00:00	1000	1000	101 W Grand Ave Ste 201		Chicago	IL	60654     	6B	Contribution			False	False	True		False
+4908459	1043	1012489	0	Barnfield	Terry	2026-05-12 00:00:00	400	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	True		False
+4908460	1043	1012489	0	Barnfield	Terry	2026-05-05 00:00:00	100	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	True		False
+4908461	1043	1012489	0	March	Edmund C	2026-05-12 00:00:00	400	400	517 S Governors Hwy		Peotone	IL	60468     	8B	Per diem			False	False	True		False
+4908462	1043	1012489	0	Durbin	Michael	2026-05-12 00:00:00	400	400	1355 E. Golf Rd.		Des Plaines	IL	60016     	8B	Per diem			False	False	True		False
+4908463	1043	1012489	0	Schefke	Philip	2026-05-12 00:00:00	400	400	17125 88th Avenue		Tinley Park	IL	60477     	8B	Per diem			False	False	True		False
+4908464	1043	1012489	0	Halpin, Friends of Mike		2026-06-03 00:00:00	1500	1500	PO Box 6937		Rock Island	IL	61204-6937	6B	Contribution			False	False	True		False
+4908465	1043	1012489	0	Turner, Friends of Doris		2026-06-03 00:00:00	500	500	2100 E Lawrence Ave		Springfield	IL	62705     	6B	Contribution			False	False	True		False
+4908466	1043	1012489	0	McClure, Friends of Steve		2026-06-03 00:00:00	2500	2500	PO Box 83		Springfield	IL	62705     	6B	Contribution			False	False	True		False
+4908467	1043	1012489	0	Friends of Gregg Johnson		2026-06-03 00:00:00	1000	1000	217 32nd Ave		East Moline	IL	61244     	6B	Contribution			False	False	True		False
+4908468	1043	1012489	0	Faraci for Senate		2026-06-03 00:00:00	500	500	1004 Barclay Ct		Champaign	IL	61821     	6B	Contribution			False	False	True		False
+4908469	1043	1012489	0	Porfirio for the People		2026-06-03 00:00:00	1000	1000	PO Box 365		Summit	IL	60501     	6B	Contribution			False	False	True		False
+4908470	1043	1012489	0	Morgan, Friends of Bob		2026-06-25 00:00:00	2500	2500	PO Box 1074		Deerfield	IL	60015     	6B	Contribution			False	False	True		False
+4908471	1043	1012489	0	Tiersky	Terri	2026-05-12 00:00:00	400	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	True		False
+4908472	1043	1012489	0	Tiersky	Terri	2026-05-05 00:00:00	100	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	True		False
+4908473	1043	1012489	0	Chesney for Illinois		2026-06-03 00:00:00	1000	1000	PO Box 633		Freeport	IL	61032-0633	6B	Contribution			False	False	True		False
+4908474	1043	1012489	0	Ursitti	Victoria A	2026-05-12 00:00:00	400	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	True		False
+4908475	1043	1012489	0	Ursitti	Victoria A	2026-05-05 00:00:00	100	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	True		False
+4908476	1043	1012489	0	Guerrero	Jason	2026-05-12 00:00:00	400	400	600 N North Ct Ste 140		Palatine	IL	60067     	8B	Per diem			False	False	True		False
+4908477	1043	1012489	0	Weaver, Friends of Travis		2026-06-25 00:00:00	1500	1500	6221 W Rt 150		Edwards	IL	61528     	6B	Contribution			False	False	True		False
+4908478	1043	1012489	0	United States Treasury		2026-04-10 00:00:00	891.82	891.82				IL	          	8B	Taxes - federal			False	False	True		False
+4908479	1043	1012489	0	Friends of Napoleon Harris		2026-06-03 00:00:00	1000	1000	P.O. Box 429		Flossmoor	IL	60422     	6B	Contribution			False	False	True		False
+4908480	1043	1012489	0	Syverson For Senate		2026-04-21 00:00:00	5000	5000	PO Box 98		Rockford	IL	61105     	6B	Contribution			False	False	True		False
+4908481	1043	1012489	0	Nicole for Illinois	Nicole	2026-06-10 00:00:00	5000	5000	954 W. Rt 6	c/o The Newberg Group	Morris	IL	60450     	6B	Contribution			False	False	True		False
+4908482	1043	1012489	0	Illinois Department of Revenue		2026-05-26 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4908483	1043	1012489	0	Illinois Department of Revenue		2026-05-19 00:00:00	47.15	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4908484	1043	1012489	0	Illinois Department of Revenue		2026-04-01 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	True		False
+4908485	1043	1012489	0	Bona	Richard	2026-05-12 00:00:00	400	400	17801 Burnham Ave.		Lansing	IL	60438     	8B	Per diem			False	False	True		False
 4908486	888	1012490	0	ILLINOIS DEMOCRATIC WOMEN OF WILL CTY		2026-06-22 00:00:00	500	500	PO BOX 124		BOLINGBROOK	IL	60440     	6B	Contribution			False	False	False		False
 4908487	888	1012490	0	GRUNDY COUNTY DEMOCRATIC CENTRAL COMMITTEE		2026-04-14 00:00:00	500	500	PO BOX 602		MORRIS	IL	60450-0602	6B	Contribution			False	False	False		False
 4908488	888	1012490	0	IBEW PAC	IBEW	2026-05-20 00:00:00	17600	17600	900 Seventh St		Washington	DC	20001     	6B	Contribution			False	False	False		False
@@ -401031,3 +401031,53 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996073	297	1031361	0	SIGNARAMA		2026-09-02 00:00:00	191.08	191.08	710 Western AVe		Lombard	IL	60148     	8B	Signs			False	False	False		False
 4996074	297	1031361	0	DRIPRINT PLACE		2026-08-31 00:00:00	215.66	215.66				IL	          	8B	Printing. (flyers)			False	False	False		False
 4996075	297	1031361	0	ULINE		2026-09-01 00:00:00	192.2	192.2				IL	          	8B	Supplies (canvassing)			False	False	False		False
+4996076	1043	1031390	0	Illinois State Board of Elections		2025-01-16 00:00:00	2000	2000	2329 S MacArthur Blvd		Springfield	IL	62704     	8B	Fines for reporting			False	False	False		False
+4996077	1043	1031392	0	Curran,  Friends of John		2025-12-17 00:00:00	5000	5000	5926 Grand Ave		Downers Grove	IL	60515     	6B				False	False	False		False
+4996078	1043	1031392	0	Sorling Northrup		2025-10-22 00:00:00	1580	1580	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	False		False
+4996079	1043	1031392	0	Manley, Friends of Natalie		2025-12-11 00:00:00	500	500	1927 Timbers Edge Circle		Joliet	IL	60431     	6B	Contribution			False	False	False		False
+4996080	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	2669.64	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Bank charges			False	False	False		False
+4996081	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	128.21	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Postage			False	False	False		False
+4996082	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	63.13	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	False		False
+4996083	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	1382.5	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Legal fees			False	False	False		False
+4996084	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	1628.57	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Promotional items			False	False	False		False
+4996085	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	250	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Accounting fees			False	False	False		False
+4996086	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	973.8	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Printing			False	False	False		False
+4996087	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	12891.4	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Meals			False	False	False		False
+4996088	1043	1031392	0	Illinois State Dental Society		2025-12-17 00:00:00	2168.77	22156.02	3100 Montvale Dr		Springfield	IL	62704     	8B	Awards			False	False	False		False
+4996089	1043	1031392	0	LaPointe, Friends of		2025-10-28 00:00:00	500	500	P.O.Box 30161		Chicago	IL	60630     	6B				False	False	False		False
+4996090	1043	1031393	0	Sorling Northrup		2026-06-25 00:00:00	5816.03	5816.03	1 North state Capitol Plaza	Suite 200	Springfield	IL	62705     	8B	Legal fees			False	False	False		False
+4996091	1043	1031393	0	Weaver, Friends of Travis		2026-06-25 00:00:00	1500	1500	6221 W Rt 150		Edwards	IL	61528     	6B	Contribution			False	False	False		False
+4996092	1043	1031393	0	United States Treasury		2026-04-10 00:00:00	891.82	891.82				IL	          	8B	Taxes - federal			False	False	False		False
+4996093	1043	1031393	0	Chesney for Illinois		2026-06-03 00:00:00	1000	1000	PO Box 633		Freeport	IL	61032-0633	6B	Contribution			False	False	False		False
+4996094	1043	1031393	0	Barnfield	Terry	2026-05-12 00:00:00	400	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	False		False
+4996095	1043	1031393	0	Barnfield	Terry	2026-05-05 00:00:00	100	500	500 N. Broadway		Salem	IL	62881     	8B	Per diem			False	False	False		False
+4996096	1043	1031393	0	March	Edmund C	2026-05-12 00:00:00	400	400	517 S Governors Hwy		Peotone	IL	60468     	8B	Per diem			False	False	False		False
+4996097	1043	1031393	0	Durbin	Michael	2026-05-12 00:00:00	400	400	1355 E. Golf Rd.		Des Plaines	IL	60016     	8B	Per diem			False	False	False		False
+4996098	1043	1031393	0	Schefke	Philip	2026-05-12 00:00:00	400	400	17125 88th Avenue		Tinley Park	IL	60477     	8B	Per diem			False	False	False		False
+4996099	1043	1031393	0	Halpin, Friends of Mike		2026-06-03 00:00:00	1500	1500	PO Box 6937		Rock Island	IL	61204-6937	6B	Contribution			False	False	False		False
+4996100	1043	1031393	0	Turner, Friends of Doris		2026-06-03 00:00:00	500	500	2100 E Lawrence Ave		Springfield	IL	62705     	6B	Contribution			False	False	False		False
+4996101	1043	1031393	0	McClure, Friends of Steve		2026-06-03 00:00:00	2500	2500	PO Box 83		Springfield	IL	62705     	6B	Contribution			False	False	False		False
+4996102	1043	1031393	0	Friends of Gregg Johnson		2026-06-03 00:00:00	1000	1000	217 32nd Ave		East Moline	IL	61244     	6B	Contribution			False	False	False		False
+4996103	1043	1031393	0	Faraci for Senate		2026-06-03 00:00:00	500	500	1004 Barclay Ct		Champaign	IL	61821     	6B	Contribution			False	False	False		False
+4996104	1043	1031393	0	Porfirio for the People		2026-06-03 00:00:00	1000	1000	PO Box 365		Summit	IL	60501     	6B	Contribution			False	False	False		False
+4996105	1043	1031393	0	Morgan, Friends of Bob		2026-06-25 00:00:00	2500	2500	PO Box 1074		Deerfield	IL	60015     	6B	Contribution			False	False	False		False
+4996106	1043	1031393	0	Tiersky	Terri	2026-05-12 00:00:00	400	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	False		False
+4996107	1043	1031393	0	Tiersky	Terri	2026-05-05 00:00:00	100	500	4200 W. Peterson Ave.		Chicago	IL	60646     	8B	Per diem			False	False	False		False
+4996108	1043	1031393	0	Nicole for Illinois	Nicole	2026-06-10 00:00:00	5000	5000	954 W. Rt 6	c/o The Newberg Group	Morris	IL	60450     	6B	Contribution			False	False	False		False
+4996109	1043	1031393	0	Illinois Department of Revenue		2026-05-26 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4996110	1043	1031393	0	Illinois Department of Revenue		2026-05-19 00:00:00	47.15	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4996111	1043	1031393	0	Illinois Department of Revenue		2026-04-01 00:00:00	350	747.15	P.O. Box 19008		Springfield	IL	62794     	8B	Taxes - state			False	False	False		False
+4996112	1043	1031393	0	Bona	Richard	2026-05-12 00:00:00	400	400	17801 Burnham Ave.		Lansing	IL	60438     	8B	Per diem			False	False	False		False
+4996113	1043	1031393	0	Ursitti	Victoria A	2026-05-12 00:00:00	400	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	False		False
+4996114	1043	1031393	0	Ursitti	Victoria A	2026-05-05 00:00:00	100	500	Ste 203	1845 E Rand Rd	Arlington Heights	IL	60004     	8B	Per diem			False	False	False		False
+4996115	1043	1031393	0	Guerrero	Jason	2026-05-12 00:00:00	400	400	600 N North Ct Ste 140		Palatine	IL	60067     	8B	Per diem			False	False	False		False
+4996116	1043	1031393	0	Friends of Napoleon Harris		2026-06-03 00:00:00	1000	1000	P.O. Box 429		Flossmoor	IL	60422     	6B	Contribution			False	False	False		False
+4996117	1043	1031393	0	Syverson For Senate		2026-04-21 00:00:00	5000	5000	PO Box 98		Rockford	IL	61105     	6B	Contribution			False	False	False		False
+4996118	1043	1031393	0	Frerichs, Friends of		2026-06-30 00:00:00	1000	1000	101 W Grand Ave Ste 201		Chicago	IL	60654     	6B	Contribution			False	False	False		False
+4996119	40743	1031395	0	CampliFi LLC		2026-11-03 00:00:00	1500	1500	1340 North Astor	Unit 604	Chicago	IL	60610     	8B	Campaign Finance Compliance			False	False	False		False
+4996120	40743	1031395	0	Validus		2026-11-03 00:00:00	28003.95	28003.95	1400 Patriot Blvd	#946	Glenview	IL	60025     	8B	Consulting			False	False	False		False
+4996121	40743	1031395	0	Law Office of John Fogarty, Jr.		2026-12-09 00:00:00	900	900	4043 N. Ravenswood	Suite 226	Chicago	IL	60613     	8B	Legal fees			False	False	False		False
+4996122	40799	1031399	0	Bluff City Grill		2026-11-03 00:00:00	1195.58	1195.58	424 E. Broadway		Alton	IL	62002     	8B	Food			False	False	False		False
+4996123	40799	1031399	0	1818 Chophouse		2026-10-02 00:00:00	212.08	212.08	6170 Bennet Drive		Edwardsville	IL	62025     	8B	Food			False	False	False		False
+4996124	40799	1031399	0	BAM Marketing Agency		2026-11-04 00:00:00	500	500	1000 Clark Ave.	Floor 2	St. Louis	MO	63102     	8B	Advertising - online			False	False	False		False
+4996125	40799	1031399	0	Boys & Girls Club of Alton		2026-11-06 00:00:00	1002.45	1002.45	2512 Amelia St.		Alton	IL	62002     	8B	Donation			False	False	False		False

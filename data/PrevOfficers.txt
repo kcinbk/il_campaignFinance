@@ -16472,6 +16472,9 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 32443	14853	Huston Sheriff	Robert	101 S Capitol		Pekin	IL	61554     	Treasurer	2019-03-21 10:02:57.287000000	False
 34942	14853	Baird Sheriff	Dwight	1102 Cornell Ln		Yorkville	IL	60560     	Treasurer	2021-09-23 09:16:11.230000000	False
 34943	14853	Bentzinger Sheriff	Scott	98 Buchanan Street		Carthage	IL	62321     	Member	2021-09-23 09:18:00.490000000	False
+43359	14853	Baird Sheriff	Dwight	1102 Cornell Ln		Yorkville	IL	60560     	Chair	2026-12-17 13:56:58.343000000	False
+43360	14853	Myers Sheriff	Andy	782 Beetlewood Rd		Flora	IL	62893     	Treasurer	2026-12-17 13:57:05.420000000	False
+43361	14853	Ohrn Sheriff	Devron	9274 Saint Peters Rd		Arenzville	IL	62611     	Member	2026-12-17 13:57:09.723000000	False
 8755	14855	McClellan	Lyle D	324 Main St	Rm 615	Peoria	IL	61602     	Treasurer	2002-01-29 09:11:49	False
 9813	14859	Mautino	Frank J	RR 1 Box 298		Spring Valley	IL	61362     	Chair	2003-05-21 11:35:28	False
 9814	14859	O'Brien	Mary K	PO Box 263		Coal City	Il	60416     	Treasurer	2003-05-21 11:35:30	False
@@ -17534,6 +17537,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 38477	16459	Leahy	Brigid	601 N Bruns Ln		Springfield	IL	62702     	Treasurer	2023-12-27 13:13:48.720000000	False
 42321	16459	Stanczykiewicz	Katie	17 N State St, Ste 500		Chicago	IL	60602     	Treasurer	2025-04-14 10:44:08.050000000	False
 42558	16459	Welch	Jennifer	17 N State St, Ste 500		Chicago	IL	60602     	Chair	2025-09-19 13:41:21.023000000	False
+43358	16459	Evans	Elizabeth.	17 N. State Street	Suite 500	Chicago	IL	60602     	Treasurer	2026-12-17 13:07:35.147000000	False
 9743	16461	McCord	Michael A	5423 W Stonebridge Ct		Peoria	IL	61615     	Chair	2003-03-31 14:29:33	False
 9744	16461	Hessing, Jr	Brock	5508 N Pepperwood Ct		Peoria	IL	61615     	Treasurer	2003-03-31 14:30:23	False
 11012	16461	Barton	Charles	10017 W Deerbrook Tr		Edwards	IL	61528     	Treasurer	2005-01-20 12:38:06	False
