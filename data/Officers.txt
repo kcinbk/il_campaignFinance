@@ -5948,7 +5948,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 78377	Borchard	Patrick	557 W. Randolph St	Ste. 201	Chicago	IL	60661     	Treasurer	                    	False
 78402	Borchardt	Wayne	507 Jamestown Ave		Belvidere	IL	61008     	Treasurer	779.552.8165        	False
 36843	Borchers	Kathleen	151 Cypress Ave		Fox Lake	IL	60020     	Treasurer	847/973-4026        	False
-97965	Borck	Julie	12544 Greensview Drive		Roscoe	IL	61073     	Treasurer	815.397.5993        	False
+97965	Borck	Julie	4712 E. Crescent Ave.		Mesa	AZ	85206     	Treasurer	815.397.5993        	False
 23569	Borczyk	Adam	454 W Belden		Chicago	IL	60614     	Treasurer	(773)281-9106       	False
 21692	Borden	Mike	900 Crave Dr		Dekalb	IL	60115     	Treasurer	                    	False
 8743	Borden	Ronald	440 Dell Lane		Highland Park	IL	60035     	Treasurer	                    	False
@@ -35038,6 +35038,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 726	Koch	Patricia	P.O. Box 1532		Springfield	IL	62705     	Treasurer	                    	False
 4084	Koch	Robert	1020 Michigan City Rd.		Calumet City	IL	60409     	Chair	                    	False
 31530	Koch	Ronald G	312 Blueridge Dr		Belleville	IL	62223     	Treasurer	618/233-8338        	False
+100839	Koch	Steve	211 W. Wacker Dr,	Suite 120 #1275	Chicago	IL	60606     	Chair	872.269.8039        	False
 92050	Koch	Steven	111 W. Jackson, Suite 1700		Chicago	IL	60604     	Chair	773.782.1176        	False
 76774	Koch	Susan	13301 Timothy Lane		Mokena	IL	60448     	Treasurer	815.260.4715        	False
 81291	Koch	Ted	1300 Slater St.		Sugar Grove	IL	60554     	Treasurer	630.870.0656        	False
@@ -56764,6 +56765,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 86583	Ruemmler	Larry	2110 Aldo Blvd		Quincy	IL	62301     	Chair	618.316.1780        	False
 100557	Ruemmler	Michael	111 W. Jackson, Suite 1700		Chicago	IL	60604     	Chair	773.782.1176        	False
 100558	Ruemmler	Michael	111 W. Jackson, Suite 1700		Chicago	IL	60604     	Treasurer	773.782.1176        	False
+100840	Ruemmler	Michael.	211 W. Wacker Dr.	Suite 120, #1275	Chicago	IL	60606     	Treasurer	872.269.8039        	False
 11722	Ruestman	Jo Ann	404 Lincoln St.		Minonk	IL	61760     	Treasurer	309/432-2481        	False
 11719	Ruestman	Randy	224 W. Fourth St.		Minonk	IL	61760     	Chair	309/432-3229        	False
 28738	Ruestman	Randy	404 Lincoln		Minonk	IL	61760     	Vice-Chair		False
