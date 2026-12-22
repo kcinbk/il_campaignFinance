@@ -1,6 +1,4 @@
-50	0			25016 E 8th Rd		Harvel	IL	62538     	1A							  	          	True		False
-5294631	16107	754092		Rupert	James	2018-11-02 00:00:00	250	250	0			223 Monroe St		Nokomis	IL	62075     	1A							  	          	True		False
-5294632	16107	754092		Peoples Gas Light & Coke		2018-11-02 00:00:00	250	250	0			PO Box 2179		Milwaukee	WI	53201     	1A							  	          	True		False
+7	754092		Peoples Gas Light & Coke		2018-11-02 00:00:00	250	250	0			PO Box 2179		Milwaukee	WI	53201     	1A							  	          	True		False
 5294633	16107	754092		Pioneer Oil Company, INC.		2018-11-02 00:00:00	250	250	0			400 Main St		Vincesses	IN	47591     	1A							  	          	True		False
 5294634	16107	754092		NextEra Energy Resourcer		2018-11-02 00:00:00	500	500	0			700 Universe Blvd		Juno Beach	FL	33408     	1A							  	          	True		False
 5294635	16107	754092		Target Corporation		2018-11-02 00:00:00	500	500	0			PO Box 1296		Minneapolis	MN	55440     	1A							  	          	True		False
@@ -1524,11 +1522,11 @@
 5296153	393	754282		North Central Illinois Laborers' District Co. PAC		2019-08-06 00:00:00	500	500	0			4208 W. Partridge Way, Unit #2		Peoria	IL	61615     	2A							  	          	False		False
 5296154	393	754282		Greater Springfield Democrats		2019-08-06 00:00:00	750	750	0			450 W. Cook St.		Springfield	IL	62704     	2A							  	          	False		False
 5296155	393	754282		Borbas	CA	2019-08-07 00:00:00	500	500	0			1110 Mill Court		Carol Stream	IL	60188     	1A							  	          	False		False
-5296156	393	754282		Buckner	Kam	2019-08-07 00:00:00	150	183	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	False		False
+5296156	393	754282		Buckner	Kam	2019-08-07 00:00:00	150	183	0			Redaction Requested					1A							  	          	False		True
 5296157	393	754282		Robin for Leadership		2019-08-08 00:00:00	150	700	0			PO Box 1966		Matteson	IL	60443     	2A							  	          	False		False
 5296158	393	754282		Representative Camille Y. Lilly		2019-08-08 00:00:00	250	250	0			7061 North Ave. #260		Oak Park	IL	60302     	2A							  	          	False		False
 5296159	393	754282		Hinchen	Michelle	2019-08-08 00:00:00	500	500	0			16 Pittner Place		Jacksonville	IL	62650     	1A							  	          	False		False
-5296160	393	754282		Buckner	Kam	2019-08-09 00:00:00	33	183	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	False		False
+5296160	393	754282		Buckner	Kam	2019-08-09 00:00:00	33	183	0			Redaction Requested					1A							  	          	False		True
 5296161	393	754282		Franklin County Democratic Organization		2019-08-09 00:00:00	180	180	0			304 S. Main St.		Zeigler	IL	62999     	2A							  	          	False		False
 5296162	393	754282		SEIU Local 73 B-Pac Account		2019-08-09 00:00:00	750	750	0			300 S.Ashland		Chicago	IL	60607     	2A							  	          	False		False
 5296163	393	754282		United Transportation Union PAC		2019-08-09 00:00:00	300	300	0			8 S. Michigan Ave. Ste. 2006		Chicago	IL	60603     	2A							  	          	False		False
@@ -70558,7 +70556,7 @@
 5365187	14216	768139		Holmes	Patricia	2020-02-05 00:00:00	500	500	0			6737 S Bennett Ave		Chicago	IL	60649     	1A							  	          	False		False
 5365188	14216	768139		Citizens for Mariyana Spyropoulos		2020-02-10 00:00:00	200	200	0			180 North LaSalle Street	Suite 3700	Chicago	IL	60601-2700	1A							  	          	False		False
 5365189	14216	768139		Kass Management Services Inc		2020-02-10 00:00:00	200	200	0			2000 N. Racine Avve, Ste 4400		Chicago	IL	60614     	1A							  	          	False	USA	False
-5365190	14216	768139		Buckner	Kambium	2020-02-10 00:00:00	500	500	0			4511 S Calumet Ave		Chicago	IL	60653     	1A							  	          	False		False
+5365190	14216	768139		Buckner	Kambium	2020-02-10 00:00:00	500	500	0			Redaction Requested					1A							  	          	False		True
 5365191	14216	768139		Fair	Tamera T	2020-02-10 00:00:00	200	200	0			4920 W. Madison		Chicago	IL	60644     	1A							  	          	False		False
 5365192	14216	768139		Berger	Warren	2020-02-10 00:00:00	200	250	0			7401 South South Chicago Ave		Chicago	IL	60619     	1A							  	          	False		False
 5365193	14216	768139		Jakubowski	Cezary	2020-02-10 00:00:00	1000	1000	0	Long Grove Advisors	President	1 Stone Gate Rd		Lake Forest	IL	60045     	1A							  	          	False		False
@@ -72709,7 +72707,7 @@
 5367338	22882	768431		LiUna Chicago Laborers District Council PAC		2020-03-17 00:00:00	2500	3000	0			999 McClintock Drive	Suite 300	Burr Ridge	IL	60527     	2A							  	          	False		False
 5367339	22882	768431		Wine and Spirits Distributors of IL		2020-03-17 00:00:00	1000	1000	0			27 E Monroe Street		Chicago	IL	60603     	2A							  	          	False		False
 5367340	22882	768431		Cooney & Conway		2020-02-22 00:00:00	600	600	0			120 N LaSalle		Chicago	IL	60602     	2A							  	          	False		False
-5367341	22882	768431		Friends of Kam Buckner		2020-02-22 00:00:00	500	500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5367341	22882	768431		Friends of Kam Buckner		2020-02-22 00:00:00	500	500	0			Redaction Requested					2A							  	          	False		True
 5367342	22882	768431		Nekritz Amdor Consulting		2020-02-22 00:00:00	250	250	0			3 The Court of Island PT		Northbrook	IL	60062     	2A							  	          	False		False
 5367343	22882	768431		Wuest	Jack	2020-02-22 00:00:00	250	250	0			1917 W. Estes Avenue		Chicago	IL	60626     	2A							  	          	False		False
 5367344	22882	768431		Friends of Carol Ammons		2020-02-22 00:00:00	300	300	0			PO Box 53		Urbana	IL	61803     	2A							  	          	False		False
@@ -85260,7 +85258,7 @@
 5379889	12697	769268		Friends of Toi Hutchinson		2020-02-11 00:00:00	2000	2000	0			115 Graymoor		Olympia Fields	IL	60461     	2A							  	          	True		False
 5379890	12697	769268		IL TRIAL LAWYERS		2020-02-11 00:00:00	3000	3000	0			401 W EDWARDS	STREET	SPRINGFIELD	IL	62704     	2A							  	          	True		False
 5379891	12697	769268		IGMOA		2020-02-17 00:00:00	2500	2500	0			2908 GREENBRIAR	STE B	SPRINGFIELD	IL	62704     	2A							  	          	True		False
-5379892	12697	769268		FRIENDS OF KAM BUCKNER		2020-03-13 00:00:00	500	500	0			4511	SOUTH CALUMET	CHICAGO	IL	60653     	2A							  	          	True		False
+5379892	12697	769268		FRIENDS OF KAM BUCKNER		2020-03-13 00:00:00	500	500	0			Redaction Requested					2A							  	          	True		True
 5379893	12697	769268		Illinois Licensed Beverage Association PAC		2020-03-13 00:00:00	250	250	0			1127 South 2nd Street		Springfield	IL	62704     	1A							  	          	True		False
 5379894	12697	769268		Comcast		2020-03-23 00:00:00	2000	2000	0			1701 JFK Boulevard		Philadelphia	PA	19103     	2A							  	          	True		False
 5379895	12697	769268		IL PIPES TRADES		2020-03-23 00:00:00	2500	7500	0			534 SOUTH 2ND STREET	STE 311	SPRINGFIELD	IL	62704     	2A							  	          	True		False
@@ -89045,7 +89043,7 @@
 5383674	35462	769496		1105 W Fulton LLC		2020-02-25 00:00:00	250	250	0			3823 N Keystone Ave		Chicago	IL	60641-3124	1A							  	          	True		False
 5383675	35462	769496		Huggins	Larry	2020-02-25 00:00:00	500	500	0			300 E 18th St		Chicago	IL	60616-1539	1A							  	          	True		False
 5383676	35462	769496		Friends To Elect Lamont Robinson		2020-02-25 00:00:00	500	500	0			5050 S Indiana Ave		Chicago	IL	60615     	2A							  	          	True		False
-5383677	35462	769496		Friends Of Kam Buckner		2020-02-25 00:00:00	500	500	0			4511 S Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5383677	35462	769496		Friends Of Kam Buckner		2020-02-25 00:00:00	500	500	0			Redaction Requested					2A							  	          	True		True
 5383678	35462	769496		Barn BQ LLC		2020-02-25 00:00:00	500	500	0			950 W Wrightwood Ave		Chicago	IL	60614     	1A							  	          	True		False
 5383679	35462	769496		Laduzinsky & Associates, PC		2020-02-25 00:00:00	500	500	0			216 S Jefferson St		Suite 301	IL	60661     	1A							  	          	True		False
 5383680	35462	769496		2263 North Lincoln Corp		2020-02-25 00:00:00	500	500	0			2263 North Lincoln Ave		Chicago	IL	60614     	1A							  	          	True		False
@@ -90303,7 +90301,7 @@
 5384932	31665	769563		Sepulveda	Roberto	2020-02-27 00:00:00	250	250	0			7080 Edgebrook Ln		Hanover Park	IL	60133     	1A							  	          	True		False
 5384933	31665	769563		Peoples Gas Light and Coke Co.		2020-02-27 00:00:00	250	250	0			P. O. Box 54307		Green Bay	WI	54307     	1A							  	          	True		False
 5384934	31665	769563		Wuest	Jack	2020-02-27 00:00:00	300	650	0	Director of Guidance	Alternative Schools Network	1817 W Estes St.		Chicago	IL	60626     	1A							  	          	True		False
-5384935	31665	769563		Friends of Kam Buckner		2020-02-27 00:00:00	500	500	0			4511 S Calumet		Chicago	WI	60653     	2A							  	          	True		False
+5384935	31665	769563		Friends of Kam Buckner		2020-02-27 00:00:00	500	500	0			Redaction Requested					2A							  	          	True		True
 5384936	31665	769563		UIC United Faculty COPE		2020-03-02 00:00:00	1000	1000	0			1016 W Jackson Blvd		Chicago	IL	60607     	2A							  	          	True		False
 5384937	31665	769563		Chicago Regional Council of Carpenters PAC		2020-03-02 00:00:00	500	500	0			12 E. Erie St.		Chciago	IL	60611     	2A							  	          	True		False
 5384938	31665	769563		SEIU Local 73 B-PAC		2020-03-02 00:00:00	1000	1000	0			300 S Ashland Ave		Chicago	IL	60607     	2A							  	          	True		False
@@ -156359,7 +156357,7 @@
 5450988	35701	785441		Plummers and Steamfitters, Local No. 137 COPE Fund		2020-09-25 00:00:00	1000	1000	0			P.O. Box 3526		Springfield	IL	62708     	2A							  	          	False		False
 5450989	35701	785441		47th West Club		2020-07-24 00:00:00	250	250	0			304 Kansas Street		Worden	IL	62097     	2A							  	          	False		False
 5450990	22816	785442		City of Chicago, Dept of Finance		2020-08-21 00:00:00	910.56	910.56	0			121 N Lasalle	7th Fl	Chicago	IL	60602     	4A	Refund						  	          	False		False
-5450991	22816	785442		Friends of Kam Buckner		2020-08-21 00:00:00	1396.67	1396.67	0			4511 S Calumet		Chicago	IL	60653     	4A	Reimbursement						  	          	False		False
+5450991	22816	785442		Friends of Kam Buckner		2020-08-21 00:00:00	1396.67	1396.67	0			Redaction Requested					4A	Reimbursement						  	          	False		True
 5450992	22816	785442		Friends of Curtis J. Tarver, II		2020-08-21 00:00:00	1400	1400	0			Redaction Requested					4A	Reimbursement						  	          	False		True
 5450993	35573	785447		Carey	Joe	2020-06-05 00:00:00	250	250	0			169 Hilltop Drive		Lake in the Hills	IL	60156     	1A							  	          	False		False
 5450994	14632	785449		Illinois CPA's for Political Action		2020-07-09 00:00:00	500	500	0			550 W. Jackson		Chicago	IL	60661     	2A							  	          	False		False
@@ -262712,7 +262710,7 @@
 5560199	31665	808185		Sepulveda	Roberto	2020-02-27 00:00:00	250	250	0			7080 Edgebrook Ln		Hanover Park	IL	60133     	1A							  	          	False		False
 5560200	31665	808185		Peoples Gas Light and Coke Co.		2020-02-27 00:00:00	250	250	0			P. O. Box 54307		Green Bay	WI	54307     	1A							  	          	False		False
 5560201	31665	808185		Wuest	Jack	2020-02-27 00:00:00	300	650	0	Director of Guidance	Alternative Schools Network	1817 W Estes St.		Chicago	IL	60626     	1A							  	          	False		False
-5560202	31665	808185		Friends of Kam Buckner		2020-02-27 00:00:00	500	500	0			4511 S Calumet		Chicago	WI	60653     	2A							  	          	False		False
+5560202	31665	808185		Friends of Kam Buckner		2020-02-27 00:00:00	500	500	0			Redaction Requested					2A							  	          	False		True
 5560203	31665	808185		UIC United Faculty COPE		2020-03-02 00:00:00	1000	1000	0			1016 W Jackson Blvd		Chicago	IL	60607     	2A							  	          	False		False
 5560204	31665	808185		Chicago Regional Council of Carpenters PAC		2020-03-02 00:00:00	500	500	0			12 E. Erie St.		Chciago	IL	60611     	2A							  	          	False		False
 5560205	31665	808185		Newtec Window & Door, Inc.		2020-03-31 00:00:00	1000	1000	0			3159 W. 36th St.		Chicago	IL	60632     	1A							  	          	False		False
@@ -346713,7 +346711,7 @@
 5645631	393	825809		Laborers Local 1290		2021-08-07 00:00:00	500	500	0			2600 Merriam Lane		Kansas City	MO	66106     	2A							  	          	False		False
 5645632	393	825809		Daniels	Katherine	2021-08-07 00:00:00	170.75	370.75	0			6426 Church Hills Rd.		Quincy	IL	62305     	1A							  	          	False		False
 5645633	393	825809		Maricle	Dondi	2021-08-09 00:00:00	225	375	0			541 Meadows Rd. S		Bourbonnais	IL	60914     	1A							  	          	False		False
-5645634	393	825809		Buckner	Kam	2021-08-10 00:00:00	150	400	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	False		False
+5645634	393	825809		Buckner	Kam	2021-08-10 00:00:00	150	400	0			Redaction Requested					1A							  	          	False		True
 5645635	393	825809		Cement Masons Local 502		2021-08-10 00:00:00	500	500	0			739 25th Ave.		Bellwood	IL	60104     	2A							  	          	False		False
 5645636	393	825809		Southwestern Illinois Laborers District Council		2021-08-10 00:00:00	575	575	0			20 Bronze Pointe N		Swansea	IL	62226     	2A							  	          	False		False
 5645637	393	825809		Naville	Jeffrey	2021-08-10 00:00:00	250	250	0			475 SE 900 Ave.		Rockbridge	IL	62081     	1A							  	          	False		False
@@ -346816,7 +346814,7 @@
 5645734	393	825809		Sidwell	Dan	2021-07-22 00:00:00	75	360	0			462 File Ave.		Pocahontas	IL	62275     	1A							  	          	False		False
 5645735	393	825809		Sidwell	Dan	2021-07-22 00:00:00	150	360	0			462 File Ave.		Pocahontas	IL	62275     	1A							  	          	False		False
 5645736	393	825809		Vincent	Teresa	2021-07-23 00:00:00	75	210	0			417 Springfield		Anna	IL	62906     	1A							  	          	False		False
-5645737	393	825809		Buckner	Kam	2021-07-23 00:00:00	250	400	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	False		False
+5645737	393	825809		Buckner	Kam	2021-07-23 00:00:00	250	400	0			Redaction Requested					1A							  	          	False		True
 5645738	393	825809		IFT/IFPE Local 4408/COPE		2021-07-23 00:00:00	500	500	0			4 Lawrence Square		Springfield	IL	62704     	2A							  	          	False		False
 5645739	393	825809		Fayette County Democratic Central Committee		2021-07-23 00:00:00	720	720	0			2303 East 1500 Avenue		St.Elmo	IL	62458     	2A							  	          	False		False
 5645740	393	825809		Citizens for Maurice West II		2021-07-23 00:00:00	500	500	0			PO Box 4303		Rockford	IL	61110     	2A							  	          	False		False
@@ -349915,8 +349913,8 @@
 5648833	37000	826711		Vision M.A.I. LLC		2021-12-29 00:00:00	2500	0	0			73 W Monroe St	Suite 423	Chicago	IL	60603     	1A							  	          	True		False
 5648834	37000	826711		Lowder	John P	2021-12-29 00:00:00	1000	0	0			2301 Dunwich Street		Springfield	IL	62702     	1A							  	          	True		False
 5648835	37000	826711		Friends of LaToya N. Greenwood		2021-12-29 00:00:00	1500	0	0			5111 W. Main Street		Belleville	IL	62226     	2A							  	          	True		False
-5648836	37000	826711		Friends of Kam Buckner		2021-12-29 00:00:00	1000	0	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	True		False
-5648837	37000	826711		Friends of Kam Buckner		2021-12-29 00:00:00	1500	0	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5648836	37000	826711		Friends of Kam Buckner		2021-12-29 00:00:00	1000	0	0			Redaction Requested					1A							  	          	True		True
+5648837	37000	826711		Friends of Kam Buckner		2021-12-29 00:00:00	1500	0	0			Redaction Requested					2A							  	          	True		True
 5648838	37000	826711		Friends of Camille Y Lilly		2021-12-29 00:00:00	1500	0	0			7115 W. North Avenue	P.M. Box 260	Oak Park	IL	60302     	2A							  	          	True		False
 5648839	23112	826712		Illinois Restaurant Association		2021-12-30 00:00:00	1500	0	0			33 W Monroe, Suite 250		Chicago	IL	60603     	1A							  	          	True		False
 5648840	35742	826713		IBEW Illinois PAC		2021-12-29 00:00:00	20000	0	0			900 Seventh St, N.W.		Washington	DC	20001     	2A							  	          	True		False
@@ -368334,9 +368332,9 @@
 5667252	37000	830355		Vision M.A.I. LLC		2021-12-29 00:00:00	2500	2500	0			73 W Monroe St	Suite 423	Chicago	IL	60603     	1A							  	          	True		False
 5667253	37000	830355		Lowder	John P	2021-12-29 00:00:00	1000	1000	0	Consultant	Self	2301 Dunwich Street		Springfield	IL	62702     	1A							  	          	True		False
 5667254	37000	830355		Friends of LaToya N. Greenwood		2021-12-29 00:00:00	1500	1500	0			5111 W. Main Street		Belleville	IL	62226     	2A							  	          	True		False
-5667255	37000	830355		Friends of Kam Buckner		2021-12-29 00:00:00	1500	2500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5667255	37000	830355		Friends of Kam Buckner		2021-12-29 00:00:00	1500	2500	0			Redaction Requested					2A							  	          	True		True
 5667256	37000	830355		Friends of Camille Y Lilly		2021-12-29 00:00:00	1500	1500	0			7115 W. North Avenue	P.M. Box 260	Oak Park	IL	60302     	2A							  	          	True		False
-5667257	37000	830355		Friends of Kam Buckner		2021-12-29 00:00:00	1000	2500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5667257	37000	830355		Friends of Kam Buckner		2021-12-29 00:00:00	1000	2500	0			Redaction Requested					2A							  	          	True		True
 5667258	36333	830360		Khan	Mohammed Ahmed	2021-02-28 00:00:00	500	500	0			1501 Oak Forest Drive		Rockford	IL	61107     	1A							  	          	False		False
 5667259	36333	830360		Siddiqui	Khalid	2021-02-28 00:00:00	1000	1000	0	Physician	Mercy Health	2639 Wendy Lane		Rockford	IL	61109     	1A							  	          	False		False
 5667260	36333	830360		Elkhatib	Said	2021-03-05 00:00:00	500	500	0			6248 Walnut Grove Road		Loves Park	IL	61111     	1A							  	          	False		False
@@ -392382,9 +392380,9 @@
 5691301	37000	833685		Vision M.A.I. LLC		2021-12-29 00:00:00	2500	2500	0			73 W Monroe St	Suite 423	Chicago	IL	60603     	1A							  	          	False		False
 5691302	37000	833685		Lowder	John P	2021-12-29 00:00:00	1000	1000	0	Consultant	Self	2301 Dunwich Street		Springfield	IL	62702     	1A							  	          	False		False
 5691303	37000	833685		Friends of LaToya N. Greenwood		2021-12-29 00:00:00	1500	1500	0			5111 W. Main Street		Belleville	IL	62226     	2A							  	          	False		False
-5691304	37000	833685		Friends of Kam Buckner		2021-12-29 00:00:00	1500	2500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5691304	37000	833685		Friends of Kam Buckner		2021-12-29 00:00:00	1500	2500	0			Redaction Requested					2A							  	          	False		True
 5691305	37000	833685		Friends of Camille Y Lilly		2021-12-29 00:00:00	1500	1500	0			7115 W. North Avenue	P.M. Box 260	Oak Park	IL	60302     	2A							  	          	False		False
-5691306	37000	833685		Friends of Kam Buckner		2021-12-29 00:00:00	1000	2500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5691306	37000	833685		Friends of Kam Buckner		2021-12-29 00:00:00	1000	2500	0			Redaction Requested					2A							  	          	False		True
 5691307	37000	833685		FBRK Brands		2021-12-08 00:00:00	2013.58	2013.58	0			1074 West Taylor	302	Chicago	IL	60607     	5A	Fundraising Event	FBRK Brands		1074 West Taylor	302	Chicago	IL	60607     	False		False
 5691308	1028	833686		Town Center Bank		2022-03-01 00:00:00	1500	0	0			1938 E. Lincoln Hwy #201		New Lenox	IL	60451     	1A							  	          	True		False
 5691309	35126	833687		Proviso Township Democratic Organization		2022-03-01 00:00:00	2000	2000	0			PO Box 7465		Westchester	IL	60154-7465	2A							  	          	True		False
@@ -400600,7 +400598,7 @@
 5699519	12697	836560		Friends of Toi Hutchinson		2020-02-11 00:00:00	2000	2000	0			115 Graymoor		Olympia Fields	IL	60461     	2A							  	          	False		False
 5699520	12697	836560		IL TRIAL LAWYERS		2020-02-11 00:00:00	3000	3000	0			401 W EDWARDS	STREET	SPRINGFIELD	IL	62704     	2A							  	          	False		False
 5699521	12697	836560		IGMOA		2020-02-17 00:00:00	2500	2500	0			2908 GREENBRIAR	STE B	SPRINGFIELD	IL	62704     	2A							  	          	False		False
-5699522	12697	836560		FRIENDS OF KAM BUCKNER		2020-03-13 00:00:00	500	500	0			4511	SOUTH CALUMET	CHICAGO	IL	60653     	2A							  	          	False		False
+5699522	12697	836560		FRIENDS OF KAM BUCKNER		2020-03-13 00:00:00	500	500	0			Redaction Requested					2A							  	          	False		True
 5699523	12697	836560		Illinois Licensed Beverage Association PAC		2020-03-13 00:00:00	250	250	0			1127 South 2nd Street		Springfield	IL	62704     	1A							  	          	False		False
 5699524	12697	836560		Comcast		2020-03-23 00:00:00	2000	2000	0			1701 JFK Boulevard		Philadelphia	PA	19103     	2A							  	          	False		False
 5699525	12697	836560		IL PIPES TRADES		2020-03-23 00:00:00	2500	7500	0			534 SOUTH 2ND STREET	STE 311	SPRINGFIELD	IL	62704     	2A							  	          	False		False
@@ -414717,7 +414715,7 @@
 5713636	34202	838884		Appel	John	2022-03-02 00:00:00	500	1000	0	Not Employed	Not Employed	1615 W Chase Ave		Chicago	IL	60626     	1A							  	          	False		False
 5713637	34202	838884		Ballew	Jonathan	2022-02-20 00:00:00	300	300	0			1024 W Dakin St	2E	Chicago	IL	60613     	1A							  	          	False		False
 5713638	34202	838884		Lerner	Joshua	2022-01-14 00:00:00	199	199	0			3343 N Avers Ave		Chicago	IL	60618     	1A							  	          	False		False
-5713639	34202	838884		Buckner	Kam	2022-01-13 00:00:00	500	500	0			4511 S. Calumet		Chicago	IL	60653     	1A							  	          	False		False
+5713639	34202	838884		Buckner	Kam	2022-01-13 00:00:00	500	500	0			Redaction Requested					1A							  	          	False		True
 5713640	34202	838884		DeSelm	Karri	2022-01-14 00:00:00	49	274	0			6805 N Ashland Blvd	Apt 1	Chicago	IL	60626     	1A							  	          	False		False
 5713641	34202	838884		DeSelm	Karri	2022-01-29 00:00:00	25	274	0			6805 N Ashland Blvd	Apt 1	Chicago	IL	60626     	1A							  	          	False		False
 5713642	34202	838884		DeSelm	Karri	2022-02-21 00:00:00	150	274	0			6805 N Ashland Blvd	Apt 1	Chicago	IL	60626     	1A							  	          	False		False
@@ -417057,7 +417055,7 @@
 5715976	32075	839343		Wade	Lawrence	2022-02-09 00:00:00	500	500	0			5 South County Street		Waukegan	IL	60085     	1A							  	          	False		False
 5715977	32075	839343		Friends Of Carissa Casbon		2022-02-08 00:00:00	250	250	0			5250 Grand Avenue	Suite 14-155	Gurnee	IL	60031     	2A							  	          	False		False
 5715978	32075	839343		Ross	Jenny	2022-01-17 00:00:00	25	175	0			1000 Wrens Gate		Mundelein	IL	60060     	1A							  	          	False		False
-5715979	36899	839344		Buckner, Friends of Kam		2022-02-03 00:00:00	500	500	0			4611 S. Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5715979	36899	839344		Buckner, Friends of Kam		2022-02-03 00:00:00	500	500	0			Redaction Requested					2A							  	          	False		True
 5715980	36899	839344		Realtor Political Action Committee		2022-02-03 00:00:00	5000	5000	0			P.O. Box 19451		Springfield	IL	62794     	2A							  	          	False		False
 5715981	36899	839344		Kelly, Friends of Mike		2022-02-12 00:00:00	500	500	0			4200 W. Lawrence Ave.	B	Chicago	IL	60630     	2A							  	          	False		False
 5715982	36899	839344		Scherer, Friends of Sue		2022-02-28 00:00:00	500	500	0			71 E. Stella Drive		Decatur	IL	62526     	2A							  	          	False		False
@@ -438446,7 +438444,7 @@
 5737365	25887	843414		FirstCash, Inc.		2022-06-02 00:00:00	1000	0	0			1600 West 7th St.		Fort Worth	TX	76102     	1A							  	          	True		False
 5737366	25887	843414		Kozakiewicz	Beata	2022-06-02 00:00:00	1000	0	0	Broker	Sterling Group	2545 W Lunt Ave		Chicago	IL	60645     	1A							  	          	True		False
 5737367	25887	843414		Martorina Family LLC		2022-06-02 00:00:00	1500	0	0			1166 W. Grand Ave.		Chicago	IL	60642-8234	1A							  	          	True		False
-5737368	25887	843414		Friends of Kam Buckner		2022-06-02 00:00:00	1000	0	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5737368	25887	843414		Friends of Kam Buckner		2022-06-02 00:00:00	1000	0	0			Redaction Requested					2A							  	          	True		True
 5737369	34315	843415		House Republican Organization		2022-06-06 00:00:00	42004	0	0			16 W 281 83rd St	Suite D	Burr Ridge	IL	60527     	5A	digital advertising						  	          	True		False
 5737370	1025	843416		Committee to Elect Tom Holbrook		2022-06-06 00:00:00	15000	0	0			4762 Katrina		Swansea	IL	62226     	2A							  	          	True		False
 5737371	36865	843417		Committee to Elect Jacqueline Griffin		2022-06-03 00:00:00	1000	0	0			3705 S Lowe Ave		Chicago	IL	60609     	2A							  	          	True		False
@@ -442446,7 +442444,7 @@
 5741386	32782	844873		Citizens for Greg Harris		2022-06-21 00:00:00	4000	0	0			5359 N. Magnolia		Chicago	IL	60640     	2A							  	          	True		False
 5741387	32782	844873		S.E.I.U. Local 73 B-PAC		2022-06-21 00:00:00	7500	0	0			300 S. Ashland Avenue	Suite 400	Chicago	IL	60607     	2A							  	          	True		False
 5741388	32782	844873		Illinois Nurses Association PAC		2022-06-21 00:00:00	1000	0	0			911 S. Second Street		Springfield	IL	62704     	2A							  	          	True		False
-5741389	32782	844873		Friends of Kam Buckner		2022-06-21 00:00:00	26500	0	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5741389	32782	844873		Friends of Kam Buckner		2022-06-21 00:00:00	26500	0	0			Redaction Requested					2A							  	          	True		True
 5741390	32782	844873		Friends of Barbara Hernandez		2022-06-21 00:00:00	29000	0	0			940 Walter Avenue		Aurora	IL	60505     	2A							  	          	True		False
 5741391	32782	844873		University Public Issues Committee UPIC		2022-06-21 00:00:00	1000	0	0			PO Box 62		Evanston	IL	60204     	2A							  	          	True		False
 5741392	32782	844873		Illinois Construction Industry PAC		2022-06-21 00:00:00	1000	0	0			300 W. Edwards	Suite 300	Springfield	IL	62704     	2A							  	          	True		False
@@ -471583,7 +471581,7 @@
 5771521	36855	850618		Cotton	Darrin	2022-05-04 00:00:00	200	200	0			419 Filipp LN		St. Louis	MO	63367     	1A							  	          	False		False
 5771522	36855	850618		Eidenberg	Alexandra	2022-05-04 00:00:00	500	500	0			504 Illinois Road		Wilmette	IL	60091     	1A							  	          	False		False
 5771523	36855	850618		Friends to Elect Lamont Robinson		2022-05-05 00:00:00	250	250	0			5050 S Indiana		Chicago	IL	60615     	2A							  	          	False		False
-5771524	36855	850618		Friends of Kam Buckner		2022-05-05 00:00:00	250	250	0			4511 S Calumet Ave		Chicago	IL	60653     	2A							  	          	False		False
+5771524	36855	850618		Friends of Kam Buckner		2022-05-05 00:00:00	250	250	0			Redaction Requested					2A							  	          	False		True
 5771525	36855	850618		Carmona	Tonantzin	2022-05-10 00:00:00	250	250	0			2420 16th St NW 506		Washington	DC	20009     	1A							  	          	False		False
 5771526	36855	850618		Adeleye	David	2022-05-12 00:00:00	250	250	0			282 Pleasant Drive		Chicago Heights	IL	60411     	1A							  	          	False		False
 5771527	36855	850618		Hutchinson	Toi	2022-05-13 00:00:00	250	250	0			69 Graymoor Lane		Olympia Fields	IL	60461     	1A							  	          	False		False
@@ -476335,7 +476333,7 @@
 5776273	25887	850960		Lavin	John	2022-06-02 00:00:00	500	500	0			3835 N. Leavitt		Chicago	IL	60618     	1A							  	          	False		False
 5776274	25887	850960		Friends of Yolanda H. Sayre		2022-06-02 00:00:00	500	500	0			PO Box 4946		Chicago	IL	60680-4916	2A							  	          	False		False
 5776275	25887	850960		Friends of Mike Simmons		2022-06-02 00:00:00	500	500	0			826 W Windsor Ave	#2W	Chicago	IL	60640-6199	2A							  	          	False		False
-5776276	25887	850960		Friends of Kam Buckner		2022-06-02 00:00:00	1000	1000	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5776276	25887	850960		Friends of Kam Buckner		2022-06-02 00:00:00	1000	1000	0			Redaction Requested					2A							  	          	False		True
 5776277	25887	850960		Friends of Judge Rena Marie Van Tine		2022-06-02 00:00:00	500	500	0			500 N Lake Shore Dr.	Apt 4205	Chicago	IL	60653     	2A							  	          	False		False
 5776278	25887	850960		Bevill	Mark	2022-06-10 00:00:00	1000	1000	0	CEO	FIX Consulting, LLC	1660 North LaSalle Street		Chicago	IL	60614     	1A							  	          	False		False
 5776279	25887	850960		Citizens for Sara Feigenholtz		2022-06-10 00:00:00	2500	2500	0			Redaction Requested					2A							  	          	False		True
@@ -490004,7 +490002,7 @@
 5789942	32782	851496		CUPAC-Credit Union PAC		2022-06-21 00:00:00	1000	1250	0			1807 W. Diehl Road	P.O. Box 3107	Naperville	IL	60566-7107	2A							  	          	True		False
 5789943	32782	851496		Manufacturers PAC		2022-06-21 00:00:00	1000	1000	0			220 E. Adams Street		Springfield	IL	62701     	2A							  	          	True		False
 5789944	32782	851496		Friends of Barbara Hernandez		2022-06-21 00:00:00	29000	29000	0			940 Walter Avenue		Aurora	IL	60505     	2A							  	          	True		False
-5789945	32782	851496		Friends of Kam Buckner		2022-06-21 00:00:00	26500	26500	0			4511 S. Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5789945	32782	851496		Friends of Kam Buckner		2022-06-21 00:00:00	26500	26500	0			Redaction Requested					2A							  	          	True		True
 5789946	32782	851496		Illinois Nurses Association PAC		2022-06-21 00:00:00	1000	1000	0			911 S. Second Street		Springfield	IL	62704     	2A							  	          	True		False
 5789947	32782	851496		S.E.I.U. Local 73 B-PAC		2022-06-21 00:00:00	7500	7500	0			300 S. Ashland Avenue	Suite 400	Chicago	IL	60607     	2A							  	          	True		False
 5789948	32782	851496		J&J Ventures		2022-06-21 00:00:00	3000	3000	0			P.O. Box 1709		Effingham	IL	62401     	1A							  	          	True		False
@@ -503773,7 +503771,7 @@
 5803713	34082	855062		Realtor PAC		2022-09-14 00:00:00	5000	0	0			P.O. Box 19451		Springfield	IL	62794     	2A							  	          	True		False
 5803714	34082	855062		Cooney & Conway		2022-09-14 00:00:00	5000	0	0			120 N La Salle St.		Chicago	IL	60602     	1A							  	          	True		False
 5803715	34082	855062		Gori Law Firm, P.C. (The)		2022-09-14 00:00:00	5000	0	0			156 N Main St		Edwardsville	IL	62025     	1A							  	          	True		False
-5803716	34082	855062		Friends of Kam Buckner		2022-09-12 00:00:00	23000	0	0			4511 S Calumet		Chicago	IL	60653     	2A							  	          	True		False
+5803716	34082	855062		Friends of Kam Buckner		2022-09-12 00:00:00	23000	0	0			Redaction Requested					2A							  	          	True		True
 5803717	17713	855063		Senate Republican Victory Fund		2022-09-14 00:00:00	6000	0	0			P.O. Box 3422		Springfield	IL	62708     	5A	Advertising	Strive Strategies, LLC		1720 Elmwood Ave.		Wilmette	IL	60091     	True		False
 5803718	17713	855063		Senate Republican Victory Fund		2022-09-14 00:00:00	2750	0	0			P.O. Box 3422		Springfield	IL	62708     	5A	Production	Strive Strategies, LLC		1720 Elmwood Ave.		Wilmette	IL	60091     	True		False
 5803719	804	855064		Dow International		2022-09-13 00:00:00	2000	0	0			2511 E. Patrick Road		Midland	MI	48641-1286	1A							  	          	True		False
@@ -545871,7 +545869,7 @@
 5845811	34082	862392		Realtor PAC		2022-09-14 00:00:00	5000	5000	0			P.O. Box 19451		Springfield	IL	62794     	2A							  	          	False		False
 5845812	34082	862392		Cooney & Conway		2022-09-14 00:00:00	5000	5000	0			120 N La Salle St.		Chicago	IL	60602     	1A							  	          	False		False
 5845813	34082	862392		Gori Law Firm, P.C. (The)		2022-09-14 00:00:00	5000	5000	0			156 N Main St		Edwardsville	IL	62025     	1A							  	          	False		False
-5845814	34082	862392		Friends of Kam Buckner		2022-09-12 00:00:00	23000	23000	0			4511 S Calumet		Chicago	IL	60653     	2A							  	          	False		False
+5845814	34082	862392		Friends of Kam Buckner		2022-09-12 00:00:00	23000	23000	0			Redaction Requested					2A							  	          	False		True
 5845815	34082	862392		LCFT-COPE Local 504, IFT-AFT/AFL-CIO		2022-09-21 00:00:00	10000	10000	0			248 Ambrogio Dr		Gurnee	IL	60031     	2A							  	          	False		False
 5845816	34082	862392		Associated Fire Fighters of IL PAC		2022-09-21 00:00:00	2500	5500	0			927 S 2nd St		Springfield	IL	62704     	2A							  	          	False		False
 5845817	34082	862392		UAW Illinois Political Action Committee		2022-09-29 00:00:00	10000	10000	0			680 Barclay Blvd		Lincolnshire	IL	60069     	2A							  	          	False		False
@@ -619392,4 +619390,9 @@ Chicago	IL	60607     	2A							  	          	True		False
 5920011	37468	874476		ISDF		2022-10-21 00:00:00	50000	1367252.24	0			6939 W. North Ave		Oak Park	IL	60302     	2A							  	          	True		False
 5920012	37468	874476		Becker, Schroader & Chapman PC		2022-10-21 00:00:00	500	500	0			3673 Highway 111		Granite City	IL	62040     	1A							  	          	True		False
 5920013	37468	874476		Troopac		2022-10-21 00:00:00	2500	2500	0			5880 S. 6th Street Rd		Springfield	IL	62703     	2A							  	          	True		False
-5920014	37468	874476		Wise Morrissey		2022-10-24 00:00:00	4000	4000	0			161 North Clark St Suite 3250		Chicago	IL	60601     	1A							  	          	True		F
+5920014	37468	874476		Wise Morrissey		2022-10-24 00:00:00	4000	4000	0			161 North Clark St Suite 3250		Chicago	IL	60601     	1A							  	          	True		False
+5920015	37468	874476		Moline Healthcare		2022-12-15 00:00:00	1000	1000	0			PO Box 22819		Long Beach	CA	90801     	1A							  	          	True		False
+5920016	37468	874476		Ford Motor Company Civic Action Fund		2022-12-17 00:00:00	1000	1000	0			One American Road		Dearborn	MI	48126     	2A							  	          	True		False
+5920017	37468	874476		ISDF		2022-11-08 00:00:00	15000	1367252.24	0			6939 W. North Ave		Oak Park	IL	60302     	2A							  	          	True		False
+5920018	37468	874476		Friends of Joe Silkwood		2022-11-07 00:00:00	11000	11000	0			256 West Airlne		East Alton	IL	62024     	2A							  	          	True		False
+5920019	37468	874476		Health Car
