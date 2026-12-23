@@ -3576,8 +3576,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 46955	Buckley	Ryan T	3233 Kinne Road		Robbins	IL	60472	Commissioner	Park	Robbins	Cook		False
 52933	Buckley	Ryan T	3233 Kinne Road		Robbins	IL	60472	Trustee	Township	Bremen	Cook		False
 4210	Buckley, Jr	Robert Chapman	2211 West Iowa Street		Chicago	IL	60622	Judge	Subcircuit Court	Cook 6  	Cook	Democratic	False
-46201	Buckner	Kam	4511 S Calumet Ave		Chicago	IL	60653	Mayor	City	Chicago	Cook	Non Partisan	False
-42508	Buckner	Kambium E	4511 S Calumet Ave		Chicago	IL	60653	State Representative	Representative	26	Cook	Democratic	False
+46201	Buckner	Kam	Redaction Requested					Mayor	City	Chicago	Cook	Non Partisan	True
+42508	Buckner	Kambium E	Redaction Requested					State Representative	Representative	26	Cook	Democratic	True
 21620	Buckton	Todd	607 N Park Blvd		Glen Ellyn	IL	60137	Trustee	Village	Glen Ellyn	DuPage		False
 47130	Buckwalter	Colleen M	14766 Norrish Rd		Morrison	IL	61270	State's Attorney	County	Whiteside	Whiteside	Republican	False
 1530	Buczkiewicz	Edward J						Trustee	Township	Orland	Cook		False
@@ -4766,7 +4766,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 3840	Chervin	Paul S	2431 McAree Road		Waukegan	IL	60087	State Senator	Senate	31 	Lake	Republican	False
 4412	Chesbrough	William C	1267 Pleasant View Drive		Elgin	IL	60123	State Representative	Representative	66 	Kane	Republican	False
 21395	Chesley	Mary Jane	2916 Peach St		Mt Vernon	IL	62864	Mayor	City	Mt Vernon	Jefferson		False
-45769	Chesney	Andrew	Redaction Requested					State Senator	Senate	45	Stephenson	Republican	True
+45769	Chesney	Andrew	Redaction Requested					State Senator	Senate	45	Winnebago	Republican	True
 40554	Chesney	Andrew S	Redaction Requested					State Representative	Representative	89 	Stephenson	Republican	True
 18371	Chesnut	Brent	2045 E 300 Ave		Dieterich	IL	62424	Member	School	30	Jasper		False
 42514	Chess, Jr	Aaron T	2008 W Marquette		Peoria	IL	61605	Councilman	City	Peoria	Peoria	Democratic	False
@@ -27277,7 +27277,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 46998	Smith	Andre	6032 S Wabash		Chicago	IL	60632	Alderperson	Ward	Chicago 20	Cook	Non Partisan	False
 47556	Smith	Andre	6445 S State St		Chicago	IL	60637	Board Member	School	Chicago 6	Cook	Democratic	False
 40598	Smith	Andre	6032 S Wabash Ave		Chicago	IL	60637	Commissioner	County Board	Cook	Cook	Democratic	False
-54272	Smith	Andre	6032 S Wabash Ave		Chicago	IL	60637     	Alderman	Ward	20	Cook	Democratic	False
+54272	Smith	Andre	6032 S Wabash Ave		Chicago	IL	60637	Alderperson	Ward	20	Cook	Democratic	False
 23962	Smith	Andre J	6032 S Wabash Ave		Chicago	IL	60637	Alderperson	Ward	Chicago 20 	Cook	Non Partisan	False
 45659	Smith	Andre.	6032 S Wabash Ave		Chicago	IL	60637	State Representative	Representative	5	Cook	Democratic	False
 10851	Smith	Andrea	Rt 2 Box 280b		Vandalia	IL	62471	Coroner	County	Fayette 	Fayette	Republican	False

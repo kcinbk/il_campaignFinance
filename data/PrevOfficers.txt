@@ -539,6 +539,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 37325	107	Maisch	Todd	215 E Adams		Springfield	IL	62701     	Exec Director	2023-08-31 13:23:34.767000000	False
 42380	107	Kaericher	Clark	215 East Adams Street		Springfield	IL	62701     	Exec Director	2025-05-29 16:12:22.377000000	False
 42661	107	Sandoval	Louis	215 East Adams St.		Springfield	IL	62702     	Exec Director	2025-12-17 10:39:39.890000000	False
+43366	107	Phillips	Wendy	c/o Eck, Schafer & Punke, LLP	227 South 7th Street	Springfield	IL	62701     	Treasurer	2026-12-21 14:40:45.427000000	False
 1111	110	Hendren	H. Carter	15 Boulder Point		Springfield	IL	62702     	Chair	1991-03-18 00:00:00	False
 4975	110	Reineke	Gene	1529 S Spring		Springfield	IL	62704     	Chair	1996-09-25 00:00:00	False
 148	110	Hickman	Robert	116 Astoria		Springfield	IL	62704     	Chair	1989-10-30 00:00:00	False
@@ -19855,6 +19856,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 37200	20812	Reyes	Theresa	Redaction Requested					Chair	2023-06-06 15:33:45.650000000	True
 14273	20814	Velcich	George	20 N Wacker		Chicago	IL	60606     	Chair	2010-01-13 11:57:02.523000000	False
 35429	20817	Krahn	David D	515 Danbury Dr		Oswego	IL	60543     	Chair	2022-06-08 08:09:40.473000000	False
+43365	20817	Carpino	Eugene F	141 Rose Dr		Bloomingdale	IL	60108     	Treasurer	2026-12-21 14:05:33.893000000	False
 33050	20818	Abbott	Greg	9059 Charing Cross Rd		Woodridge	IL	60517     	Treasurer	2020-03-06 14:05:16.077000000	False
 33051	20818	Abbott	Greg	9059 Charing Cross Rd		Woodridge	IL	60517     	Chair	2020-03-06 14:05:18.167000000	False
 35269	20818	Manley	Noel	910 69th Street		Darien	IL	60561     	Chair	2022-03-04 14:25:41.797000000	False
@@ -20121,6 +20123,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 16512	21253	Pence	Tom	125 Cinderford Dr		Oswego	IL	60543     	Treasurer	2012-07-11 15:26:10.307000000	False
 16513	21253	Ingemunson	Boyd	227 S Bridge St		Yorkville	IL	60560     	Treasurer	2012-07-11 15:26:14.010000000	False
 17321	21253	Mancke	Amanda	312 Greenwood Pl		Oswego	IL	60543     	Treasurer	2013-12-05 09:03:17.670000000	False
+43364	21253	Pence	Tom	125 Cinderford Dr		Oswego	IL	60543     	Chair	2026-12-21 14:00:21.670000000	False
 15032	21261	Hobson	Blake	7370 Longmoor Dr		Lakewood	IL	60014     	Vice-Chair	2010-09-24 09:31:26.613000000	False
 25919	21263	Giallombardo	Daniel F	7620 Howe Rd		Wonder Lake	IL	60097     	Treasurer	2016-10-18 16:25:04.663000000	False
 14785	21265	Denny	Matthew	360 Francis Ln		Anna	IL	62906     	Assist.Treas	2010-07-20 10:04:02.443000000	False
@@ -22564,6 +22567,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 31577	31843	Jacobs	Rich L	Redaction Requested					Chair	2018-02-07 14:40:00	True
 21385	31844	Cadagin	Ryan	1032 W Vine		Springfield	IL	62704     	Chair	2015-11-25 15:22:26.207000000	False
 32897	31845	Copeland	Rita	5429 Madison Ave		Sacramento	CA	95814     	Treasurer	2019-12-10 15:47:52.160000000	False
+43363	31845	Mulholland	Caroline	650 Howe Ave	Suite 1010	Sacramento	CA	95825     	Treasurer	2026-12-21 08:23:36.193000000	False
 37318	31847	Niewiardowski	Arthur	501 Forest Ave		Elk Grove Village	IL	60007     	Treasurer	2023-08-24 15:15:01.293000000	False
 32877	31852	Hitzemann	Chris	Redaction Requested					Chair	2019-11-25 11:31:36.027000000	True
 32878	31852	Hitzemann	Chris	Redaction Requested					Treasurer	2019-11-25 11:31:38.333000000	True
@@ -24407,6 +24411,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 42492	40755	Mateo	Darcy	504 W. Hillcrest Dr.		Romeoville	IL	60446     	Treasurer	2025-08-08 08:23:32.827000000	False
 42954	40761	Garris	John	273 Sandy Point Lane		Lake Zurich	IL	60047     	Chair	2026-05-07 09:04:42.773000000	False
 42955	40761	Ronczkowski	Patrice	9 Heather Lane		Hawthorne Woods	IL	60047     	Treasurer	2026-05-07 09:04:49.133000000	False
+43362	40761	Thode	Judith	52 Robertson Road		Lake Zurich	IL	60047     	Secretary	2026-12-21 08:20:07.310000000	False
 43306	40786	Clemons	Dustin	1212 14th St.		Highland	IL	62249     	Treasurer	2026-10-26 12:00:00	False
 42718	40789	Hamilton	Sue	104 Jeremy Dr		Carterville	IL	62918     	Treasurer	2026-01-26 14:44:14.747000000	False
 42650	40794	Isquith	Rantch	230 Northgate #577		Lake Forest	IL	60045     	Treasurer	2025-12-08 08:16:14.383000000	False
