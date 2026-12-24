@@ -2051,7 +2051,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 12363	Berkowicz	Richard F			Justice	IL	60458	Trustee	Village	Justice	Cook		False
 24064	Berkowitz	Maureen	167 Bittersweet Ln		Carbondale	IL	62903	Supervisor of Assessments	County	Jackson	Jackson	Democratic	False
 14393	Berkowitz	Richard	4100 Chester Dr		Glenview	IL	60025	Member	School	31	Cook	Non Partisan	False
-25387	Berlin	Robert (Bob)	602 Grant St.		Downers Grove	IL	60515	State's Attorney	County	Dupage	DuPage	Republican	False
+25387	Berlin	Robert (Bob)	Redaction Requested					State's Attorney	County	Dupage	DuPage	Republican	True
 10396	Berman	Andrew	Redaction Requested					Judge	Circuit Court	Cook	Cook	Democratic	True
 4652	Berman	Arthur L	6007 N Sheridan Rd		Chicago	IL	60660	State Senator	Senate	9  	Cook	Democratic	False
 253	Berman	Arthur L	6007 N Sheridan Rd # 21 E		Chicago	IL	60660-3005	State Senator	Senate	2	Cook	Democratic	False
@@ -11058,6 +11058,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 3184	Grove	Lawrence			Chicago Ridge	IL		Trustee	Village	Chicago Ridge	Cook	Independent	False
 22760	Grover	Jane	2703 Prairie Av		Evanston	IL	60201	Alderperson	Ward	Evanston 7  	Cook	Independent	False
 54250	Grover	Jane	2677 Prairie Ave		Evanston	IL	60201     	Mayor	City	Evanston	Cook	Non Partisan	False
+54513	Groves	Roosevelt	509 Dartmouth Lane		Schaumburg	IL	60193     	Member	School	211	Cook	Non Partisan	False
 9952	Grubb	Gerald F	2895 Caymen Lane		Belvidere	IL	61008	Judge	Circuit Court	17	Boone	Republican	False
 43133	Grubbs	Lori	210 Ashwood Dr.		Sycamore	IL	62230	Circuit Clerk	County	Dekalb	DeKalb	Republican	False
 3614	Gruber	Claudia	715 Schiller		Itasca	IL	60143	Trustee	Village	Itasca	DuPage	Non Partisan	False

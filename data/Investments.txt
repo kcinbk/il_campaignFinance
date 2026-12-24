@@ -24963,9 +24963,11 @@ ID	CommitteeID	FiledDocID	Description	PurchaseDate	PurchaseShares	PurchasePrice	
 37143	25491	1028142	Investment purchase - CD	2019-10-01 00:00:00	0	2500	2502.63	0		Bank r Us		23 Cash St		Moneyville	IL	69815     	True	
 37144	25491	1028142	Loan Made	2024-05-10 00:00:00	0	1200	1200	0		NewsBank		5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	True	
 37145	279	1028280	7 month CD for purpose of creating a scholarship dedicated to Libby Chumley	2023-07-25 00:00:00	0	1000.82	-21.75	0		Taylorville Community Credit Union		422 West Main Cross		Taylorville	IL	62569     	False	
-37146	25491	1028321	Investment purchase - CD	2019-10-01 00:00:00	0	2500	2502.63	0		Bank r Us		23 Cash St		Moneyville	IL	69815     	False	
-37147	25491	1028321	Loan Made	2024-05-10 00:00:00	0	1500	1500	0		NewsBank		5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	False	
+37146	25491	1028321	Investment purchase - CD	2019-10-01 00:00:00	0	2500	2502.63	0		Bank r Us		23 Cash St		Moneyville	IL	69815     	True	
+37147	25491	1028321	Loan Made	2024-05-10 00:00:00	0	1500	1500	0		NewsBank		5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	True	
 37148	32198	1028545	CHKN TOKEN 1 share = $0.000935703494927 initial purchase 8.87 million shares	2024-11-30 00:00:00	0	8299.69	20.49	0		CHKN TOKEN		262 Market Square Ct Ste D		Lake Forest	IL	60045     	False	
 37149	23813	1029161	Investment purchase	2023-04-25 00:00:00	0	300000	300000	0		Byline Bank		10 S Madison St		Oswego	IL	60543     	False	
 37150	1205	1029711	Merrill Lynch Initial Payment	2022-12-13 00:00:00	0	5000	66807.32	0		The Maurer Group		110 North Wacker Drive 17th Fl		Chicago	IL	60606     	False	
 37151	32198	1030922	CHKN TOKEN 1 share = $0.000935703494927 initial purchase 8.87 million shares	2024-11-30 00:00:00	0	8299.69	0	20.49	2026-11-30 00:00:00	CHKN TOKEN		262 Market Square Ct Ste D		Lake Forest	IL	60045     	False	
+37152	25491	1031633	Investment purchase - CD	2019-10-01 00:00:00	0	2500	2502.63	0		Bank r Us		23 Cash St		Moneyville	IL	69815     	False	
+37153	25491	1031633	Loan Made	2024-05-10 00:00:00	0	1500	1500	0		NewsBank		5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	False	

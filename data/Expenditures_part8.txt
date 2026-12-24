@@ -397624,7 +397624,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4992656	279	1028280	0	Burgess	Sally	2026-08-24 00:00:00	500	500	6366 Cedar Lane		Edwardsville	IL	62025     	8B	August raffle winner			False	False	False		False
 4992657	279	1028280	0	Macoupin County Democrats		2026-09-16 00:00:00	300	300	PO Box 8		Bunker Hill	IL	62014     	6B	Unity Dinner			False	False	False		False
 4992658	279	1028280	0	Matthews	Joyce	2026-09-16 00:00:00	500	500	PO Box 189		Nokomis	IL	62025     	8B	September raffle winner			False	False	False		False
-4992669	25491	1028321	0	NewsBank		2024-05-10 00:00:00	1500	1500	5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	7B	Loan Made			False	False	False		False
+4992669	25491	1028321	0	NewsBank		2024-05-10 00:00:00	1500	1500	5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	7B	Loan Made			False	False	True		False
 4992670	34585	1028338	0	VistaPrint		2026-09-25 00:00:00	584.52	584.52	275 Wyman St.		Wlatham	MA	02451     	8B	Palm cards			False	False	False		False
 4992671	34585	1028338	0	USPS		2026-09-24 00:00:00	652.85	652.85	8300 Northeast Undreground Pillar 2		Kansas City	MO	64144     	8B	Office supplies			False	False	False		False
 4992672	34585	1028338	0	Carmina's Mexican Restaurant		2026-09-22 00:00:00	950	950	1055 N Randall Road Elgin,		Elgin	IL	60123     	8B	Fund raising - hall rental			False	False	False		False
@@ -401100,3 +401100,10 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996142	41374	1031553	0	Discovery Works Collaborative		2026-11-16 00:00:00	411.91	7178.15	1034 S Brentwood Blvd	Ste 1401	Richmond Heights	MO	63117     	8B	Website			False	False	False		False
 4996143	41426	1031571	0	Awesome Campaigns, Inc.		2026-10-05 00:00:00	521	521	1220 Saint Charles Street		Elgin	IL	60120     	8B	Yard signs			False	False	False		False
 4996144	41426	1031571	0	Outreach (Charity)		2026-12-21 00:00:00	3439.73	3439.73	373 S. Schmale Rd.		Carol Stream	IL	60188     	8B	Donation			False	False	False		False
+4996145	40861	1031597	0	Hephzibah Children's Association		2026-12-21 00:00:00	319.96	319.96	1144 Lake Street		Oak Park	IL	60301     	8B	Donation			False	False	False		False
+4996146	25491	1031633	0	NewsBank		2024-05-10 00:00:00	1500	1800	5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	7B	Loan Made			False	False	False		False
+4996147	25491	1031633	0	NewsBank		2024-04-15 00:00:00	300	1800	5801 Pelican Bay Blvd, Ste 600		Naples	FL	34108     	8B	Contractual			False	False	False		False
+4996148	40172	1031639	0	Deleonardis	Marty	2026-10-05 00:00:00	527.96	527.96	2441 S 10th Asve		North Riverside	IL	60546     	8B	Fund raising - advertisement			False	False	False		False
+4996149	40172	1031639	0	Riverside Golf Club		2026-11-10 00:00:00	2254.88	2254.88	2520 S Des Plaines Ave		North Riverisde	IL	60546     	8B	Fund raising - food			False	False	False		False
+4996150	40172	1031639	0	North Riverside United 27		2026-12-22 00:00:00	30819.39	30819.39	2441 S 10th Ave		North Riverside	IL	60546     	8B	Donation			False	False	False		False
+4996151	40172	1031639	0	North Riverside		2026-12-08 00:00:00	300	300	2401 Des Plaines Ave		North Riverside	IL	60546     	8B	Donation			False	False	False		False

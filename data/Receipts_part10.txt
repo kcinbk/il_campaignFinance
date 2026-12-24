@@ -1,4 +1,4 @@
-e Council of Illinois PAC		2022-11-08 00:00:00	1000	1000	0			1201 South 4th Street		Springfield	IL	62703     	2A							  	          	True		False
+				  	          	True		False
 5920020	37468	874476		Berry	Nancy	2022-11-07 00:00:00	200	200	0			305 Ridgemont Rd		Collinsville	IL	62234     	1A							  	          	True		False
 5920021	37468	874476		Butler	Tracy	2022-11-07 00:00:00	500	500	0			8 Oak Crest Drive		Bethalto	IL	62010     	1A							  	          	True		False
 5920022	37468	874476		Richardson	John	2022-11-14 00:00:00	250	250	0			1 Court Street		Alton	IL	62002     	1A							  	          	True		False
@@ -322657,7 +322657,7 @@ Chicago	IL	60607     	2A							  	          	True		False
 6247682	34024	933325		Schiller Park First		2024-08-27 00:00:00	1000	0	0			4267 Grace Street		Schiller Park	IL	60176     	2A							  	          	True		False
 6247683	36448	933327		Georges & Synowiecki Ltd		2024-08-23 00:00:00	1500	0	0			20 S Clark St	Ste 400	Chicago	IL	60603     	1A							  	          	True		False
 6247684	36448	933327		Pipefitters' Assoc Local 597 UA		2024-08-23 00:00:00	5000	0	0			45 N Ogden Ave		Chicago	IL	60607     	1A							  	          	True		False
-6247685	4417	933329		Berlin	Robert B.	2024-08-27 00:00:00	1250	0	0			602 Grant St		Downers Grove	IL	60515     	1A							  	          	True		False
+6247685	4417	933329		Berlin	Robert B.	2024-08-27 00:00:00	1250	0	0			Redaction Requested					1A							  	          	True		True
 6247686	39866	933331		Zaccor	Kristin Largent	2024-08-26 00:00:00	1000	0	0	Sr Administration Manager	Silverado Contractors Inc	15810 Huntingtowne Village Rd		Huntersville	NC	28078     	1A							  	          	True		False
 6247687	26023	933332		Chicago Land Operators Joint Labor-Management PAC		2024-08-23 00:00:00	2500	0	0			6200 Joliet Road		Countryside	IL	60525     	2A							  	          	True		False
 6247688	26023	933332		36th Ward Dems		2024-08-23 00:00:00	30000	0	0			6560 W Fullerton Ave Unit #C118-B		Chicago	IL	60707     	2A							  	          	True		False
@@ -347425,7 +347425,7 @@ Chicago	IL	60607     	2A							  	          	True		False
 6275867	803	943176		Friends of Liz Bishop		2024-09-09 00:00:00	1500	1500	0			PO Box 213		Peru	IL	61354     	4A	*Void-Lost Check*2024 General						  	          	False		False
 6275868	4417	943178		Ozinga for Illinois		2024-08-07 00:00:00	20000	89000	0			9400 Bormet St #10		Mokena	IL	60448     	1A							  	          	False		False
 6275869	4417	943178		Calvanese	Larisa	2024-08-01 00:00:00	10	1460	0	Executive Secretary	Break Through Ideas	214   4th St		Downers Grove	IL	60515     	1A							  	          	False		False
-6275870	4417	943178		Berlin	Robert B.	2024-08-27 00:00:00	1250	1250	0	DuPage State's Attorney	DuPage County	602 Grant St		Downers Grove	IL	60515     	1A							  	          	False		False
+6275870	4417	943178		Berlin	Robert B.	2024-08-27 00:00:00	1250	1250	0	DuPage State's Attorney	DuPage County	Redaction Requested					1A							  	          	False		True
 6275871	4417	943178		Calvanese	Larisa	2024-07-01 00:00:00	200	1460	0	Executive Secretary	Break Through Ideas	214   4th St		Downers Grove	IL	60515     	1A							  	          	False		False
 6275872	4417	943178		Caruso	Mark	2024-07-01 00:00:00	200	200	0			6218 Ridgeway		Chicago	IL	60659     	1A							  	          	False		False
 6275873	4417	943178		McMahon Law Offices		2024-07-01 00:00:00	200	200	0			18W140 Butterfield Rd #1300		Oakbrook Terrace	IL	60181     	1A							  	          	False		False
@@ -626021,4 +626021,5 @@ Chicago	IL	60607     	2A							  	          	False		False
 6561942	33922	1000667		Peters for Illinois		2026-02-19 00:00:00	10000	0	0			PO Box 15118		Chicago	IL	60615     	2A							  	          	True		False
 6561943	38916	1000668		Wilson	Shari	2026-02-21 00:00:00	2500	0	0	CEO	Balton & Reggios Pizza	1001 E. 99th Street		Chicago	IL	60628     	1A							  	          	True		False
 6561944	38916	1000668		Onesti	Ron	2026-02-21 00:00:00	2500	0	0	Self Employed	Onesti Entertainment	105 East Main St.		St.Charles	IL	60174     	1A							  	          	True		False
-6561945	19202	1000669		Berwyn Firefighters Local 506 PAC		2026-02-21 00:00:00	50
+6561945	19202	1000669		Berwyn Firefighters Local 506 PAC		2026-02-21 00:00:00	5000	0	0			PO Box 441		Berwyn	IL	60402     	2A							  	          	True		False
+6561946	40608	1000670		Jackson	Nicholas	2026-02-19 00:00:00	1000	0	0	Consul

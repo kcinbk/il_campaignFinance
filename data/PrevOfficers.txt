@@ -1175,6 +1175,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 33054	210	Wendt	Alan	308 N Yates St		Alpha	IL	61413     	Chair	2020-03-09 13:01:47.190000000	False
 34800	210	Murphy	Henry	16854 East 150th Street		Orion	IL	61273     	Chair	2021-06-11 11:52:34.640000000	False
 35548	210	Gernant	Gerald	411 S. Geneseo Street		Geneseo	IL	61254     	Chair	2022-08-02 14:59:50.370000000	False
+43367	210	Murphy	Betty	16854 E 150th Street		Orion	IL	61273     	Chair	2026-12-22 08:18:00.817000000	False
 6495	211	Rotherham	Kent A	10808 Kristin Ct		Peoria	IL	61615     	Treasurer	1998-08-11 00:00:00	False
 4994	211	Rotherham	Kent A	10808 Kristin Ct		Peoria	IL	61615     	Chair	1996-10-02 00:00:00	False
 1685	211	Prather	William R.	P. O. Box 291		Chillicothe	IL	61523     	Chair	1992-04-02 00:00:00	False
@@ -11031,6 +11032,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 33608	6455	Schick	Larry	2126 Wedgewood Way		Rockford	IL	61107     	Treasurer	2021-01-25 14:30:43.293000000	False
 37368	6455	Hines	Mary	20 N Michigan Ave, Ste 700		Chicago	IL	60602     	Exec/Dir	2023-10-03 09:27:09.800000000	False
 38979	6455	Hefner MD	George	11 Briarwood Lane		Lincolnshire	IL	60069     	Chair	2024-09-23 08:35:06.887000000	False
+43368	6455	Werner MD	Eric FASA	387 Shuman Blvd, Ste 240W		Naperville	IL	60563-8113	Treasurer	2026-12-22 08:23:05.760000000	False
 2175	6456	Borggren	Paul S.	1217 Wild Rose Lane		Lake Forest	IL	60045     	Chair	1992-11-12 00:00:00	False
 2266	6456	Tourangeau	Kevin W.	1331 Wild Rose Lane		Lake Forest	IL	60045     	Treasurer	1993-01-13 00:00:00	False
 1189	6458	Porter	Dale	1220 Bridge Avenue		Galesburg	IL	61401     	Treasurer	1991-06-26 00:00:00	False
@@ -21297,6 +21299,7 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 27205	23778	Mitchell	Michael	4936 S Ellis Ave		Chicago	IL	60615     	Chair	2017-06-02 14:47:48.890000000	False
 32648	23778	Newman	Lisa	1245 S Michigan Ave  #243		Chicago	IL	60605     	Treasurer	2019-07-18 14:35:38.930000000	False
 37242	23778	Burton	Kristen	22 W Washington Ste 1500		Chicago	IL	60602     	Treasurer	2023-07-05 10:44:20.243000000	False
+43371	23778	Wade	Drew	4032 S. Indiana Ave	Unit 3	Chicago	IL	60653     	Treasurer	2026-12-22 16:02:09.747000000	False
 16766	23781	Golden	Darrin	6820 Mill Rd		Rockford	IL	61108     	Treasurer	2013-01-11 08:51:43.960000000	False
 19007	23781	Sink	Thomas L	6820 Mill Rd		Rockford	IL	61108     	Treasurer	2015-02-02 10:34:15.373000000	False
 37435	23781	Long	Brad	212 SFirst St.	Ste 106	Rockford	IL	61104     	Chair	2023-11-20 08:34:06.137000000	False
@@ -23154,6 +23157,8 @@ ID	CommitteeID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	ResignD
 31798	34487	Torres	Roman E.	2828 W. 39th Place		Chicago	IL	60632     	Treasurer	2018-05-16 10:23:38.300000000	False
 32713	34487	Torres	Roman E.	2828 W. 39th Place		Chicago	IL	60632     	Chair	2019-08-23 13:48:02.660000000	False
 35521	34487	Arcos	Mayra	2840 W. 38th Place		Chicago	IL	60623     	Treasurer	2022-07-25 11:28:58.890000000	False
+43369	34487	Villafuerte	Hector	3314 W Pierce Ave		Chicago	IL	60651     	Chair	2026-12-22 11:31:46.247000000	False
+43370	34487	Jimenez	Lydia E.	1314 W. Homan Ave		Chicago	IL	60651     	Treasurer	2026-12-22 11:31:49.687000000	False
 32384	34492	Laesch	John	710 S. 4th St.		Aurora	IL	60505     	Treasurer	2019-02-11 08:17:08.093000000	False
 42338	34492	Birr	Nathaniel	41 N Pampas Dr		Cortland	IL	60112     	Treasurer	2025-04-21 15:28:02.447000000	False
 42953	34495	Bullard	Jeannie	PO Box 352		Woodlawn	IL	62898     	Treasurer	2026-05-06 12:09:16.400000000	False

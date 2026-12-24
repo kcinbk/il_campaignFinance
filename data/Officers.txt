@@ -283,7 +283,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 32613	Adams	Rodney	1695 Hwy 67		Preemption	IL	61276     	Treasurer	309/534-8239        	False
 45967	Adams	Ronnie E	6317 S Atesian		Chicago	IL	60629     	Treasurer	773-737-0870        	False
 49531	Adams	Rosa T	812 N Dearborn St.		Chicago	IL	60610     	Chair	                    	False
-93334	Adams	Sean MD, FASA	3123 Aviara Ct		Naperville	IL	60564-4617	Chair	                    	False
+93334	Adams	Sean MD, FASA	3123 Aviara Ct		Naperville	IL	60564-4617	Chair	312.961.0348        	False
 46570	Adams	Sherry	1518 Somerfield Dr		Bollingbrook	IL	60490     	Treasurer	                    	False
 3462	Adams	Steve	9291 W. Bryn Mawr		Rosemont	IL	60018     	Chair	                    	False
 45882	Adams	Steven R	222 W MacArthur		Lewistown	IL	61542     	Treasurer	                    	False
@@ -6978,6 +6978,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 51636	Briguglio	Angelina	2139 N Central Pk		Chicago	IL	60647     	Treasurer	312-399-7363        	False
 50266	Briguglio	Angelina	2141 N Central Pk Ave		Chicago	IL	60647     	AssistTreas	                    	False
 54345	Briguglio	Angelina.	6500 W Irving Park Rd	Ste G PMB 44	Chicago	IL	60634     	Treas	312.399.7363        	False
+100849	Briguglio	Angelina.	1 E. Erie St., Ste 525-2526		Chicago	IL	60611     	Treasurer	312.399.7363        	False
 54177	Brigulio	Angelina	2139 N Central Park		Chicago	IL	60647     	Treasurer	312-399-7363        	False
 78878	Briley	Ken	409 Feeney Dr		Minooka	IL	60450     	Co-Chair	815.831.2276        	False
 51868	Briley	Wendy	409 Feeney Drive		Minooka	IL	60447     	Member	815-955-4557        	False
@@ -7000,6 +7001,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 99831	Brincat	Jeff	620 Lake Rd.		Lake Forest	IL	60045     	Chair	                    	False
 42712	Brinegar	Debbie	23999 N 1530 East Rd		Danville	IL	61834     	Treasurer		False
 39635	Briney	Jay M	626 E Washington St		Havana	IL	62644     	Chair	217.671.1236 cell   	False
+100845	Briney	Scott	516 North Meadow St.		Geneseo	IL	61254     	Chair	309.507.1232        	False
 19695	Bringer	Leo	829 Howard		Elmhurst	IL	60126     	Chair	(708)833-6268       	False
 38671	Brink	Bradley E	11327 Kluth Dr		Mokena	IL	60448     	Treasurer	708/906-6101        	False
 42170	Brink	Bradley E	11327 Kluth Dr		Mokena	IL	60448     	Custodian	708/906-6101        	False
@@ -8473,7 +8475,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 8428	Burton	John C.	1708 N. Aurora Street		Pontiac	IL	61764     	Chair	                    	False
 78900	Burton	Josh	520 S. Morse		Roodhouse	IL	62082     	Treasurer	217.320.3738        	False
 80963	Burton	Kristen	22 W Washington Ste 1500		Chicago	IL	60602     	Treasurer	312-493-8902        	False
-73196	Burton	Kristen	22 W Washington Ste 1500		Chicago	IL	60602     	Chair	312-493-8902        	False
+73196	Burton	Kristen	4041 S. Indiana Ave.		Chicago	IL	60653     	Chair	312-493-8902        	False
+100850	Burton	Kristin	4041 S. Indiana Ave.		Chicago	IL	60653     	Treasurer	312.493.8902        	False
 80906	Burton	LaTonya	415 W. Washington St.		Waukegan	IL	60085     	Chair	224.637.8872        	False
 91722	Burton	Mark	13168 N 1950 Ave		Geneseo	IL	61254     	Treasurer	                    	False
 52919	Burton	Melissa	PO Box 207		Mattoon	IL	61938     	Treasurer	217.234.3036        	False
@@ -24786,6 +24789,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 93215	Grover	Natasha	2203 Caledonia Court		Naperville	IL	60564     	Treasurer	630.397.1180        	False
 80124	Grover	Sarah	3 Huntington Court		Mundelein	IL	60060     	Chair	847.809.5964        	False
 86992	Groves	Monica	6000 American Parkway		Madison	WI	53783     	Cust/Records	608.249.2111x30627  	False
+100847	Groves	Roosevelt	509 Dartmouth Lane		Schaumburg	IL	60193     	Chair	630.335.4653        	False
+100848	Groves	Roosevelt	509 Dartmouth Lane		Schaumburg	IL	60193     	Treasurer	630.335.4653        	False
 48624	Grubb	Edward J	100 N Water Works Dr		Belleville	IL	62223     	Treasurer	618.239.3209        	False
 48678	Grubb	Gerald	2895 Cayman Ln		Belvidere	IL	61008     	Chair	815.616.0600        	False
 60788	Grubb	Gerald	128 Call Way Cove		Loves Park	IL	61111     	Co-Chair	                    	False
@@ -48806,7 +48811,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 97646	Oclon	Kimberly	2 Johnson St.		East Dundee	IL	60118     	Treasurer	                    	False
 97645	Oclon	Mathew	2 Johnson St.		East Dundee	IL	60118     	Chair	                    	False
 29839	Oczkowski	Cathy	Box 104	500 Independence Blvd	Romeoville	IL	60441-2298	Treasurer		False
-90019	Odden	Marie	6737 W. Washington St.	Ste 4210	Milwaukee	WI	53214     	Exec. Director	872.270.3433        	False
+90019	Odden	Marie	6737 W. Washington St.	Ste 4270	Milwaukee	WI	53214     	Exec. Director	414.704.3341        	False
 51666	Oddo	Jeanne	3216 Constance Dr		Rockford	IL	61108     	Chair	815.375.0457        	False
 51667	Oddo	Jeanne	3216 Constance Dr		Rockford	IL	61108     	Treasurer	815.375.0457        	False
 99171	Odeh	Deliah	10821 Georgia Ln.		Oak Lawn	IL	60453     	Treasurer	                    	False
@@ -65156,7 +65161,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 921	Tarr-whelan	Linda	815 15th St. Nw		Washington	DC	20005     	Treasurer	                    	False
 14585	Tarrant	Kelly	2630 N Fairfield		Chicago	IL	60647     	Finance Dir	                    	False
 50018	Tarrant	Kelly	2630 N Fairfield		Chicago	IL	60647     	Treasurer	                    	False
-99450	Tarrant	Kelly	Veritas Intel Group	1 E. Erie St., Ste 525.2526	Chicago	IL	60611     	Custodian	                    	False
+99450	Tarrant	Kelly	1 E. Erie St., Ste 525.2526		Chicago	IL	60611     	Chair	773.459.6573        	False
 18531	Tarrant	Pamela J	826 E 9th St		Lockport	IL	60441     	Treasurer	(815)838-8600       	False
 30664	Tarro	Richard B	250 N Water St	Ste 501	Decatur	IL	62523     	Treasurer	217.423.6000        	False
 31134	Tart	Syleecia N	15614 Dixie Hwy		Harvey	IL	60426     	Treasurer	708/331-9399        	False
@@ -73140,6 +73145,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 99632	Young	Tonia	815 W 63rd St, 4th Fl		Chicago	Il	60621     	Chair	630-677-2280        	False
 86221	Young Jr	Von D	602 N Rising Rd		Champaign	IL	61822     	Chair	217.649.3622        	False
 51718	Young, CPA	Susan M	7 Glen-ED Prof Park		Glen Carbon	IL	62034     	Treasurer	618.334.8887        	False
+100846	Young, MD, FASA	Adam C.	2112 Maple Ave.		Northbrook	IL	60062-5206	Treasurer	630.915.9127        	False
 22045	Young, Sr.	Darryl A.	6653 S Marshfield	First Floor	Chicago	IL	60636     	Chair	773-994-3510        	False
 6733	Young, Sr.	Darryl A.	6653 S Marshfield	1st Floor	Chicago	IL	60636     	Treasurer	773/651-9823        	False
 41127	Youngberg	Victor	1N484 Ethel St		West Chicago	IL	60185     	Chair	630/886-4653        	False
