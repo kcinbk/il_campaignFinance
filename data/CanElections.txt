@@ -67021,7 +67021,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101968	54419	CE	2027	    	    	True	False	
 101966	54420	CP	2027	Chal	    	False	False	
 101969	54426	CP	2027	Chal	    	False	False	
-101971	54427	CE	2027	Open	    	False	False	
+101971	54427	CE	2027	Open	    	True	False	
 101977	54428	CE	2027	    	    	False	False	
 101976	54429	CE	2027	    	    	False	False	
 101978	54430	CE	2027	    	    	False	False	
@@ -67102,3 +67102,4 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 102165	54512	CE	2027	Inc 	    	False	False	
 102166	54512	CE	2023	    	Won 	False	False	
 102246	54513	CE	2027	Open	    	False	False	
+102247	54514	CE	2027	    	    	False	False	

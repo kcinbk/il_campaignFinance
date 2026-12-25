@@ -366154,7 +366154,7 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4961187	40770	1025584	0	ActBlue		2025-09-21 00:00:00	1202.02	7362.47	PO Box 962017		Boston	MA	02196     	8B	Credit card processing			False	False	False		False
 4961188	40770	1025584	0	ActBlue		2025-09-28 00:00:00	1227.7	7362.47	PO Box 962017		Boston	MA	02196     	8B	Credit card processing			False	False	False		False
 4961189	40770	1025584	0	ActBlue		2025-09-30 00:00:00	593.49	7362.47	PO Box 962017		Boston	MA	02196     	8B	Credit card processing			False	False	False		False
-4961190	40808	1025585	0	Campaign Eagle		2026-07-02 00:00:00	1250	1250	140 E Gridley St.		Bushnell	IL	61422     	8B	Consulting			False	False	False		False
+4961190	40808	1025585	0	Campaign Eagle		2026-07-02 00:00:00	1250	1250	140 E Gridley St.		Bushnell	IL	61422     	8B	Consulting			False	False	True		False
 4961191	40776	1025589	0	Ahmadpour	Arian	2026-04-01 00:00:00	3333.32	11455.98	909 N Hermitage Ave	Unit 2	Chicago	IL	60622     	8B	Consulting Fees			False	False	False		False
 4961192	40776	1025589	0	Ahmadpour	Arian	2026-05-01 00:00:00	3333.33	11455.98	909 N Hermitage Ave	Unit 2	Chicago	IL	60622     	8B	Consulting fees			False	False	False		False
 4961193	40776	1025589	0	Ahmadpour	Arian	2026-06-02 00:00:00	3333.33	11455.98	909 N Hermitage Ave	Unit 2	Chicago	IL	60622     	8B	Consulting Fees			False	False	False		False
@@ -401107,3 +401107,29 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996149	40172	1031639	0	Riverside Golf Club		2026-11-10 00:00:00	2254.88	2254.88	2520 S Des Plaines Ave		North Riverisde	IL	60546     	8B	Fund raising - food			False	False	False		False
 4996150	40172	1031639	0	North Riverside United 27		2026-12-22 00:00:00	30819.39	30819.39	2441 S 10th Ave		North Riverside	IL	60546     	8B	Donation			False	False	False		False
 4996151	40172	1031639	0	North Riverside		2026-12-08 00:00:00	300	300	2401 Des Plaines Ave		North Riverside	IL	60546     	8B	Donation			False	False	False		False
+4996152	41137	1031656	0	Meta Facebook Ads		2026-10-23 00:00:00	33	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996153	41137	1031656	0	Meta Facebook Ads		2026-10-24 00:00:00	51	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996154	41137	1031656	0	Meta Facebook Ads		2026-10-27 00:00:00	51	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996155	41137	1031656	0	Meta Facebook Ads		2026-10-25 00:00:00	51	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996156	41137	1031656	0	Meta Facebook Ads		2026-10-29 00:00:00	51	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996157	41137	1031656	0	Meta Facebook Ads		2026-10-30 00:00:00	4.31	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996158	41137	1031656	0	Meta Facebook Ads		2026-10-31 00:00:00	51	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996159	41137	1031656	0	Meta Facebook Ads		2026-11-03 00:00:00	84	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996160	41137	1031656	0	Meta Facebook Ads		2026-10-02 00:00:00	19	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Social Media Ads			False	False	False		False
+4996161	41137	1031656	0	Meta Facebook Ads		2026-10-04 00:00:00	19	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Social Media Ads			False	False	False		False
+4996162	41137	1031656	0	Meta Facebook Ads		2026-10-12 00:00:00	33	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996163	41137	1031656	0	Meta Facebook Ads		2026-10-15 00:00:00	33	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996164	41137	1031656	0	Meta Facebook Ads		2026-10-18 00:00:00	33	513.31	1 Hacker Wy		Menlo Park	CA	94025     	8B	Facebook Ads			False	False	False		False
+4996165	41137	1031656	0	Next Generation Illinois		2026-11-04 00:00:00	376	376	4424 Turtle Bay		Springfield	IL	62711     	8B	Door Knocking			False	False	False		False
+4996166	40808	1031671	0	Campaign Eagle		2026-07-02 00:00:00	1250	4364.17	140 E Gridley St.		Bushnell	IL	61422     	8B	Consulting			False	False	False		False
+4996167	40808	1031671	0	Campaign Eagle		2026-07-31 00:00:00	614.17	4364.17	140 E Gridley St.		Bushnell	IL	61422     	8B	Consulting			False	False	False		False
+4996168	40808	1031671	0	Campaign Eagle		2026-07-31 00:00:00	2500	4364.17	140 E Gridley St.		Bushnell	IL	61422     	8B	Consulting			False	False	False		False
+4996169	40808	1031671	0	USPS		2026-08-07 00:00:00	164	246				IL	          	8B	Postage			False	False	False		False
+4996170	40808	1031671	0	USPS		2026-08-12 00:00:00	82	246				IL	          	8B	Postage			False	False	False		False
+4996171	40808	1031672	0	Coleman Printing Co.		2026-11-03 00:00:00	13295.71	13295.71	1105 E War Memorial Dr		Peoria	IL	61616     	8B	Mailing			False	False	False		False
+4996172	40808	1031672	0	Citizens for Higgins		2026-12-21 00:00:00	607.36	607.36	1380 Twp Rd 1325 E		Gladstone	IL	61437     	8B	Donation			False	False	False		False
+4996173	40808	1031672	0	Ace Endeavors		2026-10-07 00:00:00	3517.8	3517.8	324 Henderson Ave		Joliet	IL	60432     	8B	Mailing			False	False	False		False
+4996174	40808	1031672	0	USPS		2026-11-03 00:00:00	23347.68	23347.68				IL	          	8B	Postage			False	False	False		False
+4996175	40808	1031672	0	Shutterfly		2026-12-15 00:00:00	215.04	215.04				IL	          	8B	Media - production			False	False	False		False
+4996176	40808	1031672	0	Texting For Less		2026-12-15 00:00:00	1680.35	1680.35				IL	          	8B	Advertising - texting			False	False	False		False
+4996177	40261	1031673	0	Knox County Republican Central Committee		2026-12-23 00:00:00	936.73	936.73	PO Box 116		Galesburg	IL	61402     	8B	Donation			False	False	False		False
