@@ -209934,7 +209934,7 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1006462	32500	  	Quarterly	False		1	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-04-14 14:07:57	I	IDIS3	Mares	Anthony	Mares	Anthony	208 Cranmer		Springfield	IL	62704			False		False
 1006463	41033	  	Quarterly	False		3	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-04-14 14:09:39	I	IDIS3	Shaver	Adam	Shaver	Adam	2908 W Elm St		McHenry	IL	60051	Shaver	Adam	False		False
 1006464	40953	  	Statement of Organization	True	Changing create date	2	  	    			S	2026-04-14 14:11:59	D													False		False
-1006465	35096	  	Quarterly	True		13	  	    	2025-07-01 00:00:00	2025-09-30 00:00:00	S	2026-04-14 14:13:18	I	IDIS3	Langston	Timothy	Patt	Aviva Miriam	1165 N Milwaukee		Chicago	IL	60642			False	Certificate of Deposit purchase not previously reported	False
+1006465	35096	  	Quarterly	True		13	  	    	2025-07-01 00:00:00	2025-09-30 00:00:00	S	2026-04-14 14:13:18	I	IDIS3	Langston	Timothy	Patt	Aviva Miriam	1165 N Milwaukee		Chicago	IL	60642			True	Certificate of Deposit purchase not previously reported	False
 1006466	40953	  	Letter/Correspondence	False		1	  	    			S	2026-04-14 14:12:51	D													False		False
 1006467	39033	  	Quarterly	False		1	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-04-14 14:13:39	I	IDIS3	Felix	Victor	Felix	Victor	41 S Butrick St.	Apt 2	Waukegan	IL	60085			False		False
 1006468	35096	  	Quarterly	True		10	  	    	2025-10-01 00:00:00	2025-12-31 00:00:00	S	2026-04-14 14:13:52	I	IDIS3	Langston	Timothy	Patt	Aviva Miriam	1165 N Milwaukee		Chicago	IL	60642			False	Bank interest not previously reported	False
@@ -230649,7 +230649,7 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1027256	34661	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 21:59:21	I	IDIS3	Durbin	Jose										False		False
 1027257	35424	  	Quarterly	False		8	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 21:59:24	I	IDIS3	Patton	JR										False		False
 1027258	40784	  	Quarterly	True		13	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 21:59:57	I	IDIS3	McGaughey	Megan										False	Error in designation of receipt. Previously had as from Democrats from the Illinois House when was actually from Sierra Club.	False
-1027259	35096	  	Quarterly	True		13	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-10-15 22:00:08	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Interest not previously reported	False
+1027259	35096	  	Quarterly	True		13	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-10-15 22:00:08	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			True	Interest not previously reported	False
 1027260	44	  	Quarterly	False		1	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:00:26	I	IDIS3	Levery	Jo	Mason	Barbara	43 Trailridge Lane		Springfield	IL	62704			True		False
 1027261	38831	  	Quarterly	False		17	  	    	2026-07-01 00:00:00	2026-09-30 00:00:00	S	2026-10-15 22:01:29	I	IDIS3	Belz	Chris	Carr	Josef	2226 E. 70th Place		Chicago	IL	60649			False		False
 1027262	35096	  	Quarterly	True		11	  	    	2026-04-01 00:00:00	2026-06-30 00:00:00	S	2026-10-15 22:01:41	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Interest not previously reported	False
@@ -235076,3 +235076,22 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1031700	14556	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 07:42:28.920000000	I	IDIS3	Beale	Anthony	MURRAY	TRACY	10734 S Champlain		Chicago	IL	60628			False		False
 1031701	25906	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 07:54:24.717000000	I	IDIS3	Bailey	Alicia										False		False
 1031702	37289	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 07:59:26.407000000	I	NGP VAN	Rashid	Abdelnasser										False		False
+1031703	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 09:58:16.417000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
+1031704	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:09:34.330000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
+1031705	41352	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:57:13.580000000	I	IDIS3	Ennis	Jeremy										False		False
+1031706	28444	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 11:10:09.853000000	I	IDIS3	Ennis	Jeremy										False		False
+1031707	18949	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 11:15:11.490000000	I	IDIS3	Curran	John	Owens	Roxanne	PO Box 3422		Springfield	IL	62708			False		False
+1031708	34669	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:06:34.470000000	I	IDIS3	Booker	Nathaniel										False		False
+1031709	543	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:17:12.853000000	I	IDIS3	Toia	Sam	Schmid	Jean	33 West Monroe	Suite 250	Chicago	IL	60603			False		False
+1031710	22807	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:29:54.903000000	I	IDIS3	Cunningham	James	Murphy	Jake	10529 S. Claremont Ave.		Chicago	IL	60643			False		False
+1031711	22919	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:32:46.150000000	I	IDIS3	Sweeney	Mike	Murphy	James	10529 S. Claremont Avenue		Chicago	IL	60643			False		False
+1031712	36278	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 13:24:11.177000000	I	IDIS3	Johnson	Adriane	McClain	Jillian	6939 w North Ave		Oak Park	IL	60303			False		False
+1031713	23127	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 13:49:38.850000000	I	IDIS3	burris	steven										False		False
+1031714	40928	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 14:14:52.143000000	I	IDIS3	Fuentes	Jessie	Carr	Josef Michael	2226 E. 70th Place	Unit 2	Chicago	IL	60649			False		False
+1031715	40122	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 14:31:52.520000000	I	IDIS3	Moreno	Juan	Moreno	Juan	3916 Jonathan Simpson		joliet	IL	60431			False		False
+1031716	25450	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 17:13:15.920000000	I	IDIS3	Morita	Josina										False		False
+1031717	41043	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 18:37:47.010000000	I	IDIS3	Kozonis	Loukas	Patitucci	Rudi	3533 Walnut Ave		Wilmette	IL	60091			False		False
+1031718	35096	  	Quarterly	True		0	  	    	2025-07-01 00:00:00	2025-09-30 00:00:00	S	2026-12-24 19:24:56.410000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Corrected Schedule B to show the community organization that was the beneficiary of expenses for the Back to School Bash.	False
+1031719	19323	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 19:32:33.013000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			False		False
+1031720	35096	  	Quarterly	True		0	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-24 19:35:10.220000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Schedule A - Reclassified two receipts that had been erroneously reported as contributions but were reimbursements for some expenses of a cosponsored event.	False
+1031721	37143	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 22:31:06.960000000	I	IDIS3	Brody	Joyce										False		False
