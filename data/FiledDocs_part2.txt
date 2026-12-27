@@ -235079,7 +235079,7 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1031703	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 09:58:16.417000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
 1031704	26023	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:09:34.330000000	I	IDIS3	Villegas	Gilbert	Villegas	Gilbert	3225 N Newland Ave		Chicago	IL	60634			False		False
 1031705	41352	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 10:57:13.580000000	I	IDIS3	Ennis	Jeremy										False		False
-1031706	28444	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 11:10:09.853000000	I	IDIS3	Ennis	Jeremy										False		False
+1031706	28444	  	A-1	False		1	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 11:10:09	I	IDIS3	Ennis	Jeremy										False		False
 1031707	18949	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 11:15:11.490000000	I	IDIS3	Curran	John	Owens	Roxanne	PO Box 3422		Springfield	IL	62708			False		False
 1031708	34669	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:06:34.470000000	I	IDIS3	Booker	Nathaniel										False		False
 1031709	543	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 12:17:12.853000000	I	IDIS3	Toia	Sam	Schmid	Jean	33 West Monroe	Suite 250	Chicago	IL	60603			False		False
@@ -235095,3 +235095,7 @@ rk	Shaw	Mark	1155 Highland Avenue		Lake Forest	IL	60045			False		False
 1031719	19323	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 19:32:33.013000000	I	NGP VAN	Jubeh	Hanah	Sweiss	Rima	900 W. Van Buren		Chicago	IL	60607			False		False
 1031720	35096	  	Quarterly	True		0	  	    	2026-01-01 00:00:00	2026-03-31 00:00:00	S	2026-12-24 19:35:10.220000000	I	IDIS3	Eanes	Jessica	Patt	Aviva Miriam	805 Baldwin Ave		Waukegan	IL	60085			False	Schedule A - Reclassified two receipts that had been erroneously reported as contributions but were reimbursements for some expenses of a cosponsored event.	False
 1031721	37143	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-24 22:31:06.960000000	I	IDIS3	Brody	Joyce										False		False
+1031722	17549	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-25 12:46:08.327000000	I	IDIS3	McCall	Curtis										False		False
+1031723	22982	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-25 14:50:30.253000000	I	IDIS3	Silverstein	Debra	Shapiro	Yisrael	2937 W Lunt		Chicago	IL	60645			False		False
+1031724	17218	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-26 08:06:00.800000000	I	IDIS3	Krahn	David	Brown	Suzy	954 W US RT 6		Morris	IL	60450			False		False
+1031725	31997	  	A-1	False		0	  	    	2026-10-01 00:00:00	2026-12-31 00:00:00	S	2026-12-26 08:09:42.073000000	I	IDIS3	McCombie	Tony	Brown	Suzy	2537 Creekside Lane		Morris	IL	60450			False		False
