@@ -168644,7 +168644,7 @@ tant	DNA	1823 w superior		Chicago	IL	60622     	1A							  	          	True		Fal
 6730600	21074	1031694		Health Care Service Corp Employees' PAC		2026-12-23 00:00:00	1000	1000	0			300 E Randolph St		Chicago	IL	60601-5014	2A							  	          	False		False
 6730601	21074	1031694		TransCanada USA Services, Inc. PAC		2026-12-23 00:00:00	1000	1000	0			1250 I St NW	Ste 225	Washington	DC	20005-5977	2A							  	          	False		False
 6730602	41344	1031695		Gerber	Erlinda A.	2026-12-22 00:00:00	1000	0	0	Retired	Retired	521 Ridge Ave.		Evanston	IL	60202     	1A							  	          	False		False
-6730603	41344	1031695		Friends of Robyn Gabel		2026-12-22 00:00:00	5000	0	0			905 Forest Ave	1N	Evanston	IL	60202     	2A							  	          	False		False
+6730603	41344	1031695		Friends of Robyn Gabel		2026-12-22 00:00:00	5000	0	0			Redaction Requested					2A							  	          	False		True
 6730604	34198	1031696		Accel Entertainment Gaming, LLC		2026-12-16 00:00:00	5000	5000	0			PO Box 1218		Bolingbrook	IL	60440-1086	1A							  	          	False		False
 6730605	34198	1031696		Committee to Elect C. Lawrence Crump		2026-12-16 00:00:00	1000	1000	0			PO Box 20444		Newark	NJ	07101-6444	1A							  	          	False		False
 6730606	34198	1031696		Desir	Jean	2026-12-21 00:00:00	1000	1000	0	Business Owner	Fiat Logistics and Transit	1007 Roslyn Rd		Olympia Fields	IL	60461-1630	1A							  	          	False		False
@@ -168785,3 +168785,34 @@ tant	DNA	1823 w superior		Chicago	IL	60622     	1A							  	          	True		Fal
 6730741	17218	1031724		Citizens to Elect Tom Weber		2026-12-23 00:00:00	8200	0	0			37597 N Douglas Lane		Lake Villa	IL	60046     	2A							  	          	False		False
 6730742	31997	1031725		Ameren		2026-12-23 00:00:00	1000	0	0			PO Box 66892		St. Louis	MO	63166     	1A							  	          	False		False
 6730743	31997	1031725		American Council of Life Insurers		2026-12-23 00:00:00	2000	0	0			300 New Jersey Ave NW	10th Floor	Washington	DC	20001     	2A							  	          	False		False
+6730744	38592	1031726		Santos	Karen	2026-12-26 00:00:00	7000	0	0	Homemaker	None	3411 Keller Ln		Naperville	IL	60565     	1A							  	          	False		False
+6730745	40781	1031727		Oakley	Harold	2026-12-23 00:00:00	5000	0	0	Attorney	Schmiedeskamp Robertson Neu & Mitchell LLP	525 Jersey St.		Quincy	IL	62301     	1A							  	          	False		False
+6730746	40781	1031728		Leeper	Tom	2026-12-23 00:00:00	1000	0	0	Retired	Retired	538 N. 2850th Ave.		Ursa	IL	62376     	1A							  	          	False		False
+6730747	40781	1031728		Wykoff Law Office		2026-12-23 00:00:00	1000	0	0			919 S, Sixth St,		Springfield	IL	62701     	1A							  	          	False		False
+6730748	1334	1031735		Cozen O'Connor		2026-12-26 00:00:00	1000	0	0			Attorney Operating Account	One Liberty Place, 1650  Market Pl.	Philadelphia	PA	19103     	1A							  	          	False		False
+6730749	1334	1031735		Allwyn North America Inc.		2026-12-26 00:00:00	5000	0	0			222 Merchandise Mart PlazaSte 2300		Chicago	IL	60654     	1A							  	          	False		False
+6730750	1334	1031735		Centene Corporation Political Action Committee		2026-12-26 00:00:00	2500	0	0			7700 Forsyth Boulevard		St. Louis	MO	63105     	2A							  	          	False		False
+6730751	1334	1031735		MidAmerican Energy Company		2026-12-26 00:00:00	1000	0	0			PO Box 657		Des Moines	IA	50306     	1A							  	          	False		False
+6730752	1334	1031735		Stone	Chris	2026-12-26 00:00:00	5000	0	0	President	CapStone Consulting	1401 Williams		Springfield	IL	62704     	1A							  	          	False		False
+6730753	1334	1031735		Aristotle International, Inc.		2026-12-26 00:00:00	1000	0	0			FBO Meta Platforms Inc	205 Pennsylvania Ave SE	Washington	DC	20003     	1A							  	          	False		False
+6730754	1334	1031735		Stone	Erin	2026-12-26 00:00:00	5000	0	0	Physician	Springfield Clinic	1401 Williams Blvd		Springfield	IL	62704     	1A							  	          	False		False
+6730755	38706	1031736		Chicago Land Operators Joint Labor- Management PAC		2026-12-24 00:00:00	2500	0	0			6200 Joliet Rd.		Countryside	IL	60525     	2A							  	          	False		False
+6730756	38706	1031736		ADDISON MINI MART & GAS, INC. DBA SHELL SUBWAY		2026-12-24 00:00:00	3500	0	0			3700 W Addison St		Chicago	IL	60618     	1A							  	          	False		False
+6730757	1029	1031737		Sahloul	Suzanne	2026-12-23 00:00:00	1000	0	0	Non-Profit B	MedGlobal	138 Circle Ridge Dr		Burr Ridge	IL	60527     	1A							  	          	False		False
+6730758	35784	1031739		Goldner	Greg	2026-12-22 00:00:00	1500	0	0	Consultant	Resolute Consulting	180 N LaSalle #2750		Chicago	IL	60601     	1A							  	          	False		False
+6730759	35784	1031739		Kadens	Peter	2026-12-22 00:00:00	1000	0	0	Executive	Katalyst Management Collective LLC	1001 Green Bay Rd Unit 248		Winnetka	IL	60093     	1A							  	          	False		False
+6730760	35784	1031739		LeFevour	Terrence	2026-12-22 00:00:00	1000	0	0	Attorney	Self	1040 N Lake Shore Drive. 16 D		Chicago	IL	60611     	1A							  	          	False		False
+6730761	35784	1031739		McGuire Woods Federal Pac Fund		2026-12-22 00:00:00	1000	0	0			800 East Canal Street		Richmond	VA	23219     	1A							  	          	False		False
+6730762	35784	1031739		Gainer	Bridget	2026-12-22 00:00:00	2000	0	0	Cook County Commissioner	Cook County	9947 S Damen		Chicago	IL	60643     	1A							  	          	False		False
+6730763	35784	1031739		Roofers & Waterproofers Local 11		2026-12-23 00:00:00	1000	0	0			2021 Swift Drive		Oak Brook	IL	60523     	2A							  	          	False		False
+6730764	35784	1031739		Kelly	Gerard	2026-12-22 00:00:00	1000	0	0	Senior Counsel	Croke Fairchild Duarte & Beres	147 Prairie Ave		Wilmette	IL	60091-3346	1A							  	          	False		False
+6730765	35784	1031739		K-Five Construction		2026-12-22 00:00:00	1000	0	0			999 Oakmont Plaza Dr, Ste 200		Westmont	IL	60559     	1A							  	          	False		False
+6730766	35784	1031739		CS II, LLC		2026-12-22 00:00:00	5000	0	0			135 N Railroad Ave		Northlake	IL	60164     	1A							  	          	False		False
+6730767	35784	1031739		IBEW Local 176 Voluntary PAC		2026-12-22 00:00:00	5000	0	0			1100 NE Frontage Rd		Joliet	IL	60431     	2A							  	          	False		False
+6730768	40800	1031740		Dinges	George	2026-12-23 00:00:00	1000	0	0			401 E. Adams St.		Springfield	IL	62701     	1A							  	          	False		False
+6730769	40800	1031740		Huzenis	Harry	2026-12-23 00:00:00	1000	0	0	Real Estate	JRG Capital Partners	2123 N Dayton		Chicago	IL	60614     	1A							  	          	False		False
+6730770	40800	1031740		Saltzman	Bettylu	2026-12-23 00:00:00	1000	0	0	Not Employed	Not Employed	415 E North Water St Apt. 605		Chicago	IL	60611     	1A							  	          	False		False
+6730771	41315	1031741		Jones	Ocea	2026-12-21 00:00:00	5000	0	0	Chief Empowerment Officer	LiveUp Empowerment Network, NFP	435 Tamarack St		PARK FOREST	IL	60466     	1A							  	          	False		False
+6730772	38902	1031743		Mujahid	Abdul Malik	2026-12-25 00:00:00	1000	0	0	President	Sound Vision	517 N Harvard Ave		Villa Park	IL	60181     	1A							  	          	False		False
+6730773	38902	1031744		Salah	Yusuf	2026-12-26 00:00:00	1000	0	0	Physician	Self	9210 Beloit Ave	APT 301	Bridgeview	IL	60455     	1A							  	          	False		False
+6730774	38902	1031745		Eli	Sher	2026-12-26 00:00:00	1000	0	0	Small Business Owner	Self Employed	3139 Preakness Drive		Aurora	IL	60502     	1A							  	          	False		False

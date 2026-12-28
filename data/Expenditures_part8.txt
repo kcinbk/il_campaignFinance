@@ -351994,10 +351994,10 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4947027	39955	1022666	0	Weber CPA		2026-07-02 00:00:00	562.5	562.5	600 E Lincoln Highway	Suite C&D	New Lenox	IL	60451     	8B	Accounting fees			False	False	False		False
 4947028	39955	1022666	0	VFW  5788		2026-09-09 00:00:00	200	200	1026 E 9th Street		Lockport	IL	60441     	8B	Fund raising - hall rental			False	False	False		False
 4947029	6588	1022667	0	IL BOE		2026-09-17 00:00:00	750.85	750.85	2329 S MacArthur Blvd		Springfield	IL	62704     	8B	Civil penalties			False	False	False		False
-4947030	34673	1022670	0	Robin for Leadership		2026-09-01 00:00:00	850.49	850.49	PO Box 1966		Matteson	IL	60443     	6B	Contribution			False	False	False		False
-4947031	34673	1022670	0	Jesse White Tumblers		2026-09-01 00:00:00	600	600	412 W Chicago Ave		Chicago	IL	60654     	8B	Entertainment			False	False	False		False
-4947032	34673	1022670	0	Southland Better Government PAC		2026-09-29 00:00:00	400	400	16730 Richmond Ave Suite 6		Hazel Crest	IL	60429     	8B	Advertising			False	False	False		False
-4947033	34673	1022670	0	Perfect Cure Sounds & services, Corp		2026-09-29 00:00:00	250	250	3824 W. Buren		Chicago	IL	60624     	8B	Entertainment			False	False	False		False
+4947030	34673	1022670	0	Robin for Leadership		2026-09-01 00:00:00	850.49	850.49	PO Box 1966		Matteson	IL	60443     	6B	Contribution			False	False	True		False
+4947031	34673	1022670	0	Jesse White Tumblers		2026-09-01 00:00:00	600	600	412 W Chicago Ave		Chicago	IL	60654     	8B	Entertainment			False	False	True		False
+4947032	34673	1022670	0	Southland Better Government PAC		2026-09-29 00:00:00	400	400	16730 Richmond Ave Suite 6		Hazel Crest	IL	60429     	8B	Advertising			False	False	True		False
+4947033	34673	1022670	0	Perfect Cure Sounds & services, Corp		2026-09-29 00:00:00	250	250	3824 W. Buren		Chicago	IL	60624     	8B	Entertainment			False	False	True		False
 4947034	22885	1022672	0	IBEW Local 176		2026-07-01 00:00:00	250	250	1100 NE Frontage Road		Joliet	IL	60431     	8B	Donation			False	False	False		False
 4947035	693	1022673	0	The Washington Court Hotel		2026-07-08 00:00:00	1012.37	1012.37	525 New Jersey Avenue NW		Washington	DC	20001-1527	8B	Transportation			False	False	False		False
 4947036	693	1022673	0	Southwest Airlines		2026-07-08 00:00:00	576.8	1360.9	PO Box 36647-1CR		Dallas	TX	76235     	8B	Transportation			False	False	False		False
@@ -401234,3 +401234,12 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996276	35096	1031720	0	Mailchimp		2026-02-09 00:00:00	151.24	491.87	675 Ponce De Leon Ave NE		Atlanta	GA	30308     	8B	Communications Database service			False	False	False		False
 4996277	35096	1031720	0	Siam Noodle & Rice		2026-02-17 00:00:00	196.29	196.29	4142 N Broadway		Chicago	IL	60613     	8B	Meal for office staff			False	False	False		False
 4996278	35096	1031720	0	Byline Bank		2026-03-02 00:00:00	5000	5000	4701 N Clark St		Chicago	IL	60640     	8B	Investment purchase			False	False	False		False
+4996279	40617	1031729	0	Cinco de Mayo		2025-05-08 00:00:00	400	400	1150 Route 54 West		Clinton	IL	61727     	8B	Room rental and food for election night gathering			False	False	False		False
+4996280	34673	1031738	0	Jesse White Tumblers		2026-09-01 00:00:00	600	600	412 W Chicago Ave		Chicago	IL	60654     	8B	Entertainment			False	False	False		False
+4996281	34673	1031738	0	Southland Better Government PAC		2026-09-29 00:00:00	400	400	16730 Richmond Ave Suite 6		Hazel Crest	IL	60429     	8B	Advertising			False	False	False		False
+4996282	34673	1031738	0	Perfect Cure Sounds & services, Corp		2026-09-29 00:00:00	250	250	3824 W. Buren		Chicago	IL	60624     	8B	Entertainment			False	False	False		False
+4996283	34673	1031738	0	Robin for Leadership		2026-09-01 00:00:00	850.49	850.49	PO Box 1966		Matteson	IL	60443     	6B	Contribution			False	False	False		False
+4996284	34673	1031738	0	Bremen Township Regular Democratic Organization		2026-09-11 00:00:00	900	900	PO ox 734		Hazel Crest	IL	60429     	8B	Event Expense			False	False	False		False
+4996285	34673	1031738	0	Tony	Presta	2026-09-11 00:00:00	400	400	5200 133rd Street		Crestwood	IL	60418     	8B	Social media			False	False	False		False
+4996286	37000	1031742	0	Friends of Jehan Gordon-Booth		2026-10-06 00:00:00	5513	5513	PO Box 6591		Peoria	IL	61601     	6B				False	False	False		False
+4996287	37000	1031742	0	Friends of Nicholas Smith		2026-12-11 00:00:00	4520.6	4520.6	PO Box 286152		Chicago	IL	60628     	6B				False	False	False		False
