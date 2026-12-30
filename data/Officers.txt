@@ -6880,6 +6880,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 89625	Brewer	Fred	736 N. Western Avenue #256		Lake Forest	IL	60045     	Treasurer	                    	False
 39619	Brewer	Greg	6701 N Rockwell St		Chicago	IL	60645     	Treasurer	312.933.5198        	False
 46670	Brewer	Greg	6701 N Rockwell St		Chicago	IL	60645     	Chair	312.933.5198        	False
+100866	Brewer	Hallie	632 Hannah Ave.		Forest Park	IL	60130     	Treasurer	                    	False
 26477	Brewer	James P	713 Hickory Ln		Carol Stream	IL	60188     	Chair	630/293-4500        	False
 26478	Brewer	James P	713 Hickory Ln		Carol Stream	IL	60188     	Treasurer	630/293-4500        	False
 81971	Brewer	James Richard	402 S. Main Street		Algonquin	IL	60102     	Treasurer	847.302.4506        	False
@@ -7607,6 +7608,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 50800	Brown-Marino	Judy	2841 S 10th Ave		Broadview	IL	60155     	Treasurer	708.945.4942        	False
 47587	Brown-Miller	Maretta	1447 N Long Ave		Chicago	IL	60651     	Chair	773-889-7439        	False
 54450	Brown-Miller	Maretta	1447 N Long Ave		Chicago	IL	60651     	Treasurer	773-889-7439        	False
+100862	Brown-Nonn	Susan	94 Raes Creek Drive		Granite City	IL	62040     	Treasurer	618.570.7223        	False
 79534	Brown-Noon	Susan	94 Raes Creek Dr		Granite City	IL	62040     	Treasurer	618.570.7523        	False
 47807	Brownback	H O	717 W Main	PO Box	Ashland	IL	62612     	Chair	217.476.8075        	False
 84956	Browne	Courtney	2723 N Seminary Ave	Apt 2	Chicago	IL	60614     	Treasurer	336.414.9353        	False
@@ -25091,9 +25093,11 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 38155	Gutierrez	Jose Luis	1638 S Blue Island Ave		Chicago	IL	60608     	Chair	(312) 491-9317      	False
 7571	Gutierrez	Joseph	2738 S. Springfield		Chicago	IL	60623     	Chair	                    	False
 33701	Gutierrez	Juan C	1800 S Laflin St		Chicago	IL	60608     	Chair		False
+100867	Gutierrez	Loretta M.	626 Meadowdale Dr.		Romeoville	IL	60446     	Chair	630.312.9671        	False
 34566	Gutierrez	Luis V	2846 N River Walk Dr		Chicago	IL	60618     	Chair	(773) 252-2609      	False
 306	Gutierrez	Luis V.	2132 W. Cortlans		Chicago	IL	60647     	Chair	(312)772-7791       	False
 2578	Gutierrez	Maria	2632 West 25th St.		Chicago	IL	60608     	Chair	                    	False
+100868	Gutierrez	Michael W.	626 Meadowdale Dr.		Romeoville	IL	60446     	Treasurer	815.981.2657        	False
 81866	Gutierrez	Miriam	4509 South St. Louis		Chicago	IL	60632     	Treasurer	                    	False
 33551	Gutierrez	Omaira	2646 N River Walk Dr		Chicago	Il	60618     	Treasurer	(773)252-2609       	False
 34567	Gutierrez	Omaria	2312 W Montana		Chicago	IL	60618     	Treasurer	(773) 252-2609      	False
@@ -32241,6 +32245,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 18269	Jones	Celeste	619 S Kedvale		Chicago	IL	          	Treasurer	                    	False
 52100	Jones	Charles D	16253 Laflin		Markham	IL	60428     	Chair	708-825-6758        	False
 15467	Jones	Charles E	106 W Main		Mcleansboro	IL	62859     	Chair	618/643-4757        	False
+100863	Jones	Cheryl D.	174 East 154th Street, Ste 5N		Harvey	IL	60426     	Chair	                    	False
+100864	Jones	Cheryl D.	174 East 154th Street, Ste 5N		Harvey	IL	60426     	Treasurer	                    	False
 51093	Jones	Cheryl L	569 S Wildwood Ave		Kankakee	IL	60901     	Chair	815.932.6919        	False
 89996	Jones	Chiquita	2950 Monterey Drive		Flossmoor	IL	60422     	Chair	708.699.3672        	False
 80148	Jones	Christopher	Redaction Requested					Chair		True
@@ -33183,7 +33189,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 89122	Kasmer	Christopher	7860 Sioux Road		Orland Park	IL	60462     	Treasurer	312-909-9472        	False
 89610	Kaspar	Beth Damas	PO Box 2783		Orland Park	IL	60462     	Treasurer	                    	False
 89416	Kaspar	Scott	PO Box 2783		Orland Park	IL	60462     	Chair	312-415-0129        	False
-100645	Kaspar	Scott	PO Box 2783		Orland Park	IL	60462     	Treasurer	                    	False
+100645	Kaspar	Scott	PO Box 2783		Orland Park	IL	60462     	Treasurer	312-415-0129        	False
 82982	Kaspar	Scott R.	13940 Bunratty Drive		Orland Park	IL	60467     	Chair	312.415.0129        	False
 82983	Kaspar	Scott R.	13940 Bunratty Drive		Orland Park	IL	60467     	Treasurer	312.415.0129        	False
 26671	Kaspari	Donald	PO Box 668	1000 N Greenwood	Kankakee	IL	60901     	Treasurer		False
@@ -35495,6 +35501,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 35173	Kowa	J C	410 Brian Dr		Olney	IL	62450     	Assist/Treas	618.838.1561        	False
 34606	Kowa	J C	410 Brian Dr		Olney	IL	62450     	Chair	618.838.1561        	False
 32572	Kowalczyk	Bryan	3806 S 59th Ave		Cicero	IL	60804     	Treasurer		False
+100857	Kowalczyk	Eileen	11 South Maple St.		Mount Prospect	IL	60056     	Chair	847.846.7373        	False
 24108	Kowalczyk	Merry Beth	1445 N Clinton Place		River Forest	IL	60305     	Treasurer	708/366-4942        	False
 47840	Kowalczyk	Ronald	1700 Spartan Dr		Elgin	IL	60123     	Chair	847.214.7466        	False
 36591	Kowalewski	Donna	3224 Chadwick Dr		Rockford	IL	61109     	Co-Chair		False
@@ -38951,6 +38958,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 47831	Lopez Jr	Jose	7505 Brown Ave, Unit J		Forest Park	IL	60130     	Treasurer	708.289.1221        	False
 97751	Lopez, Jr	Ernesto	3221 Morgan St		Steger	IL	60475     	Chair	708-275-0064        	False
 28404	Lopez-Jones	Jennifer	2204 River Rd		Marengo	IL	60152     	Chair	815/568-6137        	False
+100854	Lopez-Rosales	Saida	6056 S. 74th Ave.		Summit	IL	60501     	Treasurer	                    	False
 86310	Lopez.	Edgar	5342 W School St.		Chicago	IL	60641     	Treasurer	                    	False
 90126	Lopez.	Enrique	2702 W Chicago Ave.		Chicago	IL	60622     	Treasurer	866.203.6796        	False
 81900	Lopian	Jerry	609 Flaggland Dr		Sherman	IL	62684     	Chair	217.415.8875        	False
@@ -39591,6 +39599,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 7064	Lyons	Vince	17 Oaklane Drive		Ottawa	IL	61350     	Chair	                    	False
 1430	Lyons	William E.	111 W. Washington St.		Chicago	IL	60602     	Treasurer	                    	False
 6641	Lyons  (4833)	Thomas G.	One First National Plaza		Chicago	IL	60670     	Chair	                    	False
+100865	Lyons III	Kristen	10126 Lathrop Ave.		Forest Park	IL	60130     	Chair	                    	False
 81086	Lyons lll	John W	53 W Jackson Blvd., #601		Chicago	IL	60604     	Chair	708.240.4307        	False
 1888	Lyons-curley	Cindy	882 S. Park        .		Chicago	IL	60605     	Treasurer	                    	False
 97792	Lyonsmith	Daniel	1325 Madison		Evanston	IL	60202     	Chair	847-207-3763        	False
@@ -46203,6 +46212,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 32843	Muhammad	Michael	10428 S Rhodes Ave		Chicago	IL	60628     	Chair	(773) 406-9774      	False
 82685	Muhammad	Muhaymin	21154 Keeler Avenue		Matteson	IL	60443     	Chair	                    	False
 82686	Muhammad	Muhaymin	21154 Keeler Avenue		Matteson	IL	60443     	Treasurer	                    	False
+100859	Muhammad	Nicole K	10428 S Rhodes Ave		Chicago	IL	60628     	Chair	773-447-1145        	False
+100860	Muhammad	Nicole K	10428 S Rhodes Ave		Chicago	IL	60628     	Treasurer	773-447-1145        	False
 36896	Muhammad	Ralph	66 Montclair Dr		Fairview Heights	IL	62208     	Chair		False
 51297	Muhammad	Ralph	4706 Pearl St		Centreville	IL	62207     	Treasurer	                    	False
 9355	Muhammad	Samuel Abu	8115 S. Maryland Ave.		Chicago	IL	60619     	Chair	                    	False
@@ -46892,6 +46903,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 23783	Nagel	Paul G	4300 Linecrest Dr		Alsip	IL	60803     	Treasurer	(708)385-7522       	False
 86047	Nagel	Philip	203 E. Cermak Rd.		Braidwood	IL	60408     	Chair	815.341.3628        	False
 14922	Nagelli	David	3025 W. Birchwood		Chicago	IL	60645     	Treasurer	                    	False
+100858	Naghibzadeh	Zhaleh	107 W. Lonniquist Blvd.		Mount Prospect	IL	60056     	Treasurer	847.331.5538        	False
 19932	Nagle	Brien	530 Braemar		Naperville	IL	60563     	Treasurer	(708)355-8100       	False
 79942	Nagle	Joe	228 E. Dakota St.		Spring Valley	IL	61362     	Chair	                    	False
 46106	Nagle	Joseph	PO Box 766		Ottawa	IL	61350     	Treasurer	815.301.7575        	False
@@ -47729,7 +47741,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 85543	Niles	Donald R.	920 Fearing Avenue		Abingdon	IL	61410     	Chair	309.462.2581        	False
 40067	Nilles	Andrew	95435 Allison Ct		Hinsdale	IL	60561     	Chair	630-321-1312        	False
 44938	Nilles	Carol	194 S Circle		Bloomington	IL	62202     	Chair	630-529-3409        	False
-84461	Nimmo	Scott	400 NE Jefferson Ave	Suite 300	Peoria	IL	61603     	Chair	309.497.2870        	False
+84461	Nimmo	Scott	401 SW Water St	Suite 401	Peoria	IL	61602     	Chair	309.497.2870        	False
 2251	Nimmons	Julie	407 N State St		Litchfield	IL	62056     	Chair	                    	False
 19901	Nimrick	Karen	1705 2nd Avenue		Rock Island	IL	61201     	Treasurer	309-793-1160        	False
 47605	Nimrod	Bill	1734 Stevens Dr		Glenview	IL	60025     	Treasurer	630-352-8888        	False
@@ -51759,7 +51771,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 11505	Pierotti, Jr.	D. "dewey"	710 E. Holly Court		Addison	IL	60101     	Chair	(847) 833-8656      	False
 51092	Pierpoint	John	430 N Michigan Ave		Chicago	IL	60611     	Treasurer	312.329.8260        	False
 91571	Pierre	Michell N.	2915 N Sayre Ave.		Chicago	IL	60634     	Chair	708.887.8311        	False
-100519	Pierret	Michael J.	365 Ravine Park Drive		Lake Front	IL	60046     	Chair	773.383.4738        	False
+100519	Pierret	Michael J.	365 Ravine Park Drive		Lake Forest	IL	60045     	Chair	773.383.4738        	False
 12069	Piersall	Mark	2325 Old Jacksonville Rd., Apt K		Springfield	IL	62704     	Chair	217/787-8343        	False
 12070	Piersall	Marvin	23 Glenwood		Chatham	IL	62629     	Treasurer	217/483-4484        	False
 80604	Piersall	Wendy	662 Margaret Dr.		Woodstock	IL	60098     	Chair	                    	False
@@ -55952,6 +55964,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 7433	Rogers	Joseph	306 East Jefferson		O'fallon	IL	62269     	Treasurer	                    	False
 80934	Rogers	Judy	1301 S. Wilson St.		Benton	IL	62812     	Treasurer	618.435.6827        	False
 76498	Rogers	Julie	324 River Drive		DeKalb	IL	60115     	Treasurer	815.501.4998        	False
+100861	Rogers	Kelly	6 Brian's Way		Collinsville	IL	62234     	Chair	618.444.4746        	False
 45564	Rogers	Kevin	102 W Washington St	PO Box 380	Philo	IL	61864     	Chair	217.684.2600        	False
 34588	Rogers	Larr y	70 W Madison	55th Flr	Chicago	IL	60602     	Treasurer		False
 29900	Rogers	Larry	697 Penn Blvd		Lindenhurst	IL	60046     	Treasurer	847/265-9930        	False
@@ -61645,7 +61658,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 97571	Smith	Kenneth	1926 Honore Ave.		North Chicago	IL	60064     	Chair	                    	False
 97572	Smith	Kenneth	1926 Honore Ave.		North Chicago	IL	60064     	Treasurer	                    	False
 42102	Smith	Kevin	1817 Greendale Dr		Champaign	IL	61821     	Treasurer	217/725-5212        	False
-100221	Smith	Kiisha	1851 S Harding Ave		Chicago	IL	60623     	Chair	                    	False
+100221	Smith	Kiisha	1851 S Harding Ave., Unit 1		Chicago	IL	60623     	Chair	872.248.9988        	False
 100493	Smith	Kimberlee	811 N. East Ave.		Oak Park	IL	60302     	Chair	                    	False
 24597	Smith	Kimm	PO Box 6263		Bloomington	IL	61702     	Treasurer	309-826-6345        	False
 37498	Smith	Kimm.	2 Inverness Dr		Bloomington	IL	61702     	Treasurer		False
@@ -63350,6 +63363,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 25872	Steurer	Carol	6501 N Sayre Av		Chicago	IL	60631     	Treasurer	(773) 774-1731      	False
 11786	Steurer	Dale	8763 Centaur Drive		Belvidere	IL	61008     	Treasurer	                    	False
 25871	Steurer	Michael	6336 N Sayre Av		Chicago	IL	60631     	Chair	(773) 774-1731      	False
+100869	Stevanouich	Jonathan	3175 N. Lincoln Ave., Apt. 201		Chicago	IL	60657     	Chair	708.519.0816        	False
+100870	Stevanouich	Jonathan	3175 N. Lincoln Ave., Apt. 201		Chicago	IL	60657     	Treasurer	708.519.0816        	False
 85894	Stevens	Barbara	22396 Autumn Drive		Frankfort	IL	60423     	Treasurer	                    	False
 14619	Stevens	Bill	908 Noah St		Johnston City	IL	62951     	Chair	618/983-8432        	False
 40910	Stevens	Blair	131 W Oak Ave		Wheaton	IL	60187     	Chair	630.682.3361        	False
@@ -65613,6 +65628,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 89326	Thanos	Patricia	8507 W Fir Street		Orland Park	IL	60462     	Treasurer	                    	False
 48877	Thapedi	Andre'	4651 W 79th St, Ste 205		Chicago	IL	60652     	Chair	312.719.6728        	False
 48878	Thapedi	Andre'	4651 W 79th St, Ste 205		Chicago	IL	60652     	Treasurer	312.719.6728        	False
+100855	Thapedi	Andre'.	8137 South Olglesby Ave.		Chicago	IL	60617     	Chair	                    	False
+100856	Thapedi	Andre'.	8137 South Olglesby Ave.		Chicago	IL	60617     	Treasurer	                    	False
 38761	Thapedi	Llwellyn L	6901 Oglesby Ave		Chicago	IL	60649     	Treasurer	773/643-4564        	False
 38760	Thapedi	Llwellyn L	6901 Oglesby Ave		Chicago	IL	60649     	Chair	773/643-4564        	False
 8364	Tharp	Jerry	R.R. 1, Box 19		Yale	IL	62481     	Treasurer	                    	False
@@ -67956,6 +67973,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 54137	Vasquez	Grisella	3353 W Evergreen Ave		Chicago	IL	60651     	Treasurer	773.426.4112        	False
 100153	Vasquez	Javier	2611 N. Major Ave.		Chicago	IL	60639     	Treasurer	312.315.2239        	False
 12802	Vasquez	Jesse	1351 Kingston Ave		Montgomery	IL	60538     	Treasurer	820-9001            	False
+100853	Vasquez	Kasandra Ann	7640 S. 88th Ave.		Justice	IL	60458     	Chair	                    	False
 10485	Vasquez	Maria Alicia	1326 W 19th St		Chicago	IL	60608     	Treasurer	(312)829-3383       	False
 8936	Vasquez	Noel	1636 N Francisco		Chicago	IL		Treasurer	H235-6030 W227-3744 	False
 33093	Vasquez	Vidal	5100 S Newcastle		Chicago	IL	60638     	Chair	(773)858-0761 cell  	False
@@ -68267,7 +68285,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 17319	Victor	Joe	816 Timmons Dr		Tuscola	IL	61953     	Chair	253-2435            	False
 76418	Victor	Joseph	816 Timmons Drive		Tuscola	IL	61953     	Chair	217.253.2435        	False
 76419	Victor	Joseph	816 Timmons Drive		Tuscola	IL	61953     	Treasurer	217.253.2435        	False
-100520	Victor	Stephanie	825 S. Waukegan Rd., A8, #210		Lake Forest	IL	60045     	Treasurer	                    	False
+100520	Victor	Stephanie	825 S. Waukegan Rd., A8, #210		Lake Forest	IL	60045     	Treasurer	847.528.1228        	False
 48751	Vidal	Lynn A	925 Edgewood Dr		Morris	IL	60450     	Treasurer	815.735.2193        	False
 41791	Vidmar	Nina Albano	811 S Madison Ave		LaGrange	IL	60525     	Exec Director	708/338-0760        	False
 23069	Vidmar	Steven	15534 Somonauk Rd		Dekalb	IL	60115     	Treasurer	815-756-3331        	False
@@ -72047,7 +72065,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 5990	Winkler	Della	8s738 Dugan Road		Big Rock	IL	60511     	Treasurer	                    	False
 99342	Winkler	Gianena	17N617 Hidden Hills Tr		West Dundee	IL	60118     	Treasurer	847.890.1503        	False
 70028	Winkler	Mark	PO Box 3146		Springfield	IL	62708     	Chair	217.585.4221        	False
-84462	Winkler	Mark	400 NE Jefferson Ave	Suite 300	Peoria	IL	61603     	Treasurer	309.497.2870        	False
+84462	Winkler	Mark	401 SW Water St.	Suite 401	Peoria	IL	61602     	Treasurer	309.497.2870        	False
 27847	Winkler	Thomas	Leff, Cohen & Winkler	233 S Wacker 97th Fl	Chicago	IL	60606-6306	Chair		False
 9626	Winkler	Thomas W.	3003 Becket Avenue		Westchester	IL	60154     	Chair	(708)562-4248       	False
 9627	Winkler	Thomas W.	3003 Becket Avenue		Westchester	IL	60154     	Treasurer	(312)876-1100       	False

@@ -2716,6 +2716,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 2825	Borst	Adrian J			Justice			Trustee	Village	Justice	Cook		False
 1314	Borst	Adrian J			Justice			President	Village	Justice	Cook		False
 12128	Borst	Daniel R	8145 S 82 Ct		Justice	IL	60458	President	Village	Justice	Cook		False
+54518	Borst	Jill	8316 S. 79th Court		Justice	IL	60458     	Member	School	217	Cook	Non Partisan	False
 23112	Boruch	Matthew M	8020 S Melvina Ave		Burbank	IL	60459	Hwy Commissioner	Township	Stickney	Cook		False
 29630	Borys	Stanley	6750 Lakeridge Dr		Long Grove	IL	60047	Trustee	Village	Long Grove	Lake	Independent	False
 15366	Borysiewicz	Joann	1618 Larry Ln		Glendale Heights	IL	60139	Clerk	Village	Glendale Heights	DuPage		False
@@ -4790,7 +4791,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 25128	Chico	Gery J	60 E. Monroe		Chicago	IL	60603	Mayor	City	Chicago	Cook	Democratic	False
 14734	Chico	Joseph	9024 S. Commercial Ave	Suite 315	Chicago	IL	60617	Judge	Subcircuit Court	Cook 1	Cook	Democratic	False
 43106	Chico	Joseph	9024 S. Commercial Ave	Suite 315	Chicago	IL	60617	Circuit Judge - Mason Vacancy	Circuit Court	Cook	Cook	Democratic	False
-46536	Chico	Peter	13501 S Mackinaw Ave		Chicago	IL	60617	Alderperson	Ward	Chicago 10	Cook	Democratic	False
+46536	Chico	Peter	13501 S Mackinaw Ave		Chicago	IL	60633	Alderperson	Ward	Chicago 10	Cook	Democratic	False
 32003	Chiestder	Sarah	PO Box 1216		Harvey	IL	60419	Member	School	205	Cook	Non Partisan	False
 23778	Chihoski	Phillip						Commissioner	Park	Rosemont	Cook		False
 49868	Chilcote	Thomas	823 Longwood Drive		Lake Villa	IL	60046	Supervisor	Township	Lake Villa	Lake		False
@@ -7017,8 +7018,8 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45843	DeWilkins	Donald	Redaction Requested					Judge - Powers Vacancy	Circuit Court	12	Will	Republican	True
 6879	Dewitt	G	1128 24th St		Moline	IL	61265	Trustee	Township	Moline	Rock Island	Republican	False
 19714	DeWitt	Peter J	330 Kirkwood Circle		Bolingbrook	IL	60440	Trustee	Township	DuPage	Will	Republican	False
-42122	DeWitte	Donald P	PO Box 4194		St Charles	IL	60174	State Senator	Senate	33	Kane	Republican	False
 19004	DeWitte	Donald P	3101 Pendleton Ct		St Charles	IL	60175	Mayor	City	St Charles	Kane		False
+42122	DeWitte	Donald P	PO Box 4193		St Charles	IL	60174	State Senator	Senate	33	Kane	Republican	False
 42555	Deyne	Raymond H	511  W Morse Ave		Bartlett	IL	60103	Trustee	Village	Bartlett	Cook	Non Partisan	False
 45210	DeYong	Jenna	PO Box 1535		Granite City	IL	62040	Clerk	City	Granite City	Madison	Non Partisan	False
 19151	DeYoung	David A	14100 Tod William Dr		Orland Park	IL	60462	Trustee	Township	Orland	Cook	Independent	False
@@ -10850,6 +10851,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 5432	Green	Terry	210 Kennedy Dr Apt 2		West Frankfort	IL	62896	State's Attorney	County	Franklin	Franklin	Democratic	False
 19254	Green	Tracy	2288 Aster Ct		Round Lake Beach	IL	60073	Clerk	Village	Round Lake Beach	Lake	Non Partisan	False
 27254	Green	Victor F	1134 156th Pl		Calumet City	IL	60409	Mayor	City	Calumet City	Cook	Democratic	False
+54515	Green	William	7930 West 71st St.		Bridgeview	IL	60455     	Member	School	217	Cook	Non Partisan	False
 21674	Green-Kliebe	Katherine G	11089 Donald Dr		Roscoe	IL	61073	President	Village	Roscoe	Winnebago	Non Partisan	False
 20115	Green-Kliebe	Katherine G	11089 Donald Dr		Roscoe	IL	61073	Trustee	Village	Roscoe	Winnebago	Non Partisan	False
 2202	Greenbaum	Louise G	1410 Glencoe Ave		Highland Park	IL	60035	Trustee	Sanitary	North Shore 5	Lake	Republican	False
@@ -15621,6 +15623,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 7312	Kovats	Linda			Northlake	IL		Clerk	City	Northlake	Cook		False
 12470	Koveski	Gail R				IL		Tax Collector	Township	Lyons	Cook		False
 8503	Kowalczyk	Dennis J	236 Roman Circle		Bolingbrook	IL	60440	Member	County Board	Will 3  	Will	Republican	False
+54520	Kowalczyk	Eileen B.	11 S. Maple St.		Mount Prospect	IL	60056     	Member	School	214	Cook	Non Partisan	False
 5921	Kowalski	Dennis	242 N Eastern Ave		Bartlett	IL	60103	Tax Collector	Township	Hanover	Cook	Republican	False
 7692	Kowalski	Robert J	Redaction Requested					Judge	Circuit Court	Cook	Cook	Democratic	True
 1961	Kowalski	Walter J						Judge	Circuit Court	Cook	Cook		False
@@ -17108,6 +17111,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 7332	Lopez	Virginia	425 North Ave		Winthrop Harbor	IL	60096	Trustee	Village	Winthrop Harbor	Lake	Independent	False
 47573	Lopez	Yesenia	5818 S. Troy St.		Chicago	IL	60629	Member	School	Chicago 7B	Cook	Democratic	False
 16028	Lopez, Jr	Ernesto	3221 Morgan St		Steger	IL	60475	Trustee	Village	Steger	Will		False
+54517	Lopez-Rosales	Saida	6056 S. 74th Ave.		Summit	IL	60501     	Member	School	217	Cook	Non Partisan	False
 40711	Lopinot	Andrew	1213 Applewhite Rd.		O'Fallon	IL	62269	Treasurer	County	St Clair	St Clair	Democratic	False
 793	Lopinot	Jerome F	1928 Florence Street		Cahokia	IL	62206	Judge	Circuit Court	20	St Clair	Democratic	False
 26540	Lopinot	Vincent J	2902 Polo Ct		Swansea	IL	62226	Judge	Circuit Court	20	St Clair	Democratic	False
@@ -19736,6 +19740,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 9568	Mitchell	Gail	9738 Ridge Heights Rd		Fairview Heights	IL	62208	Mayor	City	Fairview Heights	St Clair		False
 2822	Mitchell	Gene	77 Barberry Drive		Crystal Lake	IL	60014	Councilman	City	Crystal Lake 4  	McHenry	Independent	False
 24984	Mitchell	Gregory	2249 E 95th St		Chicago	IL	60617	Alderperson	Ward	Chicago 7  	Cook	Democratic	False
+54519	Mitchell	Gregory I	2113 E. 93rd St.		Chicago	IL	60617	Alderperson	City	Chicago	Cook	Non Partisan	False
 27915	Mitchell	Harmon	2514 Mandrake Dr		Rockford	IL	61108	Supervisor	Township	Rockford	Winnebago	Republican	False
 29682	Mitchell	Jennifer	2325 Wesley Ave		Berwyn	IL	60402	Member	School	100	Cook	Non Partisan	False
 8192	Mitchell	Jerry	2418 Shoreline Heights		Sterling	IL	61081	State Representative	Representative	73 	Whiteside	Republican	False
@@ -20417,6 +20422,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45215	Muhammad	Kamrin	2837 Glenwood Ave Apt 8		Rockford	IL	61101	Member	School	205	Winnebago	Non Partisan	False
 43582	Muhammad	Muhaymin	21154 Keeler Avenue		Matteson	IL	60443	President	Village	Matteson	Cook	Independent	False
 17769	Muhammad	Necole K	10428 S Rhodes Ave		Chicago	IL	60628	Alderperson	Ward	Chicago 9  	Cook	Non Partisan	False
+54521	Muhammad	Necole K	10428 S Rhodes Ave		Chicago	IL	60628     	Police District Council	City	Chicago	Cook	Non Partisan	False
 2460	Muhammad	Samuel Abu A	8115 S Maryland		Chicago	IL		Alderperson	Ward	Chicago 8  	Cook	Non Partisan	False
 47168	Muhl	Tracy Katz	3710 Commercial., Ste. 5		Northbrook	IL	60062	State Representative	Representative	57	Cook	Democratic	False
 40521	Muhl	Tracy Katz	Redaction Requested					Committeeman	Township	Northfield	Cook	Democratic	True
@@ -22460,6 +22466,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 12356	Pawlowski	Henny			Sauk Village	IL		Trustee	Village	Sauk Village	Will	Non Partisan	False
 21440	Paxson	Reid M	13254 Grill Dr		Plainfield	IL	60585	Trustee	Village	Plainfield	Will	Non Partis	False
 1363	Paxson	Reid M	304 E Whitehall		Northlake	IL	60164	Mayor	City	Northlake	Cook		False
+54523	Paxton	A'ndrea A.	174 East 154th Street, Ste 5N		Harvey	IL	60426     	Mayor	City	Harvey	Cook	Non Partisan	False
 14961	Paxton	Brent C	1124 27th St		Zion	IL	60099	Member	County Board	Lake 4  	Lake	Republican	False
 9149	Paxton	Chuck	2320 Edina Blvd		Zion	IL	60099	Mayor	City	Zion	Lake	Non Partisan	False
 1280	Payne	Betty Jean						Alderperson	Ward	Evanston	Cook		False
@@ -24861,6 +24868,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 8867	Rogers	Joe	1026 Stonybrook Dr		O'fallon	IL	62269	Member	County Board	St Clair 18 	St Clair	Democratic	False
 5892	Rogers	Joseph	1026 Stonybrook Dr		O'fallon	IL	62269	Alderperson	Ward	O'fallon 1  	St Clair		False
 16323	Rogers	Kelly						Trustee	Village	Pontoon Beach	Madison		False
+54522	Rogers	Kelly	6 Brians Ways		Collinsville	IL	62234     	Mayor	Village	Pontoon Beach	Madison	Non Partisan	False
 18809	Rogers	Larry	232 E 14th St	Unit  6E	Chicago	IL	60605	Board of Review Member	County Board	Cook	Cook	Democratic	False
 30856	Rogers	Mark T	4246 Sunnyside Ave		Brookfield	IL	60513	Trustee	Village	Brookfield	Cook		False
 14534	Rogers	Michael			Bellwood	IL		Trustee	Village	Bellwood	Cook		False
@@ -27398,7 +27406,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 45781	Smith	Keisha	18810 Cicero Ave		Country Club Hills	IL	60478	Governor	Statewide		Cook	Republican	False
 52923	Smith	Kenneth	1926 Honore Ave.		North Chicago	IL	60064	Mayor	City	North Chicago	Lake	Democratic	False
 23319	Smith	Kevin	P O Box 61		Riverside	IL	60546	President	Village	Riverside	Cook		False
-54232	Smith	Kiisha	1851 S Harding Ave		Chicago	IL	60623	Alderperson	Ward	Chicago 24	Cook		False
+54232	Smith	Kiisha	1851 S Harding Ave., Unit 1		Chicago	IL	60623	Alderperson	Ward	Chicago 24	Cook		False
 54343	Smith	Kimberlee	811 N East Ave		Oak Psrk	IL	60302	Trustee	Village	Oak Park	Cook		False
 54344	Smith	Kimberlee.	811 N. East Avenue		Oak Park	IL	60302     	Trustee	Village	Oak Park	Cook		False
 1750	Smith	Larry N	RR 1	Box 60	Greenview	IL	62642	Sheriff	County	Menard 	Menard	Republican	False
@@ -30174,6 +30182,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 41995	Vasquez	Andre	6115 N Ravenswood		Chicago	IL	60660	Alderperson	Ward	Chicago 40 	Cook		False
 43393	Vasquez	Andre	6115 N Ravenswood		Chicago	IL	60660	Committee Person	Ward	Chicago 40	Cook	Democratic	False
 53557	Vasquez	Jessica	1820 N. Spaulding Ave.		Chicago	IL	60647     	Commissioner	County	Cook	Cook	Democratic	False
+54516	Vasquez	Kasandra Ann	7540 South 88th Ave.		Justice	IL	60458     	Member	School	217		Non Partisan	False
 42964	Vasquez	Patti	5327 Manila Ave		Chicago	IL	60630	State Representative	Representative	19	Cook	Democratic	False
 17840	Vasquez	Vidal	5100 S Newcastle		Chicago	IL	60638	Alderperson	Ward	Chicago 23 	Cook	Democratic	False
 47453	Vasquez	Vidal	5100 S Newcastle		Chicago	IL	60638	State Representative	Representative	21	Cook	Democratic	False
