@@ -11199,6 +11199,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 46461	Gutierrez	Jeylu	4638 S. Troy St.		Chicago	IL	60632	Alderperson	Ward	Chicago 14	Cook	Non Partisan	False
 21262	Gutierrez	Jose Maria	3025 S Kildare Ave		Chicago	IL	60623	Alderperson	Ward	Chicago 22 	Cook	Non Partisan	False
 46629	Gutierrez	Liza	980 Princeton Cir		Hanover Park	IL		Trustee	Village	Hanover Park			False
+54525	Gutierrez	Loretta M.	626 Meadowdale Drive		Romeoville	IL	60446     	Member	School	365U	Will	Democratic	False
 18514	Gutierrez	Luis  V	2846 N River Walk Dr		Chicago	IL	60618	Committee Person	Ward	Chicago	Cook	Democratic	False
 2569	Gutierrez	Luis V	1650 N Claremont		Chicago	IL		Alderperson	Ward	Chicago 26 	Cook	Non Partisan	False
 26986	Gutierrez	Marco A	1725 N 38th Ave		Stone Park	IL	60165	Trustee	Village	Stone Park	Cook		False
@@ -17376,6 +17377,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 22663	Lyons	Charles	24432 S DuPage Dr		Channahon	IL	60410	Coroner	County	Will 	Will	Republican	False
 17056	Lyons	Eileen	4035 Central Ave		Western Springs	IL	60558	State Representative	Representative	82 	Cook	Republican	False
 8040	Lyons	Eileen	4035 Central Ave		Western Springs	IL	60558	State Representative	Representative	47 	Cook	Republican	False
+54524	Lyons	John	c/0 Kristen Lyons	1026 Lathrop Ave.	Forest Park	IL	60130     	Commissioner	Village	Forest Park	Cook	Non Partisan	False
 10174	Lyons	Joseph M	5441 W Giddings St		Chicago	IL	60630	State Representative	Representative	15 	Cook	Democratic	False
 17057	Lyons	Joseph M	5441 W Giddings St		Chicago	IL	60630	State Representative	Representative	19 	Cook	Democratic	False
 4825	Lyons	Kevin W						State's Attorney	County	Peoria	Peoria	Democratic	False
@@ -28127,6 +28129,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Office	DistrictType	Distr
 19110	Stern	Stephen	6840 S Euclid		Chicago	IL	60649	Judge	Subcircuit Court	Cook 5  	Cook	Democratic	False
 16025	Sterr	Jeffrey S	1407 N William		Joliet	IL	60435	Councilman	City	Joliet	Will	Non Partisan	False
 13820	Steurer	Ronald	6501 N Sayre Av		Chicago	IL	60631	State Representative	Representative	13	Cook	Republican	False
+54526	Stevanovich	Jonathan	3175 N. Lincoln Ave., Apt. 201		Chicago	IL	60657     	Alderperson	City	Chicago	Cook	Non Partisan	False
 9742	Stevanovich	Linda	3714 Morton		Brookfield	IL	60513	Trustee	Village	Brookfield	Cook		False
 7098	Stevanovich	Linda	3714 Morton		Brookfield	IL	60513	Clerk	Village	Brookfield	Cook		False
 20035	Stevanovich	Linda	3714 Morton		Brookfield	IL	60513	Trustee	Township	Proviso	Cook	Non Partisan	False

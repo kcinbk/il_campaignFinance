@@ -40245,6 +40245,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 56464	21589	CE	2015	Inc 	Won 	False	False	
 75626	21589	CE	2019	Inc 	Won 	False	False	
 86993	21589	CE	2023	Inc 	Won 	False	False	
+102253	21589	CE	2027	Inc 	    	False	False	
 40743	21590	CE	2007		Won 	False	False	 
 40755	21592	CE	2007		Won 	False	False	 
 48874	21592	CE	2011	    	Won 	False	False	 
@@ -52813,7 +52814,8 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 86994	30843	CE	2023	Inc 	Lost	False	False	
 76237	30844	CE	2015	    	Won 	False	False	
 75628	30844	CE	2019	    	Won 	False	False	
-86992	30844	CE	2023	Inc 	    	False	False	
+86992	30844	CE	2023	Inc 	Won 	False	False	
+102254	30844	CE	2027	Inc 	    	False	False	
 57701	30845	CE	2015	    	Lost	False	False	
 57700	30846	CE	2015	    	Lost	False	False	
 57699	30847	CE	2015	    	Lost	False	False	
@@ -66991,7 +66993,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 101918	54378	CP	2027	    	    	False	False	
 101917	54379	CP	2027	    	    	False	False	
 101916	54380	CP	2027	    	    	False	False	
-101919	54381	CE	2027	    	    	False	False	
+101919	54381	CE	2027	Open	    	False	False	
 101920	54382	CE	2027	Chal	    	False	False	
 101923	54384	CP	2027	Open	    	False	False	
 101925	54385	CE	2027	    	    	False	False	
@@ -67105,3 +67107,7 @@ ID	CandidateID	ElectionType	ElectionYear	IncChallOpen	WonLost	FairCampaign	Limit
 102247	54514	CE	2027	    	    	False	False	
 102249	54520	CE	2027	    	    	False	False	
 102248	54521	CP	2027	    	    	False	False	
+102250	54523	CE	2027	Open	    	False	False	
+102251	54524	CE	2027	Open	    	False	False	
+102252	54525	CE	2027	    	    	False	False	
+102255	54526	CP	2027	Chal	    	False	False	

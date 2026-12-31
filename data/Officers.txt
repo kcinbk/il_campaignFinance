@@ -5049,6 +5049,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 49582	Bird	Joseph	2537 W 101st Pl		Chicago	IL	60655     	Treasurer	773.807.3456        	False
 49581	Bird	Joseph	2537 W 101st Pl		Chicago	IL	60655     	Chair	773.807.3456        	False
 34633	Bird	Sharon	2530 Hwy 34 S		Harrisburg	IL	62946     	President	618/252-6580        	False
+100871	Bird-Martinez	Colin	627 N. Humphrey Ave.		Oak Park	IL	60302     	Chair	708.406.9032        	False
 13204	Birdsall	Sandra	816 W Deerbrook Dr		Peoria	IL	61615     	Chair	691-1450            	False
 38192	Birenberg	Steven	1324 Central St 3W		Evanston	IL	60201     	Treasurer	847/226-9713        	False
 29274	Birge	James C	2631 Beechler Ct		Springfield	IL	62703     	Treasurer	217-753-5200        	False
@@ -6981,7 +6982,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 51636	Briguglio	Angelina	2139 N Central Pk		Chicago	IL	60647     	Treasurer	312-399-7363        	False
 50266	Briguglio	Angelina	2141 N Central Pk Ave		Chicago	IL	60647     	AssistTreas	                    	False
 54345	Briguglio	Angelina.	6500 W Irving Park Rd	Ste G PMB 44	Chicago	IL	60634     	Treas	312.399.7363        	False
-100849	Briguglio	Angelina.	1 E. Erie St., Ste 525-2526		Chicago	IL	60611     	Treasurer	312.399.7363        	False
+100849	Briguglio	Angelina.	1 E. Erie St., Ste 525-2526		Chicago	IL	60611     	Treasurer	312.600.8495        	False
 54177	Brigulio	Angelina	2139 N Central Park		Chicago	IL	60647     	Treasurer	312-399-7363        	False
 78878	Briley	Ken	409 Feeney Dr		Minooka	IL	60450     	Co-Chair	815.831.2276        	False
 51868	Briley	Wendy	409 Feeney Drive		Minooka	IL	60447     	Member	815-955-4557        	False
@@ -72912,6 +72913,7 @@ ID	LastName	FirstName	Address1	Address2	City	State	Zip	Title	Phone	RedactionRequ
 38219	Yahia	Lawrence	175 Berkeley St		Boston	MA	02117     	Treasurer	617/357-9500        	False
 29944	Yakes	Theresia	1002 W North Ave		Lake Bluff	Il	60044     	Chair	(847)234-6738       	False
 26974	Yale	Debra S	3159 Kay Jay Dr		Northbrook	IL	60062     	Treasurer	847/291-6952        	False
+100872	Yamamoto	Mika	1233 North Humphrey		Oak Park	IL	60302     	Treasurer	                    	False
 41710	Yambor	Gary	14418 Pheasant		Homer Glen	IL	60491     	Chair	(708) 301-1835      	False
 49032	Yancey	Artis	2936 Bonnie Brook Ln		Waukegan	IL	60087     	Chair	                    	False
 51917	Yancey	Artis	2936 Bonnie Brook Ln		Waukegan	IL	60087     	Treasurer	847.343.0549        	False
