@@ -401516,3 +401516,34 @@ k	IL	60499     	8B	Fuel			False	False	False		False
 4996558	40825	1031853	0	Illinois State Toll Highway Authority		2026-07-08 00:00:00	19.5	184.75	2700 Ogden Ave		Downers Grove	IL	60515     	8B	Tolls - campaign travel			False	False	False		False
 4996559	40651	1031911	0	Pedersen	Paul	2026-12-16 00:00:00	10000	20454.35	7N206 Hickory Lane		St. Charles	IL	60174     	8B	Principal payment, Pedersen			False	False	False		False
 4996560	40651	1031911	0	Pedersen	Paul	2026-12-16 00:00:00	10454.35	20454.35	7N206 Hickory Lane		St. Charles	IL	60174     	8B	Principal payment, Pedersen			False	False	False		False
+4996561	40791	1031963	0	NGP		2026-10-05 00:00:00	100	300	1445 New York Ave NW	Fl 2	Washington	DC	20005-2134	8B	Subscription			False	False	False		False
+4996562	40791	1031963	0	NGP		2026-11-09 00:00:00	100	300	1445 New York Ave NW	Fl 2	Washington	DC	20005-2134	8B	Subscription			False	False	False		False
+4996563	40791	1031963	0	NGP		2026-12-14 00:00:00	100	300	1445 New York Ave NW	Fl 2	Washington	DC	20005-2134	8B	Subscription			False	False	False		False
+4996564	40791	1031963	0	People for Emanuel Chris Welch		2026-12-11 00:00:00	327397.44	327397.44	10055 W Roosevelt Rd	Ste D	Westchester	IL	60154-2665	6B	Contribution			False	False	False		False
+4996565	5254	1031990	0	McDowell	Sandra	2026-11-16 00:00:00	500	500	325 S. Main		St. Elmo	IL	62458     	8B	Raffle winnings			False	False	False		False
+4996566	5254	1031990	0	Nikki for Congress		2026-10-09 00:00:00	500	500	P.O.Box 5171		Springfield	IL	62705-5171	6B	Contribution			False	False	False		False
+4996567	5254	1031990	0	Donnals	Brian	2026-10-19 00:00:00	500	500	603 N. 7th		Vandalia	IL	62471     	8B	Raffle winnings			False	False	False		False
+4996568	5254	1031990	0	England	Tim	2026-11-16 00:00:00	500	500	551 E. 2700 Ave		Ramsey	IL	62080     	8B	Raffle winnings			False	False	False		False
+4996569	5254	1031990	0	Indivisible Kaskaskia		2026-12-21 00:00:00	500	500	P.O.Box43		St. Elmo	IL	62458     	8B	Donation			False	False	False		False
+4996570	8798	1031992	0	Pollastrini	Laura	2026-12-09 00:00:00	449.91	449.91	812 Elm St		Hampshire	IL	60140     	8B	Christmas party door prizes			False	False	False		False
+4996571	8798	1031992	0	St Charles Bank and Trust		2026-12-28 00:00:00	7500	7500	411 W Main St		St Charles	IL	60174     	8B	CD Purshase			False	False	False		False
+4996572	8798	1031992	0	Paisano's Pizza		2026-10-23 00:00:00	364.73	364.73	106 N. Main		Elburn	IL	60119     	8B	Pizzas for Raffle Drawdown			False	False	False		False
+4996573	8798	1031992	0	Altman	Susan	2026-11-23 00:00:00	190	644.04	39W193 Fryendall Court		Geneva	IL	60134     	8B	Reimursment for Constant Contact Aug - Nov			False	False	False		False
+4996574	8798	1031992	0	Altman	Susan	2026-11-23 00:00:00	106.54	644.04	39W193 Fryendall Court		Geneva	IL	60134     	8B	Ex gun raffle lunch mtg			False	False	False		False
+4996575	8798	1031992	0	Altman	Susan	2026-12-18 00:00:00	347.5	644.04	39W193 Fryendall Court		Geneva	IL	60134     	8B	Christmas Dinner Entertainment $300, ConContact $47.50			False	False	False		False
+4996576	8798	1031992	0	Kane County Coins & Shooting Sports		2026-10-26 00:00:00	1668.58	1668.58	113 N. Main St.		Elburn	IL	60119     	8B	Raffle prizes			False	False	False		False
+4996577	8798	1031992	0	Elburn American Legion Post 630		2026-10-01 00:00:00	200	200	112 N Main St		Elburn	IL	60119     	8B	Hall rental for gun raffle drawdown			False	False	False		False
+4996578	31951	1031994	0	Ollies		2026-12-07 00:00:00	289	289	3521 nameoki road		Granite City	IL	62040     	8B	Parade candy			False	False	False		False
+4996579	31951	1031994	0	new shining light		2026-10-19 00:00:00	200	200	740 Broadway		Venice	IL	62090     	8B	Thanksgiving dinner donation			False	False	False		False
+4996580	31951	1031994	0	MeMe's Coffee Shope		2026-12-27 00:00:00	1619.83	1619.83	1529 Johnson Road		Granite City	IL	62040     	8B	Catering for christmas			False	False	False		False
+4996581	31951	1031994	0	mission 111		2026-11-02 00:00:00	250	250	2521 maryville road		granite city	IL	62040     	8B	Trivia sponsor			False	False	False		False
+4996582	31951	1031994	0	The Mill		2026-12-13 00:00:00	260	353	1311 20th street		Granite City	IL	62040-7308	8B	Christmas party			False	False	False		False
+4996583	31951	1031994	0	The Mill		2026-12-13 00:00:00	93	353	1311 20th street		Granite City	IL	62040-7308	8B	Christmas party			False	False	False		False
+4996584	31951	1031994	0	granite city high school football association		2026-10-14 00:00:00	258.72	258.72	3101 madison avenue		granite city	IL	62040     	8B	Dinner for players			False	False	False		False
+4996585	31951	1031994	0	billies kids christmas charity		2026-12-03 00:00:00	500	500	PO Box 1474		Granite City	IL	62040     	8B	Donation			False	False	False		False
+4996586	41001	1031997	0	Squarespace		2026-11-09 00:00:00	40	400	225 Varick Street	12th Floor	New York	NY	10014     	8B	Website			False	False	False		False
+4996587	41001	1031997	0	Squarespace		2026-11-10 00:00:00	276	400	225 Varick Street	12th Floor	New York	NY	10014     	8B	Website renewal			False	False	False		False
+4996588	41001	1031997	0	Squarespace		2026-11-30 00:00:00	84	400	225 Varick Street	12th Floor	New York	NY	10014     	8B	Email renewal			False	False	False		False
+4996589	38618	1031998	0	MORAN AC		2026-10-08 00:00:00	250	439.24	1207 NICHOLSON		JOLIET	IL	60435     	8B	Fund raising - hall rental			False	False	False		False
+4996590	38618	1031998	0	MORAN AC		2026-10-08 00:00:00	189.24	439.24	1207 NICHOLSON		JOLIET	IL	60435     	8B	Fund raising - food			False	False	False		False
+4996591	38618	1031998	0	MANCUSO CHEESE		2026-10-06 00:00:00	250	250	612 MILLS RD		JOLIET	IL	60433     	8B	Fund raising - food			False	False	False		False
